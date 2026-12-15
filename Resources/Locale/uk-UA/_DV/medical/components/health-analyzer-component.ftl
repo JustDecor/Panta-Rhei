@@ -4,12 +4,12 @@ health-analyzer-window-entity-uncloneable-text = [color=orange]Пацієнт м
 health-analyzer-window-triage-claim = Взяти пацієнта
 health-analyzer-window-triage-unclaim = Закріплено за: {$claimedBy}
 health-analyzer-window-triage-status-None = Немає
-.ToolTip = Пацієнт без травм
+    .ToolTip = Пацієнт без травм
 health-analyzer-window-triage-status-Minor = Незначний
-.ToolTip = Постраждалий із відносно незначними травмами
+    .ToolTip = Постраждалий із відносно незначними травмами
 health-analyzer-window-triage-status-Delayed = Відкладений
-.ToolTip = Транспортування постраждалого можна відкласти. Стан потенційно небезпечний для життя, але не критичний негайно.
+    .ToolTip = Транспортування постраждалого можна відкласти. Стан потенційно небезпечний для життя, але не критичний негайно.
 health-analyzer-window-triage-status-Immediate = Негайний
-.ToolTip = Постраждалому потрібне негайне втручання та транспортування. Медична допомога необхідна для виживання.
+    .ToolTip = Постраждалому потрібне негайне втручання та транспортування. Медична допомога необхідна для виживання.
 health-analyzer-window-triage-status-Expectant = Безнадійний
-.ToolTip = Постраждалий навряд чи виживе або вже мертвий.
+    .ToolTip = Постраждалий навряд чи виживе або вже мертвий.

@@ -89,7 +89,7 @@ petting-failure-syndicate-cyborg = Ви простягаєте руку, щоб 
 petting-failure-derelict-cyborg = Ви простягаєте руку, щоб попестити {$target}, але його іржавілий та пошарпаний корпус змушує вас задуматися.
 petting-failure-station-ai = Ви простягаєте руку, щоб попестити {$target}, але {$target} відбиває вашу руку.
 
-petting-success-station-ai-others = { CAPITALIZE(THE($user)) } пестить {THE($target)} по {POSS-ADJ($target)} холодному та квадратному монітору.
+petting-success-station-ai-others = { CAPITALIZE(THE($user)) } гладить {THE($target)} по {POSS-ADJ($target)} холодному квадратному екрану.
 
 ## Rattling fences
 

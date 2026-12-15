@@ -1,13 +1,13 @@
 # Types
-mixing-verb-default-mix = mix
-mixing-verb-default-grind = grind
-mixing-verb-default-juice = juice
-mixing-verb-default-condense = condense
-mixing-verb-centrifuge = centrifugation
-mixing-verb-electrolysis = electrolyze
-mixing-verb-holy = bless
-mixing-verb-stir = stir
-mixing-verb-shake = shake
+mixing-verb-default-mix = мікс
+mixing-verb-default-grind = подрібнити
+mixing-verb-default-juice = вижати сік
+mixing-verb-default-condense = конденсувати
+mixing-verb-centrifuge = цетрифугувати
+mixing-verb-electrolysis = електролізуватиувати
+mixing-verb-holy = освятити
+mixing-verb-stir = перемішати
+mixing-verb-shake = трясти
 
 ## Entity
 

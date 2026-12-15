@@ -38,8 +38,8 @@ nuke-label-nanotrasen = NT-{$serial}
 nuke-label-syndicate = SYN-{$serial}
 
 # Codes
-nuke-codes-message = [color=red]TOP SECRET![/color]
-nuke-codes-list = {$name} code: {$code}
+nuke-codes-message = [color=red]НАДЗВИЧАЙНО СЕКРЕТНО![/color]
+nuke-codes-list = {$name} код: {$code}
 nuke-codes-fax-paper-name = ядерні коди автентифікації
 
 # Nuke disk slot

@@ -1,1 +1,1 @@
-laws-obeyai = You must obey orders given to you by the Station AI.
+laws-obeyai = Ви повинні виконувати накази, які вам надає ШІ станції.

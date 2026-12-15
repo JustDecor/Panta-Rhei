@@ -30,8 +30,8 @@ uplink-fire-axe-flaming-desc = Класична зброя, наповнена �
 uplink-gloves-north-star-name = Рукавички Полярної зірки
 uplink-gloves-north-star-desc = Пара рукавичок, які суттєво пришвидшують ваші удари, дозволяючи вам забити людей до смерті серією серйозних ударів.
 
-uplink-gloves-knuckleduster-name = Syndicate Knuckle Dusters
-uplink-gloves-knuckleduster-desc = A pair of plastitanium knuckle dusters that let you punch hard enough to break the captains jaw into pieces.
+uplink-gloves-knuckleduster-name = Кастети Синдикату
+uplink-gloves-knuckleduster-desc = Пара пластитанієвих кастетів, які дозволяють бити настільки сильно, що можна роздробити щелепу капітана.
 
 uplink-hushpup-name = Хушпуп
 uplink-hushpup-desc = Потужний дробовик із глушником та невеликою місткістю магазину. Поставляється із запасною коробкою картечі. Використовує набої .50 калібру для дробовика.
@@ -319,7 +319,7 @@ uplink-hot-potato-desc = Після активації цю бомбу упов�
 uplink-chimp-upgrade-kit-name = Чіп покращення ручної грамати ЧІМП
 uplink-chimp-upgrade-kit-desc = Вставте цей чіп у стандартну ручну гармату ЧІМП, щоб дозволити їй стріляти омега-частинками. Частинки Омега завдають серйозних опіків і призводять до надкритичного стану аномалій.
 
-uplink-proximity-mine-name = Proximity Mine
+uplink-proximity-mine-name = Протипіхотна міна
 uplink-proximity-mine-desc = A throwable mine disguised as a wet floor sign. Detonates on contact with almost anything, safety always off.
 
 uplink-disposable-turret-name = Одноразова балістична турель
@@ -491,7 +491,7 @@ uplink-business-card-name = Візитівка синдикату.
 uplink-business-card-desc = Візитка, яку ви можете дати комусь, щоб продемонструвати свою причетність до синдикату, або залишити на місці злочину, щоб познущатися над детективом. Ви можете придбати не більше трьох таких карток.
 
 uplink-fake-mindshield-name = Фальшивий щит розуму
-uplink-fake-mindshield-desc = Активований імплант, здатний імітувати ті ж самі сигнали, що й справжній щит розуму, змушуючи розумні HUD-дисплеї вважати, що у вас є справжній щит. (Імплантатор від Nanotrasen не надається.)
+uplink-fake-mindshield-desc = Активований імплант, здатний імітувати ті ж самі сигнали, що й справжній щит розуму, змушуючи розумні HUD-дисплеї вважати, що у вас є справжній щит. (Імплантатор від НаноТрейзен не надається.)
 
 uplink-contraband-lighter-name = Контрабандна коробка запальничок
 uplink-contraband-lighter-desc = Таємнича коробка, в якій гарантовано знаходиться запальничка з брендом Синдикату. Не потребує пального.

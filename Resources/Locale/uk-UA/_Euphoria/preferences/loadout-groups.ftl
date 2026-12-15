@@ -1,1 +1,1 @@
-loadout-group-clown-gloves = Clown gloves
+loadout-group-clown-gloves = Рукавички клоуна

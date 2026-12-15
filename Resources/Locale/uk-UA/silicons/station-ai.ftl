@@ -1,7 +1,7 @@
 # General
 ai-wire-snipped = Один з проводів ваших систем було перерізано на {$source}.
-wire-name-ai-vision-light = AIV
-wire-name-ai-act-light = AIA
+wire-name-ai-vision-light = АІЗ
+wire-name-ai-act-light = АІД
 station-ai-takeover = Поглинання ШІ
 station-ai-eye-name = Око ШІ - {$name}
 station-ai-has-no-power-for-upload = Завантаження не вдалося — ядро ШІ знеструмлене.
@@ -10,8 +10,8 @@ station-ai-core-losing-power = Ядро ШІ працює на резервно�
 station-ai-core-critical-power = Критично низький рівень живлення ядра ШІ. Необхідно відновити зовнішнє живлення, інакше може статися серйозне пошкодження даних!
 
 # Ghost role
-station-ai-ghost-role-name = Station AI
-station-ai-ghost-role-description = Serve the station crew as its ever watchful AI.
+station-ai-ghost-role-name = ШІ станції
+station-ai-ghost-role-description = Служіть екіпажу станції як її завжди пильний ШІ.
 
 # Radial actions
 ai-open = Відкриті дії
@@ -54,5 +54,5 @@ station-ai-hologram-male = Чоловічий образ
 station-ai-hologram-face = Відокремлена голова
 station-ai-hologram-cat = Котяча форма
 station-ai-hologram-dog = Форма коргі
-station-ai-hologram-kobold = Kobold form
-station-ai-hologram-monkey = Monkey form
+station-ai-hologram-kobold = Форма кобольда
+station-ai-hologram-monkey = Форма мавпи

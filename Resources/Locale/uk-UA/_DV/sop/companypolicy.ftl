@@ -1,0 +1,9 @@
+company-policy-name = Політика компанії
+company-policy-coc-name = Кодекс поведінки
+company-policy-as-name = Стандарти зовнішнього вигляду
+company-policy-rar-name = Права й обов'язки
+company-policy-sd-name = Самооборона
+company-policy-dfoc-name = Небезпеки від наших конкурентів
+company-policy-pt-name = Потенційні загрози
+company-policy-ccc-name = Зв'язок із Центральним командуванням
+company-policy-conclusion-name = Висновок

@@ -1,4 +1,4 @@
-hairball-cough = {CAPITALIZE(THE($name))} starts coughing up a hairball!
+hairball-cough = {CAPITALIZE(THE($name))} починає відкашлювати клубок шерсті!
 
-action-name-eat-mouse = Eat Mouse
-action-description-eat-mouse = Eat the mouse in your hand, gaining nutriment and a hairball charge.
+action-name-eat-mouse = З'їсти мишу
+action-description-eat-mouse = З'їжте мишу в руці, щоб отримати поживні речовини та заряд для клубка шерсті.

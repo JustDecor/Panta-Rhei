@@ -14,7 +14,7 @@ job-name-senior-researcher = Наставник дослідників
 job-name-senior-engineer = Наставник інженерів
 job-name-senior-officer = Наставник офіцерів безпеки
 job-name-qm = Офіцер логістики
-job-name-centcomintern = Стажер ЦентКом
+job-name-centcomintern = Стажер Центкому
 job-name-rd = Містагог
 job-name-brigmedic = Санітар
 

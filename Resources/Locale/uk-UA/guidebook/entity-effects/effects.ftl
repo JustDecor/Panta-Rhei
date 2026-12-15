@@ -336,14 +336,14 @@ entity-effect-guidebook-drunk =
 entity-effect-guidebook-electrocute =
     { $chance ->
         [1] { $stuns ->
-            [true] Electrocutes
-            *[false] Shocks
+            [true] Вражає струмом
+            *[false] Б'є струмом
             }
         *[other] { $stuns ->
-            [true] electrocute
-            *[false] shock
+            [true] вражає струмом
+            *[false] б'є струмом
             }
-    } the metabolizer for {NATURALFIXED($time, 3)} {MANY("second", $time)}
+    } метаболізатор протягом {NATURALFIXED($time, 3)} с
 
 entity-effect-guidebook-emote =
     { $chance ->

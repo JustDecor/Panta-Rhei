@@ -110,4 +110,12 @@ marking-VoxTailDocked-vox_tail_docked = Хвіст вокса (Вестигіа�
 marking-VoxTailDocked = Хвіст вокса (Вестигіальний)
 
 marking-VoxTailSplit-vox_tail_split = Хвіст вокса (Розділений)
-marking-VoxTailSplit = Хвіст вокса (Розділений)
+# marking-VoxTailSplit = Хвіст вокса (Розділений)
+
+marking-VoxBeak-beak = Дзьоб (гострий)
+
+marking-VoxTailShort-vox_tail_small = Хвіст вокса (короткий)
+
+marking-VoxTailShort = Хвіст вокса (короткий)
+
+marking-VoxTail-vox_tail = Хвіст вокса (середній)

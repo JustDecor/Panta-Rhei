@@ -1,21 +1,18 @@
-trait-light-step-name = Light Step
-trait-light-step-desc = You move with a gentle step, which makes your footsteps quieter.
+trait-light-step-name = Легка хода
+trait-light-step-desc = Ви рухаєтеся плавно, тому ваші кроки тихіші.
 
-trait-spearmaster-name = Spearmaster
-trait-spearmaster-desc =
-    You have an outstanding proficiency with spears, wielding them as an extension of your body.
-    Your melee Piercing bonus is increased to 35%, but your melee Blunt bonus is reduced to 25%.
+trait-spearmaster-name = Майстер списа
+trait-spearmaster-desc = Ви маєте виняткову майстерність зі списами, володіючи ними як продовженням тіла.
+    Ваш бонус до колотої шкоди в ближньому бою збільшено до 35%, але бонус до дробильної шкоди зменшено до 25%.
 
-trait-small-name = Small
-trait-small-desc = You are able to climb into spaces others would not normally be able to fit into, such as duffel bags.
+trait-small-name = Малий
+trait-small-desc = Ви можете залізти в місця, куди інші зазвичай не поміщаються, наприклад у спортивні сумки.
 
-trait-swashbuckler-name = Swashbuckler
-trait-swashbuckler-desc =
-    You are an expert in swordsmanship, wielding swords, knives, and other blades with unrivaled finesse.
-    Your melee Slash bonus is increased to 35%, but your melee Blunt bonus is reduced to 25%.
+trait-swashbuckler-name = Рубак
+trait-swashbuckler-desc = Ви експерт у фехтуванні, володієте мечами, ножами та іншими клинками з неперевершеною вправністю.
+    Ваш бонус до ріжучої шкоди в ближньому бою збільшено до 35%, але бонус до дробильної шкоди зменшено до 25%.
 
-trait-weaponsgeneralist-name = Weapons Generalist
-trait-weaponsgeneralist-desc =
-    You are a jack of all trades with melee weapons, enabling you to be versatile with your weapon arsenal.
-    Your melee damage bonus for all Brute damage types (Blunt, Slash, Piercing) becomes 30%.
+trait-weaponsgeneralist-name = Універсал зброї
+trait-weaponsgeneralist-desc = Ви майстер на всі руки в ближньому бою, що дозволяє вам гнучко використовувати будь-який арсенал.
+    Ваш бонус до всіх видів фізичної шкоди в ближньому бою (дробильної, ріжучої, колотої) стає 30%.
 

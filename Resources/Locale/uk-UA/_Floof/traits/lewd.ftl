@@ -1,35 +1,35 @@
-trait-basic-Breasts-name = Basic breasts
-trait-basic-Breasts-desc = You have a pair of mammarian glands, producing up to 30 units of milk every 10 minutes.
+trait-basic-Breasts-name = Звичайні груди
+trait-basic-Breasts-desc = У вас є пара молочних залоз, що виробляють до 30 одиниць молока кожні 10 хвилин.
 
-trait-basic-Penis-name = Basic penis
-trait-basic-Penis-desc = You have an appendage producing up to 15 units of semen every 10 minutes.
+trait-basic-Penis-name = Звичайний пеніс
+trait-basic-Penis-desc = У вас є орган, що виробляє до 15 одиниць сперми кожні 10 хвилин.
 
-trait-basic-Vagina-name = Basic vagina
-trait-basic-Vagina-desc = You have a reproductive system producing up to 10 units of lubricant and leaving at least 20 units of space for deposition.
+trait-basic-Vagina-name = Звичайна вагіна
+trait-basic-Vagina-desc = У вас є репродуктивна система, що виробляє до 10 одиниць мастила й залишає щонайменше 20 одиниць місця для відкладання.
 
-trait-basic-Rectum-name = Basic rectum
-trait-basic-Rectum-desc = Your anal tunnel is accessible for deposition of up to 30 units of fluids. Doesn't produce anything.
+trait-basic-Rectum-name = Звичайна пряма кишка
+trait-basic-Rectum-desc = Ваш анальний канал доступний для відкладання до 30 одиниць рідини. Нічого не виробляє.
 
 
 # Bonuses
-trait-double-production-name = Double fluid production speed
-trait-double-production-desc = All lewd organs you choose produce fluids twice as fast as specified in the description.
+trait-double-production-name = Подвійна швидкість вироблення рідини
+trait-double-production-desc = Усі вибрані вами органи виробляють рідини вдвічі швидше, ніж зазначено в описі.
 
-trait-quadruple-production-name = Quadruple fluid production speed
-trait-quadruple-production-desc = All lewd organs you choose produce fluids four times as fast as specified in the description.
+trait-quadruple-production-name = Четвероразова швидкість вироблення рідини
+trait-quadruple-production-desc = Усі вибрані вами органи виробляють рідини вчетверо швидше, ніж зазначено в описі.
 
 # Factorio flashbacks...
-trait-double-production-capacity-name = Double production capacity
-trait-double-capacity-desc = All lewd organs you choose can produce twice as much liquids before stopping.
+trait-double-production-capacity-name = Подвійна місткість вироблення
+trait-double-capacity-desc = Усі вибрані вами органи можуть виробити вдвічі більше рідини, перш ніж зупинитися.
 
-trait-quadruple-production-capacity-name = Quadruple production capacity
-trait-quadruple-capacity-desc = All lewd organs you choose can produce four times as much liquids before stopping.
+trait-quadruple-production-capacity-name = Четвероразова місткість вироблення
+trait-quadruple-capacity-desc = Усі вибрані вами органи можуть виробити вчетверо більше рідини, перш ніж зупинитися.
 
-trait-deposition-capacity-20-name = Double storage capacity
-trait-deposition-capacity-20-desc = All organs allowing deposition (currently vagina and rectum) can store 20 more units of fluids. They will still drain.
+trait-deposition-capacity-20-name = Подвійна місткість зберігання
+trait-deposition-capacity-20-desc = Усі органи, що дозволяють відкладання (зараз вагіна й пряма кишка), можуть зберігати на 20 одиниць рідини більше. Вони все одно спорожнятимуться.
 
-trait-deposition-capacity-40-name = Quadruple storage capacity
-trait-deposition-capacity-40-desc = All organs allowing deposition (currently vagina and rectum) can store 40 more units of fluids. They will still drain.
+trait-deposition-capacity-40-name = Четвероразова місткість зберігання
+trait-deposition-capacity-40-desc = Усі органи, що дозволяють відкладання (зараз вагіна й пряма кишка), можуть зберігати на 40 одиниць рідини більше. Вони все одно спорожнятимуться.
 
-trait-void-deposit-name = Void organs
-trait-void-deposit-desc = You must have a black hole inside your lewd organs, for any fluids that go inside shrimply vanish over time, without leaking outside.
+trait-void-deposit-name = Порожні органи
+trait-void-deposit-desc = Усередині ваших інтимних органів, певно, чорна діра, бо будь-які рідини, що потрапляють усередину, з часом просто зникають, не витікаючи назовні.

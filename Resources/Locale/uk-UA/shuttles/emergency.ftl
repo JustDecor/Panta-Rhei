@@ -16,9 +16,9 @@ cmd-launchemergencyshuttle-help = Використання: launchemergencyshutt
 # Emergency shuttle
 emergency-shuttle-left = Екстрений шаттл залишив станцію. Приблизно {$transitTime} секунд до прибуття шатла до CentCom.
 emergency-shuttle-launch-time = Екстрений шаттл запуститься через {$consoleAccumulator} секунд.
-emergency-shuttle-docked = Екстрений шаттл пристикувався на {$direction} від станції, {$location}. Він відправиться через {$time} секунд.{$extended}
+emergency-shuttle-docked = Екстрений шаттл пристикувався {$direction} від станції, {$location}. Він відправиться через {$time} с.{$extended}
 emergency-shuttle-good-luck = Екстрений шатл не може знайти станцію. Удачі.
-emergency-shuttle-nearby = Екстрений шатл не може знайти дійсний док-порт. Він деформувався на {$direction} від станції, {$location}. Він відправиться через {$time} секунд.{$extended}
+emergency-shuttle-nearby = Екстрений шаттл не може знайти дійсний док-порт. Він з'явився {$direction} від станції, {$location}. Він відправиться через {$time} с.{$extended}
 emergency-shuttle-extended = {" "}Час запуску було перенесено через незручні обставини.
 
 # Emergency shuttle console popup / announcement

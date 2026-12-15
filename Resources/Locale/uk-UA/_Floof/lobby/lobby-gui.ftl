@@ -1,1 +1,1 @@
-﻿ui-lobby-chelp-button = CHelp
+ui-lobby-chelp-button = Ментор

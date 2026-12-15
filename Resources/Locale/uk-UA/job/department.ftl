@@ -1,7 +1,7 @@
 department-Cargo = Карго
 department-Civilian = Цивільні
 department-Command = Командування
-department-CentralCommand = Центральне Командування
+department-CentralCommand = Центральне командування
 department-Engineering = Інженерія
 department-Medical = Медичний
 department-Security = Служба безпеки

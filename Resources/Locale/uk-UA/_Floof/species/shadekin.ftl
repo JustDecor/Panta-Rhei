@@ -10,7 +10,6 @@ action-description-shadekin-darkvision = Перемикає темне баче�
 action-name-shadekin-rejuvenate = Омолодження
 action-description-shadekin-rejuvenate = омолодіть себе... сподіваємось.
 
-phase-fail-generic = Я не можу здійснити фазове зміщення!
 
 hubportal-rejuvenate = Ви не можете використовувати це так скоро після екстреного телепорту!
 shadekin-rejuvenate-compleated = Ви відчуваєте, що можете знову залишити Темряву
@@ -22,8 +21,6 @@ shadekin-lightextreme-energy = Занадто багато світла, щоб 
 
 identity-eye-shadekin = {$color}-очий
 
-alerts-shadekin-name = Енергія / Вплив світла
-alerts-shadekin-desc = Скільки енергії у вас залишилося та скільки світла навколо вас.
 
 shadekinenergy-alert-0 = [font size=12][color=green]Вплив світла: Темрява...[/color][/font]
 shadekinenergy-alert-1 = [font size=12][color=green]Вплив світла: Низький[/color][/font]

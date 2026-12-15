@@ -1,6 +1,6 @@
 ## Компанії
 phrase-hgi = HGI
-phrase-nanotrasen = Нанотрейзен
+phrase-nanotrasen = НаноТрейзен
 phrase-interdyne = Інтердайн
 phrase-donk = Донк
 phrase-corporation = корпорація

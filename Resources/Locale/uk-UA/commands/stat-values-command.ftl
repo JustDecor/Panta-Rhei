@@ -1,12 +1,12 @@
-stat-values-desc = Dumps all stats for a particular category into a table.
-stat-values-server = Can't be run on the server!
-stat-values-args = Invalid number of args, need 1
-stat-values-invalid = {$arg} is not a valid stat!
+stat-values-desc = Виводить всю статистику для певної категорії в таблицю.
+stat-values-server = Не можна запускати на сервері!
+stat-values-args = Неправильна кількість аргументів, потрібно 1
+stat-values-invalid = {$arg} не є допустимим параметром!
 
 # Cargo
-stat-cargo-values = Cargo sell prices
+stat-cargo-values = Ціни продажу вантажів
 stat-cargo-id = ID
-stat-cargo-price = Price
+stat-cargo-price = Ціна
 
 # Melee
 stat-melee-values = Melee weapon damage
@@ -19,15 +19,15 @@ stat-melee-structural-damage = Structure damage
 stat-melee-structural-wield-damage = Wielded structure damage
 
 # Lathe
-stat-lathe-values = Lathe sell prices
+stat-lathe-values = Ціни продажу токарних верстатів
 stat-lathe-id = ID
-stat-lathe-cost = Cost
-stat-lathe-sell = Sell price
+stat-lathe-cost = Вартість
+stat-lathe-sell = Ціна продажу
 
 # Item Sizes
-stat-item-values = Item sizes
+stat-item-values = Розміри виробів
 stat-item-id = ID
-stat-item-price = Size
+stat-item-price = Розмір
 
 # Draw Rate
 stat-drawrate-values = APC draw rate

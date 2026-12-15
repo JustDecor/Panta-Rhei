@@ -1,1 +1,1 @@
-marking-TallStraightBunnyEars = Bunny ears (Straight Tall)
+marking-TallStraightBunnyEars = Кролячі вуха (високі прямі)

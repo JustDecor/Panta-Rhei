@@ -1,3 +1,3 @@
 # DeltaV - Log Sorting
-admin-logs-order-ascending = Asc
-admin-logs-order-descending = Desc
+admin-logs-order-ascending = За зростанням
+admin-logs-order-descending = За спаданням

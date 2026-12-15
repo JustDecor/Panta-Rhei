@@ -1,2 +1,2 @@
-damage-group-immaterial = Immaterial
+damage-group-immaterial = Нематеріальні
 damage-group-holy = Holy

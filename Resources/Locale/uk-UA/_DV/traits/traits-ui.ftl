@@ -1,56 +1,64 @@
 ## Traits Editor UI
-trait-editor-title = Character Traits
-trait-editor-points-label = Available Points
-trait-editor-search-placeholder = Search traits...
-trait-editor-footer-hint = Hover over traits for details
-trait-editor-footer-info = Negative costs grant bonus points
+trait-editor-title = Риси персонажа
+trait-editor-points-label = Доступні бали
+trait-editor-search-placeholder = Пошук рис...
+trait-editor-footer-hint = Наведіть курсор на рису, щоб побачити деталі
+trait-editor-footer-info = Негативні риси дають бонусні бали
 
 ## Disabled Traits Popup
-disabled-traits-popup-title = Traits Disabled
-disabled-traits-popup-label = Traits Disabled
-disabled-traits-popup-message = Some of your selected traits could not be applied because they did not meet the required conditions.
-disabled-traits-popup-list-header = The following traits were disabled:
+disabled-traits-popup-title = Риси вимкнено
+disabled-traits-popup-label = Риси вимкнено
+disabled-traits-popup-message = Деякі з вибраних вами рис не вдалося застосувати, бо вони не відповідають потрібним умовам.
+disabled-traits-popup-list-header = Наступні риси було вимкнено:
 disabled-traits-popup-reason = • {$reason}
-disabled-traits-popup-skip-checkbox = Don't show this again
-disabled-traits-popup-close-button = Close
+disabled-traits-popup-skip-checkbox = Більше не показувати
+disabled-traits-popup-close-button = Закрити
 
 ## Disabled Traits Reasons
-disabled-traits-reason-global-limit = Global trait limit reached
-disabled-traits-reason-points-limit = Not enough trait points remaining
-disabled-traits-reason-category-limit = Category "{$category}" trait limit reached
-disabled-traits-reason-category-points = Category "{$category}" points limit reached
-disabled-traits-reason-conflict = Conflicts with selected trait: {$trait}
+disabled-traits-reason-global-limit = Досягнуто загальний ліміт рис
+disabled-traits-reason-points-limit = Недостатньо балів рис
+disabled-traits-reason-category-limit = Досягнуто ліміт рис у категорії «{$category}»
+disabled-traits-reason-category-points = Досягнуто ліміт балів у категорії «{$category}»
+disabled-traits-reason-conflict = Конфліктує з вибраною рисою: {$trait}
 
 ## Category suffixes
-trait-category-traits = {$selected} / {$max} traits
-trait-category-traits-unlimited = {$selected} traits
-trait-category-points = ({$selected} / {$max} pts)
+trait-category-traits = {$selected} / {$max} рис
+trait-category-traits-unlimited = {$selected} рис
+trait-category-points = ({$selected} / {$max} балів)
 
 ## Condition tooltips
-trait-conditions-tooltip = [bold]Requirements:[/bold]
+trait-conditions-tooltip = [bold]Вимоги:[/bold]
     {$requirements}
-trait-conditions-not-met-tooltip = Requirements not met:
+trait-conditions-not-met-tooltip = Вимоги не виконано:
     {$requirements}
 
 ## Composite conditions
-trait-condition-any-of = Any of the following must be true:
+trait-condition-any-of = Повинна виконуватися будь-яка з умов:
     • {$requirements}
 
 ## Species conditions
-trait-condition-species-is = You must be a [color=yellow]{$species}[/color].
-trait-condition-species-not = You must not be a [color=yellow]{$species}[/color].
+trait-condition-species-is = Ви повинні бути [color=yellow]{$species}[/color].
+trait-condition-species-not = Ви не повинні бути [color=yellow]{$species}[/color].
 
 ## Job conditions
-trait-condition-job-is = You must be a [color={$color}]{$job}[/color].
-trait-condition-job-not = You must not be a [color={$color}]{$job}[/color].
+trait-condition-job-is = Ви повинні бути [color={$color}]{$job}[/color].
+trait-condition-job-not = Ви не повинні бути [color={$color}]{$job}[/color].
 
 ## Department conditions
-trait-condition-department-is = You must be in the [color={$color}]{$department}[/color] department.
-trait-condition-department-not = You must not be in the [color={$color}]{$department}[/color] department.
+trait-condition-department-is = Ви повинні працювати у відділі [color={$color}]{$department}[/color].
+trait-condition-department-not = Ви не повинні працювати у відділі [color={$color}]{$department}[/color].
 
 ## HasComp borg conditions
-trait-condition-borg-not = You must not be a [color=yellow]borg[/color].
+trait-condition-borg-not = Ви не повинні бути [color=yellow]боргом[/color].
 
 # Antag conditions
-trait-condition-antag-is = Must be eligible for [color=red]{$antag}[/color] antag role.
-trait-condition-antag-not = Must not be eligible for [color=red]{$antag}[/color] antag role.
+trait-condition-antag-is = Ви повинні мати право на антагоністичну роль [color=red]{$antag}[/color].
+trait-condition-antag-not = Ви не повинні мати право на антагоністичну роль [color=red]{$antag}[/color].
+
+trait-category-full-tooltip = Ви досягли максимальної кількості рис у цій категорії.
+
+trait-insufficient-points-tooltip = У вас недостатньо балів, щоб узяти цю рису.
+
+trait-condition-trait-conflict = Ви не повинні мати рису [color=yellow]{ $trait }[/color].
+
+trait-condition-trait-required = Ви повинні мати рису [color=yellow]{ $trait }[/color].

@@ -1,2 +1,2 @@
-﻿reagent-name-pumpkin-spice-latte = spiced pumpkin latte
-reagent-desc-pumpkin-spice-latte = It's autumn somewhere. Smells like cinnamon and cloves.
+reagent-name-pumpkin-spice-latte = гарбузовий латте зі спеціями
+reagent-desc-pumpkin-spice-latte = Десь осінь. Пахне корицею і гвоздикою.

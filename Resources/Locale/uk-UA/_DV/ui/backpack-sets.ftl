@@ -1,8 +1,12 @@
-hos-briefcase-window-title = Security Sidearm Selection
-hos-briefcase-window-description = Which of these beautiful artworks shall have the honor of being your sidearm?
+hos-briefcase-window-title = Вибір службової зброї безпеки
+hos-briefcase-window-description = Який із цих чудових зразків матиме честь стати вашою службовою зброєю?
 
-fugitive-stash-window-title = Fugitive Stash
-fugitive-stash-window-description = You need to not get caught, what did you bring with you to elude the authorities?
+fugitive-stash-window-title = Сховок утікача
+fugitive-stash-window-description = Головне — не датися впіймати. Що ви взяли з собою, щоб утекти від влади?
 
-neuroticist-stash-window-title = Robotics Catalogue
-neuroticist-stash-window-description = How best to build your army and outfit them for the glory of the Syndicate?
+neuroticist-stash-window-title = Каталог робототехніки
+neuroticist-stash-window-description = Як найкраще збудувати свою армію та спорядити її для слави Синдикату?
+
+hitman-briefcase-window-title = Вибір набору найманого вбивці
+
+hitman-briefcase-window-description = Які предмети ви взяли, щоб виконати свою роботу?

@@ -26,7 +26,7 @@ traitor-death-match-end-round-description-entry = {$originalName} має {$tcBal
 traitor-role-greeting =
     Ви — агент, надісланий [color = darkred]Синдикатом[/color] від імені {$corporation}.
     Ваші цілі та кодові слова вказані у меню персонажа. Використовуйте свій аплінк, щоб придбати інструменти, необхідні для цієї місії.
-    Смерть Нанотрейзен!
+    Смерть НаноТрейзену!
 traitor-role-codewords =
     Кодові слова: [color = lightgray]
     {$codewords}.[/color]

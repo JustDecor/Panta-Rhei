@@ -1,0 +1,10 @@
+command-description-rope-connect = Створює мотузку між двома якорями. Якщо довжину не вказано, використовує поточну відстань між ними. Повертає сутність даних (яку інші команди беруть як аргумент rope)
+command-description-rope-create = Створює мотузку поруч із лівим якорем. Повертає сутність даних (яку інші команди беруть як аргумент rope)
+command-description-rope-enumerate_links = Повертає список усіх ланок мотузки. Приклад: `rope:create ... rope:enumerate_links`.
+command-description-rope-set_length = Задає довжину мотузки. Може спричинити нереалістичну поведінку.
+command-description-rope-set_links = Задає кількість ланок мотузки, перевизначаючи значення з прототипу.
+command-description-rope-distribute_links = Розподіляє ланки мотузки між якорями.
+command-description-rope-connect_start = Прикріплює один бік мотузки до іншої сутності. Приклад: `rope:create ... rope:connect_start .. rope:connect_end`.
+command-description-rope-connect_end = Прикріплює один бік мотузки до іншої сутності. Приклад: `rope:create ... rope:connect_start .. rope:connect_end`.
+command-description-rope-detach_start = Від'єднує один бік мотузки. Приклад: `rope:create ... rope:detach_start`
+command-description-rope-detach_end = Від'єднує один бік мотузки. Приклад: `rope:create ... rope:detach_end`

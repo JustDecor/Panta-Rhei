@@ -9,7 +9,7 @@ wires-component-ui-on-receive-message-cannot-mend-uncut-wire = Не можна �
 ## UI
 
 wires-menu-name-label = Дроти
-wires-menu-dead-beef-text = DEAD-BEEF
+wires-menu-dead-beef-text = ДОХЛАЯ ЯЛОВИНА
 wires-menu-help-popup =
     Натисніть на золоті контакти з мультитулом у руці, щоб подати імпульс на їхній дріт.
     Натисніть на дроти з кусачками в руках, щоб перерізати/полагодити їх.

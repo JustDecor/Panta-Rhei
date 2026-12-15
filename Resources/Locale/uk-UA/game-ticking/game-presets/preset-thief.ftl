@@ -7,10 +7,10 @@ thief-role-greeting-animal =
     Кради речі, які тобі подобаються.
 
 thief-role-greeting-equipment =
-    You have a satchel of thieves'
-    tools and chameleon thieves' gloves.
-    Choose your starting equipment,
-    and do your work stealthily.
+    У тебе є інструментальна скриня злодійських
+    інструментів та хамелеонових рукавичок злодія.
+    Обери свою стартову екіпіровку
+    та виконуй свою роботу непомітно.
 
 objective-issuer-thief = [color=#746694]Злочинець[/color]
 

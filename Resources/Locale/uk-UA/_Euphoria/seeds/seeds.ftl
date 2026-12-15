@@ -1,0 +1,10 @@
+seeds-blackberry-name = ожина
+seeds-blackberry-display-name = ожина
+seeds-blueberry-name = чорниця
+seeds-blueberry-display-name = чорниця
+seeds-raspberry-name = малина
+seeds-raspberry-display-name = малина
+seeds-blueraspberry-name = блакитна малина
+seeds-blueraspberry-display-name = блакитна малина
+seeds-walking-mushroom-name = ходячий гриб
+seeds-walking-mushroom-display-name = ходячий гриб

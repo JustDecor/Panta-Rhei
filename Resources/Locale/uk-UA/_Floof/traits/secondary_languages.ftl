@@ -1,88 +1,86 @@
-# My god, people, stop copy-pasting loc strings
-trait-Chittin-name = Chittin
+trait-Chittin-name = Чіттін
 trait-Chittin-desc =
     {language-Chittin-description}
-    Through some adaptation, augmentation or clever workaround, you speak this.
+    Завдяки адаптації, аугментації чи хитрому обхідному шляху ви розмовляєте цією мовою.
 
-trait-Nehina-name = Nehina
+trait-Nehina-name = Нехіна
 trait-Nehina-desc =
-    A language spoken by the Feroxi, well adapted to speaking under the waters of ocean planets.
+    Мова, якою розмовляють фероксі, добре пристосована до розмов під водою океанічних планет.
 
-trait-Mouse-name = Mouse
+trait-Mouse-name = Мишача
 trait-Mouse-desc =
-    A squeaky language known by the Rodentia, many other rodent based species and standard mice, it is comprised of short and sharp squeaks.
+    Писклива мова, відома родентіям, багатьом іншим гризуноподібним видам і звичайним мишам. Складається з коротких і різких писків.
 
-trait-Canilunzt-name = Canilunzt
+trait-Canilunzt-name = Канілунцт
 trait-Canilunzt-desc =
-    The guttural language spoken and utilized by the inhabitants of the Vazzend system,
-    composed of growls, barks, yaps, and heavy utilization of ears and tail movements. Vulpkanin speak this language with ease.
-    Through some adaptation, augmentation or clever workaround, you speak this.
+    Гортанна мова мешканців системи Ваззенд, що складається з гарчання, гавкоту, тявкання
+    та активного використання рухів вух і хвоста. Вульпканіни легко нею розмовляють.
+    Завдяки адаптації, аугментації чи хитрому обхідному шляху ви розмовляєте цією мовою.
 
-trait-Arachnic-name = Arachnic
+trait-Arachnic-name = Арахнічна
 trait-Arachnic-desc =
-    The language of arachnids is composed of mostly clicks and hisses, it almost has a rhythmic character to it at times.
+    Мова павукоподібних складається переважно з клацань і шипіння; часом у ній відчувається ритм.
 
-trait-RootSpeak-name = RootSpeak
+trait-RootSpeak-name = Коренемова
 trait-RootSpeak-desc =
-    The strange whistling-style language spoken by the Diona.
+    Дивна свистяча мова, якою розмовляють діони.
 
-trait-Moffic-name = Moffic
+trait-Moffic-name = Мофічна
 trait-Moffic-desc =
-    The language of the mothpeople, it borders on complete unintelligibility.
+    Мова молей, майже цілком незрозуміла.
 
-trait-Draconic-name = Sinta'Unathi
+trait-Draconic-name = Сінта'Унаті
 trait-Draconic-desc =
-    The language of Moghes, natively spoken by the Unathi, composed of sibilant hisses and rattles.
+    Мова Могеша, рідна для унатхів, що складається зі свистячого шипіння та торохтіння.
 
-trait-Bubblish-name = Bubblish
+trait-Bubblish-name = Бульбашкова
 trait-Bubblish-desc =
-    The language of Slimes. Being a mixture of bubbling noises and pops it's very difficult to speak for humans without the use of mechanical aids.
-    Through some adaptation, augmentation or clever workaround, you speak this.
+    Мова слизів. Суміш булькання та ляскань, яку людям дуже важко відтворити без механічних пристроїв.
+    Завдяки адаптації, аугментації чи хитрому обхідному шляху ви розмовляєте цією мовою.
 
-trait-Schechi-name = Schechi
+trait-Schechi-name = Шечі
 trait-Schechi-desc =
-    The language of Resomi, primarily featuring frontal sounds made without rounding. Fluent speakers sound quite close to birdsong.
+    Мова резомі, переважно з передніх звуків без округлення. У виконанні досвідчених мовців вона дуже схожа на спів птахів.
 
-trait-Nekomimetic-name = Nekomimetic
+trait-Nekomimetic-name = Некоміметична
 trait-Nekomimetic-desc =
-    To the casual observer, this language is an incomprehensible mess of broken Japanese. To the Felinids and Oni, it's somehow comprehensible.
+    Для пересічного слухача ця мова — незрозуміла мішанина ламаної японської. Фелініди й оні чомусь її розуміють.
 
-trait-Kagebun-name = Kagebun
+trait-Kagebun-name = Каґебун
 trait-Kagebun-desc =
-    An ancient language primarily used by the yōkai, originating from their supernatural roots.
-    To the uninitiated, it is a chorus of sounds ranging from eerie whispers to ritualistic chanting.
-    To those who speak it, it is a living tongue that links them to the spirit world and their ancient pacts.
+    Стародавня мова, якою переважно користуються йокаї, що бере початок у їхньому надприродному корінні.
+    Для непосвячених це хор звуків від моторошного шепоту до ритуального співу.
+    Для тих, хто нею розмовляє, це жива мова, що пов'язує їх зі світом духів та давніми угодами.
 
-trait-Binary-name = Acoustic Binary
+trait-Binary-name = Акустичний двійковий
 trait-Binary-desc =
     {language-Binary-description}
-    Through some adaptation, augmentation or clever workaround, you speak this.
+    Завдяки адаптації, аугментації чи хитрому обхідному шляху ви розмовляєте цією мовою.
 
-trait-NalRasan-name = Nal'rasan (Tajara Sign Language)
+trait-NalRasan-name = Нал'расан (жестова мова таджара)
 trait-NalRasan-desc =
-    A body-focused language, Nal'rasan was developed to communicate discreetly between parties.
-    Because mrowling and vocal expressions could sometimes alert prey to hunter presence and drive them away, hunting parties adopted this language to prevent such a thing from occurring.
+    Мова тіла, розроблена для потайного спілкування між сторонами.
+    Оскільки муркотіння й голосові вирази могли попередити здобич про присутність мисливців і відлякати її, мисливські загони всиновили цю мову, щоб такого не траплялося.
 
-trait-SiikTajr-name = Siik'tajr
+trait-SiikTajr-name = Сіік'таджр
 trait-SiikTajr-desc =
-    A modern language for those with expressive ears and tails, combining vocalizations with body language.
+    Сучасна мова для тих, у кого виразні вуха й хвости, що поєднує голосові звуки з мовою тіла.
 
-trait-SiikMaas-name = Siik'maas
+trait-SiikMaas-name = Сіік'маас
 trait-SiikMaas-desc =
-    The ancient religious tongue of the Tajara, now the most widely spoken and taught language on Adhomai.
+    Стародавня релігійна мова таджара, тепер найбільш поширена й викладана мова на Адхомаї.
 
-trait-SolCommon-name = Sol Common
+trait-SolCommon-name = Загальна сольська
 trait-SolCommon-desc = {language-SolCommon-description}
 
-trait-ValyrianStandard-name = Valyrian Standard
+trait-ValyrianStandard-name = Валірійський стандарт
 trait-ValyrianStandard-desc = {language-ValyrianStandard-description}
 
-# Not yet implemented
-trait-Bilingual-name = Bilingual
-trait-Bilingual-desc = By upbringing or by immersion, you've picked up more languages than most. You're able to speak two languages in addition to your native tongue.
+trait-Bilingual-name = Двомовність
+trait-Bilingual-desc = Завдяки вихованню чи зануренню ви засвоїли більше мов, ніж більшість. Ви можете розмовляти двома мовами, крім рідної.
 
-trait-Trilingual-name = Trilingual
-trait-Trilingual-desc = You're well-traveled or had a very diverse upbringing. You're able to speak three languages in addition to your native tongue.
+trait-Trilingual-name = Тримовність
+trait-Trilingual-desc = Ви багато подорожували або мали дуже різноманітне виховання. Ви можете розмовляти трьома мовами, крім рідної.
 
-trait-Quadrilingual-name = Quadrilingual
-trait-Quadrilingual-desc = You've been to more places than you can count, and picked up more than a few languages along the way. You're able to speak four languages in addition to your native tongue.
+trait-Quadrilingual-name = Чотиримовність
+trait-Quadrilingual-desc = Ви побували в більшій кількості місць, ніж можете порахувати, і вивчили чимало мов. Ви можете розмовляти чотирма мовами, крім рідної.
