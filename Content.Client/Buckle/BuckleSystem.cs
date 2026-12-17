@@ -1,3 +1,4 @@
+using Content.Client.Bed;
 using Content.Client.Rotation;
 using Content.Shared.Buckle;
 using Content.Shared.Buckle.Components;
@@ -14,6 +15,7 @@ internal sealed class BuckleSystem : SharedBuckleSystem
     [Dependency] private readonly IEyeManager _eye = default!;
     [Dependency] private readonly SharedTransformSystem _xformSystem = default!;
     [Dependency] private readonly SpriteSystem _sprite = default!;
+    [Dependency] private readonly BedsheetCoverSystem _bedsheetCover = default!;
 
     public override void Initialize()
     {
@@ -23,6 +25,7 @@ internal sealed class BuckleSystem : SharedBuckleSystem
         SubscribeLocalEvent<StrapComponent, MoveEvent>(OnStrapMoveEvent);
         SubscribeLocalEvent<BuckleComponent, BuckledEvent>(OnBuckledEvent);
         SubscribeLocalEvent<BuckleComponent, UnbuckledEvent>(OnUnbuckledEvent);
+        SubscribeLocalEvent<BuckleComponent, AfterAutoHandleStateEvent>(OnBuckleState);
         SubscribeLocalEvent<BuckleComponent, AttemptMobCollideEvent>(OnMobCollide);
     }
 
@@ -52,59 +55,93 @@ internal sealed class BuckleSystem : SharedBuckleSystem
         if (args.NewRotation == args.OldRotation)
             return;
 
-        if (!TryComp<SpriteComponent>(uid, out var strapSprite))
-            return;
-
-        var angle = _xformSystem.GetWorldRotation(uid) + _eye.CurrentEye.Rotation; // Get true screen position, or close enough
-
-        var isNorth = angle.GetCardinalDir() == Direction.North;
         foreach (var buckledEntity in component.BuckledEntities)
-        {
-            if (!TryComp<BuckleComponent>(buckledEntity, out var buckle))
-                continue;
-
-            if (!TryComp<SpriteComponent>(buckledEntity, out var buckledSprite))
-                continue;
-
-            if (isNorth)
-            {
-                // This will only assign if empty, it won't get overwritten by new depth on multiple calls, which do happen easily
-                buckle.OriginalDrawDepth ??= buckledSprite.DrawDepth;
-                _sprite.SetDrawDepth((buckledEntity, buckledSprite), strapSprite.DrawDepth - 1);
-            }
-            else if (buckle.OriginalDrawDepth.HasValue)
-            {
-                _sprite.SetDrawDepth((buckledEntity, buckledSprite), buckle.OriginalDrawDepth.Value);
-                buckle.OriginalDrawDepth = null;
-            }
-        }
+            UpdateBuckledDepth(buckledEntity, uid);
     }
 
     /// <summary>
     /// Lower the draw depth of the buckled entity without needing for the strap entity to rotate/move.
-    /// Only do so when the entity is facing screen-local north
+    /// Do so when the entity is facing screen-local north, or when a bedsheet lies on the strap.
     /// </summary>
     private void OnBuckledEvent(Entity<BuckleComponent> ent, ref BuckledEvent args)
     {
-        if (!TryComp<SpriteComponent>(args.Strap, out var strapSprite))
+        _bedsheetCover.NotifyBuckled(ent.Owner, args.Strap.Owner);
+        UpdateBuckledDepth(ent.Owner, args.Strap.Owner);
+    }
+
+    /// <summary>
+    /// Updates depth when the buckled state arrives from the server without local prediction.
+    /// </summary>
+    private void OnBuckleState(Entity<BuckleComponent> ent, ref AfterAutoHandleStateEvent args)
+    {
+        if (ent.Comp.BuckledTo is not { } strap)
+        {
+            _bedsheetCover.NotifyUnbuckled(ent.Owner);
+            RestoreBuckledDepth((ent.Owner, ent.Comp));
+            return;
+        }
+
+        _bedsheetCover.NotifyBuckled(ent.Owner, strap);
+        UpdateBuckledDepth(ent.Owner, strap);
+    }
+
+    /// <summary>
+    /// Recomputes the draw depth of a buckled entity, e.g. when a bedsheet is placed or removed.
+    /// </summary>
+    public void RefreshBuckledDepth(EntityUid buckledEntity)
+    {
+        if (!TryComp<BuckleComponent>(buckledEntity, out var buckle) || buckle.BuckledTo is not { } strap)
             return;
 
-        if (!TryComp<SpriteComponent>(ent.Owner, out var buckledSprite))
+        UpdateBuckledDepth(buckledEntity, strap);
+    }
+
+    private void UpdateBuckledDepth(EntityUid buckledEntity, EntityUid strapUid)
+    {
+        if (!TryComp<BuckleComponent>(buckledEntity, out var buckle))
             return;
 
-        var angle = _xformSystem.GetWorldRotation(args.Strap) + _eye.CurrentEye.Rotation; // Get true screen position, or close enough
-
-        if (angle.GetCardinalDir() != Direction.North)
+        if (!TryComp<SpriteComponent>(strapUid, out var strapSprite))
             return;
 
-        ent.Comp.OriginalDrawDepth ??= buckledSprite.DrawDepth;
-        _sprite.SetDrawDepth((ent.Owner, buckledSprite), strapSprite.DrawDepth - 1);
+        if (!TryComp<SpriteComponent>(buckledEntity, out var buckledSprite))
+            return;
+
+        var angle = _xformSystem.GetWorldRotation(strapUid) + _eye.CurrentEye.Rotation; // Get true screen position, or close enough
+
+        var lower = angle.GetCardinalDir() == Direction.North;
+        var targetDepth = strapSprite.DrawDepth - 1;
+
+        if (_bedsheetCover.TryGetSheetDepth(strapUid, out var sheetDepth))
+        {
+            lower = true;
+            targetDepth = Math.Min(targetDepth, sheetDepth - 1);
+        }
+
+        if (lower)
+        {
+            // This will only assign if empty, it won't get overwritten by new depth on multiple calls, which do happen easily
+            buckle.OriginalDrawDepth ??= buckledSprite.DrawDepth;
+            if (buckledSprite.DrawDepth != targetDepth)
+                _sprite.SetDrawDepth((buckledEntity, buckledSprite), targetDepth);
+        }
+        else if (buckle.OriginalDrawDepth.HasValue)
+        {
+            _sprite.SetDrawDepth((buckledEntity, buckledSprite), buckle.OriginalDrawDepth.Value);
+            buckle.OriginalDrawDepth = null;
+        }
     }
 
     /// <summary>
     /// Was the draw depth of the buckled entity lowered? Reset it upon unbuckling.
     /// </summary>
     private void OnUnbuckledEvent(Entity<BuckleComponent> ent, ref UnbuckledEvent args)
+    {
+        _bedsheetCover.NotifyUnbuckled(ent.Owner);
+        RestoreBuckledDepth((ent.Owner, ent.Comp));
+    }
+
+    private void RestoreBuckledDepth(Entity<BuckleComponent> ent)
     {
         if (!TryComp<SpriteComponent>(ent.Owner, out var buckledSprite))
             return;

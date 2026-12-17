@@ -23,6 +23,7 @@
   - type: Tag
     tags:
     - Bedsheet
+  - type: BedsheetCoverSheet # JustDecor: drawn above a mob lying on a bed.
 
 - type: entity
   id: BedsheetBlack
