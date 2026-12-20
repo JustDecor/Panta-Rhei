@@ -32,6 +32,7 @@
   - type: Strap
     position: Down
     rotation: -90
+  - type: BedsheetCover # JustDecor: draws a bedsheet placed on the altar above the buckled mob.
   - type: GuideHelp
     guides:
     - Altars
