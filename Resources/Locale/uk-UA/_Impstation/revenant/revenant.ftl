@@ -1,22 +1,22 @@
-﻿
-item-jump-into-pocket = {CAPITALIZE(THE($target))} jumps into your pocket!
-item-jump-into-hands = {CAPITALIZE(THE($target))} jumps into your hands!
 
-revenant-animate-item-animate = {CAPITALIZE(THE($target))} becomes aggressive!
-revenant-animate-item-inanimate = {CAPITALIZE(THE($target))} falls inert.
+item-jump-into-pocket = {CAPITALIZE(THE($target))} стрибає вам у кишеню!
+item-jump-into-hands = {CAPITALIZE(THE($target))} стрибає вам у руки!
 
-alerts-revenant-stasis-name = [color=red]Stasis[/color]
-alerts-revenant-stasis-desc = You are in stasis. Your ghostly form needs time to regenerate.
-revenant-stasis-regenerating = [color=yellow]The revenant's energy is still present![/color]
+revenant-animate-item-animate = {CAPITALIZE(THE($target))} стає агресивним!
+revenant-animate-item-inanimate = {CAPITALIZE(THE($target))} втрачає рухливість.
 
-revenant-exorcise-fail = {CAPITALIZE(THE($bible))} has no effect!
-revenant-exorcise-begin-user = You begin exorcising {$revenant} with {THE($bible)}...
-revenant-exorcise-begin-other = {CAPITALIZE(THE($user))} begins to exorcise {$revenant} with {THE($bible)}...
-revenant-exorcise-begin-target = {CAPITALIZE(THE($user))} is exorcising you with {THE($bible)}!
+alerts-revenant-stasis-name = [color=red]Стазис[/color]
+alerts-revenant-stasis-desc = Ви у стазисі. Ваша примарна форма потребує часу для відновлення.
+revenant-stasis-regenerating = [color=yellow]Енергія ревенанта все ще присутня![/color]
 
-revenant-exorcise-success = {$revenant}'s energy fades away...
+revenant-exorcise-fail = {CAPITALIZE(THE($bible))} не має ефекту!
+revenant-exorcise-begin-user = Ви починаєте вигнання {$revenant} за допомогою {THE($bible)}...
+revenant-exorcise-begin-other = {CAPITALIZE(THE($user))} починає виганяти {$revenant} за допомогою {THE($bible)}...
+revenant-exorcise-begin-target = {CAPITALIZE(THE($user))} виганяє вас за допомогою {THE($bible)}!
 
-revenant-revealed-default = {CAPITALIZE(THE($revealer))} weakens your ethereal cloak!
-revenant-revealed-salt = The salt puddle weakens your ethereal cloak!
+revenant-exorcise-success = Енергія {$revenant} згасає...
 
-revenant-already-haunted = { CAPITALIZE(SUBJECT($target)) } { CONJUGATE-HAVE($target) } been haunted.
+revenant-revealed-default = {CAPITALIZE(THE($revealer))} послаблює вашу ефірну завісу!
+revenant-revealed-salt = Соляна калюжа послаблює вашу ефірну завісу!
+
+revenant-already-haunted = { CAPITALIZE(SUBJECT($target)) } { CONJUGATE-HAVE($target) } вже проклятий.

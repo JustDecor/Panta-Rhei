@@ -20,4 +20,4 @@ leash-detaching-popup-others = {THE($user)} намагається зняти п
 leash-snap-popup = {THE($leash)} відскочив!
 leash-set-length-popup = Довжину встановлено на {$length}м.
 
-leash-length-examine-text = Його поточна довжина становить {$length}м з {$links} лінками.
+leash-length-examine-text = Його поточна довжина становить {$length} м, ланок: {$links}.

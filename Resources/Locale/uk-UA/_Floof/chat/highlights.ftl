@@ -1,3 +1,3 @@
 # Floof auto highlights
-highlights-logistics-officer = Logistics Officer, "LO", Cargo, "Logi", Logistics, Bridge, Command 
-highlights-security-technician = Security Technician, Technician, "ST", SecTech, Secoff, Security, "Sec" 
+highlights-logistics-officer = Офіцер логістики, Постачання, Карго, Логістика, Місток, Командування, Logistics Officer, "LO", "Logi" 
+highlights-security-technician = Технік безпеки, Технік, Безпека, "СБ", Security Technician, Technician, "ST", SecTech, Secoff, "Sec" 

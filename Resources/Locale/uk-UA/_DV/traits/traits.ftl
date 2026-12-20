@@ -57,3 +57,19 @@ trait-protected-desc = Через вашу посаду, цінність або
 
 trait-slavic-accent-name = Слов’янський акцент
 trait-slavic-accent-desc = Ви походите зі сходу та говорите із сильним слов’янським акцентом!
+
+trait-slavic-name = Слов'янський акцент
+
+trait-slavic-desc = Ви походите зі Сходу й розмовляєте з сильним слов'янським акцентом!
+
+trait-no-paradox-clone-name = Без клона-парадоксу
+
+trait-no-paradox-clone-desc = З якоїсь причини у всесвіті завжди буде лише один такий, як ви. Ви не зможете мати клона-парадоксу.
+
+trait-ion-storm-susceptible-name = Сприйнятливість до іонних бур
+
+trait-ion-storm-susceptible-desc = Ваше синтетичне тіло не має захисту від іонних бур. Під час іонної бурі ви маєте високу ймовірність отримати удар струмом.
+
+trait-mechanical-synthetic-name = Механічний синтетик
+
+trait-mechanical-synthetic-desc = Ваше синтетичне тіло цілком механічне, а не біомеханічне.

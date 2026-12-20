@@ -1,90 +1,89 @@
-trait-NaturalRatvarian-name = Natural Ratvarian Speaker
+trait-NaturalRatvarian-name = Природний мовець Ратваріану
 trait-NaturalRatvarian-desc =
-    The language of the cult of Ratvar. Enigmatic, guttural, and difficult to pronounce.
-    You speak this instead of your species's usual natural language.
+    Мова культу Ратвара. Загадкова, гортанна й важка для вимови.
+    Ви розмовляєте нею замість звичайної рідної мови вашого виду.
 
-trait-NaturalChittin-name = Natural Chittin Speaker
+trait-NaturalChittin-name = Природний мовець Чіттіну
 trait-NaturalChittin-desc =
-    A language consisting of clicks, buzzes, and some variety of harsh insect sounds.
-    Most of what makes up their speech comes from their antennae, making it a near-impossible language for those without to learn.
-    Through some adaptation, augmentation or clever workaround, you speak this instead of your species's usual natural language.
+    Мова з клацань, дзижчання й різноманітних різких комашиних звуків.
+    Більшість її звуків утворюється вусиками, тому вивчити її майже неможливо для тих, у кого їх немає.
+    Завдяки адаптації, аугментації чи хитрому обхідному шляху ви розмовляєте нею замість звичайної рідної мови вашого виду.
 
-trait-NaturalNehina-name = Natural Nehina Speaker
+trait-NaturalNehina-name = Природний мовець Нехіни
 trait-NaturalNehina-desc =
-    A language spoken by the Feroxi, well adapted to speaking under the waters of ocean planets.
-    Through some adaptation, augmentation or clever workaround, you speak this instead of your species's usual natural language.
+    Мова, якою розмовляють фероксі, добре пристосована до розмов під водою океанічних планет.
+    Завдяки адаптації, аугментації чи хитрому обхідному шляху ви розмовляєте нею замість звичайної рідної мови вашого виду.
 
-trait-NaturalMouse-name = Natural Mouse Speaker
+trait-NaturalMouse-name = Природний мовець Мишачої
 trait-NaturalMouse-desc =
-    A squeaky language known by the Rodentia, many other rodent based species and standard mice, it is comprised of short and sharp squeaks.
-    Through some adaptation, augmentation or clever workaround, you speak this instead of your species's usual natural language.
+    Писклива мова, відома родентіям, багатьом іншим гризуноподібним видам і звичайним мишам. Складається з коротких і різких писків.
+    Завдяки адаптації, аугментації чи хитрому обхідному шляху ви розмовляєте нею замість звичайної рідної мови вашого виду.
 
-trait-NaturalCanilunzt-name = Natural Canilunzt Speaker
+trait-NaturalCanilunzt-name = Природний мовець Канілунцту
 trait-NaturalCanilunzt-desc =
-    The guttural language spoken and utilized by the inhabitants of the Vazzend system,
-    composed of growls, barks, yaps, and heavy utilization of ears and tail movements. Vulpkanin speak this language with ease.
-    Through some adaptation, augmentation or clever workaround, you speak this instead of your species's usual natural language.
+    Гортанна мова мешканців системи Ваззенд, що складається з гарчання, гавкоту, тявкання
+    та активного використання рухів вух і хвоста. Вульпканіни легко нею розмовляють.
+    Завдяки адаптації, аугментації чи хитрому обхідному шляху ви розмовляєте нею замість звичайної рідної мови вашого виду.
 
-trait-NaturalBinary-name = Natural Binary Speaker
+trait-NaturalBinary-name = Природний мовець Двійкової
 trait-NaturalBinary-desc =
-    A language consisting of harsh binary chirps, whistles, hisses, and whines. Organic tongues cannot speak it without aid from special translators.
-    Through some adaptation, augmentation or clever workaround, you speak this instead of your species's usual natural language.
+    Мова з різких двійкових цвірінькань, свисту, шипіння й скиглення. Органічні язики не можуть нею розмовляти без спеціальних перекладачів.
+    Завдяки адаптації, аугментації чи хитрому обхідному шляху ви розмовляєте нею замість звичайної рідної мови вашого виду.
 
-trait-NaturalArachnic-name = Natural Arachnic Speaker
+trait-NaturalArachnic-name = Природний мовець Арахнічної
 trait-NaturalArachnic-desc =
-    The language of arachnids is composed of mostly clicks and hisses, it almost has a rhythmic character to it at times.
-    Through some adaptation, augmentation or clever workaround, you speak this instead of your species's usual natural language.
+    Мова павукоподібних складається переважно з клацань і шипіння; часом у ній відчувається ритм.
+    Завдяки адаптації, аугментації чи хитрому обхідному шляху ви розмовляєте нею замість звичайної рідної мови вашого виду.
 
-trait-NaturalRootSpeak-name = Natural RootSpeak Speaker
+trait-NaturalRootSpeak-name = Природний мовець Коренемови
 trait-NaturalRootSpeak-desc =
-    The strange whistling-style language spoken by the Diona.
-    Through some adaptation, augmentation or clever workaround, you speak this instead of your species's usual natural language.
+    Дивна свистяча мова, якою розмовляють діони.
+    Завдяки адаптації, аугментації чи хитрому обхідному шляху ви розмовляєте нею замість звичайної рідної мови вашого виду.
 
-trait-NaturalSolCommon-name = Natural Sol Common Speaker
+trait-NaturalSolCommon-name = Природний мовець Загальної сольської
 trait-NaturalSolCommon-desc =
-    With its roots in Mandarin Chinese - Common evolved as the official language of the Sol Alliance - with officials working to tie it together with a common tongue.
-    Through some adaptation, augmentation or clever workaround, you speak this instead of your species's usual natural language.
+    Беручи початок із мандаринської китайської, Загальна сольська стала офіційною мовою Сольського Альянсу, який прагнув об'єднати її спільною говіркою.
+    Завдяки адаптації, аугментації чи хитрому обхідному шляху ви розмовляєте нею замість звичайної рідної мови вашого виду.
 
-trait-NaturalValyrianStandard-name = Natural Valyrian Standard Speaker
+trait-NaturalValyrianStandard-name = Природний мовець Валірійського стандарту
 trait-NaturalValyrianStandard-desc =
-    A language descended from eastern european languages of old earth - Valyrian Standard is the commonly spoken tongue of Harpies brought up on their homeworld of Valyrian 4b
-    It is rarely spoken outside of the worlds of its native speakers, and has in modern times been supplanted by the 'Conlangs of the Sol Alliance.
-    Its speakers are those who wish to uphold the traditions and beliefs of ancient peoples from before the colonial era.
-    Through some adaptation, augmentation or clever workaround, you speak this instead of your species's usual natural language.
+    Мова, що походить від східноєвропейських мов старої Землі. Валірійський стандарт — поширена мова гарпій, вирощених на їхньому рідному світі Валірія 4b.
+    Поза світами її носіїв нею рідко розмовляють, а в нові часи її витіснили штучні мови Сольського Альянсу.
+    Нею розмовляють ті, хто прагне зберегти традиції та вірування стародавніх народів до колоніальної епохи.
+    Завдяки адаптації, аугментації чи хитрому обхідному шляху ви розмовляєте нею замість звичайної рідної мови вашого виду.
 
-trait-NaturalMoffic-name = Natural Moffic Speaker
+trait-NaturalMoffic-name = Природний мовець Мофічної
 trait-NaturalMoffic-desc =
-    The language of the mothpeople, it borders on complete unintelligibility.
-    Through some adaptation, augmentation or clever workaround, you speak this instead of your species's usual natural language.
+    Мова молей, майже цілком незрозуміла.
+    Завдяки адаптації, аугментації чи хитрому обхідному шляху ви розмовляєте нею замість звичайної рідної мови вашого виду.
 
-trait-NaturalDraconic-name = Natural Sinta'Unathi Speaker
+trait-NaturalDraconic-name = Природний мовець Сінта'Унаті
 trait-NaturalDraconic-desc =
-    The language of Moghes, natively spoken by the Unathi, composed of sibilant hisses and rattles.
-    Through some adaptation, augmentation or clever workaround, you speak this instead of your species's usual natural language.
+    Мова Могеша, рідна для унатхів, що складається зі свистячого шипіння та торохтіння.
+    Завдяки адаптації, аугментації чи хитрому обхідному шляху ви розмовляєте нею замість звичайної рідної мови вашого виду.
 
-trait-NaturalBubblish-name = Natural Bubblish Speaker
+trait-NaturalBubblish-name = Природний мовець Бульбашкової
 trait-NaturalBubblish-desc =
-    The language of Slimes. Being a mixture of bubbling noises and pops it's very difficult to speak for humans without the use of mechanical aids.
-    Through some adaptation, augmentation or clever workaround, you speak this instead of your species's usual natural language.
+    Мова слизів. Суміш булькання та ляскань, яку людям дуже важко відтворити без механічних пристроїв.
+    Завдяки адаптації, аугментації чи хитрому обхідному шляху ви розмовляєте нею замість звичайної рідної мови вашого виду.
 
-trait-NaturalSchechi-name = Natural Schechi Speaker
+trait-NaturalSchechi-name = Природний мовець Шечі
 trait-NaturalSchechi-desc =
-    The language of Resomi, primarily featuring frontal sounds made without rounding. Fluent speakers sound quite close to birdsong.
-    Through some adaptation, augmentation or clever workaround, you speak this instead of your species's usual natural language.
+    Мова резомі, переважно з передніх звуків без округлення. У виконанні досвідчених мовців вона дуже схожа на спів птахів.
+    Завдяки адаптації, аугментації чи хитрому обхідному шляху ви розмовляєте нею замість звичайної рідної мови вашого виду.
 
-trait-NaturalNekomimetic-name = Natural Nekomimetic Speaker
+trait-NaturalNekomimetic-name = Природний мовець Некоміметичної
 trait-NaturalNekomimetic-desc =
-    To the casual observer, this language is an incomprehensible mess of broken Japanese. To the Felinids and Oni, it's somehow comprehensible.
-    Through some adaptation, augmentation or clever workaround, you speak this instead of your species's usual natural language.
+    Для пересічного слухача ця мова — незрозуміла мішанина ламаної японської. Фелініди й оні чомусь її розуміють.
+    Завдяки адаптації, аугментації чи хитрому обхідному шляху ви розмовляєте нею замість звичайної рідної мови вашого виду.
 
-trait-NaturalKagebun-name = Natural Kagebun Speaker
+trait-NaturalKagebun-name = Природний мовець Каґебуну
 trait-NaturalKagebun-desc =
-    An ancient language primarily used by the yōkai, originating from their supernatural roots.
-    To the uninitiated, it is a chorus of sounds ranging from eerie whispers to ritualistic chanting.
-    To those who speak it, it is a living tongue that links them to the spirit world and their ancient pacts.
-    Through some adaptation, augmentation or clever workaround, you speak this instead of your species's usual natural language.
+    Стародавня мова, якою переважно користуються йокаї, що бере початок у їхньому надприродному корінні.
+    Для непосвячених це хор звуків від моторошного шепоту до ритуального співу.
+    Для тих, хто нею розмовляє, це жива мова, що пов'язує їх зі світом духів та давніми угодами.
+    Завдяки адаптації, аугментації чи хитрому обхідному шляху ви розмовляєте нею замість звичайної рідної мови вашого виду.
 
-trait-NaturalSiikMaas-name = Siik'maas
+trait-NaturalSiikMaas-name = Сіік'маас
 trait-NaturalSiikMaas-desc =
-    The ancient religious tongue of the Tajara, now the most widely spoken and taught language on Adhomai.
-
+    Стародавня релігійна мова таджара, тепер найбільш поширена й викладана мова на Адхомаї.

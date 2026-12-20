@@ -1,27 +1,22 @@
-trait-SignLanguage-name = Sign Language
-trait-SignLanguage-desc =
-    You can understand and use Tau-Ceti Basic Sign Language (TCB-SL).
-    If you are mute for any reason, you can still communicate with sign language.
+trait-SignLanguage-name = Жестова мова
+trait-SignLanguage-desc = Ви розумієте й використовуєте базову жестову мову Тау-Цеті (TCB-SL).
+    Якщо ви з будь-якої причини німі, ви все одно можете спілкуватися жестовою мовою.
 
-trait-Tradeband-name = Tradeband
-trait-Tradeband-desc =
-    Descended from latin and romance languages of old Earth - Tradeband remains the main tongue of the upper class of humanity.
-    The language sounds elegant and well structured to most ears. It remains in popular use with traders - diplomats - and those seeking to hold onto a piece of a romantic past.
+trait-Tradeband-name = Торгова мова
+trait-Tradeband-desc = Походить від латинської та романських мов старої Землі — Торгова мова залишається головною мовою вищих верств людства.
+    Для більшості вух вона звучить елегантно й добре структуровано. Нею й досі охоче користуються торговці, дипломати та ті, хто прагне зберегти часточку романтичного минулого.
 
-trait-Freespeak-name = Freespeak (Gutter)
-trait-Freespeak-desc =
-    A multi-rooted language used by renegades and frontiersmen that descended from Hindi and various other Earth languages. It sounds rather unique to non-native speakers.
-    It serves as a common cultural identity on the frontier, and speakers of this language boldly declare themselves as free spirits.
+trait-Freespeak-name = Вільна мова (вулична)
+trait-Freespeak-desc = Багатокоренева мова ренегатів і прикордонників, що походить від гінді та інших мов Землі. Для не носіїв вона звучить досить незвично.
+    Вона слугує спільною культурною ідентичністю на фронтирі, а її носії сміливо проголошують себе вільними духами.
 
-trait-Elyran-name = Elyran Standard
-trait-Elyran-desc =
-    Elyran Standard is the official tongue of the Republic of Elyra.
-    Constructed using elements of Farsi - Arabic - and Turkish - influence from all three of these languages can be seen throughout its grammar and vocabulary.
+trait-Elyran-name = Еліранський стандарт
+trait-Elyran-desc = Еліранський стандарт — офіційна мова Республіки Еліра.
+    Побудована з елементів фарсі, арабської та турецької; вплив усіх трьох мов видно в її граматиці та лексиці.
 
-trait-Ratvarian-name = Ratvarian
-trait-Ratvarian-desc =
-    The language of the cult of Ratvar. Enigmatic, guttural, and difficult to pronounce.
-    With some effort it can be understood by those not affiliated with the cult, but for you it comes naturally.
+trait-Ratvarian-name = Ратваріан
+trait-Ratvarian-desc = Мова культу Ратвара. Загадкова, гортанна й важка для вимови.
+    З певними зусиллями її можуть зрозуміти й ті, хто не належить до культу, але вам вона дається природно.
 
 trait-Azaziba-name = {language-Azaziba-name}
 trait-Azaziba-desc = {language-Azaziba-description}

@@ -1,4 +1,4 @@
-﻿### Interaction Messages
+### Interaction Messages
 
 # System
 
@@ -25,14 +25,13 @@ ingestion-verb-drink = Пити
 
 # Edible Component
 
-edible-nom = Ням. {$flavors}{ -edible-satiated(satiated: $satiated, verb: "eat") }
-edible-nom-other = Ням.
-edible-slurp = Слюрп. {$flavors}{ -edible-satiated(satiated: $satiated, verb: "drink") }
-edible-slurp-other = Слюрп.
-# DeltaV - Fix pills not having a taste (#5063)
-edible-swallow = Ти проковтнув { THE($food) }. {$flavors}{ -edible-satiated(satiated: $satiated, verb: "swallow") }
-edible-gulp = Ґулп. {$flavors}
-edible-gulp-other = Ґулп.
+edible-nom = Ням. {$flavors}{ -edible-satiated(satiated: $satiated, verb: "їсти") }
+edible-nom-other = Nom.
+edible-slurp = Сьорб. {$flavors}{ -edible-satiated(satiated: $satiated, verb: "пити") }
+edible-slurp-other = Slurp.
+edible-swallow = Ви ковтаєте { THE($food) }. {$flavors}{ -edible-satiated(satiated: $satiated, verb: "ковтати") }
+edible-gulp = Gulp. {$flavors}
+edible-gulp-other = Gulp.
 
 edible-has-used-storage = You cannot {$verb} { THE($food) } with an item stored inside.
 
@@ -55,3 +54,8 @@ edible-verb-pill = проковтнути
 edible-force-feed = {CAPITALIZE($user)} намагається змусити вас {$verb} щось!
 edible-force-feed-success = {CAPITALIZE($user)} змусив вас {$verb} щось! {$flavors}{ -edible-satiated(satiated: $satiated, verb: $verb) }
 edible-force-feed-success-user = Ви успішно нагодували {$target}
+
+-edible-satiated = { $satiated ->
+    [true] {" "}Ви відчуваєте, що більше не можете { $verb }.
+  *[false] {""}
+}

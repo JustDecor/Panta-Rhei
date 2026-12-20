@@ -73,3 +73,5 @@ chat-emote-msg-snarl = гарчить.
 chat-emote-msg-whine = скиглить.
 chat-emote-msg-howl = виє.
 chat-emote-msg-growl = ричить.
+
+chat-emote-msg-flap = махає {POSS-ADJ($entity)} крилами.

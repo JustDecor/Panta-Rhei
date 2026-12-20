@@ -28,7 +28,7 @@ cryo-pod-window-high-temperature-warning = Занадто висока темп�
 
 cryo-pod-window-error-header = ПОМИЛКА
 # Показується, коли натиснуто кнопку виймання на заблокованій капсулі.
-cryo-pod-window-eject-error = Помилка механізму виймання. Зверніться до сертифікованого інженера Nanotrasen.
+cryo-pod-window-eject-error = Помилка механізму виймання. Зверніться до сертифікованого інженера НаноТрейзен.
 
 cryo-pod-window-chems-no-beaker = Мензурка відсутня
 cryo-pod-window-chems-empty-beaker = Мензурка порожня

@@ -1,56 +1,55 @@
-
 # DeltaV-Specific Jobs
 # Follows format of Resources/Locale/en-US/chat/highlights.ftl
 
 # Command
-highlights-chief-justice = Chief Justice, "CJ", Justice, Command, Warrant, "Law"
-highlights-mystagogue = Mystagogue, Mysta, "MG", Epistemics, "Epi", Command, Science
+highlights-chief-justice = Головний суддя, Суддя, Правосуддя, Командування, Ордер, "Закон", Chief Justice, "CJ"
+highlights-mystagogue = Містагог, Міста, Епістеміка, Наука, Командування, Mystagogue, Mysta, "MG", Epistemics, "Epi"
 
 # Security
-highlights-prison-guard = Prison Guard, Prison, Guard, Security, "Sec", Security
-highlights-corpsman = Corpsman, "Corps", Brigmed, "Sec", Security, "Med", Medical
+highlights-prison-guard = Тюремний охоронець, Тюрма, Охоронець, Безпека, "СБ", Prison Guard, Prison, Guard, Security, "Sec"
+highlights-corpsman = Корпсмен, Медик, Брігмед, Безпека, "СБ", "Мед", Медичний, Corpsman, "Corps", Brigmed, Security, Medical
 
 ###### Station-specific
-highlights-gladiator = Gladiator
-highlights-martial-artist = Martial Artist, Martial
-highlight-prisoner = Prisoner
-highlights-zookeeper = Zookeeper
-highlights-boxer = Boxer
+highlights-gladiator = Гладіатор, Gladiator
+highlights-martial-artist = Майстер бойових мистецтв, Бойові мистецтва, Martial Artist, Martial
+highlight-prisoner = В'язень, Prisoner
+highlights-zookeeper = Доглядач зоопарку, Зоопарк, Zookeeper
+highlights-boxer = Боксер, Boxer
 
 # Epistemics
-highlight-roboticist = Roboticist, Epistemics, "Epi"
-highlight-psionic-mantis = "Mantis", Psionic Mantis, Epistemics, "Epi", "Psionic"
+highlight-roboticist = Робототехнік, Епістеміка, Roboticist
+highlight-psionic-mantis = Богомол, Псі-богомол, Епістеміка, "Псі", "Mantis", Psionic Mantis, "Psionic"
 
 # Justice
-highlight-clerk = Clerk, "Justice", Warrant, "Law"
-highlight-attorney = Lawyer, Attorney, Defense, Warrant, "Law", "Shitsec", Justice
-highlight-prosecutor = Lawyer, Prosecutor, Prosecution, Warrant, "Law", Justice
+highlight-clerk = Клерк, Суддівство, Ордер, "Закон", Clerk, "Justice", Warrant, "Law"
+highlight-attorney = Адвокат, Юрист, Захист, Ордер, "Закон", Суддівство, Lawyer, Attorney, Defense, "Shitsec"
+highlight-prosecutor = Прокурор, Обвинувач, Обвинувачення, Ордер, "Закон", Суддівство, Lawyer, Prosecutor, Prosecution
 
 # Logistics
-highlights-cargo-assistant = Cargo Assistant, "Cargo", "Logi", Logistics
-highlight-courier = Courier, Mailman, "Mail", Logistics, "Logi"
+highlights-cargo-assistant = Помічник постачання, Постачання, Карго, Логістика, Cargo Assistant, "Cargo", "Logi", Logistics
+highlight-courier = Кур'єр, Поштар, Пошта, Логістика, Courier, Mailman, "Mail"
 
 # Medical
-highlight-surgeon = Surgeon, "Med", Medbay, Medical, "Doc"
+highlight-surgeon = Хірург, "Мед", Медбей, Медичний, "Док", Surgeon, Medbay, Medical, "Doc"
 
 # Civilian
-highlight-visitor = Visitor
-highlight-service-worker = Service Worker
-highlight-passenger = Passenger, "Assistant", "tider"
+highlight-visitor = Відвідувач, Visitor
+highlight-service-worker = Сервісний працівник, Сервіс, Service Worker
+highlight-passenger = Пасажир, "Асистент", Passenger, "Assistant", "tider"
 
 # Silicon
-highlight-security-cyborg = Cyborg, Borg, Security, Secborg, Justice
-highlight-medical-cyborg = Cyborg, Borg, Medical, Medborg, Justice
+highlight-security-cyborg = Борг, Кіборг, Безпека, Секборг, Суддівство, Cyborg, Borg, Security, Secborg, Justice
+highlight-medical-cyborg = Борг, Кіборг, Медичний, Медборг, Суддівство, Cyborg, Borg, Medical, Medborg, Justice
 
 # Centcomm
-highlight-centcomm-agent = Centcomm, Central Command, Death Squad, DeathSquad
-highlight-centcomm-official = Centcomm, Central Command, "CC"
-highlight-centcomm-quarantine-officer = Centcomm, Central Command, "CBURN"
+highlight-centcomm-agent = Центком, Центральне командування, Загін смерті, Centcomm, Central Command, Death Squad, DeathSquad
+highlight-centcomm-official = Центком, Центральне командування, "ЦК", Centcomm, Central Command, "CC"
+highlight-centcomm-quarantine-officer = Центком, Центральне командування, "РХБЗ", Centcomm, Central Command, "CBURN"
 
 # ERT
-highlight-ert-leader = "ERT", Leader, CentComm
-highlight-ert-chaplain = Chaplain, "Chap", "ERT"
-highlight-ert-engineer = Engineer, "Engi", "ERT"
-highlight-ert-janitor = Janitorial, Janitor, "Jani", "ERT", "mess"
-highlight-ert-medic = Doctor, "Doc", "Med", "Medic", Medical, "ERT"
-highlight-ert-security-1 = Security, Officer, Secoff, "Sec", "ERT"
+highlight-ert-leader = "ГШР", "ЯО", Лідер, Командир, Центральне командування, "ERT", Leader, CentComm
+highlight-ert-chaplain = Капелан, Священник, "ГШР", Chaplain, "Chap", "ERT"
+highlight-ert-engineer = Інженер, "ГШР", Engineer, "Engi", "ERT"
+highlight-ert-janitor = Прибиральник, Прибирання, "ГШР", Janitorial, Janitor, "Jani", "ERT", "mess"
+highlight-ert-medic = Лікар, "Док", "Мед", Медик, Медичний, "ГШР", Doctor, "Doc", "Medic", Medical
+highlight-ert-security-1 = Офіцер, Охоронець, Безпека, "СБ", "ГШР", Security, Officer, Secoff, "Sec", "ERT"

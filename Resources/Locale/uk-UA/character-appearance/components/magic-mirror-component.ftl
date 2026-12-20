@@ -1,4 +1,4 @@
-magic-mirror-component-activate-user-has-no-hair = You can't have any hair!
+magic-mirror-component-activate-user-has-no-hair = Ви не можете мати зачіску!
 
 magic-mirror-window-title = Magic Mirror
 magic-mirror-add-slot-self = You're giving yourself some hair.

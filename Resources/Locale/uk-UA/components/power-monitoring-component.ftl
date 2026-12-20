@@ -1,12 +1,12 @@
 power-monitoring-window-title = Консоль моніторингу живлення
 
 power-monitoring-window-label-sources = Джерела
-power-monitoring-window-label-smes = SMES
+power-monitoring-window-label-smes = СМЕС
 power-monitoring-window-label-substation = Підстанція
-power-monitoring-window-label-apc = APC
+power-monitoring-window-label-apc = АПЦ
 power-monitoring-window-label-misc = Різне
 
-power-monitoring-window-object-array = {$name} array [{$count}]
+power-monitoring-window-object-array = {$name} масив [{$count}]
 
 power-monitoring-window-station-name = [color=white][font size=14]{$stationName}[/font][/color]
 power-monitoring-window-unknown-location = Невідоме розташування

@@ -22,7 +22,7 @@ comms-console-announcement-unknown-sender = Анонім
 
 # Comms console variant titles
 comms-console-announcement-title-station = Комунікаційна консоль
-comms-console-announcement-title-centcom = Центральне Командування
+comms-console-announcement-title-centcom = Центральне командування
 comms-console-announcement-title-nukie = Ядерні Оперативники 'СИНДИКАТ'
 comms-console-announcement-title-station-ai = Станційний ШІ
 comms-console-announcement-title-wizard = Чарівник

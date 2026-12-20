@@ -27,23 +27,23 @@ device-frequency-prototype-name-surveillance-camera-general = Камери За�
 device-frequency-prototype-name-surveillance-camera-entertainment = Камери Розважального Спрямування
 
 # prefixes for randomly generated device addresses
-device-address-prefix-vent = VNT-
-device-address-prefix-scrubber = SCR-
-device-address-prefix-sensor = SNS-
+device-address-prefix-vent = ВНТ-
+device-address-prefix-scrubber = СКР-
+device-address-prefix-sensor = СНС-
 # Damn bet you couldn't see this one coming.
-device-address-prefix-teg = TEG-
-device-address-prefix-heater = HTR-
-device-address-prefix-freezer = FZR-
-device-address-prefix-volume-pump = VPP-
-device-address-prefix-smes = SMS-
+device-address-prefix-teg = ТЕГ-
+device-address-prefix-heater = НГВ-
+device-address-prefix-freezer = МЗН-
+device-address-prefix-volume-pump = НСП-
+device-address-prefix-smes = СМС-
 device-address-prefix-turret = TRT-
 
 # PDAs and terminals
-device-address-prefix-console = CLS-
-device-address-prefix-fire-alarm = FIR-
-device-address-prefix-air-alarm = AIR-
+device-address-prefix-console = КОН-
+device-address-prefix-fire-alarm = ППО-
+device-address-prefix-air-alarm = ТНА-
 
-device-address-prefix-sensor-monitor = MON-
+device-address-prefix-sensor-monitor = МОН-
 
 device-address-examine-message = Адреса пристрою - це {$address}.
 

@@ -1,6 +1,6 @@
-﻿## TabletopGameComponent
+## TabletopGameComponent
 tabletop-verb-play-game = Зіграти
-tabletop-verb-dump-pieces = Dump Pieces
+tabletop-verb-dump-pieces = Викинути Фігури
 tabletop-default-board-name = Настолка
 tabletop-error-remove-non-hologram = Ви не можете видалити вбудовану частину!
 tabletop-added-piece = Дошка яскраво переливається!
@@ -10,7 +10,7 @@ tabletop-chess-board-name = Шахи
 tabletop-chess-flip = Перевернути дошку
 
 ## Parchís
-tabletop-parchis-board-name = Parchís
+tabletop-parchis-board-name = Лудо
 
 ## Backgammon
 tabletop-backgammon-board-name = Нарди
@@ -19,4 +19,4 @@ tabletop-backgammon-board-name = Нарди
 tabletop-checkers-board-name = Шашки
 
 ## Battlemap
-tabletop-battlemap-board-name = Battlemap
+tabletop-battlemap-board-name = Бойова мапа

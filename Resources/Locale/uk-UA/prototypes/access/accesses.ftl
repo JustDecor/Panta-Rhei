@@ -31,20 +31,20 @@ id-card-access-level-salvage = Шахтар
 id-card-access-level-funding = Funding
 
 id-card-access-level-bar = Бар
-id-card-access-level-boxer = Boxer
-id-card-access-level-clown = Clown
+id-card-access-level-boxer = Боксер
+id-card-access-level-clown = Клоун
 id-card-access-level-kitchen = Кухня
 id-card-access-level-hydroponics = Ботаніка
 id-card-access-level-service = Сервіс
 id-card-access-level-janitor = Прибиральник
-id-card-access-level-library = Library
-id-card-access-level-mime = Mime
-id-card-access-level-musician = Musician
+id-card-access-level-library = Бібліотека
+id-card-access-level-mime = Мім
+id-card-access-level-musician = Музика
 id-card-access-level-theatre = Театр
 id-card-access-level-chapel = Каплиця
 id-card-access-level-lawyer = Юрист
-id-card-access-level-reporter = Reporter
-id-card-access-level-zookeeper = Zookeeper
+id-card-access-level-reporter = Репортер
+id-card-access-level-zookeeper = Зоопарк
 
 id-card-access-level-maintenance = Тех. тунелі
 
@@ -55,7 +55,7 @@ id-card-access-level-syndicate-agent = Агент Синдикату
 
 id-card-access-level-unused = You shouldn't see this
 
-id-card-access-level-central-command = Центральне Командування
+id-card-access-level-central-command = Центральне командування
 
 id-card-access-level-wizard = Чарівник
 

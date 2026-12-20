@@ -1,3 +1,3 @@
-trait-hardskin-name = Hard Skin
-trait-hardskin-desc = Your skin is too hard for needles to pierce.
-injector-component-deny-hardskin = {CAPITALIZE(THE($target))}'s skin is too hard for the needle to pierce.
+trait-hardskin-name = Тверда шкіра
+trait-hardskin-desc = Ваша шкіра занадто тверда, щоб голка її проколола.
+injector-component-deny-hardskin = Шкіра {CAPITALIZE(THE($target))} занадто тверда, щоб голка її проколола.

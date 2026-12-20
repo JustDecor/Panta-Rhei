@@ -1,4 +1,4 @@
-book-text-fishops = FISHOPS ADVANCED USER MANUAL FIRST EDITION
+book-text-fishops = КАРПЛЕННЯ РОЗШИРЕНИЙ ПОСІБНИК КОРИСТУВАЧА ПЕРШЕ ВИДАННЯ
 
      -----------------------------------------------------------------------------
 

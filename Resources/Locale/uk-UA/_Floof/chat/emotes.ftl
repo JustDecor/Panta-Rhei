@@ -19,10 +19,8 @@ chat-emote-msg-pop = лопається!
 
 # Тіньовики
 chat-emote-name-mars = Марс
-chat-emote-name-wurble = Вурбл
 
 chat-emote-msg-mars = марсує!
-chat-emote-msg-wurble = вурблить.
 
 # Таярани
 chat-emote-name-softtrill = М'яка трель

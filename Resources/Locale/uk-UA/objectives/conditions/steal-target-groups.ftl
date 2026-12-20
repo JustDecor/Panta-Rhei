@@ -50,7 +50,7 @@ steal-target-groups-captain-sword = шабля капітана
 # Злодійські структури
 steal-target-groups-teg = деталь генератора ТЕГ
 steal-target-groups-freezer-heater = морозильна камера або обігрівач
-steal-target-groups-altar-nanotrasen = нанотрасен вівтар (будь-який)
+steal-target-groups-altar-nanotrasen = вівтар НаноТрейзену (будь-який)
 
 steal-target-groups-nuclear-bomb = вибухівка ядерного розщеплення
 steal-target-groups-fax-machine-captain = факсимільний апарат далекого зв'язку капітана

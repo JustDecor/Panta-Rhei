@@ -60,3 +60,29 @@ marking-SlimeEyesCyclopsGlowing-cyclopsglow = Сяюче око циклопа
 
 #marking-SlimeBonelegright-bonelegright = Плаваючі кістки (права нога)
 #marking-SlimeBonelegright = Літаючі кістки (права нога)
+
+marking-SlimeEyesDefault-default = Очі (звичайні)
+
+marking-SlimeEyesDroopyLeft = Сумні очі (ліве)
+
+marking-SlimeEyesDroopyLeft-droopyL = Сумні очі (ліве)
+
+marking-SlimeBonehead-bonehead = Плаваючий череп
+
+marking-SlimeBonechest-bonechest = Плаваюча грудна клітка
+
+marking-SlimeBonearmleft-bonearmleft = Плаваючі кістки (ліва рука)
+
+marking-SlimeBonearmright-bonearmright = Плаваючі кістки (права рука)
+
+marking-SlimeBonefootleft-bonefootleft = Плаваючі кістки (ліва стопа)
+
+marking-SlimeBonefootright-bonefootright = Плаваючі кістки (права стопа)
+
+marking-SlimeBonehandleft-bonehandleft = Плаваючі кістки (ліва кисть)
+
+marking-SlimeBonehandright-bonehandright = Плаваючі кістки (права кисть)
+
+marking-SlimeBonelegleft-bonelegleft = Плаваючі кістки (ліва нога)
+
+marking-SlimeBonelegright-bonelegright = Плаваючі кістки (права нога)

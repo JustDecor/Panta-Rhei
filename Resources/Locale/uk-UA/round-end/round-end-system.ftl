@@ -7,5 +7,5 @@ round-end-system-shuttle-recalled-announcement = Евакуаційний шат
 round-end-system-shuttle-sender-announcement = Станція
 round-end-system-round-restart-eta-announcement = Перезапуск через {$time} {$units}...
 
-eta-units-minutes = minutes
-eta-units-seconds = seconds
+eta-units-minutes = хвилин
+eta-units-seconds = секунд

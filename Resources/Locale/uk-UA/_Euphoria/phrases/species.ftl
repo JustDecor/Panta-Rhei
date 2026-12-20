@@ -7,3 +7,5 @@ phrase-species-kitty = кицька
 phrase-species-puppy = цуценя
 phrase-species-frog = жаба
 phrase-species-horse = кінь
+
+phrase-species-ratking = Щурячий король

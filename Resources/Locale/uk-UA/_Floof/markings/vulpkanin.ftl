@@ -1,7 +1,7 @@
 # Snout
-marking-VulpSnoutVulpineWhite-vulpine = Вульпін (база)
-marking-VulpSnoutVulpineWhite-vulpine-lines-white = Вульпін (лінії)
-marking-VulpSnoutVulpineWhite = Вульпканін Вульпін (білі лінії)
+marking-VulpSnoutVulpineWhite-vulpine = Лисяча морда (база)
+marking-VulpSnoutVulpineWhite-vulpine-lines-white = Лисяча морда (лінії)
+marking-VulpSnoutVulpineWhite = Вульпканін Лисяча морда (білі лінії)
 
 marking-VulpSnoutSwiftWhite-vulpine-lines-white = Свіфт
 marking-VulpSnoutSwiftWhite = Вульпканін Свіфт (білий)

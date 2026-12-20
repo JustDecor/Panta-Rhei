@@ -1,4 +1,4 @@
-﻿marking-VulpBellyFoxF = Vulpkanin Belly 2 (Female)
-marking-VulpBellyFoxF-belly_fox-f = Belly
-marking-VulpBellyFullF = Vulpkanin Belly 1 (Female)
-marking-VulpBellyFullF-belly_full-f = Belly
+marking-VulpBellyFoxF = Живіт вульпканіна 2 (жіночий)
+marking-VulpBellyFoxF-belly_fox-f = Живіт
+marking-VulpBellyFullF = Живіт вульпканіна 1 (жіночий)
+marking-VulpBellyFullF-belly_full-f = Живіт

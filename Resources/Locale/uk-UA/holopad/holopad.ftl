@@ -158,4 +158,4 @@ holopad-station-bridge = Станція - Місток
 holopad-station-cargo-bay = Станція - Док Відділу Постачання
 
 # CentComm
-holopad-centcomm-evac = ЦентКом - Шатл Евакуації
+holopad-centcomm-evac = Центком - Шатл Евакуації

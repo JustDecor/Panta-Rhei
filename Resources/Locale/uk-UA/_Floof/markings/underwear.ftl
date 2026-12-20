@@ -4,13 +4,10 @@ markings-category-Underwear = Спідня білизна
 marking-UndershirtStandard = Майка (стандартна)
 marking-UndershirtStandard-t_undershirt = Майка
 
-marking-UndershirtSleeveless = Майка
 marking-UndershirtSleeveless-t_undershirt_sleeveless = Майка
 
-marking-UndershirtRolled = Нижня сорочка (в рулоні)
 marking-UndershirtRolled-t_rolled_undershirt = Майка
 
-marking-UndershirtRolledSleeveless = Майка (рулонна)
 marking-UndershirtRolledSleeveless-t_rolled_undershirt_sleeveless = Майка
 
 marking-UndershirtLong = Майка (довга)
@@ -31,13 +28,11 @@ marking-UnderwearBoxers-snow_boxers = Труси-боксери
 marking-UnderwearBriefs = Нижня білизна (труси)
 marking-UnderwearBriefs-snow_briefs = Трусики
 
-marking-UnderwearLowriders = Нижня білизна (лоурайдери)
 marking-UnderwearLowriders-snow_lowriders = Лоурайдери
 
 marking-UnderwearSatin = Нижня білизна (сатин)
 marking-UnderwearSatin-snow_satin = Атласні
 
-marking-UnderwearTanga = Нижня білизна (Танга)
 marking-UnderwearTanga-snow_tanga = Танга
 
 marking-UnderwearClassicbriefs = Труси, класичні

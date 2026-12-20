@@ -1,11 +1,11 @@
-marking-TattooHiveChestFemale-tattoo_hive_chest_female = Back Tattoo (Hive)
-marking-TattooHiveChestFemale = Back Tattoo (Hive)
+marking-TattooHiveChestFemale-tattoo_hive_chest_female = ТАТУЮВАННЯ НА СПИНІ (ВУЛИК)
+marking-TattooHiveChestFemale = ТАТУЮВАННЯ НА СПИНІ (ВУЛИК)
 
-marking-TattooNightlingChestMale-tattoo_nightling_male = Chest Tattoo (Nightling)
-marking-TattooNightlingChestMale = Chest Tattoo (Nightling)
+marking-TattooNightlingChestMale-tattoo_nightling_male = ТАТУЮВАННЯ НА ГРУДЯХ (НОЧІВЛЯ)
+marking-TattooNightlingChestMale = ТАТУЮВАННЯ НА ГРУДЯХ (НОЧІВЛЯ)
 
-marking-TattooNightlingChestFemale-tattoo_nightling_female = Chest Tattoo (Nightling)
-marking-TattooNightlingChestFemale = Chest Tattoo (Nightling)
+marking-TattooNightlingChestFemale-tattoo_nightling_female = ТАТУЮВАННЯ НА ГРУДЯХ (НОЧІВЛЯ)
+marking-TattooNightlingChestFemale = ТАТУЮВАННЯ НА ГРУДЯХ (НОЧІВЛЯ)
 
-marking-TattooNanotrasenChest-tattoo_nanotrasen_chest = Chest Tattoo (Nanotrasen)
-marking-TattooNanotrasenChest = Chest Tattoo (Nanotrasen)
+marking-TattooNanotrasenChest-tattoo_nanotrasen_chest = ТАТУЮВАННЯ НА ГРУДЯХ (NANOTRASEN)
+marking-TattooNanotrasenChest = ТАТУЮВАННЯ НА ГРУДЯХ (NANOTRASEN)

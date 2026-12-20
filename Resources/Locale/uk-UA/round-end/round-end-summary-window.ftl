@@ -5,4 +5,6 @@ round-end-summary-window-round-id-label = Раунд [color=white]#{$roundId}[/c
 round-end-summary-window-gamemode-name-label = Режим гри: [color=white]{$gamemode}[/color].
 round-end-summary-window-duration-label = Він тривав [color=yellow]{$hours} год, {$minutes} хв, і {$seconds} с.
 round-end-summary-window-player-info-if-observer-text = [color=gray]{$playerOOCName}[/color] був [color=lightblue]{$playerICName}[/color], спостеріг(ав/ала).
+round-end-summary-window-station-report-tab-title = Звіт станції
 round-end-summary-window-player-info-if-not-observer-text = [color=gray]{$playerOOCName}[/color] був [color={$icNameColor}]{$playerICName}[/color] грав роль [color=orange]{$playerRole}[/color].
+no-station-report-summited = Звіт станції не подано: або не було агентів внутрішніх справ, або ніхто з них не став писати звіт. Мабуть, це на краще.

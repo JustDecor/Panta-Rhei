@@ -172,3 +172,53 @@ marking-ChitinidBeetleHorn2 = Ріг жука (списоподібний)
 marking-ChitinidBeetleHorn2-chitinidbeetlehorn2 = Ріг жука (роздвоєний)
 
 
+marking-VoxTailSplit = Подвійний
+
+marking-VoxTailSplit-voxtailsplit = Подвійний
+
+# thaven
+marking-Gills = Зябра
+marking-Gills-thavenchestgills = Зябра
+marking-ThavenChestScales = Луска на грудях
+marking-ThavenChestScales-thavenchestscales = Луска на грудях
+marking-ThavenHeadScales = Луска на голові
+marking-ThavenHeadScales-thavenheadscales = Луска на голові
+marking-ThavenLArmScales = Луска на лівій руці
+marking-ThavenLArmScales-thavenleftarmscales = Луска на лівій руці
+marking-ThavenRArmScales = Луска на правій руці
+marking-ThavenRArmScales-thavenrightarmscales = Луска на правій руці
+marking-ThavenLLegScales = Луска на лівій нозі
+marking-ThavenLLegScales-thavenleftlegscales = Луска на лівій нозі
+marking-ThavenRLegScales = Луска на правій нозі
+marking-ThavenRLegScales-thavenrightlegscales = Луска на правій нозі
+marking-ThavenTopSurgery = Шрам після операції на грудях
+marking-ThavenTopSurgery-thavennonaturals = Шрам після операції на грудях
+marking-ThavenFishEars = Риб'ячі вуха
+marking-ThavenFishEars-thavenfishears = Риб'ячі вуха
+marking-ThavenTattooVines = Татуювання (лози)
+marking-ThavenTattooVines-thaventattoovines = Татуювання (лози)
+marking-ThavenSpines = Шипи
+marking-ThavenSpines-thavenspines = Шипи
+marking-ThavenBiteMark = Слід від укусу
+marking-ThavenBiteMark-thavenbitemark = Слід від укусу
+marking-ThavenTattooWave = Татуювання (хвиля)
+marking-ThavenTattooWave-thaventattoowave = Татуювання (хвиля)
+marking-SharkminnowEyeliner = Підводка «Акула»
+marking-SharkminnowEyeliner-thaventattoosharkminnoweyeliner = Підводка «Акула»
+marking-ThavenTiger = Тигрові смуги
+marking-ThavenTiger-thaventiger1 = Тигрові смуги
+marking-ThavenTiger-thaventiger2 = Накладення
+marking-ThavenTigerRArm = Тигрові смуги (права рука)
+marking-ThavenTigerRArm-thaventigerarmsr = Тигрові смуги (права рука)
+marking-ThavenTigerLArm = Тигрові смуги (ліва рука)
+marking-ThavenTigerLArm-thaventigerarmsl = Тигрові смуги (ліва рука)
+marking-ThavenHeadStripes = Смуги на голові
+marking-ThavenHeadStripes-thavenheadstripes = Смуги на голові
+marking-ThavenBodyStripes = Смуги на тілі
+marking-ThavenBodyStripes-thavenbodystripes = Смуги на тілі
+marking-ThavenEarsBigFins = Великі плавці (вуха)
+marking-ThavenEarsBigFins-thavenearsbigfins = Великі плавці (вуха)
+marking-ThavenEarsBigFins-thavenearsbigfins2 = Великі плавці (вуха)
+marking-ThavenHeadCap = Ковпак
+marking-ThavenHeadCap-thavenheadcap1 = Ковпак
+marking-ThavenHeadCap-thavenheadcap2 = Ковпак

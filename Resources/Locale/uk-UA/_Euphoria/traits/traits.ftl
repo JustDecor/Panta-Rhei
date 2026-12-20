@@ -1,2 +1,2 @@
-trait-german-name = German accent
-trait-german-desc = You seem to come from space Germany.
+trait-german-name = Німецький акцент
+trait-german-desc = Здається, ви прибули з космічної Німеччини.

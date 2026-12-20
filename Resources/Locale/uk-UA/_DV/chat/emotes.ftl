@@ -16,3 +16,7 @@ delta-chat-emote-name-harpysquish = Хлюп
 delta-chat-emote-name-quack = Крякання
 delta-chat-emote-name-squawk = Вереск
 delta-chat-emote-name-horn = Клаксон
+
+delta-chat-emote-name-yip = Тявкання
+
+delta-chat-emote-msg-yip = тявкає.

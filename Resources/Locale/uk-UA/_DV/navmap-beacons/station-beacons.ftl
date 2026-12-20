@@ -1,54 +1,54 @@
-station-beacon-epistemics = Epistemics
-station-beacon-mystagogue = Mystagogue
+station-beacon-epistemics = Епістеміка
+station-beacon-mystagogue = Містагог
 
-station-beacon-logistics = Logistics
-station-beacon-logistics-reception = Logistics
-station-beacon-lo = LO
+station-beacon-logistics = Логістика
+station-beacon-logistics-reception = Логістика
+station-beacon-lo = ОЛ
 
-station-beacon-conference-room = Conference Room
-station-beacon-command-bar = Command Bar
+station-beacon-conference-room = Конференц-зал
+station-beacon-command-bar = Бар командування
 
-station-beacon-cloning = Cloning
-station-beacon-virology = Virology
-station-beacon-exam = Exam
-station-beacon-med-outpost = Med Outpost
-station-beacon-psych = Psych
+station-beacon-cloning = Клонування
+station-beacon-virology = Вірусологія
+station-beacon-exam = Огляд
+station-beacon-med-outpost = Медичний пост
+station-beacon-psych = Психолог
 
-station-beacon-glimmer-prober = Prober
-station-beacon-forensic-mantis = Mantis
+station-beacon-glimmer-prober = Зонд
+station-beacon-forensic-mantis = Богомол
 
-station-beacon-mailroom = Mail
+station-beacon-mailroom = Пошта
 
-station-beacon-engi-outpost = Engi Outpost
-station-beacon-atmos-outpost = Atmos Outpost
+station-beacon-engi-outpost = Інженерний пост
+station-beacon-atmos-outpost = Атмосферний пост
 
-station-beacon-janitor-office = Jani Office
-station-beacon-janitor-closet = Jani Closet
-station-beacon-reporter = Reporter
-station-beacon-shop = Shop
-station-beacon-clown = Clown
-station-beacon-mime = Mime
-station-beacon-musician = Musician
+station-beacon-janitor-office = Кабінет прибиральника
+station-beacon-janitor-closet = Комірчина прибиральника
+station-beacon-reporter = Репортер
+station-beacon-shop = Магазин
+station-beacon-clown = Клоун
+station-beacon-mime = Мім
+station-beacon-musician = Музикант
 
-station-beacon-camera-servers = Cameras
+station-beacon-camera-servers = Камери
 
-station-beacon-boxing-ring = Boxing
-station-beacon-park = Park
-station-beacon-laser-tag = Laser Tag
-station-beacon-restroom = Restroom
-station-beacon-arcade = Arcade
-station-beacon-laundromat = Laundromat
-station-beacon-pool = Pool
-station-beacon-barbershop = Barbershop
-station-beacon-zoo = Zoo
+station-beacon-boxing-ring = Бокс
+station-beacon-park = Парк
+station-beacon-laser-tag = Лазертаг
+station-beacon-restroom = Туалет
+station-beacon-arcade = Аркада
+station-beacon-laundromat = Пральня
+station-beacon-pool = Басейн
+station-beacon-barbershop = Перукарня
+station-beacon-zoo = Зоопарк
 
-station-beacon-corpsman = Corpsman
-station-beacon-security-solitary = Solitary Confinement
-station-beacon-bomb-training = Bomb Training
-station-beacon-perma-disposals = Perma Disposals
+station-beacon-corpsman = Корпсмен
+station-beacon-security-solitary = Одиночна камера
+station-beacon-bomb-training = Навчання вибухівки
+station-beacon-perma-disposals = Утилізація довічного
 
-station-beacon-justice = Justice
-station-beacon-chiefjustice = Chief Justice
-station-beacon-prosecutor = Prosecutor
-station-beacon-clerk = Clerk
-station-beacon-attorney = Attorney
+station-beacon-justice = Суддівство
+station-beacon-chiefjustice = Головний суддя
+station-beacon-prosecutor = Прокурор
+station-beacon-clerk = Клерк
+station-beacon-attorney = Адвокат

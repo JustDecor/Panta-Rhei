@@ -1,0 +1,11 @@
+marking-MobIPCHeadStandard = Стандартний роботизований монітор
+marking-MobIPCTorsoStandard = Стандартний роботизований корпус
+marking-MobIPCLArmStandard = Стандартна роботизована ліва рука
+marking-MobIPCLHandStandard = Стандартна роботизована ліва кисть
+marking-MobIPCRArmStandard = Стандартна роботизована права рука
+marking-MobIPCRHandStandard = Стандартна роботизована права кисть
+marking-MobIPCLLegStandard = Стандартна роботизована ліва нога
+marking-MobIPCLFootStandard = Стандартна роботизована ліва стопа
+marking-MobIPCRLegStandard = Стандартна роботизована права нога
+marking-MobIPCRFootStandard = Стандартна роботизована права стопа
+marking-MobIPCTorsoStandardAlt = Стандартний альтернативний роботизований корпус

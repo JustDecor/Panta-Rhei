@@ -1,6 +1,6 @@
 # Uplink
-store-category-debug = debug category
-store-category-debug2 = debug category 2
+store-category-debug = debug категорія
+store-category-debug2 = debug категорія 2
 store-category-weapons = Зброя
 store-category-ammo = Набої
 store-category-explosives = Вибухівка

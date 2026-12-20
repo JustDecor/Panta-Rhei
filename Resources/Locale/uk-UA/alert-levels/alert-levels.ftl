@@ -1,7 +1,7 @@
 alert-level-announcement = Увага! Рівень тривоги на станції {$name}! {$announcement}
 
-alert-level-unknown = Unknown.
-alert-level-unknown-instructions = Unknown.
+alert-level-unknown = Невідомий.
+alert-level-unknown-instructions = Невідомі.
 
 alert-level-green = Зелений
 alert-level-green-announcement = Наразі безпечно повертатися на свої робочі місця.
@@ -19,9 +19,9 @@ alert-level-violet = Фіолетовий
 alert-level-violet-announcement = На станції існує вірусна загроза. Медичному персоналу рекомендовано ізолювати членів екіпажу з будь-якими симптомами. Членам екіпажу рекомендовано дистанціюватися від оточуючих та дотримуватися заходів безпеки для запобігання подальшого поширення вірусу.
 alert-level-violet-instructions = Членам екіпажу рекомендовано дистанціюватися від інших і дотримуватися заходів безпеки, щоб запобігти подальшому поширенню.
 
-alert-level-white = White
-alert-level-white-announcement = The station is suffering dangerously high levels of glimmer, there are several active psionic threats, or there is another significant epistemic emergency. Turn off all glimmer probers. Seek psionic insulation. Psychics should report for mindwiping.
-alert-level-white-instructions = Crewmembers are advised to seek psionic insulation. Psychics should report for mindwiping.
+alert-level-white = Білий
+alert-level-white-announcement = Станція страждає від небезпечно високого рівня мерехтіння, активні псіонічні загрози або інша значна епістемічна надзвичайна ситуація. Вимкніть усі датчики мерехтіння. Шукайте псіонічну ізоляцію. Медики повинні звітувати про порушення розуму.
+alert-level-white-instructions = Членам екіпажу рекомендується шукати псіоізоляцію. Медики повинні повідомляти про взлом розуму або големізацію.
 
 alert-level-yellow = Жовтий
 alert-level-yellow-announcement = Існує структурна або атмосферна загроза на території станції. Інженерно-технічному персоналу рекомендується негайно відреагувати та вжити заходів безпеки. Членам екіпажу рекомендується триматися подалі від загрози, а в разі необхідності залишатися на своїх робочих місцях.
@@ -36,9 +36,9 @@ alert-level-delta-announcement = Наразі станція знаходить�
 alert-level-delta-instructions = Членам екіпажу рекомендується слухати керівників персоналу для отримання додаткової інформації.
 
 ## DeltaV - Epsilon rewrite
-alert-level-epsilon = Epsilon
-alert-level-epsilon-announcement = Central Command has ordered the Epsilon security level on the station. Only orders from Central Command Officials are to be obeyed by the Station's Crew. Martial Law is now in effect.
-alert-level-epsilon-instructions = Crewmember are advised to await instructions from Central Command Personnel and to follow their orders when given.
+alert-level-epsilon = Епсілон
+alert-level-epsilon-announcement = Центральне командування наказало ввести на станції рівень безпеки "Епсілон". Вважайте всі контракти розірваними.
+alert-level-epsilon-instructions = Членам екіпажу рекомендується знайти місце для швидкої і безболісної термінації
 
 ## DeltaV - Cosmic Cult
 alert-level-octarine = Octarine

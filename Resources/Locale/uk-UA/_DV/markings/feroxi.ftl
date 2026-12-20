@@ -1,143 +1,143 @@
-marking-FeroxiEars = Feroxi Ears
-marking-FeroxiEars-feroxi-ears = Base Ears
-marking-FeroxiEars-feroxi-ears-inner = Inner Ear
+marking-FeroxiEars = Вуха фероксі
+marking-FeroxiEars-feroxi-ears = Основа вух
+marking-FeroxiEars-feroxi-ears-inner = Внутрішнє вухо
 
-marking-FeroxiTailAndDorsal = Feroxi Tail and Dorsal
-marking-FeroxiTailAndDorsal-feroxi-tail = Base Tail
-marking-FeroxiTailAndDorsal-feroxi-dorsal = Base Dorsal
+marking-FeroxiTailAndDorsal = Хвіст і спинний плавець фероксі
+marking-FeroxiTailAndDorsal-feroxi-tail = Основа хвоста
+marking-FeroxiTailAndDorsal-feroxi-dorsal = Основа спинного плавця
 
-marking-FeroxiSnout = Feroxi Snout
-marking-FeroxiSnout-feroxi-snout = Base Snout
+marking-FeroxiSnout = Морда фероксі
+marking-FeroxiSnout-feroxi-snout = Основа морди
 
-marking-FeroxiHeadStripesTiger = Feroxi Tiger Stripes
-marking-FeroxiHeadStripesTiger-feroxi-head-stripes-tiger = Stripes
+marking-FeroxiHeadStripesTiger = Тигрові смуги фероксі
+marking-FeroxiHeadStripesTiger-feroxi-head-stripes-tiger = Смуги
 
-marking-FeroxiEarsTips = Feroxi Tipped Ears
-marking-FeroxiEarsTips-feroxi-ears = Base Ears
-marking-FeroxiEarsTips-feroxi-ears-inner = Inner Ear
-marking-FeroxiEarsTips-feroxi-ears-tips = Ear Tips
+marking-FeroxiEarsTips = Вуха фероксі з кінчиками
+marking-FeroxiEarsTips-feroxi-ears = Основа вух
+marking-FeroxiEarsTips-feroxi-ears-inner = Внутрішнє вухо
+marking-FeroxiEarsTips-feroxi-ears-tips = Кінчики вух
 
-marking-FeroxiSnoutStripe = Feroxi Striped Snout
-marking-FeroxiSnoutStripe-feroxi-snout = Base Snout
-marking-FeroxiSnoutStripe-feroxi-snout-stripe = Stripe
+marking-FeroxiSnoutStripe = Смугаста морда фероксі
+marking-FeroxiSnoutStripe-feroxi-snout = Основа морди
+marking-FeroxiSnoutStripe-feroxi-snout-stripe = Смуга
 
-marking-FeroxiSnoutCountershading = Feroxi Countershaded Snout
-marking-FeroxiSnoutCountershading-feroxi-snout = Base Snout
-marking-FeroxiSnoutCountershading-feroxi-snout-Countershading = Countershading
+marking-FeroxiSnoutCountershading = Морда фероксі з додатковим кольором
+marking-FeroxiSnoutCountershading-feroxi-snout = Основа морди
+marking-FeroxiSnoutCountershading-feroxi-snout-Countershading = Додатковий колір
 
-marking-FeroxiSnoutCountershadingStripe = Feroxi Striped and Countershaded Snout with
-marking-FeroxiSnoutCountershadingStripe-feroxi-snout = Base Snout
-marking-FeroxiSnoutCountershadingStripe-feroxi-snout-countershading = Countershading
-marking-FeroxiSnoutCountershadingStripe-feroxi-snout-stripe = Stripe
+marking-FeroxiSnoutCountershadingStripe = Смугаста морда фероксі з додатковим кольором
+marking-FeroxiSnoutCountershadingStripe-feroxi-snout = Основа морди
+marking-FeroxiSnoutCountershadingStripe-feroxi-snout-countershading = Додатковий колір
+marking-FeroxiSnoutCountershadingStripe-feroxi-snout-stripe = Смуга
 
-marking-FeroxiSnoutNurse = Feroxi Nurse Snout
-marking-FeroxiSnoutNurse-feroxi-snout = Base Snout
-marking-FeroxiSnoutNurse-feroxi-snout-nurse = Barbels
+marking-FeroxiSnoutNurse = Морда фероксі-годувальниці
+marking-FeroxiSnoutNurse-feroxi-snout = Основа морди
+marking-FeroxiSnoutNurse-feroxi-snout-nurse = Вусики
 
-marking-FeroxiSnoutNurseCountershading = Feroxi Countershaded Nurse Snout
-marking-FeroxiSnoutNurseCountershading-feroxi-snout = Base Snout
-marking-FeroxiSnoutNurseCountershading-feroxi-snout-countershading = Countershading
-marking-FeroxiSnoutNurseCountershading-feroxi-snout-nurse = Barbels
+marking-FeroxiSnoutNurseCountershading = Морда фероксі-годувальниці з додатковим кольором
+marking-FeroxiSnoutNurseCountershading-feroxi-snout = Основа морди
+marking-FeroxiSnoutNurseCountershading-feroxi-snout-countershading = Додатковий колір
+marking-FeroxiSnoutNurseCountershading-feroxi-snout-nurse = Вусики
 
-marking-FeroxiTailBlitz = Feroxi Striped Tail with Fin Tips and Dorsal
-marking-FeroxiTailBlitz-feroxi-tail = Base Tail
-marking-FeroxiTailBlitz-feroxi-tail-stripes = Tail Stripes
-marking-FeroxiTailBlitz-feroxi-tail-top-tip = Upper Tail Fin Tip
-marking-FeroxiTailBlitz-feroxi-tail-bottom-tip = Lower Tail Fin Tip
-marking-FeroxiTailBlitz-feroxi-tail-under = Under Tail
-marking-FeroxiTailBlitz-feroxi-dorsal = Base Dorsal
-marking-FeroxiTailBlitz-feroxi-dorsal-stripes = Dorsal Stripes
+marking-FeroxiTailBlitz = Смугастий хвіст фероксі з кінчиками плавців і спинним плавцем
+marking-FeroxiTailBlitz-feroxi-tail = Основа хвоста
+marking-FeroxiTailBlitz-feroxi-tail-stripes = Смуги на хвості
+marking-FeroxiTailBlitz-feroxi-tail-top-tip = Верхній кінчик хвостового плавця
+marking-FeroxiTailBlitz-feroxi-tail-bottom-tip = Нижній кінчик хвостового плавця
+marking-FeroxiTailBlitz-feroxi-tail-under = Нижній бік хвоста
+marking-FeroxiTailBlitz-feroxi-dorsal = Основа спинного плавця
+marking-FeroxiTailBlitz-feroxi-dorsal-stripes = Смуги на спинному плавці
 
-marking-FeroxiTailBlitzNoDorsal = Feroxi Striped Tail with Fin Tips
-marking-FeroxiTailBlitzNoDorsal-feroxi-tail = Base Tail
-marking-FeroxiTailBlitzNoDorsal-feroxi-tail-stripes = Tail Stripes
-marking-FeroxiTailBlitzNoDorsal-feroxi-tail-top-tip = Upper Tail Fin Tip
-marking-FeroxiTailBlitzNoDorsal-feroxi-tail-bottom-tip = Lower Tail Fin Tip
-marking-FeroxiTailBlitzNoDorsal-feroxi-tail-under = Under Tail
+marking-FeroxiTailBlitzNoDorsal = Смугастий хвіст фероксі з кінчиками плавців
+marking-FeroxiTailBlitzNoDorsal-feroxi-tail = Основа хвоста
+marking-FeroxiTailBlitzNoDorsal-feroxi-tail-stripes = Смуги на хвості
+marking-FeroxiTailBlitzNoDorsal-feroxi-tail-top-tip = Верхній кінчик хвостового плавця
+marking-FeroxiTailBlitzNoDorsal-feroxi-tail-bottom-tip = Нижній кінчик хвостового плавця
+marking-FeroxiTailBlitzNoDorsal-feroxi-tail-under = Нижній бік хвоста
 
-marking-FeroxiStripedTail = Feroxi Striped Tail
-marking-FeroxiStripedTail-feroxi-tail = Base Tail
-marking-FeroxiStripedTail-feroxi-tail-stripes = Tail Stripes
+marking-FeroxiStripedTail = Смугастий хвіст фероксі
+marking-FeroxiStripedTail-feroxi-tail = Основа хвоста
+marking-FeroxiStripedTail-feroxi-tail-stripes = Смуги на хвості
 
-marking-FeroxiStripedTailAndDorsal = Feroxi Striped Tail with Dorsal
-marking-FeroxiStripedTailAndDorsal-feroxi-tail = Base Tail
-marking-FeroxiStripedTailAndDorsal-feroxi-tail-stripes = Tail Stripes
-marking-FeroxiStripedTailAndDorsal-feroxi-dorsal = Base Dorsal
-marking-FeroxiStripedTailAndDorsal-feroxi-dorsal-stripes = Dorsal Stripes
+marking-FeroxiStripedTailAndDorsal = Смугастий хвіст фероксі зі спинним плавцем
+marking-FeroxiStripedTailAndDorsal-feroxi-tail = Основа хвоста
+marking-FeroxiStripedTailAndDorsal-feroxi-tail-stripes = Смуги на хвості
+marking-FeroxiStripedTailAndDorsal-feroxi-dorsal = Основа спинного плавця
+marking-FeroxiStripedTailAndDorsal-feroxi-dorsal-stripes = Смуги на спинному плавці
 
-marking-FeroxiTail = Feroxi Tail
-marking-FeroxiTail-feroxi-tail = Base Tail
+marking-FeroxiTail = Хвіст фероксі
+marking-FeroxiTail-feroxi-tail = Основа хвоста
 
-marking-FeroxiTipTail = Feroxi Tail with Tips
-marking-FeroxiTipTail-feroxi-tail = Base Tail
-marking-FeroxiTipTail-feroxi-tail-top-tip = Upper Tail Fin Tip
-marking-FeroxiTipTail-feroxi-tail-bottom-tip = Lower Tail Fin Tip
-marking-FeroxiTipTail-feroxi-second-dorsal-tip = Secondary Dorsal Fin Tip
-marking-FeroxiTipTail-feroxi-dorsal = Base Dorsal
+marking-FeroxiTipTail = Хвіст фероксі з кінчиками
+marking-FeroxiTipTail-feroxi-tail = Основа хвоста
+marking-FeroxiTipTail-feroxi-tail-top-tip = Верхній кінчик хвостового плавця
+marking-FeroxiTipTail-feroxi-tail-bottom-tip = Нижній кінчик хвостового плавця
+marking-FeroxiTipTail-feroxi-second-dorsal-tip = Додатковий кінчик спинного плавця
+marking-FeroxiTipTail-feroxi-dorsal = Основа спинного плавця
 
-marking-FeroxiTipTailAndDorsal = Feroxi Tail with Tips and Dorsal
-marking-FeroxiTipTailAndDorsal-feroxi-tail = Base Tail
-marking-FeroxiTipTailAndDorsal-feroxi-tail-top-tip = Upper Tail Fin Tip
-marking-FeroxiTipTailAndDorsal-feroxi-tail-bottom-tip = Lower Tail Fin Tip
-marking-FeroxiTipTailAndDorsal-feroxi-second-dorsal-tip = Secondary Dorsal Fin Tip
-marking-FeroxiTipTailAndDorsal-feroxi-dorsal = Base Dorsal
-marking-FeroxiTipTailAndDorsal-feroxi-dorsal-tip = Dorsal Tip
+marking-FeroxiTipTailAndDorsal = Хвіст фероксі з кінчиками та спинним плавцем
+marking-FeroxiTipTailAndDorsal-feroxi-tail = Основа хвоста
+marking-FeroxiTipTailAndDorsal-feroxi-tail-top-tip = Верхній кінчик хвостового плавця
+marking-FeroxiTipTailAndDorsal-feroxi-tail-bottom-tip = Нижній кінчик хвостового плавця
+marking-FeroxiTipTailAndDorsal-feroxi-second-dorsal-tip = Додатковий кінчик спинного плавця
+marking-FeroxiTipTailAndDorsal-feroxi-dorsal = Основа спинного плавця
+marking-FeroxiTipTailAndDorsal-feroxi-dorsal-tip = Кінчик спинного плавця
 
-marking-FeroxiTwoToneTail = Feroxi Two Tone Tail
-marking-FeroxiTwoToneTail-feroxi-tail = Base Tail
-marking-FeroxiTwoToneTail-feroxi-tail-under = Under Tail
+marking-FeroxiTwoToneTail = Двоколірний хвіст фероксі
+marking-FeroxiTwoToneTail-feroxi-tail = Основа хвоста
+marking-FeroxiTwoToneTail-feroxi-tail-under = Нижній бік хвоста
 
-marking-FeroxiTwoToneTailAndDorsal = Feroxi Two Tone Tail and Dorsal
-marking-FeroxiTwoToneTailAndDorsal-feroxi-tail = Base Tail
-marking-FeroxiTwoToneTailAndDorsal-feroxi-tail-under = Under Tail
-marking-FeroxiTwoToneTailAndDorsal-feroxi-dorsal = Base Dorsal
+marking-FeroxiTwoToneTailAndDorsal = Двоколірний хвіст фероксі та спинний плавець
+marking-FeroxiTwoToneTailAndDorsal-feroxi-tail = Основа хвоста
+marking-FeroxiTwoToneTailAndDorsal-feroxi-tail-under = Нижній бік хвоста
+marking-FeroxiTwoToneTailAndDorsal-feroxi-dorsal = Основа спинного плавця
 
-marking-FeroxiStripeTwoToneTail = Feroxi Two Tone Tail with Stripes
-marking-FeroxiStripeTwoToneTail-feroxi-tail = Base Tail
-marking-FeroxiStripeTwoToneTail-feroxi-tail-stripes = Tail Stripes
-marking-FeroxiStripeTwoToneTail-feroxi-tail-under = Under Tail
+marking-FeroxiStripeTwoToneTail = Двоколірний смугастий хвіст фероксі
+marking-FeroxiStripeTwoToneTail-feroxi-tail = Основа хвоста
+marking-FeroxiStripeTwoToneTail-feroxi-tail-stripes = Смуги на хвості
+marking-FeroxiStripeTwoToneTail-feroxi-tail-under = Нижній бік хвоста
 
-marking-FeroxiStripeTwoToneTailAndDorsal = Feroxi Two Tone Tail with Stripes and Dorsal
-marking-FeroxiStripeTwoToneTailAndDorsal-feroxi-tail = Base Tail
-marking-FeroxiStripeTwoToneTailAndDorsal-feroxi-tail-stripes = Tail Stripes
-marking-FeroxiStripeTwoToneTailAndDorsal-feroxi-tail-under = Under Tail
-marking-FeroxiStripeTwoToneTailAndDorsal-feroxi-dorsal = Base Dorsal
-marking-FeroxiStripeTwoToneTailAndDorsal-feroxi-dorsal-stripes = Dorsal Stripes
+marking-FeroxiStripeTwoToneTailAndDorsal = Двоколірний смугастий хвіст фероксі зі спинним плавцем
+marking-FeroxiStripeTwoToneTailAndDorsal-feroxi-tail = Основа хвоста
+marking-FeroxiStripeTwoToneTailAndDorsal-feroxi-tail-stripes = Смуги на хвості
+marking-FeroxiStripeTwoToneTailAndDorsal-feroxi-tail-under = Нижній бік хвоста
+marking-FeroxiStripeTwoToneTailAndDorsal-feroxi-dorsal = Основа спинного плавця
+marking-FeroxiStripeTwoToneTailAndDorsal-feroxi-dorsal-stripes = Смуги на спинному плавці
 
-marking-FeroxiTipTwoToneTail = Feroxi Two Tone Tail with Tips
-marking-FeroxiTipTwoToneTail-feroxi-tail = Base Tail
-marking-FeroxiTipTwoToneTail-feroxi-tail-top-tip = Upper Tail Fin Tip
-marking-FeroxiTipTwoToneTail-feroxi-tail-bottom-tip = Lower Tail Fin Tip
-marking-FeroxiTipTwoToneTail-feroxi-tail-under = Under Tail
+marking-FeroxiTipTwoToneTail = Двоколірний хвіст фероксі з кінчиками
+marking-FeroxiTipTwoToneTail-feroxi-tail = Основа хвоста
+marking-FeroxiTipTwoToneTail-feroxi-tail-top-tip = Верхній кінчик хвостового плавця
+marking-FeroxiTipTwoToneTail-feroxi-tail-bottom-tip = Нижній кінчик хвостового плавця
+marking-FeroxiTipTwoToneTail-feroxi-tail-under = Нижній бік хвоста
 
-marking-FeroxiTipTwoToneTailAndDorsal = Feroxi Two Tone Tail with Tips and Dorsal
-marking-FeroxiTipTwoToneTailAndDorsal-feroxi-tail = Base Tail
-marking-FeroxiTipTwoToneTailAndDorsal-feroxi-tail-top-tip = Upper Tail Fin Tip
-marking-FeroxiTipTwoToneTailAndDorsal-feroxi-tail-bottom-tip = Lower Tail Fin Tip
-marking-FeroxiTipTwoToneTailAndDorsal-feroxi-tail-under = Under Tail
-marking-FeroxiTipTwoToneTailAndDorsal-feroxi-dorsal = Base Dorsal
-marking-FeroxiTipTwoToneTailAndDorsal-feroxi-dorsal-tip = Dorsal Tip
+marking-FeroxiTipTwoToneTailAndDorsal = Двоколірний хвіст фероксі з кінчиками та спинним плавцем
+marking-FeroxiTipTwoToneTailAndDorsal-feroxi-tail = Основа хвоста
+marking-FeroxiTipTwoToneTailAndDorsal-feroxi-tail-top-tip = Верхній кінчик хвостового плавця
+marking-FeroxiTipTwoToneTailAndDorsal-feroxi-tail-bottom-tip = Нижній кінчик хвостового плавця
+marking-FeroxiTipTwoToneTailAndDorsal-feroxi-tail-under = Нижній бік хвоста
+marking-FeroxiTipTwoToneTailAndDorsal-feroxi-dorsal = Основа спинного плавця
+marking-FeroxiTipTwoToneTailAndDorsal-feroxi-dorsal-tip = Кінчик спинного плавця
 
-marking-FeroxiTorsoStripesBlitz = Small Under Arm Stripes
-marking-FeroxiTorsoStripesBlitz-feroxi-torso-stripes-blitz = Stripes
+marking-FeroxiTorsoStripesBlitz = Малі смуги під пахвами
+marking-FeroxiTorsoStripesBlitz-feroxi-torso-stripes-blitz = Смуги
 
-marking-FeroxiTorsoStripesTiger = Full Stripes
-marking-FeroxiTorsoStripesTiger-feroxi-torso-stripes-tiger = Stripes
+marking-FeroxiTorsoStripesTiger = Повні смуги
+marking-FeroxiTorsoStripesTiger-feroxi-torso-stripes-tiger = Смуги
 
-marking-FeroxiTorsoCountershadingF = Countershading (Feminine)
-marking-FeroxiTorsoCountershadingF-feroxi-torso-countershading-f = Countershading
+marking-FeroxiTorsoCountershadingF = Додатковий колір (жіночий)
+marking-FeroxiTorsoCountershadingF-feroxi-torso-countershading-f = Додатковий колір
 
-marking-FeroxiTorsoCountershadingM = Countershading (Masculine)
-marking-FeroxiTorsoCountershadingM-feroxi-torso-countershading-m = Countershading
+marking-FeroxiTorsoCountershadingM = Додатковий колір (чоловічий)
+marking-FeroxiTorsoCountershadingM-feroxi-torso-countershading-m = Додатковий колір
 
-marking-FeroxiLegStripesBlitz = Calf Stripes
-marking-FeroxiLegStripesBlitz-feroxi-leg-stripes-blitz = Stripes
+marking-FeroxiLegStripesBlitz = Смуги на литках
+marking-FeroxiLegStripesBlitz-feroxi-leg-stripes-blitz = Смуги
 
-marking-FeroxiLegStripesTiger = Full Stripes
-marking-FeroxiLegStripesTiger-feroxi-leg-stripes-tiger = Stripes
+marking-FeroxiLegStripesTiger = Повні смуги
+marking-FeroxiLegStripesTiger-feroxi-leg-stripes-tiger = Смуги
 
-marking-FeroxiArmStripesBlitz = Shoulder Stripes
-marking-FeroxiArmStripesBlitz-feroxi-arm-stripes-blitz = Stripes
+marking-FeroxiArmStripesBlitz = Смуги на плечах
+marking-FeroxiArmStripesBlitz-feroxi-arm-stripes-blitz = Смуги
 
-marking-FeroxiArmStripesTiger = Full Stripes
-marking-FeroxiArmStripesTiger-feroxi-arm-stripes-tiger = Stripes
+marking-FeroxiArmStripesTiger = Повні смуги
+marking-FeroxiArmStripesTiger-feroxi-arm-stripes-tiger = Смуги

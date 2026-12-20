@@ -12,7 +12,11 @@ ui-options-function-nano-chat-navigate-up-unread = Перейти вгору д�
 ui-options-function-nano-chat-navigate-down-unread = Перейти вниз до наступного непрочитаного
 
 ## Чат куратора DeltaV
-ui-options-function-open-c-help = Відкрити допомогу куратора
+ui-options-function-open-c-help = Допомога Ментора
+
+ui-options-enable-stun-visuals = Увімкнути ефект «Зірочки» на оглушених сутностях
+ui-options-screen-shake-intensity = Інтенсивність струсіння камери
+ui-options-es-screen-shake-toggle = Вимкнути струсіння екрана
 
 ## Підказки DeltaV
 ui-options-delta-tips = Підказки

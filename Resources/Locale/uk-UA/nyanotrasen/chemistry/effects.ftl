@@ -10,6 +10,6 @@ reagent-effect-guidebook-change-glimmer-reaction-effect =
 
 reagent-effect-guidebook-chem-miasma-pool =
     { $chance ->
-        [1] Causes
-        *[other] cause
-    } diseases
+        [1] Викликає
+        *[other] викликають
+    } захворювання

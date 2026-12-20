@@ -6,7 +6,7 @@ roles-antag-generic-team-antagonist-name = Командний антагоніс
 
 roles-antag-generic-silicon-antagonist-name = Силікон антагоніст
 
-roles-antag-syndicate-agent-name = Агент Синдікату
+roles-antag-syndicate-agent-name = Агент Синдикату
 roles-antag-syndicate-agent-objective = Виконай свої цілі, не будучи спійманими.
 
 roles-antag-syndicate-agent-sleeper-name = Сплячий агент синдикату

@@ -102,7 +102,7 @@ barsign-prototype-description-maltroach = Пік-пік!
 
 ## Whiskey Echoes
 barsign-prototype-name-whiskeyechoes = Віскі Ехо
-barsign-prototype-description-whiskeyechoes = Елітний бар для елітних опера... чекайте, це ж станція Nanotrasen. Чому ця вивіска взагалі в базі даних?
+barsign-prototype-description-whiskeyechoes = Елітний бар для елітних опера... чекайте, це ж станція НаноТрейзен. Чому ця вивіска взагалі в базі даних?
 
 ## EmpBarSign
 barsign-prototype-name-empbarsign = глючна барна вивіска

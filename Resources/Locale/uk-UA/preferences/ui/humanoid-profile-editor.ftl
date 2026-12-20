@@ -63,3 +63,5 @@ humanoid-profile-editor-trait-count-hint = Доступно балів: [{$curre
 #trait-category-disabilities = Disabilities
 trait-category-speech = Особливості вимови
 trait-category-quirks = Дивацтва
+
+humanoid-profile-editor-customspeciename-label = Власна назва виду:

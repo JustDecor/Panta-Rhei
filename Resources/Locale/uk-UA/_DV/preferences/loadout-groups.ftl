@@ -1,174 +1,167 @@
-# This file will contain strings for both DeltaV and Nyanotrasen loadouts, because I'm lazy
+loadout-group-survival-corpsman = Коробка виживання корпсмена
 
-# Miscellaneous
-loadout-group-survival-corpsman = Corpsman Survival Box
+loadout-group-captain-gloves = Рукавички капітана
+loadout-group-captain-shoes = Взуття капітана
+loadout-group-hop-gloves = Рукавички голови персоналу
+loadout-group-hop-shoes = Взуття голови персоналу
+loadout-group-chief-engineer-gloves = Рукавички головного інженера
 
-# Command
-loadout-group-captain-gloves = Captain gloves
-loadout-group-captain-shoes = Captain shoes
-loadout-group-hop-gloves = Head of Personnel gloves
-loadout-group-hop-shoes = Head of Personnel shoes
-loadout-group-chief-engineer-gloves = Chief Engineer Gloves
+loadout-group-librarian-neck = Шия бібліотекаря
 
-# Civilian
-loadout-group-librarian-neck = Librarian neck
+loadout-group-bartender-glasses = Окуляри бармена
+loadout-group-bartender-neck = Шия бармена
 
-loadout-group-bartender-glasses = Bartender glasses
-loadout-group-bartender-neck = Bartender neck
+loadout-group-janitor-neck = Шия прибиральника
 
-loadout-group-janitor-neck = Janitor neck
+loadout-group-botanist-neck = Шия ботаніка
 
-loadout-group-botanist-neck = Botanist Neck
+loadout-group-mime-neck = Шия міма
 
-loadout-group-mime-neck = Mime neck
+loadout-group-musician-neck = Шия музиканта
 
-loadout-group-musician-neck = Musician neck
+loadout-group-passenger-id-delta = КПК асистента
+loadout-group-bartender-id-delta = КПК бармена
+loadout-group-chef-id-delta = КПК шефа
+loadout-group-clown-id-delta = КПК клоуна
+loadout-group-janitor-id-delta = КПК прибиральника
 
-loadout-group-passenger-id-delta = Assistant PDA
-loadout-group-bartender-id-delta = Bartender PDA
-loadout-group-chef-id-delta = Chef PDA
-loadout-group-clown-id-delta = Clown PDA
-loadout-group-janitor-id-delta = Janitor PDA
+loadout-group-serviceworker-head = Головний убір сервісного працівника
+loadout-group-serviceworker-jumpsuit = Комбінезон сервісного працівника
 
-loadout-group-serviceworker-head = Service Worker head
-loadout-group-serviceworker-jumpsuit = Service Worker jumpsuit
+loadout-group-assistant-head = Головний убір асистента
 
-loadout-group-assistant-head = Assistant head
+loadout-group-clown-mask = Маска клоуна
 
-loadout-group-clown-mask = Clown mask
+loadout-group-cargo-technician-neck = Шия вантажного техніка
 
-# Logistics
+loadout-group-cargo-id-delta = КПК вантажного техніка
 
-loadout-group-cargo-technician-neck = Cargo Technician neck
+loadout-group-courier-head = Головний убір кур'єра
+loadout-group-courier-neck = Шия кур'єра
+loadout-group-courier-jumpsuit = Комбінезон кур'єра
+loadout-group-courier-shoes = Взуття кур'єра
+loadout-group-courier-outerclothing = Верхній одяг кур'єра
+loadout-group-courier-backpack = Рюкзак кур'єра
+loadout-group-courier-id = Посвідчення кур'єра
 
-loadout-group-cargo-id-delta = Cargo Technician PDA
+loadout-group-mail-carrier-head = Головний убір поштаря
+loadout-group-mail-carrier-jumpsuit = Комбінезон поштаря
+loadout-group-mail-carrier-outerclothing = Верхній одяг поштаря
 
-loadout-group-courier-head = Courier head
-loadout-group-courier-neck = Courier neck
-loadout-group-courier-jumpsuit = Courier jumpsuit
-loadout-group-courier-shoes = Courier shoes
-loadout-group-courier-outerclothing = Courier outer clothing
-loadout-group-courier-backpack = Courier backpack
-loadout-group-courier-id = Courier ID
+loadout-group-cargo-assistant-head = Головний убір помічника постачання
+loadout-group-cargo-assistant-jumpsuit = Комбінезон помічника постачання
+loadout-group-cargo-assistant-backpack = Рюкзак помічника постачання
+loadout-group-cargo-assistant-outerclothing = Верхній одяг помічника постачання
+loadout-group-cargo-assistant-shoes = Взуття помічника постачання
 
-loadout-group-mail-carrier-head = Mail Carrier head
-loadout-group-mail-carrier-jumpsuit = Mail Carrier jumpsuit
-loadout-group-mail-carrier-outerclothing = Mail Carrier outer clothing
+loadout-group-salvage-specialist-neck = Шия фахівця з утилізації
+loadout-group-salvage-specialist-jumpsuit = Комбінезон фахівця з утилізації
 
-loadout-group-cargo-assistant-head = Cargo Assistant head
-loadout-group-cargo-assistant-jumpsuit = Cargo Assistant jumpsuit
-loadout-group-cargo-assistant-backpack = Cargo Assistant backpack
-loadout-group-cargo-assistant-outerclothing = Cargo Assistant outer clothing
-loadout-group-cargo-assistant-shoes = Cargo Assistant shoes
+loadout-group-salvage-id-delta = КПК фахівця з утилізації
 
-loadout-group-salvage-specialist-neck = Salvage Specialist neck
-loadout-group-salvage-specialist-jumpsuit = Salvage Specialist jumpsuit
+loadout-group-chemist-gloves = Рукавички хіміка
+loadout-group-chemist-shoes = Взуття хіміка
+loadout-group-chemist-neck = Шия хіміка
+loadout-group-chemist-id = КПК хіміка
+loadout-group-chemist-head = Головний убір хіміка
 
-loadout-group-salvage-id-delta = Salvage Specialist PDA
+loadout-group-medical-doctor-neck = Шия лікаря
 
-# Medical
-loadout-group-chemist-gloves = Chemist gloves
-loadout-group-chemist-shoes = Chemist shoes
-loadout-group-chemist-neck = Chemist neck
-loadout-group-chemist-id = Chemist PDA
-loadout-group-chemist-head = Chemist head
+loadout-group-medical-intern-id-delta = КПК медичного стажера
 
-loadout-group-medical-doctor-neck = Medical Doctor neck
+loadout-group-psychologist-head = Головний убір психолога
+loadout-group-psychologist-outerclothing = Верхній одяг психолога
+loadout-group-psychologist-shoes = Взуття психолога
+loadout-group-psychologist-id-delta = КПК психолога
+loadout-group-psychologist-belt = Пояс психолога
 
-loadout-group-medical-intern-id-delta = Medical Intern PDA
+loadout-group-surgeon-head = Головний убір хірурга
+loadout-group-surgeon-mask = Маска хірурга
+loadout-group-surgeon-scrubs = Хірургічна роба
+loadout-group-surgeon-gloves = Рукавички хірурга
+loadout-group-surgeon-id = КПК хірурга
 
-loadout-group-psychologist-head = Psychologist head
-loadout-group-psychologist-outerclothing = Psychologist outer clothing
-loadout-group-psychologist-shoes = Psychologist shoes
-loadout-group-psychologist-id-delta = Psychologist PDA
-loadout-group-psychologist-belt = Psychologist Belt
+loadout-group-scarfs = Шарф
 
-loadout-group-surgeon-head = Surgeon head
-loadout-group-surgeon-mask = Surgeon mask
-loadout-group-surgeon-scrubs = Surgeon scrubs
-loadout-group-surgeon-gloves = Surgeon gloves
-loadout-group-surgeon-id = Surgeon PDA
+loadout-group-mantis-head = Головний убір богомола
+loadout-group-mantis-jumpsuit = Комбінезон богомола
+loadout-group-mantis-outerclothing = Верхній одяг богомола
+loadout-group-mantis-shoes = Взуття богомола
+loadout-group-mantis-gloves = Рукавички богомола
 
-# Miscellaneous
-loadout-group-scarfs = Scarf
+loadout-group-roboticist-head = Головний убір робототехніка
+loadout-group-roboticist-jumpsuit = Комбінезон робототехніка
+loadout-group-roboticist-gloves = Рукавички робототехніка
+loadout-group-roboticist-glasses = Окуляри робототехніка
+loadout-group-roboticist-shoes = Взуття робототехніка
+loadout-group-roboticist-outerclothing = Верхній одяг робототехніка
+loadout-group-roboticist-id = КПК робототехніка
 
-# Epistemics
-loadout-group-mantis-head = Mantis head
-loadout-group-mantis-jumpsuit = Mantis jumpsuit
-loadout-group-mantis-outerclothing = Mantis outer clothing
-loadout-group-mantis-shoes = Mantis shoes
-loadout-group-mantis-gloves = Mantis gloves
+loadout-group-station-engineer-neck = Шия станційного інженера
 
-loadout-group-roboticist-head = Roboticist head
-loadout-group-roboticist-jumpsuit = Roboticist jumpsuit
-loadout-group-roboticist-gloves = Roboticist gloves
-loadout-group-roboticist-glasses = Roboticist glasses
-loadout-group-roboticist-shoes = Roboticist shoes
-loadout-group-roboticist-outerclothing = Roboticist outer clothing
-loadout-group-roboticist-id = Roboticist PDA
+loadout-group-atmospheric-technician-neck = Шия атмосферного техніка
 
-# Engineering
-loadout-group-station-engineer-neck = Station Engineer neck
+loadout-group-atmos-id-delta = КПК атмосферного техніка
 
-loadout-group-atmospheric-technician-neck = Atmospheric Technician neck
+loadout-group-atmospheric-technician-head = Головний убір атмосферного техніка
 
-loadout-group-atmos-id-delta = Atmospheric Technician PDA
+loadout-group-head-of-security-shoes = Взуття голови безпеки
 
-loadout-group-atmospheric-technician-head = Atmospheric Technician Head
+loadout-group-security-cadet-head = Головний убір кадета безпеки
+loadout-group-security-neck = Шия безпеки
+loadout-group-security-gloves = Рукавички безпеки
+loadout-group-security-eyewear = Захисні окуляри безпеки
 
-# Security
-loadout-group-head-of-security-shoes = Head of Security shoes
+loadout-group-brig-medic-head = Головний убір корпсмена
+loadout-group-brig-medic-jumpsuit = Комбінезон корпсмена
+loadout-group-brig-medic-back = Рюкзак корпсмена
+loadout-group-brig-medic-neck = Шия корпсмена
+loadout-group-brig-medic-outerclothing = Верхній одяг корпсмена
+loadout-group-corpsman-eyewear = Захисні окуляри корпсмена
 
-loadout-group-security-cadet-head = Security Cadet head
-loadout-group-security-neck = Security neck
-loadout-group-security-gloves = Security gloves
-loadout-group-security-eyewear = Security eyewear
+loadout-group-prison-guard-head = Головний убір тюремного охоронця
+loadout-group-prison-guard-jumpsuit = Комбінезон тюремного охоронця
 
-loadout-group-brig-medic-head = Corpsman head
-loadout-group-brig-medic-jumpsuit = Corpsman jumpsuit
-loadout-group-brig-medic-back = Corpsman backpack
-loadout-group-brig-medic-neck = Corpsman neck
-loadout-group-brig-medic-outerclothing = Corpsman outer clothing
-loadout-group-corpsman-eyewear = Corpsman eyewear
+loadout-group-security-gun = Службова зброя безпеки
+loadout-group-revolver-gun = Револьвер безпеки
+loadout-group-all-gun = Службова зброя безпеки
+loadout-group-security-gun-ammo = Боєприпаси
+loadout-group-revolver-ammo = Боєприпаси
+loadout-group-all-ammo = Боєприпаси
 
-loadout-group-prison-guard-head = Prison Guard head
-loadout-group-prison-guard-jumpsuit = Prison Guard jumpsuit
+loadout-group-chiefjustice-head = Головний убір головного судді
+loadout-group-chiefjustice-jumpsuit = Комбінезон головного судді
+loadout-group-chiefjustice-neck = Шия головного судді
+loadout-group-chiefjustice-outerclothing = Верхній одяг головного судді
+loadout-group-chiefjustice-shoes = Взуття головного судді
 
-loadout-group-security-gun = Security Sidearm
-loadout-group-revolver-gun = Security Revolver
-loadout-group-all-gun = Security Sidearm
-loadout-group-security-gun-ammo = Ammunition
-loadout-group-revolver-ammo = Ammunition
-loadout-group-all-ammo = Ammunition
+loadout-group-clerk-jumpsuit = Комбінезон клерка
+loadout-group-clerk-neck = Шия клерка
+loadout-group-clerk-outerclothing = Верхній одяг клерка
+loadout-group-clerk-shoes = Взуття клерка
 
-# Justice
-loadout-group-chiefjustice-head = Chief Justice head
-loadout-group-chiefjustice-jumpsuit = Chief Justice jumpsuit
-loadout-group-chiefjustice-neck = Chief Justice neck
-loadout-group-chiefjustice-outerclothing = Chief Justice outer clothing
-loadout-group-chiefjustice-shoes = Chief Justice shoes
+loadout-group-prosecutor-jumpsuit = Комбінезон прокурора
+loadout-group-prosecutor-neck = Шия прокурора
+loadout-group-prosecutor-outer-clothing = Верхній одяг прокурора
 
-loadout-group-clerk-jumpsuit = Clerk jumpsuit
-loadout-group-clerk-neck = Clerk neck
-loadout-group-clerk-outerclothing = Clerk outer clothing
-loadout-group-clerk-shoes = Clerk shoes
+loadout-group-prisoner-jumpsuit = Комбінезон в'язня
 
-loadout-group-prosecutor-jumpsuit = Prosecutor jumpsuit
-loadout-group-prosecutor-neck = Prosecutor neck
-loadout-group-prosecutor-outer-clothing = Prosecutor outer clothing
+loadout-group-martial-artist-jumpsuit = Комбінезон майстра бойових мистецтв
+loadout-group-martial-belt = Пояс майстра бойових мистецтв
+loadout-group-martial-artist-shoes = Взуття майстра бойових мистецтв
 
-# Wildcards
-loadout-group-prisoner-jumpsuit = Prisoner jumpsuit
+loadout-group-gladiator-jumpsuit = Комбінезон гладіатора
+loadout-group-gladiator-outerclothing = Верхній одяг гладіатора
 
-loadout-group-martial-artist-jumpsuit = Martial Artist jumpsuit
-loadout-group-martial-belt = Martial Artist belt
-loadout-group-martial-artist-shoes = Martial Artist shoes
+loadout-group-boxer-jumpsuit = Комбінезон боксера
+loadout-group-boxer-gloves = Рукавички боксера
 
-loadout-group-gladiator-jumpsuit = Gladiator jumpsuit
-loadout-group-gladiator-outerclothing = Gladiator outer clothing
+loadout-group-humanoid-silicon = Коробка виживання для силіконів
 
-loadout-group-boxer-jumpsuit = Boxer jumpsuit
-loadout-group-boxer-gloves = Boxer gloves
+loadout-group-chef-shoes-delta = Взуття шефа
 
-# Species
-loadout-group-humanoid-silicon = Silicon-friendly survival box
+loadout-group-mime-shoes = Взуття міма
+
+security-utility = Універсальне
+
+loadout-group-boxer-mask = Маска борця

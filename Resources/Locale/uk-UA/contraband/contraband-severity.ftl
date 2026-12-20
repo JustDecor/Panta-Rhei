@@ -6,14 +6,14 @@ contraband-examine-text-Minor =
 
 contraband-examine-text-Restricted =
     { $type ->
-        *[item] [color=yellow]Доступ до цього предмета обмежено певним відділом.[/color]
-        [reagent] [color=yellow]Доступ до цього реагенту обмежено певним відділом.[/color]
+        *[item] [color=yellow]Цей предмет з обмеженим доступом.[/color]
+        [reagent] [color=yellow]Цей реагент з обмеженим доступом.[/color]
     }
 
 contraband-examine-text-Restricted-department =
     { $type ->
-        *[item] [color=yellow]Цей предмет дозволений лише для {$departments} і може вважатися контрабандою.[/color]
-        [reagent] [color=yellow]Цей реагент дозволений лише для {$departments} і може вважатися контрабандою.[/color]
+        *[item] [color=yellow]Цей предмет обмежений для {$departments}, і може вважатися контрабандою.[/color]
+        [reagent] [color=yellow]Цей реагент обмежений для {$departments}, і може вважатися контрабандою.[/color]
     }
 
 contraband-examine-text-Major =
@@ -30,22 +30,21 @@ contraband-examine-text-GrandTheft =
 
 contraband-examine-text-Highly-Illegal =
     { $type ->
-        *[item] [color=crimson]Цей предмет є суворо забороненою контрабандою![/color]
-        [reagent] [color=crimson]Цей реагент є суворо забороненою контрабандою![/color]
+        *[item] [color=crimson]Цей предмет є надзвичайно незаконною контрабандою![/color]
+        [reagent] [color=crimson]Цей реагент є надзвичайно незаконною контрабандою![/color]
     }
 
 contraband-examine-text-Syndicate =
     { $type ->
-        *[item] [color=crimson]Цей предмет є суворо забороненою контрабандою Синдикату![/color]
-        [reagent] [color=crimson]Цей реагент є суворо забороненою контрабандою Синдикату![/color]
+        *[item] [color=crimson]Цей предмет є надзвичайно незаконною контрабандою Синдикату![/color]
+        [reagent] [color=crimson]Цей реагент є надзвичайно незаконною контрабандою Синдикату![/color]
     }
 
 contraband-examine-text-Magical =
     { $type ->
-        *[item] [color=#b337b3]Цей предмет є суворо забороненою магічною контрабандою![/color]
-        [reagent] [color=#b337b3]Цей реагент є суворо забороненою магічною контрабандою![/color]
+        *[item] [color=#b337b3]Цей предмет є надзвичайно незаконною магічною контрабандою![/color]
+        [reagent] [color=#b337b3]Цей реагент є надзвичайно незаконною магічною контрабандою![/color]
     }
-
 
 contraband-examine-text-avoid-carrying-around = [color=red][italic]Ви, напевно, хочете уникати видимого носіння цього без вагомої причини.[/italic][/color]
 contraband-examine-text-in-the-clear = [color=green][italic]Ви можете вільно носити його з собою.[/italic][/color]

@@ -1,4 +1,4 @@
-marking-OniHornShaved = Shaved
-marking-OniHornShaved-shaved = Shaved
-marking-OniHornBull = Bull
-marking-OniHornBull-bull = Bull
+marking-OniHornShaved = Поголені
+marking-OniHornShaved-shaved = Поголені
+marking-OniHornBull = Бичачі
+marking-OniHornBull-bull = Бичачі
