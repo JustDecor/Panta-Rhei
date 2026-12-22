@@ -1,0 +1,43 @@
+<Document>
+# Безпека
+Забезпечення безпеки як станції, так і екіпажу є номером один для [color=#2596be]безпеки[/color]. Вони готові до будь-якої ситуації, а [color=#2596be]охорона[/color] готова підтримувати порядок і контролювати натовп.
+
+Вони стикаються з [textlink="Агенти синдикату" link="Traitors"], [textlink="Ядерні оператори" link="NuclearOperatives"], [textlink="зомбі" link="Zombies"] і некерованим персоналом.
+
+## Персонал
+Персонал [color=#2596be]Охорони[/color] складається з курсантів служби безпеки, офіцерів служби безпеки та детектива. [color=#2596be]Охороною[/color] керують наглядач і керівник служби безпеки.
+
+  <Box>
+    <GuideEntityEmbed Entity="ToyFigurineSecurity" Caption="Секоф"/>
+    <GuideEntityEmbed Entity="ToyFigurineDetective" Caption="Детектив"/>
+    <GuideEntityEmbed Entity="ToyFigurineWarden" Caption="наглядач"/>
+    <GuideEntityEmbed Entity="ToyFigurineHeadOfSecurity" Caption="HoS"/>
+  </Box>
+
+## Спорядження
+По-перше, у нас є несмертоносні дії, які на крок вище просто говорять комусь співпрацювати за інструкціями. І електрошокер, і дезактиватор здатні обмежити рух нападника, тоді як наручники можуть бути застосовані для того, щоб позбавити злочинця вільного пересування та доступу до рук. Манжети також штовхнуть людину, якщо ваш [color=red]режим шкоди[/color] активний під час роздягання.
+  <Box>
+    <GuideEntityEmbed Entity="Stunbaton"/>
+    <GuideEntityEmbed Entity="Handcuffs"/>
+   <GuideEntityEmbed Entity="WeaponDisabler"/>
+  </Box>
+
+## Спалахи
+[color=#a4885c]Спалахи[/color] є ефективним інструментом для розгону натовпу та затримання цілей, які особливо ухиляються, з великою зоною дії, яка засліплює всіх без захисту.
+Варто зазначити, що спалахи можна використовувати як на великій території (гаряча клавіша [color=yellow]Z[/color]), так і якщо ви атакуєте когось із ними, коли активний [color=red]режим шкоди[/color]. Важливо зазначити, що локалізовані спалахи тривають у [color=yellow]2,5[/color] рази довше, ніж спалахи великої області.
+[color=#2596be]Охорона[/color] та [color=#a4885c]деякі[/color] інші члени персоналу мають захист очей від спалахів і спалахів.
+  <Box>
+    <GuideEntityEmbed Entity="Flash"/>
+    <GuideEntityEmbed Entity="ClothingEyesGlassesSecurity"/>
+    <GuideEntityEmbed Entity="GrenadeFlashBang"/>
+  </Box>
+
+## Смертоносні
+Якщо цього вимагає ситуація, [color=#2596be]служба безпеки[/color] матиме доступ до лазерних гвинтівок, дробовиків, пістолетів і автоматичних гвинтівок, здатних придушити значний вогонь по будь-кому, хто виступить проти станції.
+  <Box>
+    <GuideEntityEmbed Entity="WeaponLaserCarbine"/>
+    <GuideEntityEmbed Entity="WeaponShotgunKammerer"/>
+    <GuideEntityEmbed Entity="WeaponPistolMk58"/>
+    <GuideEntityEmbed Entity="WeaponRifleLecter"/>
+  </Box>
+</Document>

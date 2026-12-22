@@ -1,0 +1,32 @@
+<Document>
+# Медицина
+Це відділ, куди люди звертаються, коли їм поранено, і люди, які тут працюють, мають їх виправити.
+
+## Персонал
+Персонал [color=#5b97bc]Medical[/color] складається з лікарів-інтернів, лікарів, парамедиків і хіміків. [color=#5b97bc]Медициною[/color] керує головний лікар.
+
+  <Box>
+    <GuideEntityEmbed Entity="ToyFigurineMedicalDoctor" Caption="лікар"/>
+    <GuideEntityEmbed Entity="ToyFigurineParamedic" Caption="Фельдшер"/>
+    <GuideEntityEmbed Entity="ToyFigurineChemist" Caption="Хімік"/>
+    <GuideEntityEmbed Entity="ToyFigurineChiefMedicalOfficer" Caption="CMO"/>
+  </Box>
+  
+Наразі Medbay поділяється на дві різні групи догляду:
+
+## Медичне лікування
+  <Box>
+    <GuideEntityEmbed Entity="Brutepack"/>
+    <GuideEntityEmbed Entity="Bloodpack"/>
+    <GuideEntityEmbed Entity="Ointment"/>
+    <GuideEntityEmbed Entity="Gauze"/>
+    <GuideEntityEmbed Entity="HandheldHealthAnalyzer"/>
+  </Box>
+## Хімічне виробництво
+  <Box>
+    <GuideEntityEmbed Entity="ChemDispenser"/>
+    <GuideEntityEmbed Entity="LargeBeaker"/>
+    <GuideEntityEmbed Entity="PillCanister"/>
+    <GuideEntityEmbed Entity="ChemMaster"/>
+  </Box>
+</Document>

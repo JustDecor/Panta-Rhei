@@ -1,0 +1,50 @@
+<Document>
+  # Накопичувач енергії
+  Через [textlink="Нарощування потужності" link="Ramping"] важливо мати накопичувачі електроенергії, які допоможуть компенсувати стрибки та спади споживання електроенергії, а також забезпечити живлення у разі дефіциту електроенергії.
+
+  Кожен трансформатор для відповідного рівня потужності ([color=orange]HV[/color], [color=yellow]MV[/color] і [color=green]LV[/color]) має приєднану невелику батарею для обробки незначних стрибків і провалів; однак це неможливе у випадку великого дефіциту мережі.
+
+  ## МСП
+
+  Надпровідний накопичувач магнітної енергії (SMES) — це пристрій, який може зберігати велику кількість енергії та швидко її вивільняти.
+
+  <Box>
+    <GuideEntityEmbed Entity="SMESBasic"/>
+  </Box>
+
+  Щоб зарядити блок SMES, необхідно подати живлення [color=orange]HV[/color] на кабельний термінал, спрямований на блок SMES. SMES отримуватиме живлення від терміналу та надсилатиме живлення знизу.
+
+  Термінал переконається, що [color=orange]ВН-вхід[/color] і [color=orange]ВН-вихід[/color] не з’єднані.
+
+  <Box HorizontalAlignment="Stretch">
+    <Box>
+      <GuideEntityEmbed Entity="CableTerminal"/>
+    </Box>
+
+    <Box>
+      <GuideEntityEmbed Entity="CableHV" Caption="Вихід"/>
+      <GuideEntityEmbed Entity="SMESBasic" Caption="" Margin="0"/>
+      <GuideEntityEmbed Entity="CableTerminal" Caption="" Margin="0" Rotation="270"/>
+      <GuideEntityEmbed Entity="CableHV" Caption="Введення"/>
+    </Box>
+  </Box>
+
+  SMES можуть зберігати [color=orange][protodata="SMESBasic" comp="Battery" member="MaxCharge" format="N0"/] Дж[/color] енергії та видавати максимум [color=orange][protodata="SMESBasic" comp="PowerNetworkBattery" member="MaxSupply" format="N0"/] Вт[/color] потужності.
+
+  Якщо батарея повна, SMES передаватиме живлення, яке він отримує від вхідного кабелю до вихідного кабелю. У разі дефіциту електроенергії SMES буде нарощуватись, щоб компенсувати споживання електроенергії.
+
+  ## Розширений SMES
+  Розширений блок SMES є вдосконаленою версією блоку SMES, який може зберігати ще більше енергії.
+
+  <Box>
+    <GuideEntityEmbed Entity="SMESAdvanced"/>
+  </Box>
+
+  Вони в основному використовуються в масивах станцій SMES для накопичення великої кількості енергії для електромережі станції.
+  Вони допомагають інженерам виграти час для налаштування живлення під час циклічного запуску або забезпечити живлення у разі дефіциту електроенергії протягом тривалого часу.
+
+  Розширені SMES можуть накопичувати [color=orange][protodata="SMESAdvanced" comp="Battery" member="MaxCharge" format="N0"/] Дж[/color] енергії та видавати максимум [color=orange][protodata="SMESAdvanced" comp="PowerNetworkBattery" member="MaxSupply" format="N0"/] Вт[/color] потужності.
+
+  Майте на увазі, що це не магічне рішення для дефіциту енергії, і вони не можуть накопичувати нескінченну кількість енергії.
+  Станційне навантаження швидко розрядить ці батареї, якщо немає джерела живлення, яке їх частково підтримує.
+</Document>

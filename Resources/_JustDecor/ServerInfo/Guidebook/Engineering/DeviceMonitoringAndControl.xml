@@ -1,0 +1,39 @@
+<Document>
+  # Моніторинг і керування пристроєм
+  Враховуючи станційний характер атмосферної мережі, важливо мати спосіб моніторингу та керування пристроями з центрального місця.
+
+  Використовуючи ці системи, Atmospherics може контролювати та контролювати атмосферу на всій станції.
+
+  <Box>
+    <GuideEntityEmbed Entity="AirAlarm" Caption=""/>
+    <GuideEntityEmbed Entity="AirSensor" Caption=""/>
+  </Box>
+  <Box>
+    ## Повітряна сигналізація
+  </Box>
+  <Box>
+    [color=#999999][italic]Моніторинг і керування атмосферними пристроями на широкій території[italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ComputerAlert" Caption=""/>
+  </Box>
+  <Box>
+    ## Комп’ютер для сповіщень про атмосферу
+  </Box>
+  <Box>
+    [color=#999999][italic]Моніторинг повітряної тривоги на всій станції[italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ComputerAtmosMonitoring" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeSensor" Caption=""/>
+  </Box>
+  <Box>
+    ## Атмосферний мережевий монітор
+  </Box>
+  <Box>
+    [color=#999999][italic]Моніторинг усієї мережі труб[italic][/color]
+  </Box>
+
+</Document>

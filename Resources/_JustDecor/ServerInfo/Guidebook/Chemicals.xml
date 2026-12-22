@@ -1,0 +1,40 @@
+<Document>
+# Хімічні речовини
+
+Хімічні речовини є потужним засобом, споживання якого може викликати різноманітні наслідки. Деякі з них можна знайти в рослинах, придбати в логістиці або синтезувати в комбінації з іншими хімікатами.
+
+Знання різних типів хімічних речовин та їхніх ефектів є важливим для того, щоб мати можливість керувати травмами та небезпекою.
+
+## Елементи
+<GuideReagentGroupEmbed Group="Elements"/>
+
+## Медицина
+<GuideReagentGroupEmbed Group="Medicine"/>
+
+## Наркотики
+<GuideReagentGroupEmbed Group="Narcotics"/>
+
+## Піротехніка
+<GuideReagentGroupEmbed Group="Pyrotechnic"/>
+
+## Токсини
+<GuideReagentGroupEmbed Group="Toxins"/>
+
+## Екзотика
+<GuideReagentGroupEmbed Group="Exotic"/>
+
+## Їжа
+<GuideReagentGroupEmbed Group="Foods"/>
+
+## Ботанічний
+<GuideReagentGroupEmbed Group="Botanical"/>
+
+## Біологічний
+<GuideReagentGroupEmbed Group="Biological"/>
+
+## Особливий
+<GuideReagentGroupEmbed Group="Special"/>
+
+## Інше
+<GuideReagentGroupEmbed Group="Unknown"/>
+</Document>

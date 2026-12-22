@@ -1,0 +1,86 @@
+<Document>
+  # Генератори
+  Генератори - це пристрої, які виробляють електроенергію для станції. Вони відрізняються за розміром і вихідною потужністю, і кожен має свої унікальні особливості та вимоги.
+
+  Інженери мають намір налаштувати генератори нижчого рівня, такі як Solar Arrays і AME, на початку зміни, щоб дати достатньо часу для налаштування генераторів вищого рівня, таких як Singularity Engine, для забезпечення постійної потужності до кінця зміни.
+
+  <Box>
+    <GuideEntityEmbed Entity="SingularityGenerator" Caption=""/>
+    <GuideEntityEmbed Entity="TeslaGenerator" Caption=""/>
+  </Box>
+  <Box>
+    ## Singularity і Tesla Engine
+  </Box>
+  <Box>
+    [color=#999999][italic]Пристрої, здатні виділяти безмежну енергію та руйнівний потенціал[italic][/color]
+  </Box>
+
+  <Box>
+	  <GuideEntityEmbed Entity="NuclearReactorNormal" Caption=""/>
+	  <GuideEntityEmbed Entity="Turbine" Caption=""/>
+  </Box>
+  <Box>
+    ## Атомний генератор
+  </Box>
+  <Box>
+    [color=#999999][italic]Використовує потужність ядерного поділу для живлення станції.[italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="AmeController" Caption=""/>
+    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+  </Box>
+  <Box>
+    ## Двигун антиматерії
+  </Box>
+  <Box>
+    [color=#999999][italic]Короткостроковий генератор підтримки для станції[italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="TegCirculator" Rotation="180" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="TegCenter" Rotation="90" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="TegCirculator" Caption="" Margin="0"/>
+  </Box>
+  <Box>
+    ## Термоелектричний генератор
+  </Box>
+  <Box>
+    [color=#999999][italic]Удосконалений генератор атмосфери, який використовує енергію газів[italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="SolarPanel" Caption=""/>
+    <GuideEntityEmbed Entity="SolarPanel" Caption=""/>
+    <GuideEntityEmbed Entity="SolarPanel" Caption=""/>
+  </Box>
+  <Box>
+    ## Сонячні панелі
+  </Box>
+  <Box>
+    [color=#999999][italic]Пасивне джерело живлення, яке не вимагає обслуговування[italic][/color]
+  </Box>
+
+
+  <Box>
+    <GuideEntityEmbed Entity="PortableGeneratorJrPacman" Caption="" />
+    <GuideEntityEmbed Entity="PortableGeneratorPacman" Caption="" />
+    <GuideEntityEmbed Entity="PortableGeneratorSuperPacman" Caption="" />
+  </Box>
+  <Box>
+    ## Портативні генератори
+  </Box>
+  <Box>
+    [color=#999999][italic]Портативні генератори для екіпажу та аварійного живлення[italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="GeneratorRTG" Caption="" />
+  </Box>
+  <Box>
+    ## Радіоізотопний термоелектричний генератор
+  </Box>
+  <Box>
+    [color=#999999][italic]Пасивне джерело живлення, що не потребує обслуговування[italic][/color]
+  </Box>
+</Document>

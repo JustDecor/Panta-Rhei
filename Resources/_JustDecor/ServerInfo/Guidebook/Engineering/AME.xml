@@ -1,0 +1,76 @@
+<Document>
+  # Двигун антиматерії (AME)
+  Двигун антиматерії — це короткочасний генератор підтримки для станції, який забезпечує значну порцію енергії протягом обмеженого часу.
+
+  В основному він використовується для допомоги інженерам у запуску більших двигунів, таких як [textlink="Двигун сингулярності" link="SingularityEngine"] або [textlink="Двигун Tesla" link="TeslaEngine"], доповнюючи [textlink="батареї" link="PowerStorage"] станції частковою потужністю, щоб подовжити час їх роботи.
+
+  ## Будівництво
+  <Box>Обов’язкові частини:</Box>
+  <Box>
+  <GuideEntityEmbed Entity="AmeController"/>
+  <GuideEntityEmbed Entity="AmePartFlatpack"/>
+  <GuideEntityEmbed Entity="AmeJar"/>
+  </Box>
+
+  Контролер AME – це частина AME, яка подає живлення в мережу станції через [textlink="ВН підключення" link="VoltageNetworks"].
+  Через це ви захочете розпочати конструкцію AME з контролера на вершині [color=orange]дроту високої напруги[/color].
+
+  Більшість станцій мають оголену [color=orange]проводку високої напруги[/color] або призначені місця для витягування контролера AME, щоб він підключався до мережі.
+
+  Екранування AME — це фізична структура, яка створює двигун антиматерії. Його створено шляхом перетворення плоских пакетів AME на екран за допомогою багатофункціонального інструменту.
+
+  Щоб побудувати AME, почніть складати квадрат 3x3 або більше плоских упаковок AME, готуючись до будівництва, переконавшись, що максимальна кількість «центральних» частин, оточених з усіх восьми сторін.
+  Чим більше центральних частин, тим більше ядер матиме ваш AME, і тим більше потужності він зможе видавати безпечно.
+
+  <Box>
+    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+  </Box>
+
+  Коли це буде зроблено, ви можете використовувати мультиінструмент, щоб перетворити кожну плоску упаковку AME на захист, який має сформувати готову конфігурацію AME.
+
+  <GuideEntityEmbed Entity="AmeController" Caption=""/>
+  <Box>
+    <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
+  </Box>
+  <Box>
+    [color=#999999][italic]Приклад одноядерного налаштування[italic][/color]
+  </Box>
+
+  ## Операція
+  Щоб запустити AME, вставте ємність з паливом у контролер AME та встановіть безпечну швидкість вприскування.
+
+  Безпечна швидкість впорскування – це точка, при якій AME може безпечно працювати без перегріву, одночасно максимізуючи вихідну потужність.
+
+  Ця швидкість завжди вдвічі перевищує кількість ядер.
+
+  Наприклад, AME з одним ядром матиме безпечну швидкість введення 2. З двома ядрами безпечна швидкість введення буде 4 і так далі.
+
+  Будь-яке значення, що перевищує це співвідношення, призведе до [color=#ff0000]перегріву[/color] двигуна, а невдовзі після цього — до [color=#ff0000]вибуху[/color].
+
+  Контролер AME буде [textlink="звіт" link="InspectingPower"] залежати як від потужності, яку він надає в мережу, так і від теоретичної максимальної потужності, яку він може забезпечити, якщо буде потрібно.
+
+</Document>

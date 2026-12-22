@@ -1,0 +1,69 @@
+<Document>
+  # Дельта тиску
+  Дельта тиску, або ΔP, це різниця тиску між двома областями.
+  Ця різниця в тиску може впливати на об’єкти між двома областями, завдаючи [bold]пошкодження від тиску[/bold] деяким об’єктам на своєму шляху.
+
+  Різноманітні предмети зі скла, такі як вікна, вікна та віконниці, можуть зазнати пошкодження тиском, якщо ΔP між двома сторонами достатньо високе.
+  Це пошкодження може призвести до того, що ці об’єкти розб’ються, дозволяючи газу вільно протікати між двома областями.
+
+  Різні типи об’єктів мають різні порогові значення ΔP, які вони можуть витримати перед розбиттям.
+  Як правило, чим міцніше скло, тим вищий поріг. Тонкі об’єкти також матимуть нижчі пороги.
+
+  ΔP не впливає на такі об’єкти, як стіни, повітряні шлюзи та шлюзи.
+
+  ## Стандартне скло та предмети
+  <Box>
+    <GuideEntityEmbed Entity="Window" Caption=""/>
+    <GuideEntityEmbed Entity="WindowDirectional" Caption=""/>
+    <GuideEntityEmbed Entity="Windoor" Caption=""/>
+    <GuideEntityEmbed Entity="ShuttersWindow" Caption=""/>
+    <GuideEntityEmbed Entity="InflatableWall" Caption=""/>
+  </Box>
+
+  Стандартне повнорозмірне скло та інші слабкі предмети можуть витримати ΔP до [color=orange][protodata="Window" comp="DeltaPressure" member="MinPressureDelta"/] кПа[/color], перш ніж почнуть тріскатися.
+
+  Скло четвертого розміру, як-от спрямовані вікна, може витримувати ΔP до [color=orange][protodata="WindowDirectional" comp="DeltaPressure" member="MinPressureDelta"/] кПа[/color], перш ніж почне тріскатися.
+
+  ## Армізоване скло та предмети
+  <Box>
+    <GuideEntityEmbed Entity="ReinforcedWindow" Caption=""/>
+    <GuideEntityEmbed Entity="WindowReinforcedDirectional" Caption=""/>
+    <GuideEntityEmbed Entity="WindoorSecure" Caption=""/>
+    <GuideEntityEmbed Entity="ShuttleWindow" Caption=""/>
+  </Box>
+
+  Посилене повнорозмірне скло може витримати ΔP до [color=orange][protodata="ReinforcedWindow" comp="DeltaPressure" member="MinPressureDelta"/] кПа[/color], перш ніж почне тріскатися.
+
+  Посилене скло чверті розміру може витримати ΔP до [color=orange][protodata="WindowReinforcedDirectional" comp="DeltaPressure" member="MinPressureDelta"/] кПа[/color], перш ніж почне тріскатися.
+
+  ## Плазмове/уранове скло
+  <Box>
+    <GuideEntityEmbed Entity="PlasmaWindow" Caption=""/>
+    <GuideEntityEmbed Entity="PlasmaWindowDirectional" Caption=""/>
+    <GuideEntityEmbed Entity="WindoorPlasma" Caption=""/>
+    <GuideEntityEmbed Entity="UraniumWindow" Caption=""/>
+    <GuideEntityEmbed Entity="UraniumWindowDirectional" Caption=""/>
+    <GuideEntityEmbed Entity="WindoorUranium" Caption=""/>
+  </Box>
+
+  Плазмове та уранове скло може витримувати ΔP до [color=orange][protodata="PlasmaWindow" comp="DeltaPressure" member="MinPressureDelta"/] кПа[/color], перш ніж почне тріскатися.
+
+  Плазмове та уранове чвертьрозмірне скло може витримати ΔP до [color=orange][protodata="PlasmaWindowDirectional" comp="DeltaPressure" member="MinPressureDelta"/] кПа[/color], перш ніж почне тріскатися.
+
+  ## Посилене плазмове/уранове скло
+
+  <Box>
+    <GuideEntityEmbed Entity="ReinforcedPlasmaWindow" Caption=""/>
+    <GuideEntityEmbed Entity="PlasmaReinforcedWindowDirectional" Caption=""/>
+    <GuideEntityEmbed Entity="WindoorSecurePlasma" Caption=""/>
+    <GuideEntityEmbed Entity="ReinforcedUraniumWindow" Caption=""/>
+    <GuideEntityEmbed Entity="UraniumReinforcedWindowDirectional" Caption=""/>
+    <GuideEntityEmbed Entity="WindoorSecureUranium" Caption=""/>
+
+  </Box>
+
+  Армоване плазмове та уранове скло може витримувати ΔP до [color=orange][protodata="ReinforcedPlasmaWindow" comp="DeltaPressure" member="MinPressureDelta"/] кПа[/color] перед тим, як почне тріскатися.
+
+  Посилене плазмове та уранове скло чверті розміру може витримати ΔP до [color=orange][protodata="PlasmaReinforcedWindowDirectional" comp="DeltaPressure" member="MinPressureDelta"/] кПа[/color], перш ніж почне тріскатися.
+
+</Document>

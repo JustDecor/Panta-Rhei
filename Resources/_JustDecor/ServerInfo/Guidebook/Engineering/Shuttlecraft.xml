@@ -1,0 +1,136 @@
+<Document>
+  # Човник
+
+  Конструкція шатла проста, хоча й досить дорога, і її важко здійснити протягом години.
+
+  Це гарне заняття, якщо у вас є багато вільного часу і ви хочете трохи випробувати себе.
+
+  ## Початок роботи
+  <Box>Обов’язкові частини:</Box>
+  <Box>
+  <GuideEntityEmbed Entity="Thruster"/>
+  <GuideEntityEmbed Entity="Gyroscope"/>
+  <GuideEntityEmbed Entity="ComputerShuttle"/>
+  <GuideEntityEmbed Entity="SubstationBasic"/>
+  <GuideEntityEmbed Entity="PortableGeneratorPacman" Caption="P.A.C.M.A.N." />
+  </Box>
+  <Box>
+  <GuideEntityEmbed Entity="CableHVStack"/>
+  <GuideEntityEmbed Entity="CableMVStack"/>
+  <GuideEntityEmbed Entity="CableApcStack"/>
+  <GuideEntityEmbed Entity="APCBasic"/>
+  </Box>
+
+  <Box>Додаткові частини:</Box>
+  <Box>
+  <GuideEntityEmbed Entity="AirCanister"/>
+  <GuideEntityEmbed Entity="LightTube" Caption="освітлення"/>
+  <GuideEntityEmbed Entity="AirlockGlassShuttle"/>
+  <GuideEntityEmbed Entity="SMESBasic"/>
+  </Box>
+  <Box>
+  <GuideEntityEmbed Entity="MobCorgiIan"/>
+  <GuideEntityEmbed Entity="NuclearBomb"/>
+  </Box>
+
+  ## Фундація
+  Для цього кроку вам знадобляться сталеві листи, металеві прути та плитка для підлоги (за бажанням).
+
+  <Box>
+    <GuideEntityEmbed Entity="SheetSteel" Caption=""/>
+    <GuideEntityEmbed Entity="PartRodMetal" Caption=""/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="FloorTileItemSteel" Caption=""/>
+    <GuideEntityEmbed Entity="FloorTileItemDark" Caption=""/>
+    <GuideEntityEmbed Entity="FloorTileItemWhite" Caption=""/>
+  </Box>
+
+  Вирушайте в космос зі сталевими листами та металевими прутами в руках і натисніть на край станції, щоб розмістити решітку.
+
+  Покладіть лінію решітки приблизно на 3-4 плитки від станції, а потім почніть будувати платформу з решітки.
+
+  Продовжуйте робити це, доки у вас не буде платформа розміром принаймні 3x3, яка буде з’єднана зі станцією через одну лінію решітки.
+
+  Коли ви закінчите будувати основу вашого човника, ви можете використовувати різаки для дроту, щоб відрізати сполучну решітку, яка з’єднує ваш новий корабель і станцію.
+
+  Ця платформа вважається іншою сіткою, ніж станція, і тому не матиме сили тяжіння або утримуватиметься якорем станції — вона може вільно пересуватися.
+
+  Ви можете ще більше розширити свою гратчасту платформу, клацнувши біля краю з кількома стрижнями в руках.
+
+  ## Порти док-станції
+  Повітряні шлюзи човників служать портами для стикування, де кораблі можуть безпечно причалювати до станцій.
+
+  Орієнтація стикувальних портів важлива, оскільки вона визначає, з якої сторони шаттл буде пристиковуватися.
+
+  Маленька деталь у нижній частині док-порту визначає напрямок док-порту.
+
+  <Box>
+    <GuideEntityEmbed Entity="AirlockShuttle"/>
+    <GuideEntityEmbed Entity="AirlockGlassShuttle"/>
+  </Box>
+
+  ## Керування напрямком
+  Звідти, коли ви отримаєте потрібну форму, витягніть і встановіть двигуни по краях.
+
+  <Box>
+    <GuideEntityEmbed Entity="Thruster" Caption="" Rotation="0"/>
+    <GuideEntityEmbed Entity="Thruster" Caption="" Rotation="90"/>
+    <GuideEntityEmbed Entity="Thruster" Caption="" Rotation="180"/>
+    <GuideEntityEmbed Entity="Thruster" Caption="" Rotation="270"/>
+  </Box>
+
+  Гарною ідеєю буде встановити чотири двигуни, по одному з кожного боку платформи, щоб ви могли рухатися в будь-якому напрямку.
+
+  Щоб функціонувати, вони мають бути спрямовані в простір і не спрацюють, якщо на шляху сопла є плитка.
+  Ви можете обертати двигуни (навіть закріплені) за допомогою [color=yellow][bold][keybind="RotateObjectClockwise"][/bold][/color] або [color=yellow][bold][keybind="RotateObjectCounterclockwise"][/bold][/color] для обертання за або проти годинникової стрілки.
+
+  Рушії можна вимкнути або ввімкнути за допомогою [color=yellow][bold][keybind="Use"][/bold][/color] з порожньою рукою або [color=yellow][bold][keybind="ActivateItemInWorld"][/bold][/color].
+
+  ## Керування обертанням
+  Тепер, коли у вас є керування напрямком, вам потрібно буде встановити гіроскоп, щоб контролювати обертання.
+
+  <Box>
+    <GuideEntityEmbed Entity="Gyroscope"/>
+  </Box>
+  Розташування гіроскопа не таке важливе, як рушії, але воно має бути десь зручним для доступу та живлення.
+
+  Зауважте, що для об’єктів великої маси вам може знадобитися більше одного гіроскопа для ефективного обертання.
+
+  ## Потужність
+  Тепер, коли у вас є всі системи, вам потрібно буде забезпечити їх живленням.
+
+  Для невеликих човників хорошим вибором є портативний генератор типу J.R.P.A.C.M.A.N. Він забезпечує пряму потужність НН, тому вам не доведеться турбуватися про трансформатори.
+  Паливо для генератора також зазвичай знаходять у ремонтних тунелях.
+
+  <Box HorizontalAlignment="Stretch">
+    <Box>
+      <GuideEntityEmbed Entity="PortableGeneratorJrPacman" Caption="J.R.P.A.C.M.A.N."/>
+    </Box>
+    <Box>
+      <GuideEntityEmbed Entity="WeldingFuelTankFull"/>
+    </Box>
+  </Box>
+
+  Однак деякі станції пропонують набагато кращі генератори та компактні рішення, такі як Shuttle APU або статичний генератор.
+  Вони виводять HV і повинні бути знижені до MV і LV.
+  На щастя, ці станції також зазвичай забезпечують для цієї мети плати підстанцій для настінного кріплення.
+
+  <Box HorizontalAlignment="Stretch">
+    <Box>
+      <GuideEntityEmbed Entity="GeneratorWallmountAPU"/>
+    </Box>
+    <Box>
+      <GuideEntityEmbed Entity="GeneratorBasic15kW"/>
+    </Box>
+    <Box>
+      <GuideEntityEmbed Entity="SubstationWallBasic"/>
+    </Box>
+  </Box>
+
+  ## Пілотування
+  Нарешті, встановіть комп’ютер шатла, де це зручно, і переконайтеся, що всі ваші двигуни та гіроскопи отримують живлення (не забувайте про підключення мереж середнього та низького напруги!).
+  Якщо вони є, вітаємо! У вас повинен бути функціональний трансфер!
+
+  Зробити його зручним для життя та гарним виглядом залишається для читача як вправа.
+</Document>

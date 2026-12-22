@@ -1,0 +1,55 @@
+<Document>
+# Епістеміка
+
+[color=#c96dbf]Епістеміка[/color], яку часто називають дослідженнями та розробками, — це робота, яка складається як із генерування дослідницьких точок для розблокування нових технологій, так і з використання цих технологій для виробництва нових предметів на токарних верстатах для допомоги станції.
+
+## Персонал
+Персонал [color=#c96dbf]Epistemics[/color] складається з асистентів-дослідників, науковців, капелана, архіваріуса та псіонічного Богомола. [color=#c96dbf]Епістемікою[/color] керує Mystagogue.
+
+<!--Delta V: Renamed Research Director to Mystagouge-->
+  <Box>
+   <GuideEntityEmbed Entity="ToyFigurineScientist" Caption="науковець"/>
+   <GuideEntityEmbed Entity="ToyFigurineResearchDirector" Caption="Mystagouge"/>
+   <GuideEntityEmbed Entity="ToyFigurineChaplain" Caption="Капелан"/>
+   <GuideEntityEmbed Entity="ToyFigurineLibrarian" Caption="Архіваріус"/>
+  </Box>
+## Технології
+  <Box>
+    <GuideEntityEmbed Entity="ComputerResearchAndDevelopment"/>
+    <GuideEntityEmbed Entity="ResearchAndDevelopmentServer"/>
+  </Box>
+Найважливішим у вашому відділі є сервер досліджень і розробок, на якому зберігаються розблоковані технології, і комп’ютер для досліджень і розробок, який дозволяє розблокувати [color=#a4885c]технології[/color].
+
+Кожна технологія коштує [color=#a4885c]дослідницьких балів[/color] і відкриває рецепти на верстатах. Деякі технології також матимуть передумови, які ви повинні розблокувати, перш ніж ви зможете їх досліджувати.
+
+[textlink="Натисніть тут, щоб переглянути список технологій." link="Technologies"].
+
+## Дисципліни
+Технології поширені на 4 різні дисципліни:
+  <Box>
+    <GuideEntityEmbed Entity="Wrench" Caption="Індустріальний"/>
+    <GuideEntityEmbed Entity="WeaponTetherGun" Caption="Експериментальний"/>
+    <GuideEntityEmbed Entity="ComputerTelevision" Caption="Державні служби"/>
+    <GuideEntityEmbed Entity="WeaponXrayCannon" Caption="Арсенал"/>
+  </Box>
+
+<GuideEntityEmbed Entity="ComputerResearchAndDevelopment"/> Скористайтеся найближчою консоллю досліджень і розробок, щоб визначити, які види досліджень заблоковано за кожним деревом дисциплін.
+
+## Рівні
+Кожне дерево дисциплін має до 3 рівнів технологій. На початку єдиний відкритий і доступний для вас рівень – це рівень 1.
+
+Щоб просуватися далі, ви маєте дослідити [color=brown]всі[/color] поточного рівня, щоб перейти до наступного. Отже, щоб розблокувати дослідження T2, вам потрібно дослідити весь T1.
+
+## Токарні верстати
+  <Box>
+    <GuideEntityEmbed Entity="EpistemicsTechFab"/>
+    <GuideEntityEmbed Entity="CircuitImprinter"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="ExosuitFabricator"/>
+    <GuideEntityEmbed Entity="MedicalTechFab"/>
+    <GuideEntityEmbed Entity="SecurityTechFab"/>
+  </Box>
+На токарному верстаті ви можете вибрати сервер, щоб дозволити йому друкувати будь-які рецепти, які ви розблокували. Для рецептів потрібні різні матеріали (сталь, скло, пластик, золото, плазма), які можна придбати в Логістиці або Порятунку.
+
+</Document>

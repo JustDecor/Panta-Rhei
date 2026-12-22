@@ -1,0 +1,97 @@
+<Document>
+  # Двигун сингулярності / Двигун Тесли
+
+  Двигун Singularity / Tesla Engine може видавати [color=#a4885c]безмежну потужність[/color] протягом усієї зміни, що робить його цінним активом для станції.
+
+  Він також може [color=red]знищити всю станцію[/color] з такою ж легкістю, і вимагає ретельної підготовки та моніторингу, щоб запобігти [bold]розриву[/bold].
+
+  # Налаштування
+  Обидва механізми виконують однакові основні етапи налаштування, але мають різні підсистеми та вимоги.
+
+  ## Поле обмеження
+  Поле стримування — це поле променів із кількома плитками, яке відштовхує сингулярність або тесла, не даючи їй вирватися.
+
+  Лазери-випромінювачі та поля стримування також можуть завдати шкоди та/або призвести до того, що вас відправлять у глибокий космос; [color=#a4885c]уникайте торкатися до них[/color], коли вони активні.
+
+  <Box>
+    <GuideEntityEmbed Entity="Emitter"/>
+    <GuideEntityEmbed Entity="ContainmentFieldGenerator"/>
+    <GuideEntityEmbed Entity="ContainmentField"/>
+  </Box>
+
+  Поля стримування генеруються між активними генераторами поля стримування, які живляться від випромінювачів.
+
+  Генератор поля утримання може генерувати поле утримання, якщо:
+  - Генератор увімкнено,
+  - інший генератор поля знаходиться в межах 8 плиток,
+  - і генератори поля розташовані на одній кардинальній осі.
+
+  Це означає, що максимальна довжина поля обмеження становить 7 плиток.
+
+  Ви можете ввімкнути генератор поля обмеження, взаємодіючи з ним за допомогою [color=yellow][bold][keybind="Use"][/bold][/color].
+  Генератори поля стримування не працюватимуть, якщо їх не ввімкнути, навіть якщо потрапити в них випромінювачем. Не забудьте включити генератор поля!
+
+  Генератор поля утримування має внутрішній енергетичний рівень, який заповнюється шляхом удару по ньому емітером. Коли генератор поля стримування має достатньо накопиченої енергії, він генерує поле стримування.
+
+  Цей рівень енергії природним чином зменшиться з часом, і поле зникне, коли рівень енергії досягне нуля після затримки.
+
+  Коли поле обмеження активне, ви не можете вимкнути генератор поля або роз’єднати його. Перш ніж вимкнути генератор, потрібно дочекатися, поки поле згасне.
+
+  <Box>
+    <GuideEntityEmbed Entity="ContainmentFieldGenerator" Caption=""/>
+    <GuideEntityEmbed Entity="ContainmentField" Caption="" Rotation="90" Margin="0"/>
+    <GuideEntityEmbed Entity="ContainmentField" Caption="" Rotation="90" Margin="0"/>
+    <GuideEntityEmbed Entity="ContainmentField" Caption="" Rotation="90" Margin="0"/>
+    <GuideEntityEmbed Entity="ContainmentFieldGenerator" Caption=""/>
+  </Box>
+
+  ## Випромінювачі
+  Випромінювачі — це пристрої, які живлять генератори поля утримування.
+
+  <Box>
+    <GuideEntityEmbed Entity="Emitter"/>
+  </Box>
+
+  Випромінювачі підключаються до кабелів середньої напруги та запускають лазери, якщо вони живляться й увімкнені.
+
+  Рекомендується [color=#a4885c]заблокувати випромінювачі[/color] за допомогою [color=yellow][bold][keybind="AltActivateItemInWorld"][/bold][/color], щоб запобігти втраті будь-якими поганими джерелами сингулярності або тесла шляхом простого вимкнення поля.
+
+  ## Прискорювач елементарних частинок
+  Прискорювач частинок (PA) — це структура з кількома плитками, яка запускає прискорені частинки зі своїх випромінювачів.
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorEndCap" Caption="" Margin="0"/>
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorControlBox" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ParticleAcceleratorFuelChamber" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="CableMV" Caption="" Margin="0"/>
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorPowerBox" Caption="" Margin="0"/>
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorEmitterStarboard" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ParticleAcceleratorEmitterFore" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ParticleAcceleratorEmitterPort" Caption="" Margin="0"/>
+  </Box>
+
+  Деякі станції вже мають недобудований ПА.
+  Щоб завершити це, спочатку переконайтеся, що під блоком живлення PA є кабель середнього напруги, закріпіть усі частини, а потім додайте кабель низького напруги до кожної частини.
+
+  <Box>
+    <GuideEntityEmbed Entity="CableApcStack"/>
+  </Box>
+
+  Потім за допомогою викрутки закрутіть панелі.
+  [color=#a4885c]Проскануйте частини[/color] за допомогою комп’ютера керування PA, щоб перевірити його працездатність (PA не працюватиме, якщо ви його не відскануєте!).
+  Якщо він відображається як неповний, перевірте, чого не вистачає.
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorControlBox"/>
+  </Box>
+
+</Document>

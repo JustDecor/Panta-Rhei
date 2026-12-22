@@ -1,0 +1,38 @@
+<Document>
+
+# Основні ліки
+
+Ці ліки майже завжди так чи інакше корисні медбаю.
+
+<GuideReagentEmbed Reagent="Bicaridine"/>
+<GuideReagentEmbed Reagent="Kelotane"/>
+<GuideReagentEmbed Reagent="Dermaline"/>
+<GuideReagentEmbed Reagent="Dylovene"/>
+<GuideReagentEmbed Reagent="Inaprovaline"/>
+<GuideReagentEmbed Reagent="Dexalin"/>
+<GuideReagentEmbed Reagent="Salbutamol"/>
+<GuideReagentEmbed Reagent="Iron"/>
+
+# Спеціальні ліки
+
+Ці ліки, як правило, мають специфічні випадки використання.
+
+<GuideReagentEmbed Reagent="Cryoxadone"/>
+<GuideReagentEmbed Reagent="Epinephrine"/>
+<GuideReagentEmbed Reagent="Hyronalin"/>
+<GuideReagentEmbed Reagent="Arithrazine"/>
+<GuideReagentEmbed Reagent="Phalanximine"/>
+<GuideReagentEmbed Reagent="Tricordrazine"/>
+<GuideReagentEmbed Reagent="TranexamicAcid"/>
+<GuideReagentEmbed Reagent="Ambuzol"/>
+<GuideReagentEmbed Reagent="Oculine"/>
+<GuideReagentEmbed Reagent="Umbroxol"/>
+<GuideReagentEmbed Reagent="Holywater"/> <!--Delta V: Added Umbroxol and Holy Water, as they specifically heal holy and shadow-->
+
+# Усі ліки
+
+Це список усіх доступних ліків, включно з перерахованими раніше.
+
+<GuideReagentGroupEmbed Group="Medicine"/>
+
+</Document>

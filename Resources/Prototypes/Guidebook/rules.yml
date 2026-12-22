@@ -6,23 +6,23 @@
   name: guide-entry-rules
   ruleEntry: true
   priority: 10
-  text: "/ServerInfo/Guidebook/ServerRules/DefaultRules.xml"
+  text: "/_JustDecor/ServerInfo/Guidebook/ServerRules/DefaultRules.xml"
 
 - type: guideEntry # DeltaV: Nukes all wizden rules except for the following ones
   id: RoleTypes
   name: guide-entry-rules-role-types
   ruleEntry: true
   priority: 10
-  text: "/ServerInfo/Guidebook/ServerRules/RoleTypes.xml"
+  text: "/_JustDecor/ServerInfo/Guidebook/ServerRules/RoleTypes.xml"
 
 - type: guideEntry # DeltaV: Nukes all wizden rules except for the following ones
   id: BanTypes
   name: guide-entry-rules-ban-types
   ruleEntry: true
-  text: "/ServerInfo/Guidebook/ServerRules/BanTypes.xml"
+  text: "/_JustDecor/ServerInfo/Guidebook/ServerRules/BanTypes.xml"
 
 - type: guideEntry # DeltaV: Nukes all wizden rules except for the following ones
   id: BanDurations
   name: guide-entry-rules-ban-durations
   ruleEntry: true
-  text: "/ServerInfo/Guidebook/ServerRules/BanDurations.xml"
+  text: "/_JustDecor/ServerInfo/Guidebook/ServerRules/BanDurations.xml"

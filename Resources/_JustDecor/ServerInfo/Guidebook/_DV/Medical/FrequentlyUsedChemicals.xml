@@ -1,0 +1,39 @@
+<Document>
+# Хімічні речовини, що часто використовуються
+
+## Основні ліки
+
+Ці ліки є абсолютною основою, яку ви знайдете в будь-якій медичній палаті, яка хоче функціонувати.
+
+<GuideReagentEmbed Reagent="Bicaridine"/>
+<GuideReagentEmbed Reagent="Dexalin"/>
+<GuideReagentEmbed Reagent="Dermaline"/>
+<GuideReagentEmbed Reagent="Dylovene"/>
+<GuideReagentEmbed Reagent="Saline"/>
+
+## Кращі ліки
+
+Ці ліки, як правило, ефективні, але мають певні умови, необхідні для їх дії, або помітні побічні ефекти.
+
+<GuideReagentEmbed Reagent="Convermol"/>
+<GuideReagentEmbed Reagent="Oxandrolone"/>
+<GuideReagentEmbed Reagent="Salbutamol"/>
+<GuideReagentEmbed Reagent="SalicylicAcid"/>
+
+## Просунуті ліки від тупих травм
+
+Ці ліки дуже потужні, але ефективні лише для одного типу грубої шкоди. Їх змішування завдасть шкоди хворому.
+
+<GuideReagentEmbed Reagent="Bruizine"/>
+<GuideReagentEmbed Reagent="Lacerinol"/>
+<GuideReagentEmbed Reagent="Puncturase"/>
+
+## Сучасні ліки від опіків
+
+Ці ліки дуже сильні, але ефективні лише при одному типі опіку. Їх змішування завдасть шкоди хворому.
+
+<GuideReagentEmbed Reagent="Insuzine"/>
+<GuideReagentEmbed Reagent="Leporazine"/>
+<GuideReagentEmbed Reagent="Pyrazine"/>
+
+</Document>

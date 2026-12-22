@@ -1,0 +1,44 @@
+<Document>
+# Ласкаво просимо на Космічну станцію 14!
+
+Ви щойно розпочали свою зміну на борту космічної станції Nanotrasen.
+Ви та ваші товариші по команді повинні працювати разом, виживати та веселитися!
+
+[bold]Обов’язково дотримуйтесь усіх правил сервера.[/bold] Ви можете ставити запитання або повідомляти про порушення правил [color=#EB2D3A][bold]команді адміністратора[/bold][/color] за допомогою [bold]меню довідки адміністратора[/bold]. ([italic]доступно, натиснувши [/italic][color=yellow][bold][keybind="OpenAHelp"/][/bold][/color])
+
+Мета кураторів — представити цікаву та приємну гру. Вони можуть зробити це, впливаючи на раунд як глядач через події. Ви можете зв’язатися з куратором щодо події або якщо вам потрібна загальна допомога щодо гри, скориставшись меню «Довідка куратора». ([italic]доступно, натиснувши [/italic][color=yellow][bold][keybind="OpenCHelp"/][/bold][/color])
+
+Більш детальні посібники щодо [italic]спеціальних робіт[/italic] і [italic]механіки[/italic] можна знайти [textlink="here." link="SS14"/]
+
+Цей посібник можна будь-коли повторно відкрити за допомогою [color=yellow][bold][keybind="OpenGuidebook"][/bold][/color].
+
+## Основні елементи керування
+Нижче наведено елементи керування, які вам знадобляться для звичайної гри:
+
+- Запустіть за допомогою [color=yellow][bold][keybind="MoveUp"][keybind="MoveLeft"][keybind="MoveDown"][keybind="MoveRight"][/bold][/color]. Утримуйте [color=yellow][bold][keybind="Walk"][/bold][/color], щоб ходити
+
+- Досліджуйте світ навколо за допомогою [color=yellow][bold][keybind="ExamineEntity"][/bold][/color]
+
+- Взаємодійте зі світом за допомогою [color=yellow][bold][keybind="Use"][/bold][/color]
+
+- Якщо навести курсор на об’єкт і натиснути [color=yellow][bold][keybind="UseSecondary"][/bold][/color], відобразиться [italic]контекстне меню[/italic], яке містить додаткові елементи взаємодії
+
+- Поміняйтеся руками за допомогою [color=yellow][bold][keybind="SwapHands"][/bold][/color] і активуйте поточний предмет за допомогою [color=yellow][bold][keybind="ActivateItemInHand"][/bold][/color]
+
+- Кидайте утримувані предмети за допомогою [color=yellow][bold][keybind="Drop"][/bold][/color] або кидайте їх за допомогою [color=yellow][bold][keybind="ThrowItemInHand"][/bold][/color]
+
+- Витягуйте та відпускайте речі за допомогою [color=yellow][bold][keybind="TryPullObject"][/bold][/color] і [color=yellow][bold][keybind="ReleasePulledObject"][/bold][/color]
+
+Більш вичерпний список можна знайти на сторінці [textlink="елементи керування" link="Controls"].
+
+## Що таке SS14?
+Space Station 14 — багатокористувацька гра про параною та хаос на космічній станції та ремейк культової класичної Space Station 13.
+
+Приєднуйтеся до десятків інших гравців на складно спроектованій і змодельованій космічній станції, занурюючись у рольову гру та борючись із загрозами по дорозі.
+
+SS14 – це [italic]гра з відкритим кодом[/italic], розроблена людьми, [bold]такими як ви![/bold]
+Він отримує [color=lime]щоденні оновлення[/color] та іноді може бути [color=#EB2D3A][bold]нестабільним.[/bold][/color]
+
+[italic]Якщо ви хочете повідомити про помилки або допомогти з розробкою, приєднайтеся до discord і дізнайтеся, як почати.[/italic]
+
+</Document>

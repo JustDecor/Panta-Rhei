@@ -1,0 +1,66 @@
+<Document>
+  # Видобуток і зберігання газу
+  Гази часто використовуються постійно. Незалежно від того, чи вони втрачені в [textlink="простір" link="Spacing"], чи використані в камері спалювання, станція повинна мати можливість виробляти більше газу, щоб замінити втрачене.
+  Він також повинен зберігати цей газ безпечним і ефективним способом.
+
+  ## Шахтарі газу
+  Для поповнення запасів газу на станції використовуються газові майнери. Вони знаходяться в резервуарах для зберігання газу в Atmospherics.
+
+  <Box>
+    <GuideEntityEmbed Entity="GasMinerOxygenStation"/>
+    <GuideEntityEmbed Entity="GasMinerNitrogenStation"/>
+  </Box>
+
+  Газові шахтарі постійно виробляють газ кімнатної температури та виштовхують його у відкриту атмосферу. Вони не потребують живлення, щоб працювати, і ніколи не припиняють працювати, якщо не досягнуть визначеного [bold]тиску відключення[/bold].
+
+  Ви можете переглянути більше інформації про шахтарів газу, оглянувши їх за допомогою [color=yellow][bold][keybind="ExamineEntity"][/bold][/color].
+  Спробуйте оглянути представлені вище газовики.
+
+  Газові майнери постачаються ярусами, причому більші версії мають вищий тиск відсікання, ніж менші версії.
+
+  <Box>
+    <GuideEntityEmbed Entity="GasMinerNitrogen" Caption="300 кПа"/>
+    <GuideEntityEmbed Entity="GasMinerNitrogenStation" Caption="1000 кПа"/>
+    <GuideEntityEmbed Entity="GasMinerNitrogenStationLarge" Caption="4500 кПа"/>
+  </Box>
+
+  Якщо газові шахтарі коли-небудь знімуться зі станції, їх можна знову закріпити за допомогою звичайного ключа.
+
+  ## Зберігання газу
+  Резервуари для зберігання газу використовуються для зберігання газу, видобутого шахтарями, і для того, щоб зробити його доступним для інших процесів. Вони знаходяться в Atmospherics.
+
+  <Box>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="ReinforcedPlasmaWindow" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="GasOutletInjector" Rotation="270" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="GasMinerOxygenStation" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="GasPassiveVent" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+  </Box>
+
+  <Box>
+    [color=#999999][italic]Приклад невеликого газового резервуару[italic][/color]
+  </Box>
+
+  Різні атмосферні процеси вводять і видаляють гази з резервуарів для зберігання газу.
+  Наприклад:
+  - Газодобувна установка подає свіжий газ у резервуари для зберігання газу, якщо є місце.
+  - Мережа переробки впорскує відновлені гази в газові резервуари для повторного використання.
+  - Такі установки, як дистронет і спалювальна камера, видаляють гази з резервуарів для зберігання газу.
+
+  Резервуари для зберігання газу розроблено таким чином, що їх можна вимірювати за допомогою [textlink="Газоаналізатор" link="AtmosTools"].
+  Оскільки вихідний отвір є [textlink="пасивний вентиляційний отвір" link="PassiveVent"], ви можете використовувати [textlink="газоаналізатор" link="AtmosTools"] для вимірювання вмісту газу на вході [textlink="насоси" link="Pumps"], який надходить із резервуара для зберігання газу.
+</Document>
