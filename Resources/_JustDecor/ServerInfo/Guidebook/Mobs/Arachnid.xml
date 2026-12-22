@@ -1,0 +1,25 @@
+<Document>
+  # Павукоподібні
+
+  <Box>
+    <GuideEntityEmbed Entity="MobArachnid" Caption=""/>
+  </Box>
+
+  У їхньому інвентарі є два додаткових кишенькових слота. Вони можуть їсти сире м’ясо без будь-яких шкідливих наслідків, але деякі продукти, такі як шоколад і цибуля, отруюють їх.
+  Вони задихаються на 50% швидше, а їх Блакитна кров не може метаболізуватися із заліза, а базується на міді.
+
+  Їхні атаки без зброї завдають колючої шкоди замість тупого.
+
+  ## Шовківництво
+
+  <Box>
+    <GuideEntityEmbed Entity="MaterialWebSilk" Caption=""/>
+    <GuideEntityEmbed Entity="ClothingUniformJumpskirtWeb" Caption=""/>
+    <GuideEntityEmbed Entity="WebShield" Caption=""/>
+    <GuideEntityEmbed Entity="WallWeb" Caption=""/>
+  </Box>
+
+  Павукоподібні можуть створити Websilk ціною збільшення голоду. Вони (і тільки вони) можуть виготовляти пучки павутини в різні предмети від одягу та щитів до цілих стін.
+
+
+</Document>

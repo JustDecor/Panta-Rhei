@@ -1,0 +1,234 @@
+<Document>
+  # Термоелектричний двигун (TEG)
+
+  ТЕГ генерує електроенергію шляхом обміну теплом між гарячими та холодними газами.
+  На станції гарячий газ зазвичай утворюється під час спалювання плазми, а масив [textlink="теплообмінний" link="Radiators"] труб у космосі випромінює тепло, щоб охолоджувати циркулюючі гази.
+
+  TEG значною мірою покладається на [textlink="атмосфери" link="Atmospherics"] [textlink="трубопроводи." link="Pipes"]
+  Єдиним справді особливим компонентом є сердечник генератора та циркуляційні насоси; решта - це все готове атмосферне обладнання.
+  Зауважте, що хоча точне розташування може значно відрізнятися залежно від станції, загальні компоненти та налаштування зазвичай однакові.
+
+  ## Генератор
+
+  Сам головний генератор — це машина, що складається з 3 основних частин: центрального генератора та двох «циркуляторів», у такому розташуванні:
+
+  <Box>
+    <GuideEntityEmbed Entity="TegCirculator" Rotation="180" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="TegCenter" Rotation="90" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="TegCirculator" Caption="" Margin="0"/>
+  </Box>
+
+  Циркуляційні насоси вбирають гарячий або холодний газ і пропускають його через машину для обміну теплом.
+  Потім газ виходить на інший кінець циркуляційного насоса. Генератор виробляє фактичну потужність і видає її через [color=orange]дрот високої напруги[/color].
+
+  Зауважте, що циркуляційні насоси [color=#a4885c]спрямовані[/color]: вони пропускають газ лише в один бік.
+  Ви можете побачити цей напрямок у грі, оглянувши сам циркулятор.
+  Потрібна різниця тиску на вході та виході, тому насоси, як правило, постачаються, і їх потрібно вмикати.
+
+  Немає переваги щодо того, яка сторона має бути гарячою чи холодною, потрібна лише різниця температур між ними.
+  Гази в двох «контурах» ніколи не змішуються, [color=#a4885c]між ними відбувається лише обмін енергією[/color].
+  Гаряча сторона охолоне, холодна нагріється.
+
+  ## Труби
+
+  Тут є 2 основні [textlink="піпенець" link="PipeNetworks"], про які варто потурбуватися: [color=red]Гарячий контур[/color] (де газ буде спалюватися для отримання тепла) і [color=cyan]Холодний контур[/color] (де циркулюючий, нагрітий відпрацьований газ видалятиметься у космос або охолоджуватиметься назад).
+  Переконайтеся, що [color=#a4885c][bold]обидва [textlink="піпенець" link="PipeNetworks"] НЕ змішуються[/bold][/color], оскільки через ТЕГ між ними має передаватися лише тепло.
+
+  # Гарячий контур
+
+  Як я впевнений, одна мудра людина колись сказала: найкращий спосіб зробити щось гаряче - це підпалити його.
+  Ну, залежно від контексту, це може бути не дуже мудро, але, на щастя, ваш інженерний відділ все-таки має все необхідне, щоб зробити це мудро.
+
+  Як зазначено вище, існує багато різних схем, за якими можна нагріти (або охолодити) гази; ця частина посібника охоплює деякі поширені методи, які часто зустрічаються для гарячого циклу, включаючи [color=red]камеру опіку[/color].
+
+  Додаткова примітка: плазмові пожежі горять відносно холодно порівняно, наприклад, з тритієвими.
+  Можливо, буде життєздатним видобути тритій із екстракційної установки та вступити в реакцію з киснем, щоб отримати справді пекельні температури для отримання енергії.
+
+  ## Опалювальна кімната
+
+  Топкова камера є кращим методом нагрівання газів, і вона також зазвичай використовується для інших цілей. (див. Виробництво тритію)
+
+  Більшість (якщо не всі) станцій мають камеру опіку, відокремлену від основного атмосферного блоку сіткою з відстанню в 1 ширину, щоб запобігти надходженню гарячого газу до Atmos у разі порушення. Камери складаються з 3 важливих частин:
+  - [textlink="Повітряний інжектор" link="AirInjector"]/[textlink="Пасивний вентиляційний отвір" link="PassiveVent"]
+  - Космічний вентиляційний отвір
+  - Масив [textlink="скрубер" link="AirScrubber"]
+
+  Ось один рівень прикладу налаштування:
+  <Box>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="BlastDoorOpen" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="ReinforcedPlasmaWindow" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="GasVentScrubber" Rotation="90" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="GasVentScrubber" Rotation="-90" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ReinforcedPlasmaWindow" Rotation="0" Caption="" Margin="0"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="ReinforcedPlasmaWindow" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="GasPassiveVent" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="90" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="GasVentScrubber" Rotation="-90" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ReinforcedPlasmaWindow" Rotation="0" Caption="" Margin="0"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ReinforcedPlasmaWindow" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ReinforcedPlasmaWindow" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ReinforcedPlasmaWindow" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+  </Box>
+
+  [textlink="повітряний інжектор" link="AirInjector"] (або [textlink="пасивний вентиляційний отвір" link="PassiveVent"]) впорскує повітря (або дозволяє повітрю надходити) у камеру опіку.
+  Для того, щоб підтримувати високий тиск, перед тим або іншим слід встановити насос.
+
+  Існує помітна різниця між [textlink="пасивний вентиляційний отвір" link="PassiveVent"] і [textlink="повітряний інжектор" link="AirInjector"]; [textlink="повітряний інжектор" link="AirInjector"] може продовжувати впорскувати повітря лише до [color=#a4885c]9 МПа[/color], чого можна досягти дуже легко за умови хорошого горіння.
+  В ідеалі вимкніть [textlink="повітряний інжектор" link="AirInjector"] на [textlink="пасивний вентиляційний отвір" link="PassiveVent"], під’єднаний до об’ємної помпи.
+
+  Вентиляційний отвір (позначений як дверцята для вибуху в простір з одного боку камери опіку) дозволяє видаляти та знищувати відпрацьовані гази.
+  Час від часу відкривайте його, щоб тримати тиск під контролем або щоб утримувати надлишок вхідного газу.
+  Ви навіть можете знайти пневматичний клапан корисним для періодичного розподілу газу.
+
+  Масив [textlink="скрубер" link="AirScrubber"] відфільтровує всі згорілі гази та направляє їх через ТЕГ.
+  Зауважте, що використання параметрів за замовчуванням для [textlink="скрубери" link="AirScrubber"] є поганою ідеєю, оскільки цінну плазму також буде відфільтровано.
+
+  Натомість скористайтеся мережевим конфігуратором, щоб під’єднати всі [textlink="скрубери" link="AirScrubber"] до найближчої повітряної сигналізації та встановіть параметри повітряної сигналізації [textlink="скрубер" link="AirScrubber"], щоб очищати все, крім кисню та плазми, а також відсмоктувати повітря.
+  Це гарантує, що якомога більше тепла може бути зібрано та направлено до ТЕГ.
+
+  Зауважте, що це лише один із багатьох способів налаштування гарячої петлі; [color=#a4885c]сміливо комбінуйте налаштування за потреби![/color]
+  [textlink="Об'ємні насоси" link="Pumps"] на заміну [textlink="напірні насоси" link="Pumps"], [textlink="радіатор" link="Radiators"] петель для збору тепла або навіть пірокластичну аномалію для забезпечення зазначеного тепла!
+  Зірки — це межа!
+
+  # Холодна петля
+
+  Як і у випадку з гарячим контуром, для роботи ТЕГ необхідно налаштувати холодний контур.
+  Однак Cold Loop зазвичай набагато більш низькотехнологічний, ніж Hot Loop; насправді Cold Loop має бути лише «відносно» прохолоднішим — агов, кімнатна температура технічно нижча за поверхню сонця, чи не так?
+
+  Є 3 основні методи, які ви побачите, що використовуються для холодного контуру: [color=#a4885c]охолоджувач води[/color] (перегляньте: відео Liltenhead про TEG), [color=cyan]матриця охолоджуючої рідини[/color] та [color=#a4885c]контур морозильника[/color].
+
+  ## Охолоджувач води
+
+  Настільки ж наївний метод, як і спалювання труби, полягає в тому, що він просто бере марний газ (у цьому випадку водяну пару) і пропускає його через ТЕГ у космос. Це надзвичайно дешево та просто, ціною ефективності та постійної втрати газу.
+
+  Налаштувати це настільки просто, що навіть Гамлет міг би з цим впоратися. Візьміть вихід газу (тут, водяної пари), проведіть його через холодну сторону ТЕГ, а потім виведіть у простір.
+
+  <Box>
+    <GuideEntityEmbed Entity="GasPressurePump" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="TegCirculator" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="GasPassiveVent" Rotation="270" Caption="" Margin="-1"/>
+  </Box>
+
+  ## Матриця охолоджуючої рідини
+
+  Це стандартний метод для Cold Loop, який ви побачите на багатьох станціях.
+  Оскільки він має помірну складність і не має втрат жодного ресурсу, це [color=#a4885c]має[/color] бути основним методом охолодження ТЕГ.
+  Однак більшість станцій на даний момент так чи інакше мають неправильно підключені радіатори (або пропонують неправильні трубопроводи), що значно знижує ефективність.
+
+  Щоб правильно використовувати теплообмінники, їх потрібно налаштувати [color=#a4885c]паралельно[/color], а не послідовно (як це можна побачити на більшості станцій).
+  Газовий насос максимального тиску слід розмістити після, а об'ємний насос перед теплообмінниками.
+  Витрата об'ємного насоса повинна бути встановлена за такою формулою:
+  <Box>
+    [color=cyan]( 200 / кількість теплообмінників )[/color] Л/с.
+  </Box>
+
+  Простіше кажучи, система охолоджуючої рідини складається з 3 основних частин: вхідного з’єднувального порту, кількох насосів і масиву теплообмінників у просторі.
+  Його можна налаштувати так:
+
+  <Box>
+    <GuideEntityEmbed Entity="GasPipeBend" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeBend" Rotation="0" Caption="" Margin="-1"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="HeatExchanger" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="HeatExchanger" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="HeatExchanger" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="HeatExchanger" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="HeatExchanger" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Rotation="0" Caption="" Margin="-1"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="180" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="180" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="180" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeBend" Rotation="270" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Rotation="0" Caption="" Margin="-1"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ReinforcedWindow" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ReinforcedWindow" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ReinforcedWindow" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ReinforcedWindow" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="GasPipeBend" Rotation="180" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPressurePump" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="TegCirculator" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasVolumePump" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeBend" Rotation="270" Caption="" Margin="-1"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="TegCenter" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPort" Rotation="180" Caption="" Margin="-1"/>
+  </Box>
+
+  - З’єднувальний порт: використовуйте для введення газу з високою теплоємністю; У більшості випадків для цього використовується плазма або фрезон, оскільки вони обидва мають дуже високу питому теплоємність (хоча підійде майже будь-який газ). (Так, плазма =/= гаряча. Ви можете її охолодити, і вона діє як чудове теплообмінне середовище.)
+  - Вхідні/вихідні насоси: використовуються для забезпечення постійного проходження газу через циркуляційний насос і радіаторну систему. Коли газ охолоджується та нагрівається (і коли він протікає через теплообмінник), для того, щоб газ продовжував текти, необхідно застосовувати тиск.
+  - Радіатор: по суті, просто купа радіаторів у космосі. Мало що сказати, окрім того факту, що він охолоджує газ усередині нього. Переконайтеся, що радіатори [color=#a4885c]розташовані на решітці, а не на обшивці[/color]! В іншому випадку ефективність теплообміну буде значно знижена, оскільки радіатори не піддаються безпосередньому впливу простору під ними.
+
+  ## Морозильна петля
+
+  У більшості випадків ви побачите, що цей метод використовується в ефективних установках TEG.
+  По суті, це просто блок охолоджуючої рідини, але заміна радіаторів на морозильну камеру.
+  Незважаючи на те, що морозильна камера споживає електроенергію, це лише невелика частка того, що може генерувати ТЕГ, і на даний момент вона краща, ніж масив охолоджуючої рідини за замовчуванням, тож ловіть рибу.
+
+  Виконайте кроки для масиву охолоджуючої рідини, але використовуйте морозильну камеру замість теплообмінників. Так само:
+  <Box>
+    <GuideEntityEmbed Entity="GasPort" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeBend" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasThermoMachineFreezerEnabled" Caption="" Rotation="0" Margin="0"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="GasPipeBend" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasVolumePump" Rotation="270" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="180" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="180" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeBend" Rotation="0" Caption="" Margin="-1"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="GasPipeBend" Rotation="180" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="TegCirculator" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeBend" Rotation="270" Caption="" Margin="-1"/>
+  </Box>
+
+  Знову ж таки, використовуйте плазму або фрезон у циклі для досягнення максимальної ефективності (хоча підійде майже будь-який газ).
+
+  ## У гонитві за більшою ефективністю
+  Пам’ятайте, що атмосферознавство – це наука, і тому вона постійно розвивається.
+  Наведені вище налаштування – лише верхівка айсберга; є багато способів налаштувати TEG і багато способів покращити налаштування вище.
+  [color=#a4885c]Експериментуйте![/color]
+
+  Завжди прагніть покращувати дизайни, які ви бачите, і завжди прагніть покращувати дизайни, які ви створюєте.
+  TEG є потужним інструментом, і велика потужність несе велику відповідальність.
+  Використовуйте його з розумом і добре.
+
+  Атмосфера космічної станції 14 — це складна система, і ТЕГ — лише одна її частина.
+  [bold]Це схоже на гігантську головоломку, тож виходьте та розгадуйте її![/bold]
+
+</Document>

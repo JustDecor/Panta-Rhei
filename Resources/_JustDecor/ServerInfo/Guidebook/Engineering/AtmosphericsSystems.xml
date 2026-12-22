@@ -1,0 +1,58 @@
+<Document>
+  # Атмосферні системи
+  Atmos має широкий спектр пристроїв, призначених для переміщення, керування та інших маніпуляцій з газом.
+  Ці пристрої часто працюють разом, щоб підтримувати безпечну, придатну для дихання атмосферу для екіпажу або виконувати спільне завдання.
+
+  У цьому розділі розповідається про різні системи, які Atmos має у своєму розпорядженні, про те, як вони з’єднуються між собою та як їх ідеально використовувати.
+
+
+  <Box>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeHalf" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeBend" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeFourway" Caption=""/>
+    <GuideEntityEmbed Entity="GasPressurePump" Caption=""/>
+    <GuideEntityEmbed Entity="GasVolumePump" Caption=""/>
+  </Box>
+  <Box>
+    ## Трубопровідні мережі
+  </Box>
+  <Box>
+    [color=#999999][italic]З’єднані труби зі спільним завданням — зазвичай називаються «Піпенець»[italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ComputerAlert" Caption=""/>
+    <GuideEntityEmbed Entity="AirAlarm" Caption=""/>
+  </Box>
+  <Box>
+    ## Моніторинг і керування пристроєм
+  </Box>
+  <Box>
+    [color=#999999][italic]Моніторинг і керування пристроями, які керують місцевою атмосферою[italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="Firelock" Caption=""/>
+    <GuideEntityEmbed Entity="FireAlarm" Caption=""/>
+  </Box>
+  <Box>
+    ## Контроль проти пожежі та газу
+  </Box>
+  <Box>
+    [color=#999999][italic]Пристрої для контролю та запобігання витокам газу та пожежам[italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="GasMinerOxygenStation" Caption=""/>
+    <GuideEntityEmbed Entity="AirCanister" Caption=""/>
+  </Box>
+  <Box>
+    ## Видобуток і зберігання газу
+  </Box>
+  <Box>
+    [color=#999999][italic] Пристрої для видобутку нового газу для використання станцією та зберігання його на потім[italic][/color]
+  </Box>
+
+</Document>

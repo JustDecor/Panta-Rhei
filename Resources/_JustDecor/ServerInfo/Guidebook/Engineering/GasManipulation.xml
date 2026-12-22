@@ -1,0 +1,109 @@
+<Document>
+  # Маніпуляції з газом
+  Atmos має в своєму розпорядженні широкий спектр інструментів і обладнання для маніпулювання газами по всій станції.
+
+  [bold]Попередження: від’єднання (розкручування) більшості пристроїв, що містять газ, призведе до [color=red]витоку газу[/color] в атмосферу.[/bold]
+  Ви можете безпечно від’єднати [textlink="каністри" link="GasCanisters"], [textlink="портативні скрубери" link="PortableScrubber"], [textlink="конденсатори" link="GasCondensing"] і [textlink="термомашини" link="Thermomachines"].
+
+  <Box>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeHalf" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeBend" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeFourway" Caption=""/>
+  </Box>
+  <Box>
+    ## Труби
+  </Box>
+  <Box>
+    [color=#999999][italic]Розподіл газів з одного місця в інше[italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="GasPressurePump" Caption=""/>
+    <GuideEntityEmbed Entity="GasVolumePump" Caption=""/>
+  </Box>
+  <Box>
+    ## Насоси
+  </Box>
+  <Box>
+    [color=#999999][italic]Примусове переміщення газів з одного місця в інше[italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="GasVentPump" Caption=""/>
+    <GuideEntityEmbed Entity="GasPassiveVent" Caption=""/>
+    <GuideEntityEmbed Entity="GasOutletInjector" Caption=""/>
+    <GuideEntityEmbed Entity="GasVentScrubber" Caption=""/>
+    <GuideEntityEmbed Entity="PortableScrubber" Caption=""/>
+  </Box>
+  <Box>
+    ## Вхід і вихід атмосфери
+  </Box>
+  <Box>
+    [color=#999999][italic]Подача та вилучення газів із наявної (чи не наявної) атмосфери[italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="GasValve" Caption=""/>
+    <GuideEntityEmbed Entity="SignalControlledValve" Caption=""/>
+    <GuideEntityEmbed Entity="PressureControlledValve" Caption=""/>
+    <GuideEntityEmbed Entity="GasPassiveGate" Caption=""/>
+    <GuideEntityEmbed Entity="GasPressureRegulator" Caption=""/>
+  </Box>
+  <Box>
+    ## Клапани
+  </Box>
+  <Box>
+    [color=#999999][italic]Керування потоком газу через труби[italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="GasMixer" Caption=""/>
+    <GuideEntityEmbed Entity="GasFilter" Caption=""/>
+  </Box>
+  <Box>
+    ## Змішування та фільтрування
+  </Box>
+  <Box>
+    [color=#999999][italic]Керування складом газу[italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="AirCanister" Caption=""/>
+    <GuideEntityEmbed Entity="OxygenCanister" Caption=""/>
+    <GuideEntityEmbed Entity="NitrogenCanister" Caption=""/>
+    <GuideEntityEmbed Entity="CarbonDioxideCanister" Caption=""/>
+    <GuideEntityEmbed Entity="StorageCanister" Caption=""/>
+    <GuideEntityEmbed Entity="GasPort" Caption=""/>
+  </Box>
+  <Box>
+    ## Газові балончики
+  </Box>
+  <Box>
+    [color=#999999][italic]Зберігання та транспортування газу для зручного використання екіпажем[italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="SpaceHeater" Caption=""/>
+    <GuideEntityEmbed Entity="GasThermoMachineHeater" Caption=""/>
+    <GuideEntityEmbed Entity="GasThermoMachineFreezer" Caption=""/>
+    <GuideEntityEmbed Entity="HeatExchanger" Caption=""/>
+  </Box>
+  <Box>
+    ## Термомашини та радіатори
+  </Box>
+  <Box>
+    [color=#999999][italic]Керування температурою газів у трубопроводі чи атмосфері[italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="BaseGasCondenser" Caption=""/>
+  </Box>
+  <Box>
+    ## Газова конденсація
+  </Box>
+  <Box>
+    [color=#999999][italic]Конденсація газів для подальшого використання[italic][/color]
+  </Box>
+</Document>

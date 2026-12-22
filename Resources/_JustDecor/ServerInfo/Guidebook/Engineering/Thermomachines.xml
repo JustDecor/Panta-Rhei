@@ -1,0 +1,75 @@
+<Document>
+  # Термомашини
+  Термомашини – це пристрої, які регулюють температуру газів у [textlink="трубна мережа" link="PipeNetworks"] або відкритій атмосфері.
+  <Box>
+    <GuideEntityEmbed Entity="SpaceHeater" Caption=""/>
+    <GuideEntityEmbed Entity="GasThermoMachineHeater" Caption=""/>
+    <GuideEntityEmbed Entity="GasThermoMachineFreezer" Caption=""/>
+  </Box>
+  Вони необхідні для підтримки температури газів для різних застосувань.
+
+  Усі термомашини працюють за допомогою [textlink="електрична потужність" link="Power"] для нагріву або охолодження атмосфери.
+  Те, наскільки вони нагрівають/охолоджують атмосферу, безпосередньо залежить від кількості енергії, яку вони споживають.
+
+  Термомашини також мають коефіцієнт корисної дії, який визначає, наскільки вони можуть нагріти або охолодити атмосферу на одиницю споживаної потужності.
+
+  Щоб запобігти перевищенню цільового значення, термомашини зменшуватимуть свою потужність нагрівання/охолодження, коли вони наближаються до цільової температури.
+  Однак вони споживатимуть таку ж кількість електроенергії, навіть коли не працюють.
+
+  Усі термомашини мають допуск на цільову температуру [color=orange][protodata="GasThermoMachineFreezer" comp="GasThermoMachine" member="TemperatureTolerance"/] K[/color], тобто вони припинять нагрівання чи охолодження, коли температура буде в межах [color=orange][protodata="GasThermoMachineFreezer" comp="GasThermoMachine" member="TemperatureTolerance"/] K[/color] від цільової температури.
+
+  ## Обігрівач приміщення
+  Обігрівач простору – це портативний пристрій контролю температури, який нагріває або охолоджує газ в атмосфері, до якої він піддається.
+  Це простий і ефективний спосіб підтримувати температуру в кімнаті без необхідності будувати трубопровід або іншу систему.
+
+  <Box>
+    <GuideEntityEmbed Entity="SpaceHeater"/>
+  </Box>
+
+  Їх зазвичай можна знайти в Atmospherics, хоча відповідну машинну плату можна надрукувати на схемному імпринтері, який зазвичай зустрічається в Science.
+
+  Обігрівач може охолоджуватися до [color=orange][protodata="SpaceHeater" comp="SpaceHeater" member="MinTemperature"/] K[/color] і нагріватися до [color=orange][protodata="SpaceHeater" comp="SpaceHeater" member="MaxTemperature"/] K[/color].
+
+  Він також має три параметри потужності, які визначають швидкість нагрівання або охолодження атмосфери.
+
+  Ботаніка або наука часто вимагають, щоб вони підтримували температуру своїх рослин або відділу.
+
+  ## Термомашини Pipenet (морозильна камера та обігрівач)
+  Термомашини Pipenet — це потужніші стаціонарні термостати, які можна використовувати для нагріву або охолодження газу в [textlink="pipenet." link="PipeNetworks"]
+
+  <Box>
+    <GuideEntityEmbed Entity="GasThermoMachineHeater"/>
+    <GuideEntityEmbed Entity="GasThermoMachineFreezer"/>
+  </Box>
+
+  Вони споживають [color=orange][protodata="GasThermoMachineFreezer" comp="GasThermoMachine" member="HeatCapacity" format="N0"/] Вт[/color] електроенергії та можуть нагрівати чи охолоджувати газ у трубопроводі до [color=orange][protodata="GasThermoMachineFreezer" comp="GasThermoMachine" member="MaxTemperature"/] К[/color] або [color=orange][protodata="GasThermoMachineFreezer" comp="GasThermoMachine" member="MinTemperature"/] К[/color].
+
+  Ви можете змінити режим роботи термомашини, розібравши її та використавши викрутку на її платі.
+  Плату можна надрукувати на принтері для друку схем, який зазвичай можна знайти в Science.
+
+  <Box>
+    <GuideEntityEmbed Entity="GasThermoMachineFreezer" Caption=""/>
+    <GuideEntityEmbed Entity="MachineFrame" Caption=""/>
+    <GuideEntityEmbed Entity="ThermomachineFreezerMachineCircuitBoard" Caption=""/>
+    <GuideEntityEmbed Entity="Screwdriver" Caption=""/>
+    <GuideEntityEmbed Entity="ThermomachineHeaterMachineCircuitBoard" Caption=""/>
+    <GuideEntityEmbed Entity="MachineFrame" Caption=""/>
+    <GuideEntityEmbed Entity="GasThermoMachineHeater" Caption=""/>
+
+  </Box>
+
+  ## Термомашини з пекла
+  Наука може досліджувати більш потужні термомашини, які влучно називають обігрівачами та морозильниками пекельного вогню.
+  Ці машини набагато потужніші за стандартні аналоги, але вони також споживають більше енергії.
+
+  <Box>
+    <GuideEntityEmbed Entity="GasThermoMachineHellfireHeater"/>
+    <GuideEntityEmbed Entity="GasThermoMachineHellfireFreezer"/>
+  </Box>
+
+  Ці машини споживають [color=orange][protodata="GasThermoMachineHellfireFreezer" comp="GasThermoMachine" member="HeatCapacity" format="N0"/] Вт[/color] електроенергії та можуть нагрівати або охолоджувати газ у трубопроводі до [color=orange][protodata="GasThermoMachineHellfireHeater" comp="GasThermoMachine" member="MaxTemperature"/] К[/color] або [color=orange][protodata="GasThermoMachineHellfireFreezer" comp="GasThermoMachine" member="MinTemperature"/] К[/color].
+
+  Однак вони також витікають [color=orange][protodata="GasThermoMachineHellfireFreezer" comp="GasThermoMachine" member="EnergyLeakPercentage" format="P0"/][/color] своєї енергії в навколишнє середовище, відповідно нагріваючи або охолоджуючи відкриту атмосферу.
+  Це може бути небезпечно, якщо не керувати належним чином.
+
+</Document>

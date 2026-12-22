@@ -1,0 +1,55 @@
+<Document>
+
+# Рецепти для мікрохвильовки
+
+Це остання опублікована версія колекції рецептів NanoTrasen Central Command Kitchen de Cuisine для шеф-кухарів на посудинах NanoTrasen.
+
+## Піца
+<GuideMicrowaveGroupEmbed Group="Pizza"/>
+
+## Кулінарія
+<GuideMicrowaveGroupEmbed Group="Savory"/>
+
+## Хліб
+<GuideMicrowaveGroupEmbed Group="Breads"/>
+
+## Сніданок
+<GuideMicrowaveGroupEmbed Group="Breakfast"/>
+
+## Їжа для молі
+<GuideMicrowaveGroupEmbed Group="Moth"/>
+
+## Паста та локшина
+<GuideMicrowaveGroupEmbed Group="Pasta"/>
+
+## Випічка та десерти
+<GuideMicrowaveGroupEmbed Group="Dessert"/>
+
+## Супи та рагу
+<GuideMicrowaveGroupEmbed Group="Soup"/>
+
+## Піроги та торти
+<GuideMicrowaveGroupEmbed Group="Pie"/>
+
+## Батончики та печиво
+<GuideMicrowaveGroupEmbed Group="BarsAndCookies"/>
+
+## Торти
+<GuideMicrowaveGroupEmbed Group="Cake"/>
+
+## Салати
+<GuideMicrowaveGroupEmbed Group="Salad"/>
+
+## Лікарський
+<GuideMicrowaveGroupEmbed Group="Medicinal"/>
+
+## Інше
+<GuideMicrowaveGroupEmbed Group="Other"/>
+
+## Секрет
+<GuideMicrowaveGroupEmbed Group="Secret"/>
+
+## Смажене у фритюрі
+<GuideMicrowaveGroupEmbed Group="DeepFried"/>
+
+</Document>

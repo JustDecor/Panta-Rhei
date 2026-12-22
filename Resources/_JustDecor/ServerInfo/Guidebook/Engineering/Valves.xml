@@ -1,0 +1,16 @@
+<Document>
+  # Клапани
+  Клапани – це швидкий спосіб зупинити або дозволити потік газу через [textlink="pipenet" link="PipeNetworks"].
+  <Box>
+    <GuideEntityEmbed Entity="GasValve"/>
+    <GuideEntityEmbed Entity="SignalControlledValve"/>
+    <GuideEntityEmbed Entity="PressureControlledValve"/>
+    <GuideEntityEmbed Entity="GasPassiveGate"/>
+    <GuideEntityEmbed Entity="GasPressureRegulator"/>
+  </Box>
+  Для роботи всіх клапанів не потрібен [textlink="потужність" link="Power"].
+
+  Клапани можуть виглядати просто, але вони можуть увімкнути широкий спектр складних систем трубопроводів, зокрема:
+  - Сигнальні клапани, що реагують на вихід повітряної тривоги або логічних воріт
+  - Пневматичні клапани, що контролюють змінну вентиляцію відпрацьованих газів із камери спалювання
+</Document>

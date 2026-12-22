@@ -1,0 +1,20 @@
+<Document>
+# Технології
+
+Усі технології мають вартість і вимоги до рівня, щоб бути дослідженими. Розблокування додає різноманітні рецепти, які можна роздрукувати на різних верстатах.
+
+Нижче наведено різні технології та відповідні дисципліни.
+
+## Індустріальний
+<GuideTechDisciplineEmbed Discipline="Industrial"/>
+
+## Арсенал
+<GuideTechDisciplineEmbed Discipline="Arsenal"/>
+
+## Експериментальний
+<GuideTechDisciplineEmbed Discipline="Experimental"/>
+
+## Державні служби
+<GuideTechDisciplineEmbed Discipline="CivilianServices"/>
+
+</Document>

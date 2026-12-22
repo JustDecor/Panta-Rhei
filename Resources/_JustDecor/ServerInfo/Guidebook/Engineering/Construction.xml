@@ -1,0 +1,27 @@
+<Document>
+  # Будівництво
+
+  <Box>
+    <GuideEntityEmbed Entity="Bed" Caption=""/>
+    <GuideEntityEmbed Entity="TableReinforced" Caption=""/>
+    <GuideEntityEmbed Entity="WeaponImprovisedPneumaticCannon" Caption=""/>
+    <GuideEntityEmbed Entity="Chair" Caption=""/>
+  </Box>
+
+
+  Меню будівництва — це те, як ви будуєте та створюєте об’єкти в грі.
+  Доступ до нього можна отримати, натиснувши [color=yellow][bold][keybind="OpenCraftingMenu"][/bold][/color].
+
+  Розміщуючи об’єкти, які «прив’язуються» до сітки, можна утримувати [color=yellow][bold][keybind="EditorLinePlace"][/bold][/color], щоб розмістити весь рядок за раз, і [color=yellow][bold][keybind="EditorGridPlace"][/bold][/color], щоб розмістити всю сітку за раз.
+
+  Створюючи об’єкти з великою кількістю інгредієнтів, майте на увазі, що вам не потрібно тримати все відразу; Ви можете просто покласти інгредієнти на підлогу, у свій рюкзак або на стіл поруч, і вони будуть використані під час виготовлення, як зазвичай.
+
+  Розміщуючи «будівельний привид» десь у світі, натисніть [color=yellow][bold][keybind="EditorRotateObject"][/bold][/color], щоб повернути привида за годинниковою стрілкою.
+  Якщо ви створюєте дзеркальний компонент (наприклад, газові змішувачі/фільтри), ви можете натиснути [color=yellow][bold][keybind="EditorFlipObject"][/bold][/color], щоб перевернути привид.
+
+  Ви також можете використовувати [color=yellow][bold][keybind="RotateObjectClockwise"][/bold][/color] і [color=yellow][bold][keybind="RotateObjectCounterclockwise"][/bold][/color], щоб обертати об’єкт за або проти годинникової стрілки, якщо він уже створений, доки він не закріплений (розірваний).
+
+
+
+
+</Document>

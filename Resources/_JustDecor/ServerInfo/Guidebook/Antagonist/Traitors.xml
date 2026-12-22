@@ -1,0 +1,144 @@
+<Document>
+  # Зрадники
+
+  <Box>
+    [color=#999999][italic]"ВІСКІ. ЕХО. ВІСКІ. ЛІМА. АЛЬФА. ДЕЛЬТА. АГЕНТ, ВАС АКТИВОВАНО."[/italic][/color]
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="PosterContrabandSyndicateRecruitment" Caption=""/>
+  </Box>
+
+  [bold][italics]Це лише посібник. Будь-які дії, які ви виконуєте як Антег, повинні відповідати правилам сервера.[/bold][/italics]
+
+  Зрадники – це антагоністи, яких використовує [color=#ff0000]Синдикат.[/color] Ви сплячий агент, який має доступ до різноманітних інструментів і зброї через [bold]вихідну лінію[/bold].
+  Ви також отримуєте [bold]кодові слова[/bold] для ідентифікації інших агентів, а злагоджена команда зрадників може мати [italic]жорстокі результати.[/italic]
+
+  Будь-хто, окрім [textlink="начальники відділів" link="Command"] або членів [textlink="Безпека" link="Security"], може бути зрадником.
+
+  ## З’єднання та активація
+  [color=cyan]Вихідна лінія[/color] є вашим найважливішим інструментом як зрадника. Ви можете обміняти 20 [color=red]телекристалів[/color] (TC), які ви починаєте, на предмети, які допоможуть вам досягти ваших цілей.
+
+  Натиснувши [color=yellow][bold][keybind="OpenCharacterMenu"][/bold][/color], ви побачите свій особистий код висхідної лінії. [bold]Встановлення мелодії вашого КПК за допомогою цього коду відкриє вихідну лінію зв’язку.[/bold]
+  Натискання [color=yellow][bold][keybind="OpenCharacterMenu"][/bold][/color] також дозволяє переглянути ваші цілі та кодові слова.
+
+  Якщо під час активації у вас немає КПК, [color=cyan]імплант висхідної лінії зв’язку[/color] надається [bold]за повну ціну [color=red]TC[/color] імплантату.[/bold]
+  Доступ до нього можна отримати з гарячої панелі.
+  <Box>
+    <GuideEntityEmbed Entity="PassengerPDA" Caption="КПК"/>
+    <GuideEntityEmbed Entity="Telecrystal" Caption="Телекристали"/>
+    <GuideEntityEmbed Entity="BaseUplinkRadio" Caption="Імплантат Uplink"/>
+  </Box>
+
+  [bold]Переконайтеся, що ви закрили вихідну лінію вашого КПК, щоб ніхто інший не побачив його.[/bold] Ви ж не хочете, щоб служба [color=#cb0000]безпеки[/color] помітила, що він у вас є, і конфіскувала його у вас!
+
+  Імплантовані висхідні канали зазвичай недоступні для інших людей, тому вони не мають жодних заходів безпеки. Однак їх можна видалити з вас за допомогою порожнього імплантатора.
+
+  <Box>
+    <GuideEntityEmbed Entity="WeaponPistolCobra" Caption="Зброя"/>
+    <GuideEntityEmbed Entity="MagazineBoxLightRifle" State="icon" Caption="Боєприпаси"/>
+    <GuideEntityEmbed Entity="C4" Caption="Вибухові речовини"/>
+    <GuideEntityEmbed Entity="ClothingOuterHardsuitSyndie" Caption="носіння"/>
+    <GuideEntityEmbed Entity="Stimpack" Caption="Хімічні речовини"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="ChameleonProjector" Caption="Обман"/>
+    <GuideEntityEmbed Entity="Emag" Caption="Порушення"/>
+    <GuideEntityEmbed Entity="StorageImplanter" Caption="Імплантати"/>
+    <GuideEntityEmbed Entity="MobMonkeySyndicateAgentNukeops" Caption="Союзники"/>
+    <GuideEntityEmbed Entity="ClothingEyesGlassesOutlawGlasses" Caption="Безглуздо"/>
+  </Box>
+
+  Покупки, які ви робите, повинні допомогти вам у досягненні ваших цілей. Деяке спорядження може вам не знадобитися, і вам доведеться вибирати між підступністю чи голосністю.
+
+  ## Координація
+  Кодові слова - це слова або фрази, які знає кожен зрадник. Вони надають непомітний спосіб виявити або встановити контакт із товаришем-зрадником, що може бути корисним, якщо ваші цілі включають [italic][color=cyan]залишити їх живими[/color][/italic] або [italic][color=cyan]допомогти їм у досягненні їхніх цілей.[/color][/italic]
+
+  Коли ви знайдете друзів, [bold]ви можете вилучити [color=red]телекристали[/color] зі свого висхідного зв’язку, щоб передати їм.[/bold] Вони можуть помістити їх у свій висхідний канал, щоб витратити на себе.
+
+  Для придбання деяких пропозицій, доступних у вашому висхідному каналі, потрібно більше 20 TC, тому, якщо ви хочете їх, вам доведеться поділитися.
+
+  ## Вбивство
+  Однією з ваших цілей може бути [italic][color=cyan]вбити або висадити члена екіпажу.[/color][/italic]
+
+  Ви можете [color=cyan]заполонити[/color] свою ціль, [bold]запобігши їй дістатися CentComm[/bold] через евакуаційний човник або евакуаційну капсулу.
+
+  Якщо ви не можете висадити свою ціль або вони надто важливі, щоб залишити їх живими, вам доведеться забруднити руки та [color=cyan]вбити[/color] їх. Переконайтеся, що ваша ціль не жива, коли [bold]евакуаційний човник дістанеться до CentComm[/bold], і не дозволяйте її реанімувати.
+
+  Пам’ятайте, що Синдикат хоче вбити лише ваших цілей. [color=red]Намагайтеся уникати масових вбивств або значної шкоди станції,[/color] оскільки чим більше невинних життів ви забираєте, тим більшою відповідальність ви стаєте.
+
+  ## Ухилення та саморозірвання
+  Ваші цілі можуть вимагати від вас [italic][color=cyan]дійти до CentComm, не будучи вбитими чи захопленими.[/color][/italic] Не дозволяйте [color=#cb0000]безпеці[/color] зупинити вас, виконайте інші цілі та [bold]поверніться живими.[/bold]
+
+  Крім того, ваші цілі можуть вимагати від вас [italic][color=cyan]померти славною смертю.[/color][/italic] [bold]Переконайтеся, що ви не воскреснете з мертвих,[/bold] інакше ви можете прокинутися в наручниках.
+
+  ## Присвоєння
+  Найчастіше вам доведеться [italic][color=cyan]красти майно керівника відділу.[/color][/italic]
+
+  Ціль може бути в їх офісі або на них самих. Може знадобитися вбити того, хто його несе, якщо ви не можете його кишеньково злодіти.
+
+  Вам можуть поставити завдання:
+  - Крадіжка [color=yellow]у капітана[/color] [bold]посвідчення особи[/bold], [bold]старовинного лазерного пістолета[/bold], [bold]реактивного ранця[/bold] або [bold]ядерного диска автентифікації[/bold].
+  <Box>
+    <GuideEntityEmbed Entity="CaptainIDCard" Caption=""/>
+    <GuideEntityEmbed Entity="WeaponAntiqueLaser" Caption=""/>
+    <GuideEntityEmbed Entity="JetpackCaptainFilled" Caption=""/>
+    <GuideEntityEmbed Entity="NukeDisk" Caption=""/>
+  </Box>
+  - Крадіжка [color=#5b97bc]Головного медичного офіцера[/color] [bold]гіпоспрея[/bold] або [bold]ручного монітора екіпажу[/bold].
+  <Box>
+    <GuideEntityEmbed Entity="Hypospray" Caption=""/>
+    <GuideEntityEmbed Entity="HandheldCrewMonitorEmpty" Caption=""/>
+  </Box>
+  <!-- DeltaV - Add the research digiboards, replace MG's hardsuit sprite -->
+  - Крадіжка [color=#c96dbf]експериментального захисного костюма[/color] [bold]Директора досліджень[/bold], [bold]ручного телепортера[/bold] або [bold]дослідницької дигідної панелі[/bold].
+  <Box>
+    <GuideEntityEmbed Entity="ClothingOuterHardsuitMystagogueLabcoat" Caption=""/>
+    <GuideEntityEmbed Entity="HandTeleporter" Caption=""/>
+    <GuideEntityEmbed Entity="BoxFolderRdClipboard" Caption=""/>
+  </Box>
+  <!-- DeltaV - energy magnum changed to energy sidearm and HosBreifcase. -->
+  - Крадіжка [color=#cb0000]енергетичного пістолета[/color] [bold]Начальника служби безпеки[/bold] або [bold]секретних документів[/bold].
+  <Box>
+    <GuideEntityEmbed Entity="HoSBriefcase" Caption=""/>
+    <GuideEntityEmbed Entity="WeaponEnergyGunMultiphase" Caption=""/>
+    <GuideEntityEmbed Entity="WeaponEnergyMagnum" Caption=""/>
+    <GuideEntityEmbed Entity="BookSecretDocuments" Caption=""/>
+  </Box>
+  <!-- DeltaV - Add the hardsuit and power digiboard -->
+  - Крадіжка [color=#f39f27]Головного інженера[/color] [bold]просунутих магобутів[/bold], [bold]просунутої захисної броні[/bold] або [bold]цифрової панелі моніторингу енергоспоживання[/bold].
+  <Box>
+    <GuideEntityEmbed Entity="ClothingShoesBootsMagAdv" Caption=""/>
+    <GuideEntityEmbed Entity="ClothingOuterHardsuitEngineeringWhite" Caption=""/>
+    <GuideEntityEmbed Entity="BoxFolderCeClipboard" Caption=""/>
+  </Box>
+  <!-- DeltaV - Add the "Rhino" Hardsuit -->
+  - Крадіжка [color=#b18644]логістичного офіцера[/color] [bold]цифрової дошки запитів[/bold] або [bold]промислового бронекостюму[/bold].
+  <Box>
+    <GuideEntityEmbed Entity="BoxFolderQmClipboard" Caption=""/>
+    <GuideEntityEmbed Entity="ClothingOuterHardsuitRhino" Caption=""/>
+  </Box>
+  <!-- Begin DeltaV Additions-->
+  - Вкрадіть [color=#9fed58]фотокнигу Іена[/color] керівника персоналу[bold][/bold].
+  <Box>
+    <GuideEntityEmbed Entity="BookIanDossier" Caption=""/>
+  </Box>
+  - Вкрасти [color=#cb0000]енергетичну рушницю наглядача.
+  <Box>
+    <GuideEntityEmbed Entity="WeaponEnergyShotgun" Caption=""/>
+  </Box>
+  - Вкради [color=#c96dbf]у Псіонічного Богомола[/color] [bold]антипсіонічний ніж[/bold].
+  <Box>
+    <GuideEntityEmbed Entity="AntiPsychicKnife" Caption=""/>
+  </Box>
+  - Вкради [color=#6b2833]штампу[/color] [bold]клерка[/bold].
+  <Box>
+    <GuideEntityEmbed Entity="RubberStampNotary" Caption=""/>
+  </Box>
+  - Викрадіть [bold]плутонієве ядро[/bold] станції, використовуючи інструменти, які безкоштовно доступні у вашій лінії зв’язку.
+  <Box>
+    <GuideEntityEmbed Entity="PlutoniumCore" Caption=""/>
+    <GuideEntityEmbed Entity="NukeCoreContainer" Caption=""/>
+  </Box>
+  <!-- End DeltaV Additions-->
+
+</Document>

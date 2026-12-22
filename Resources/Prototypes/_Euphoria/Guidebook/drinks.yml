@@ -2,5 +2,5 @@
 - type: guideEntry
   id: MilkShakes
   name: guide-entry-milkshake-recipes
-  text: "/ServerInfo/_Euphoria/Service/MilkShakes.xml"
+  text: "/_JustDecor/ServerInfo/_Euphoria/Service/MilkShakes.xml"
   filterEnabled: True

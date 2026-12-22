@@ -1,19 +1,19 @@
 - type: guideEntry
   id: Psionics
   name: guide-entry-psionics
-  text: "/ServerInfo/Guidebook/_DV/Epistemics/Psionics.xml"
+  text: "/_JustDecor/ServerInfo/Guidebook/_DV/Epistemics/Psionics.xml"
 
 - type: guideEntry
   id: Altars
   name: guide-entry-altars
-  text: "/ServerInfo/Guidebook/_DV/Epistemics/Altar.xml"
+  text: "/_JustDecor/ServerInfo/Guidebook/_DV/Epistemics/Altar.xml"
 
 - type: guideEntry
   id: ReverseEngineering
   name: guide-entry-reverse-engineering
-  text: "/ServerInfo/Nyanotrasen/Guidebook/Epistemics/ReverseEngineering.xml"
+  text: "/_JustDecor/ServerInfo/Nyanotrasen/Guidebook/Epistemics/ReverseEngineering.xml"
 
 - type: guideEntry
   id: PsionicMantis
   name: guide-entry-mantis
-  text: "/ServerInfo/Guidebook/_DV/Epistemics/PsionicMantis.xml"
+  text: "/_JustDecor/ServerInfo/Guidebook/_DV/Epistemics/PsionicMantis.xml"

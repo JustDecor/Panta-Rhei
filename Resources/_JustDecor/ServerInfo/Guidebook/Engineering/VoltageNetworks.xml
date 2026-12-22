@@ -1,0 +1,95 @@
+<Document>
+  # Мережі напруги
+  На космічній станції 14 розподіл електроенергії розділено на три окремі мережі напруги.
+  Це мережі [color=green]низької напруги[/color], мережі [color=Yellow]середньої напруги[/color] та мережі [color=orange]високої напруги[/color].
+
+  Ці мережі живлять різні види техніки на станції.
+
+  <Box>
+    <GuideEntityEmbed Entity="CableHVStack"/>
+    <GuideEntityEmbed Entity="CableMVStack"/>
+    <GuideEntityEmbed Entity="CableApcStack"/>
+  </Box>
+
+  ## Низьковольтна мережа
+  [color=green]Низьковольтна[/color] мережа використовується для живлення майже всіх малих машин на станції. Це стосується таких речей, як освітлення, комп’ютери та інші маленькі пристрої.
+
+  <Box>
+    <GuideEntityEmbed Entity="PoweredSmallLight" Caption=""/>
+    <GuideEntityEmbed Entity="ComputerShuttleCargo" Caption=""/>
+    <GuideEntityEmbed Entity="ComputerComms" Caption=""/>
+    <GuideEntityEmbed Entity="EngineeringTechFab" Caption=""/>
+    <GuideEntityEmbed Entity="VendingMachineEngivend" Caption=""/>
+    <GuideEntityEmbed Entity="VendingMachineMedical" Caption=""/>
+    <GuideEntityEmbed Entity="AlwaysPoweredWallLight" Caption=""/>
+  </Box>
+
+  Живлення [color=green]низької напруги[/color] забезпечується APC, які є настінними пристроями, які перетворюють живлення з мережі [color=Yellow]середньої напруги[/color] на [color=green]низьку напругу[/color].
+
+  <Box>
+    <GuideEntityEmbed Entity="APCBasic"/>
+  </Box>
+
+  Провід [color=green]низької напруги[/color] не обов’язково прокладати безпосередньо до кожної машини, оскільки він може живити кілька машин, якщо дріт достатньо близько до машини.
+  Він може живити машини в межах 2 плиток радіально та 3 плиток у кожному кардинальному напрямку.
+
+  ## Мережа середньої напруги
+  Мережа [color=Yellow]середньої напруги[/color] використовується для живлення БТР та іншого енергоємного обладнання, яке може приймати лише живлення [color=Yellow]середньої напруги[/color].
+  Прикладом є прискорювач частинок, оскільки він працює від джерела [color=Yellow]середньої напруги[/color].
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorEndCap" Caption="" Margin="0"/>
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorControlBox" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ParticleAcceleratorFuelChamber" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="CableMV" Caption="" Margin="0"/>
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorPowerBox" Caption="" Margin="0"/>
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorEmitterStarboard" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ParticleAcceleratorEmitterFore" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ParticleAcceleratorEmitterPort" Caption="" Margin="0"/>
+  </Box>
+
+  <Box>
+    [color=#999999][italic]Прискорювач частинок[italic][/color]
+  </Box>
+
+  Електроживлення [color=Yellow]середньої напруги[/color] забезпечується підстанціями, які є великими машинами, які перетворюють електроенергію з мережі [color=Orange]високої[/color] на [color=Yellow]середню напругу[/color].
+
+  Існують також настінні варіанти цих підстанцій для компактних приміщень, як-от шатли.
+  <Box HorizontalAlignment="Stretch">
+    <Box>
+      <GuideEntityEmbed Entity="SubstationBasic"/>
+    </Box>
+    <Box>
+      <GuideEntityEmbed Entity="SubstationWallBasic"/>
+    </Box>
+  </Box>
+
+  ## Мережа високої напруги
+  Мережа [color=Orange]високої напруги[/color] використовується для передачі великої кількості енергії через станцію. Він використовується для живлення більшості енергетичного обладнання, наприклад блоків SMES і підстанцій.
+
+  Більшість високопродуктивних генераторів видають електроенергію в мережу [color=Orange]високої напруги[/color].
+
+  <Box>
+    <GuideEntityEmbed Entity="SMESBasic"/>
+    <GuideEntityEmbed Entity="RadiationCollector"/>
+    <GuideEntityEmbed Entity="TeslaCoil"/>
+    <GuideEntityEmbed Entity="SubstationBasic"/>
+  </Box>
+
+  ## Пошкодження від удару
+  Якщо вас вдарить струмовий кабель, ви отримаєте пошкодження. Сума збитків, яку ви зазнаєте, залежить від напруги кабелю, який вразив вас струмом.
+
+  Кабелі [color=green]низької напруги[/color] завдадуть менше шкоди, ніж кабелі [color=Yellow]середньої напруги[/color], які завдадуть менше шкоди, ніж кабелі [color=Orange]високої напруги[/color].
+
+  Кабелі [color=Orange]високої[/color] та [color=Yellow]середньої напруги[/color] під напругою завдають шкоди, тому під час роботи з ними обов’язково надягайте ізольовані рукавички.
+
+</Document>

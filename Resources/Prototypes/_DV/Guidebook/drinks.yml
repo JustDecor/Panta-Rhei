@@ -2,5 +2,5 @@
 - type: guideEntry
   id: FrozenTreats
   name: guide-entry-frozentreat-recipes
-  text: "/ServerInfo/Guidebook/_DV/Service/FrozenTreats.xml"
+  text: "/_JustDecor/ServerInfo/Guidebook/_DV/Service/FrozenTreats.xml"
   filterEnabled: True

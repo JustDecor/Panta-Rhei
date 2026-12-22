@@ -1,0 +1,41 @@
+<Document>
+  # Трубопровідні мережі
+  Трубопровідні мережі — зазвичай звані Піпенець — це серія взаємопов’язаних [textlink="труби" link="Pipes"], зазвичай із спільним завданням.
+
+  <Box>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeHalf" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeBend" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeFourway" Caption=""/>
+    <GuideEntityEmbed Entity="GasPressurePump" Caption=""/>
+    <GuideEntityEmbed Entity="GasVolumePump" Caption=""/>
+  </Box>
+
+  Трубопроводи використовуються по всій станції для доставки, видалення або іншого переміщення газу по ній.
+  Чудовими прикладами є Distro або Wastenet станції, які подають придатне для дихання повітря та видаляють відпрацьовані гази відповідно.
+
+  ## Як працює Піпенець
+  На космічній станції 14 трубопровід поводяться як ціле, визначений об’єм із точками входу/виходу на кінцях мережі.
+  Примусове введення або видалення газу за допомогою [textlink="насос" link="Pumps"] вплине на всю мережу, а не лише на трубу, до якої її підключено.
+
+  Трубопроводи розділені лише пристроями, здатними переривати потік, або певними пристроями.
+  Наприклад, [textlink="Напірний насос" link="Pumps"] не пропускатиме газ, якщо він не підключений до живлення та має газ для перекачування.
+
+  Деякі приклади пристроїв, які розділяють трубні мережі:
+  - [textlink="Напірні та об'ємні насоси" link="Pumps"]
+  - [textlink="Газові змішувачі та фільтри" link="MixingAndFiltering"]
+  - [textlink="Всі клапани" link="Valves"]
+  - [textlink="Радіатори" link="Radiators"]
+
+  Приклад трубопроводу, розділеного на два різні канали за допомогою [textlink="насос" link="Pumps"], показано нижче:
+
+  <Box>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption="Pipenet 1" Rotation="90"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption="" Rotation="90"/>
+    <GuideEntityEmbed Entity="GasPressurePump" Caption="Мережевий роздільник" Rotation="90"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption="" Rotation="90"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption="Pipenet 2" Rotation="90"/>
+  </Box>
+
+</Document>

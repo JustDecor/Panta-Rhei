@@ -1,0 +1,43 @@
+<Document>
+
+# Бармен
+Бармен – це той, хто слухає розповіді екіпажів про їхні трагії та отримує ідеальний привід, щоб виготовити безліч коктейлів та алкогольних напоїв. Їх робота полягає в тому, щоб обробляти будь-які запити на напої, які надходять на їхньому шляху!
+
+[textlink="Натисніть тут, щоб переглянути повний список напоїв." link="Drinks"]
+
+<!-- Delta V: Rewrote the Bartender section for better info. -->
+
+<Box>
+Матеріали для цих напоїв можна знайти в різних місцях:
+</Box>
+<Box>
+<GuideEntityEmbed Entity="BoozeDispenser"/>
+<GuideEntityEmbed Entity="SodaDispenser"/>
+<GuideEntityEmbed Entity="VendingMachineBooze"/>
+</Box>
+
+<Box>
+Не забудьте контейнери для їх подачі!
+</Box>
+<Box>
+<GuideEntityEmbed Entity="DrinkGlass" Caption="скло"/>
+<GuideEntityEmbed Entity="DrinkGlassCoupeShaped"/>
+<GuideEntityEmbed Entity="DrinkShotGlass"/>
+<GuideEntityEmbed Entity="DrinkShaker"/>
+<GuideEntityEmbed Entity="DrinkJigger"/>
+</Box>
+
+Ви можете знайти список усіх напоїв, які можна замовити, у розділі «Довідкові таблиці».
+
+# Поповнення запасів
+
+У бармена немає нескінченного соку, на відміну від води. Іноді у вашій буз-о-мат більше не буде необхідних інгредієнтів.
+
+У цьому випадку перейдіть до [color=#b18644]Логістики[/color] та подайте запит на коробку для поповнення запасів випивки!
+<!--Delta V: Added a Restocking Section! You cant dispense booze without the booze! -->
+
+<Box>
+<GuideEntityEmbed Entity="Screwdriver" Caption="Викрутка"/>
+<GuideEntityEmbed Entity="VendingMachineRestockBooze" Caption="Коробка для поповнення запасів Booze-O-mat"/>
+</Box>
+</Document>

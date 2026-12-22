@@ -1,0 +1,68 @@
+<Document>
+# Кріогеніка
+Розуміти кріогеніку може бути трохи складно, але, сподіваюся, швидко проглянувши цю схему, ви навчитеся з нею працювати! Отже, давайте розглянемо, що робить кожна частина:
+
+- Повітря: повітря надходить сюди через розподільник або повітряний резервуар, що дає тим, хто всередині, чим дихати, а морозильній камері – чим охолоджуватися.
+- Газовий насос: обмежує тиск у мережі, тому ті, що знаходяться в трубі, не розчавлюються.
+- Морозильна камера: охолоджує повітря, а також пацієнтів у трубці, щоб кріоксадон міг активуватися.
+- Газові фільтри: видаляє відпрацьований газ (вуглекислий газ і закис азоту) із контуру.
+- Провітрювання: відпрацьовані гази надходять сюди або в накопичувальний резервуар, або в каналізаційну мережу.
+<Box>
+<GuideEntityEmbed Entity="GasPipeBend" Rotation="90"/>
+<GuideEntityEmbed Entity="GasPipeStraight" Rotation="90"/>
+<GuideEntityEmbed Entity="GasPipeStraight" Rotation="90"/>
+<GuideEntityEmbed Entity="GasPipeBend" Rotation="0"/>
+<GuideEntityEmbed Entity="CryoPod" Caption="cryo pod" Rotation="0"/>
+<GuideEntityEmbed Entity="GasThermoMachineFreezerEnabled" Rotation="0"/>
+</Box>
+<Box>
+<GuideEntityEmbed Entity="GasPipeBend" Rotation="180"/>
+<GuideEntityEmbed Entity="GasFilterFlipped" Rotation="90"/>
+<GuideEntityEmbed Entity="GasFilterFlipped" Rotation="90"/>
+<GuideEntityEmbed Entity="GasPipeTJunction" Rotation="180"/>
+<GuideEntityEmbed Entity="GasPipeTJunction" Rotation="180"/>
+<GuideEntityEmbed Entity="GasPipeTJunction" Rotation="270"/>
+</Box>
+<Box>
+<GuideEntityEmbed Entity="GasPort" Caption="провітрювати" Rotation="90"/>
+<GuideEntityEmbed Entity="GasPipeTJunction" Rotation="180"/>
+<GuideEntityEmbed Entity="GasPipeBend" Rotation="270"/>
+<GuideEntityEmbed Entity="GasPort" Caption="повітря в" Rotation="90"/>
+<GuideEntityEmbed Entity="GasPressurePump" Rotation="90"/>
+<GuideEntityEmbed Entity="GasPipeBend" Rotation="270"/>
+</Box>
+
+Не кожна мережа буде виглядати так, але, сподіваюся, цього достатньо, щоб дати вам основну суть того, як вона функціонує.
+
+Важливо зауважити, що зимовий одяг (та костюми) зроблять кріогенне лікування менш ефективним або зовсім неефективним. Обов’язково зніміть холодний профілактичний одяг перед розміщенням людей у ​​контейнері.
+
+## Використання Pod
+Коли все буде налаштовано, вам знадобляться спеціальні ліки, кріохімічні речовини.
+Вони рівномірно лікують типи ушкоджень, коли пацієнт охолоджений, і їх можна вводити попередньо (за допомогою таблетки) або завантажувати в камеру безпосередньо за допомогою склянки.
+Зауважте, що пацієнти не почнуть одужувати, поки не охолонуть до відповідної температури, можливо, варто трохи почекати, перш ніж поміщати склянку всередину.
+Кріохімічні речовини, такі як Оппорозидон і Нетінадон, можуть навіть скасувати гниття на тілах, а Некрозол може зцілити всі типи пошкоджень на мертвих тілах.
+
+## Додаткова інформація:
+Стандартний тиск для газового насоса становить 100,325 кПа. Кріоксадон працює при температурі тіла нижче 213 К, але стандартною практикою є встановлення температури морозильника на 100 К для швидшого заморожування.
+
+<GuideReagentEmbed Reagent="Cryoxadone"/>
+<GuideReagentEmbed Reagent="Doxarubixadone"/>
+<GuideReagentEmbed Reagent="Aloxadone"/>
+<GuideReagentEmbed Reagent="Traumoxadone"/>
+<GuideReagentEmbed Reagent="Stelloxadone"/>
+<GuideReagentEmbed Reagent="Leporazine"/>
+<GuideReagentEmbed Reagent="Necrosol"/>
+<GuideReagentEmbed Reagent="Opporozidone"/>
+<GuideReagentEmbed Reagent="Netinadone"/>
+<GuideReagentEmbed Reagent="Photoxadone"/>
+
+## Пірогені:
+Сумно відома сестра Cryogenic, Pyrogenics, працює зворотно до Cryogenics. Для роботи їм потрібна температура тіла до 343,3 K.
+На відміну від холоду для кріогенників, кріопробірки не запобігають пошкодженню тепла, накопиченому через підвищену температуру тіла. Щоб пом’якшити це, усі пірогенні хімічні речовини зцілюють додаткову кількість тепла.
+Деякі види нагріваються легше, деякі повільніше.
+
+<GuideReagentEmbed Reagent="Pyroxadone"/>
+<GuideReagentEmbed Reagent="Natusixadone"/>
+<GuideReagentEmbed Reagent="Ardthyrnkole"/>
+
+</Document>

@@ -1,0 +1,33 @@
+<Document>
+  # Види
+
+  Nanotrasen використовує різні види розумних.
+
+  <Box>
+  <GuideEntityEmbed Entity="AppearanceArachnid" Caption="Павукоподібні"/>
+  <GuideEntityEmbed Entity="AppearanceDiona" Caption="Діона"/>
+  <GuideEntityEmbed Entity="AppearanceHuman" Caption="Людина"/>
+  </Box>
+  <Box>
+  <GuideEntityEmbed Entity="AppearanceMoth" Caption="Метелик"/>
+  <GuideEntityEmbed Entity="AppearanceReptilian" Caption="Рептилія"/>
+  <GuideEntityEmbed Entity="AppearanceSlimePerson" Caption="Слизова людина"/>
+  <GuideEntityEmbed Entity="AppearanceVox" Caption="Vox"/>
+  </Box>
+
+  # Спеціальні види Delta-V
+  <Box>
+    <GuideEntityEmbed Entity="AppearanceVulpkanin" Caption="Вульпканін"/>
+    <GuideEntityEmbed Entity="AppearanceFelinid" Caption="Фелінід"/>
+    <GuideEntityEmbed Entity="AppearanceHarpy" Caption="Гарпія"/>
+    <GuideEntityEmbed Entity="AppearanceOni" Caption="Оні"/>
+    <GuideEntityEmbed Entity="AppearanceRodentia" Caption="Гризуни"/>
+    </Box>
+    <Box>
+    <GuideEntityEmbed Entity="AppearanceChitinid" Caption="Хітинід"/>
+    <GuideEntityEmbed Entity="AppearanceFeroxi" Caption="Feroxi"/>
+    <GuideEntityEmbed Entity="AppearanceKitsune" Caption="Кіцуне"/>
+    <GuideEntityEmbed Entity="AppearanceAllulalo" Caption="Allulalo"/>
+    <GuideEntityEmbed Entity="AppearanceShadekin" Caption="Шадекін"/>
+  </Box>
+</Document>
