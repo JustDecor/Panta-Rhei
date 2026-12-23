@@ -1,6 +1,6 @@
 
 ## Infest Messages
-cortical-borer-has-host = У вас уже є носій.
+cortical-borer-has-host = У вас вже є носій.
 cortical-borer-host-already-infested = {THE($target)} вже заражено.
 cortical-borer-invalid-host = {THE($target)} не є придатним носієм.
 cortical-borer-face-covered = Обличчя {THE($target)} закрите.

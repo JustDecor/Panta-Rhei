@@ -27,7 +27,7 @@ cmd-replay-set-time-hint = Тік або проміжок часу (ГГ:ХХ:С
 cmd-replay-error-time = "{$time}" не є цілим числом або проміжком часу.
 cmd-replay-error-args = Неправильна кількість аргументів.
 cmd-replay-error-no-replay = Наразі жоден запис не відтворюється.
-cmd-replay-error-already-loaded = Запис уже завантажено.
+cmd-replay-error-already-loaded = Запис вже завантажено.
 cmd-replay-error-run-level = Не можна завантажити запис, поки ви підключені до сервера.
 
 cmd-replay-toggle-screenshot-mode-desc = Перемикає режим скриншота для записів, приховуючи віджет керування записом.

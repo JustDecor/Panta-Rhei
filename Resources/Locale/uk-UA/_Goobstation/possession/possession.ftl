@@ -6,7 +6,7 @@ possession-fail-ghost = Тут немає розуму, яким ви могли
 possession-fail-temporary = Тут немає розуму, яким ви могли б заволодіти!
 possession-fail-target-dead = Тут немає розуму, яким ви могли б заволодіти!
 possession-fail-target-shielded = Набридливий щит заважає вам проникнути в їхній розум!
-possession-fail-target-already-possessed = Хтось інший уже заволодів цим розумом...
+possession-fail-target-already-possessed = Хтось інший вже заволодів цим розумом...
 possession-fail-target-chaplain = Свята сила не дозволяє вам заволодіти цією ціллю!
 
 possession-popup-others = Кінцівки {$target} викривляються дивним чином, а {POSS-ADJ($target)} очі закочуються назад у {POSS-ADJ($target)} голові.

@@ -21,9 +21,6 @@ autodoc-error-hand-full = МАНІПУЛЯТОР ПРЕДМЕТІВ ЗАЙНЯТ
 autodoc-error-storage-full = ЛІТКИ ДЛЯ ПРЕДМЕТІВ ЗАПОВНЕНІ
 autodoc-error-patient-unsedated = ПАЦІЄНТ ПОТРЕБУЄ СЕДАЦІЇ
 
-# These intentionally have russian alongside them for ostranauts-like aesthetic.
-# If you are a russian fork, these don't need translating :)
-# Если вы являетесь русскоязычным форком, то они не нуждаются в переводе :)
 autodoc-title = АВТОДОК MK.XIV
 autodoc-create-program = НОВА ПРОГРАМА
 autodoc-program-title = НАЗВА ПРОГРАМИ

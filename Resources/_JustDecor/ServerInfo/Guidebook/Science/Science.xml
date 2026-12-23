@@ -4,12 +4,12 @@
 [color=#c96dbf]Епістеміка[/color], яку часто називають дослідженнями та розробками, — це робота, яка складається як із генерування дослідницьких точок для розблокування нових технологій, так і з використання цих технологій для виробництва нових предметів на токарних верстатах для допомоги станції.
 
 ## Персонал
-Персонал [color=#c96dbf]Epistemics[/color] складається з асистентів-дослідників, науковців, капелана, архіваріуса та псіонічного Богомола. [color=#c96dbf]Епістемікою[/color] керує Mystagogue.
+Персонал [color=#c96dbf]епістеміки[/color] складається з асистентів-дослідників, науковців, капелана, архіваріуса та псіонічного Богомола. [color=#c96dbf]Епістемікою[/color] керує Містагог.
 
 <!--Delta V: Renamed Research Director to Mystagouge-->
   <Box>
    <GuideEntityEmbed Entity="ToyFigurineScientist" Caption="науковець"/>
-   <GuideEntityEmbed Entity="ToyFigurineResearchDirector" Caption="Mystagouge"/>
+   <GuideEntityEmbed Entity="ToyFigurineResearchDirector" Caption="Містагог"/>
    <GuideEntityEmbed Entity="ToyFigurineChaplain" Caption="Капелан"/>
    <GuideEntityEmbed Entity="ToyFigurineLibrarian" Caption="Архіваріус"/>
   </Box>

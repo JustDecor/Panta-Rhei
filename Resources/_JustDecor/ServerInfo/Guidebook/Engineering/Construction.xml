@@ -19,7 +19,7 @@
   Розміщуючи «будівельний привид» десь у світі, натисніть [color=yellow][bold][keybind="EditorRotateObject"][/bold][/color], щоб повернути привида за годинниковою стрілкою.
   Якщо ви створюєте дзеркальний компонент (наприклад, газові змішувачі/фільтри), ви можете натиснути [color=yellow][bold][keybind="EditorFlipObject"][/bold][/color], щоб перевернути привид.
 
-  Ви також можете використовувати [color=yellow][bold][keybind="RotateObjectClockwise"][/bold][/color] і [color=yellow][bold][keybind="RotateObjectCounterclockwise"][/bold][/color], щоб обертати об’єкт за або проти годинникової стрілки, якщо він уже створений, доки він не закріплений (розірваний).
+  Ви також можете використовувати [color=yellow][bold][keybind="RotateObjectClockwise"][/bold][/color] і [color=yellow][bold][keybind="RotateObjectCounterclockwise"][/bold][/color], щоб обертати об’єкт за або проти годинникової стрілки, якщо він вже створений, доки він не закріплений (розірваний).
 
 
 
