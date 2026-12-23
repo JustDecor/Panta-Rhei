@@ -5,7 +5,7 @@ id-lock-examined-info = Проведіть ID власника або викор
 
 id-lock-fail-locked = {CAPITALIZE($ent)} заблокований ID!
 id-lock-fail-disabled = Замок дзижчить без ефекту.
-id-lock-fail-access-no-match = ID не співпадає!
+id-lock-fail-access-no-match = ID не збігається!
 id-lock-fail-must-be-locked = Спочатку потрібно заблокувати.
 id-lock-fail-requires-master = Вам потрібно використати головне ID, щоб повторно активувати замок.
 

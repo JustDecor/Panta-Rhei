@@ -10,7 +10,7 @@ marking-HumanHairAfropuffRight = Афро-пуф (правий)
 
 marking-HumanHairArabicGathered = Арабська зібрана
 
-marking-HumanHairBraidedExtension = Плетене нарощення
+marking-HumanHairBraidedExtension = Плетене нарощування
 
 marking-HumanHairBuzzhawk = Базз-яструб
 

@@ -157,7 +157,7 @@ ghost-role-information-closet-skeleton-name = Скелет із шафи
 ghost-role-information-closet-skeleton-description = Ви, мабуть, один із найстаріших членів станції! Поверніть свою стару роботу або спричиніть хаос! Світ належить вам формувати.
 
 ghost-role-information-remilia-name = Ремілія, фаміл'яр капелана
-ghost-role-information-remilia-description = Слідкуйте за капеланом і слухайтесь його. Їжте фрукти. Голосно верещіть людям у вуха і списуйте це на ехолокацію.
+ghost-role-information-remilia-description = Стежте за капеланом і слухайтесь його. Їжте фрукти. Голосно верещіть людям у вуха і списуйте це на ехолокацію.
 
 ghost-role-information-cerberus-name = Цербер, Злий Фамільяр
 ghost-role-information-cerberus-description = Слухайся свого господаря. Поширювати хаос.

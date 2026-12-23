@@ -2,7 +2,7 @@ thaven-mood-secret-moods-name = Тримати емоції в таємниці
 thaven-mood-secret-moods-desc = Ваші емоції — сувора таємниця, яку ніколи не можна розкривати нікому.
 
 thaven-mood-no-modern-medicine-name = Відмова від сучасної медицини
-thaven-mood-no-modern-medicine-desc = Ви не схвалюєте сучасну медицину і повинні по можливості уникати лікування нею.
+thaven-mood-no-modern-medicine-desc = Ви не схвалюєте сучасну медицину і повинні за можливості уникати лікування нею.
 
 thaven-mood-department-disapproval-name = Несхвалення відділу {$department}
 thaven-mood-department-disapproval-desc = Ви не схвалюєте {$department} та всіх, хто там працює (окрім себе, якщо застосовно).
@@ -85,7 +85,7 @@ thaven-mood-food-restrict-desc = Ви можете їсти лише {$food ->
 }.
 
 thaven-mood-claustrophobic-name = Клаустрофобія
-thaven-mood-claustrophobic-desc = Маленькі кімнати викликають у вас сильний дискомфорт. По можливості уникайте їх і перебудовуйте робоче місце.
+thaven-mood-claustrophobic-desc = Маленькі кімнати викликають у вас сильний дискомфорт. За можливості уникайте їх і перебудовуйте робоче місце.
 
 thaven-mood-agoraphobic-name = Агорафобія
 thaven-mood-agoraphobic-desc = Відкриті простори викликають дискомфорт. Намагайтеся перетворювати їх на компактні, ефективні модульні кімнати.

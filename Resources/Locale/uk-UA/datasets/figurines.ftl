@@ -86,7 +86,7 @@ figurines-chemist-6 = Адреналін? Хіба ти не казав, що ц
 figurines-chemist-7 = Пігулки тут!
 figurines-chemist-8 = З юридичної точки зору, це не бомба, поки не змішати обидві склянки.
 
-figurines-doctor-1 = Пацієнт уже мертвий!
+figurines-doctor-1 = Пацієнт вже мертвий!
 figurines-doctor-2 = РОЗРЯД!
 figurines-doctor-3 = Пилка робить БРРР.
 figurines-doctor-4 = Лишився всього тиждень...

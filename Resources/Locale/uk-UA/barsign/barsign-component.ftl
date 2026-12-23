@@ -42,7 +42,7 @@ barsign-prototype-description-combo-cafe = Відомі у всій систем
 
 ## The Ale Nath
 barsign-prototype-name-ale-nath = Бар Лектора
-barsign-prototype-description-ale-nath = Здається, що за вами хтось слідкує.
+barsign-prototype-description-ale-nath = Здається, що за вами хтось стежить.
 
 ## The Net
 barsign-prototype-name-the-net = Сітка
@@ -86,7 +86,7 @@ barsign-prototype-description-goose = Пийте, поки не знудить �
 
 ## The Engine Change
 barsign-prototype-name-enginechange = Зміна Двигуна
-barsign-prototype-description-enginechange = До цих пір чекаю.
+barsign-prototype-description-enginechange = Досі чекаю.
 
 ## 4 The Emprah
 barsign-prototype-name-emprah = За Імператора!

@@ -5,5 +5,5 @@ advertisement-nanomed-4 = Натуральні хімікати!
 advertisement-nanomed-5 = Ці речі рятують життя.
 advertisement-nanomed-6 = А ти не хочеш?
 advertisement-nanomed-7 = Пінг!
-advertisement-nanomed-8 = Слідкуйте за тим, щоб людей не передозувати!
+advertisement-nanomed-8 = Стежте за тим, щоб людей не передозувати!
 advertisement-nanomed-9 = Передозуйте людей!

@@ -5,7 +5,7 @@ chatsan-word-2 = omfg
 chatsan-replacement-2 = о мій боже, бляха
 
 chatsan-word-3 = ong
-chatsan-replacement-3 = клянусь богом
+chatsan-replacement-3 = присягаюся богом
 
 chatsan-word-4 = втф
 chatsan-replacement-4 = якого біса
@@ -131,13 +131,13 @@ chatsan-word-47 = cya
 chatsan-replacement-47 = побачимось
 
 chatsan-word-48 = rn
-chatsan-replacement-48 = прямо зараз
+chatsan-replacement-48 = просто зараз
 
 chatsan-word-49 = atm
-chatsan-replacement-49 = на даний момент
+chatsan-replacement-49 = наразі
 
 chatsan-word-50 = istg
-chatsan-replacement-50 = клянусь богом
+chatsan-replacement-50 = присягаюся богом
 
 chatsan-word-51 = rq
 chatsan-replacement-51 = дуже швидко
@@ -179,7 +179,7 @@ chatsan-word-63 = yk
 chatsan-replacement-63 = ти знаєш
 
 chatsan-word-64 = istfg
-chatsan-replacement-64 = клянусь чортовим богом
+chatsan-replacement-64 = присягаюся чортовим богом
 
 chatsan-word-65 = idgaf
 chatsan-replacement-65 = мені абсолютно байдуже
