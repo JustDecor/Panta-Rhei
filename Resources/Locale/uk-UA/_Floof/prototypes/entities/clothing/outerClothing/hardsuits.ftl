@@ -1,166 +1,166 @@
-ent-ClothingOuterHardsuitSecTech = FPA-41SE - "Araa" Tacsuit
-    .desc = A sturdy tactical combat engineer hardsuit mass-produced by Five-Points Armory, commonly found on Combat Engineers galaxy-wide. The tags on the suit indicate that its specially rated for radiation protection and mild to moderate amounts of physical trauma and thermal damage. It feels heavy.
+ent-ClothingOuterHardsuitSecTech = FPA-41SE - «Araa», тактичний костюм
+    .desc = Міцний тактичний скафандр бойового інженера, який масово випускає Five-Points Armory; його часто носять бойові інженери по всій галактиці. Бірки вказують, що він розрахований на радіаційний захист і на легкі та середні фізичні й термічні ушкодження. Він важкий.
 
-ent-ClothingOuterHardsuitMystagogue = NT-46EC - "Seraphim" Research Hardsuit
-    .desc = The next tier in NanoTrasen's R&D Department. While this provides the exact same protections as the NT-45EC, it uses experimental bluespace technology to fit into smaller spaces rather than just folding into them, allowing for more stylish armor and even a labcoat to fit on it with a slimmer and sleeker build than the NT-45EC. The labels on the hardsuit claim that it's near-immune to explosions, heat, and radiation. It feels heavy.
+ent-ClothingOuterHardsuitMystagogue = NT-46EC - «Seraphim», науковий скафандр
+    .desc = Наступний рівень науково-дослідного відділу NanoTrasen. Захист той самий, що в NT-45EC, але експериментальна блюспейс-технологія дає змогу вміщати його в менші об'єми, а не просто складати. Тому броня стильніша, і навіть халат влазить — усе це тонше й акуратніше за NT-45EC. Бірки стверджують, що він майже не боїться вибухів, тепла й радіації. Він важкий.
 
-ent-ClothingOuterHardsuitMystagogueLabcoat = NT-46EC - "Seraphim" Research Hardsuit
+ent-ClothingOuterHardsuitMystagogueLabcoat = NT-46EC - «Seraphim», науковий скафандр
 
-ent-ClothingOuterHardsuitERTCentcomm = NT-444CC - "Ophanim" Tacsuit
-    .desc = A highly advanced tactical combat hardsuit adorned in green and gold used by Central Command Officers. It is branded with the NanoTrasen logo and a strange-looking series number. The armor appears to be lined with a very sturdy alloy, and seems to be incredibly light.
+ent-ClothingOuterHardsuitERTCentcomm = NT-444CC - «Ophanim», тактичний костюм
+    .desc = Дуже досконалий тактичний бойовий скафандр у зелених і золотих кольорах, який носять офіцери Центрального командування. На ньому логотип NanoTrasen і дивний серійний номер. Броня ніби вкрита дуже міцним сплавом і здається неймовірно легкою.
 
-ent-ClothingOuterHardsuitAtmos = HpI-19A - "Fotia" Hardsuit
-    .desc = A special hardsuit produced by Hephaestus Industries, used by Atmospheric Technicians in low-pressure environments. The label indicats that it's rated for high thermal exposure. It feels rather heavy.
+ent-ClothingOuterHardsuitAtmos = HpI-19A - «Fotia», скафандр
+    .desc = Спеціальний скафандр від Hephaestus Industries для атмосферних техніків у середовищах низького тиску. Бірка вказує, що він розрахований на сильне теплове навантаження. Він досить важкий.
 
-ent-ClothingOuterHardsuitEngineering = HpI-19E - "Lampsi" Hardsuit
-    .desc = A standard-issue hardsuit produced by Hephaestus Industries, used by Engineers in low-pressure environments. The label indicates that it's rated for moderate radiation exposure. It feels rather heavy.
+ent-ClothingOuterHardsuitEngineering = HpI-19E - «Lampsi», скафандр
+    .desc = Стандартний скафандр від Hephaestus Industries для інженерів у середовищах низького тиску. Бірка вказує, що він розрахований на середнє радіаційне навантаження. Він досить важкий.
 
-ent-ClothingOuterHardsuitSpatio = HpI-20LS - "Kriti" Hardsuit
-    .desc = A sturdy hardsuit produced by Hephaestus Industries, designed for salvaging work in low-pressure environments. The label indicates it's rated for moderate amounts of radiation exposure. It feels somewhat light.
+ent-ClothingOuterHardsuitSpatio = HpI-20LS - «Kriti», скафандр
+    .desc = Міцний скафандр від Hephaestus Industries для утилізаційних робіт у середовищах низького тиску. Бірка вказує, що він розрахований на середнє радіаційне навантаження. Він досить легкий.
 
-ent-ClothingOuterHardsuitSalvage = HpI-20LM - "Lavrion" Hardsuit
-    .desc = A sturdy hardsuit produced by Hephaestus Industries, designed for mining operations in low-pressure environments. The suit's labels indicate that it provides moderate protectsions from most damages. It feels heavy.
+ent-ClothingOuterHardsuitSalvage = HpI-20LM - «Lavrion», скафандр
+    .desc = Міцний скафандр від Hephaestus Industries для шахтарських робіт у середовищах низького тиску. Бірки вказують, що він дає середній захист від більшості ушкоджень. Він важкий.
 
-ent-ClothingOuterHardsuitGoliath = HpI-20LS (M) - "Kriti-Goliath" Hardsuit
-    .desc = A standard Hephaestus Industries HpI-20LS "Kriti" hardsuit modified with layers of hard, chitinous plates harvested from goliaths, boosting its protection. It feels somewhat light.
+ent-ClothingOuterHardsuitGoliath = HpI-20LS (M) - «Kriti-Goliath», скафандр
+    .desc = Стандартний скафандр Hephaestus Industries HpI-20LS «Kriti», доопрацьований шарами твердих хітинових пластин, знятих із голиафів, що підсилює захист. Він досить легкий.
 
-ent-ClothingOuterHardsuitMaxim = FPA/HpI-18ELS "Maxim" Tacsuit
-    .desc = An old tactical combat hardsuit produced by Hephaestus Industries in cooperation with Five-Points Armory. It feels very sturdy yet also weightless, and strangely ominous. On one of the breastplates it has "Fire. Heat. These things forge great weapons, they also forge great salvagers." written in what appears to be dried oil and blood.
+ent-ClothingOuterHardsuitMaxim = FPA/HpI-18ELS «Maxim», тактичний костюм
+    .desc = Старий тактичний бойовий скафандр від Hephaestus Industries у співпраці з Five-Points Armory. Він дуже міцний, але невагомий і чомусь зловісний. На одній із нагрудних пластин висохлою олією та кров'ю написано: «Вогонь. Жар. Вони кують велику зброю, вони кують і великих утилізаторів».
 
-ent-ClothingOuterHardsuitSecurity = FPA-83S - "Baghatur" Tacsuit
-    .desc = A sturdy, if outdated, tactical combat hardsuit mass-produced by Five-Points Armory, once commonly used by the NanoTrasen Security Force. The tags on the suit indicate that it's rated for moderate amounts of physical and explosive damage. It feels heavy.
+ent-ClothingOuterHardsuitSecurity = FPA-83S - «Baghatur», тактичний костюм
+    .desc = Міцний, хоч і застарілий, тактичний бойовий скафандр масового випуску від Five-Points Armory; колись його часто носили сили безпеки NanoTrasen. Бірки вказують, що він розрахований на середні фізичні й вибухові ушкодження. Він важкий.
 
-ent-ClothingOuterHardsuitBrigmedic = FPA-84SM - "Tsagaan" Tacsuit
-    .desc = A sturdy, if outdated, tactical hardsuit mass-produced by Five-Points Armory, once commonly used by Corpsmen in the NanoTrasen Security Force. The tags on the suit indicate that it's rated for moderate amounts of physical and explosion damage. It feels heavy.
+ent-ClothingOuterHardsuitBrigmedic = FPA-84SM - «Tsagaan», тактичний костюм
+    .desc = Міцний, хоч і застарілий, тактичний скафандр масового випуску від Five-Points Armory; колись його часто носили медики сил безпеки NanoTrasen. Бірки вказують, що він розрахований на середні фізичні й вибухові ушкодження. Він важкий.
 
-ent-ClothingOuterHardsuitWarden = FPA-92SW - "Sulde" Tacsuit
-    .desc = A specialized, if outdated, tactical combat hardsuit produced by Five-Points Armory, once commonly used by Wardens on NanoTrasen Stations. The tags on the suit indicate that it's rated for moderate amounts of physical and explosive damage. It feels rather heavy.
+ent-ClothingOuterHardsuitWarden = FPA-92SW - «Sulde», тактичний костюм
+    .desc = Спеціалізований, хоч і застарілий, тактичний бойовий скафандр від Five-Points Armory; колись його часто носили наглядачі на станціях NanoTrasen. Бірки вказують, що він розрахований на середні фізичні й вибухові ушкодження. Він досить важкий.
 
-ent-ClothingOuterHardsuitCap = NT-42C - "Tengri" Tacsuit
-    .desc = A formal, tactical combat hardsuit, made in collaboration by NanoTrasen's R&D Department with Five-Points Armory for Station Commanders. The labels indicate that it provides protection against most forms of damage. It feels somewhat light.
+ent-ClothingOuterHardsuitCap = NT-42C - «Tengri», тактичний костюм
+    .desc = Офіційний тактичний бойовий скафандр, створений науково-дослідним відділом NanoTrasen разом із Five-Points Armory для командирів станцій. Бірки вказують, що він захищає від більшості видів ушкоджень. Він досить легкий.
 
-ent-ClothingOuterHardsuitEngineeringWhite = HpI-24EC - "Daedalus" Hardsuit
-    .desc = A specialized hardsuit produced by Hephaestus Industries, often purchased for use by various corporations' Chief Engineers in low-pressure environments. The labels indicate that it's rated for extreme radiation and exotic particle exposure. It feels somewhat light.
+ent-ClothingOuterHardsuitEngineeringWhite = HpI-24EC - «Daedalus», скафандр
+    .desc = Спеціальний скафандр від Hephaestus Industries, який часто купують для головних інженерів різних корпорацій для роботи в середовищах низького тиску. Бірки вказують, що він розрахований на екстремальну радіацію та екзотичні частинки. Він досить легкий.
 
-ent-ClothingOuterHardsuitMedical = ZhP-25MC - "Okuninushi" Hardsuit
-    .desc = A hardsuit produced by Zeng-hu Pharmaceuticals, often purchased for use by various corporations' Chief Medical Officers. The labels indicate that it protects against damage from most chemical spills. It feels incredibly light.
+ent-ClothingOuterHardsuitMedical = ZhP-25MC - «Okuninushi», скафандр
+    .desc = Скафандр від Zeng-hu Pharmaceuticals, який часто купують для головних лікарів різних корпорацій. Бірки вказують, що він захищає від більшості хімічних розливів. Він неймовірно легкий.
 
-ent-ClothingOuterHardsuitRd = NT-45EC - "Sophia" Research Hardsuit
-    .desc = The magnum opus of NanoTrasen's R&D Department. The labels on the hardsuit claim that it's near-immune to explosions, heat, and radiation. It can also somehow shrink to fit inside a duffel bag. It feels heavy.
+ent-ClothingOuterHardsuitRd = NT-45EC - «Sophia», науковий скафандр
+    .desc = Головний витвір науково-дослідного відділу NanoTrasen. Бірки стверджують, що він майже не боїться вибухів, тепла й радіації. Ще він чомусь стискається так, що влазить у спортивну сумку. Він важкий.
 
-ent-ClothingOuterHardsuitSecurityRed = FPA-98SC - "Dayicin" Tacsuit
-    .desc = A top-of-the-line, if outdated, tactical combat hardsuit produced by Five-Points Armory. Once commonly used by NanoTrasen Security Commanders. The tags on the suit indicate that it's rated for moderate amounts of physical and explosive damage. It feels somewhat light.
+ent-ClothingOuterHardsuitSecurityRed = FPA-98SC - «Dayicin», тактичний костюм
+    .desc = Найкращий, хоч і застарілий, тактичний бойовий скафандр від Five-Points Armory. Колись його часто носили командири безпеки NanoTrasen. Бірки вказують, що він розрахований на середні фізичні й вибухові ушкодження. Він досить легкий.
 
-ent-ClothingOuterHardsuitLuxury = HpI-20LC - "Minos" Hardsuit
-    .desc = A modified mining hardsuit from Hephaestus Industries, adorned with purple fabric and gold metal. Made specifically by Hephaestus Industries for their Logistics Officers, with a graphene lining for added flexibility. The labels indicate that it provides slight protection against most forms of damage. It feels incredibly light.
+ent-ClothingOuterHardsuitLuxury = HpI-20LC - «Minos», скафандр
+    .desc = Доопрацьований шахтарський скафандр від Hephaestus Industries, оздоблений фіолетовою тканиною та золотим металом. Його виготовила Hephaestus Industries спеціально для своїх логістичних офіцерів, із графеновою підкладкою для гнучкості. Бірки вказують, що він дає невеликий захист від більшості ушкоджень. Він неймовірно легкий.
 
-ent-ClothingOuterHardsuitSyndie = CSA-51O - "Shanlin" Tacsuit
-    .desc = A tactical combat hardsuit producted by the Cybersun Armaments Corporation, painted in a blood red. The suit's tags indicate that it provides moderate protection against most forms of damage. It feels incredibly light.
+ent-ClothingOuterHardsuitSyndie = CSA-51O - «Shanlin», тактичний костюм
+    .desc = Тактичний бойовий скафандр від Cybersun Armaments Corporation, пофарбований у криваво-червоний. Бірки вказують, що він дає середній захист від більшості ушкоджень. Він неймовірно легкий.
 
-ent-ClothingOuterHardsuitSyndieMedic = CSA-51OM - "Zhongyao" Tacsuit
-    .desc = A tactical combat hardsuit produced by the Cybersun Armaments Corporation. It's painted in a blood red on one half, the other bearing galactic standard medical markings. The tags on the suit indicate it provides moderate protection against most forms of damage. It feels incredibly light.
+ent-ClothingOuterHardsuitSyndieMedic = CSA-51OM - «Zhongyao», тактичний костюм
+    .desc = Тактичний бойовий скафандр від Cybersun Armaments Corporation. Одна половина пофарбована в криваво-червоний, на іншій — галактичні медичні позначки. Бірки вказують, що він дає середній захист від більшості ушкоджень. Він неймовірно легкий.
 
-ent-ClothingOuterHardsuitSyndieElite = CSA-54OE - "Shiwei" Tacsuit
-    .desc = An "Elite" tactical combat hardsuit produced by the Cybersun Armaments Corporation. Unlike its siblings, it's painted in a jet black with blood red highlights. The suit's tags indicate it's rated for high radiation and thermal exposure, as well as significant explosive protection and moderate physical trauma protection. It feels incredibly light.
+ent-ClothingOuterHardsuitSyndieElite = CSA-54OE - «Shiwei», тактичний костюм
+    .desc = «Елітний» тактичний бойовий скафандр від Cybersun Armaments Corporation. На відміну від родичів, він пофарбований у чорний із криваво-червоними акцентами. Бірки вказують, що він розрахований на сильну радіацію й тепло, значний захист від вибухів і середній від фізичних травм. Він неймовірно легкий.
 
-ent-ClothingOuterHardsuitSyndieCommander = CSA-54OC - "Tianming" Tacsuit
-    .desc = A bulked up version of the CSA-51O - "Shanlin" Tacsuit, purpose-built for the Commander of a Syndicate Operative squad by the Cybersun Armaments Corporation. It boasts significantly improved armor for those deadly front-lines firefights, the tags indicating that it protects greatly against all forms of damage. This one has been painted in a blood red, and feels incredibly light.
+ent-ClothingOuterHardsuitSyndieCommander = CSA-54OC - «Tianming», тактичний костюм
+    .desc = Посилений варіант CSA-51O «Shanlin», створений Cybersun Armaments Corporation спеціально для командира загону оперативників Синдикату. Має значно кращу броню для смертельних боїв на передовій; бірки вказують на сильний захист від усіх видів ушкоджень. Цей пофарбований у криваво-червоний і неймовірно легкий.
 
-ent-ClothingOuterHardsuitJuggernaut = CSA-80OUA - "Guan Yu" Tacsuit
-    .desc = The pride and joy of the Cybersun Armaments Corporation, named after an ancient Solarian God of War. Commonly referred to as a "Juggernaut" suit throughout the Galaxy. Matching its bulky appearance, it protects extremely well against all forms of damage. It feels VERY heavy.
+ent-ClothingOuterHardsuitJuggernaut = CSA-80OUA - «Guan Yu», тактичний костюм
+    .desc = Гордість Cybersun Armaments Corporation, названа на честь давнього соларійського бога війни. У галактиці його зазвичай називають костюмом «Джаггернаут». Відповідно до масивного вигляду він надзвичайно добре захищає від усіх видів ушкоджень. Він ДУЖЕ важкий.
 
-ent-ClothingOuterHardsuitWizard = WZD-84 - "Mana" Tacsuit
-    .desc = A bizarre gem-encrusted suit famously used by members of the Wizard Federation in their operations. Contrary to its appearance, it can protect its wearer from space and moderate amounts of physical trauma. It feels somewhat light.
+ent-ClothingOuterHardsuitWizard = WZD-84 - «Mana», тактичний костюм
+    .desc = Дивний костюм, оздоблений самоцвітами; його відомо за операціями Федерації чарівників. Попри вигляд, він захищає власника від космосу та середніх фізичних травм. Він досить легкий.
 
-ent-ClothingOuterHardsuitDeathsquad = TSN-M100 - "Orion" Tacsuit
-    .desc = A highly-advanced, top-of-the-line tactical combat hardsuit branded with the TSN insignia and a strange-looking series number. You can barely make out the characters "" written on it. The armor appears to be lined with an exceptionally sturdy alloy, and doesn't seem to have any weight, either.
+ent-ClothingOuterHardsuitDeathsquad = TSN-M100 - «Orion», тактичний костюм
+    .desc = Дуже досконалий, найкращий тактичний бойовий скафандр із знаком TSN і дивним серійним номером. Ледве видно символи «», написані на ньому. Броня ніби вкрита винятково міцним сплавом і не має ваги.
 
-ent-ClothingOuterHardsuitCBURN = NT-444-CBRN - "Jophiel" Tacsuit
-    .desc = A tactical combat hardsuit used by the CBURN division of the Emergency Response Team, branded with the NanoTrasen logo and a strange-looking series number. The armor appears to be lined with a rather plain but sturdy alloy. It doesn't seem to have any weight.
+ent-ClothingOuterHardsuitCBURN = NT-444-CBRN - «Jophiel», тактичний костюм
+    .desc = Тактичний бойовий скафандр підрозділу CBURN групи екстреного реагування, з логотипом NanoTrasen і дивним серійним номером. Броня ніби вкрита простим, але міцним сплавом. Він не має ваги.
 
-ent-ClothingOuterHardsuitSanta = DNK-31 - "Jolly" Hardsuit
-    .desc = A festive hardsuit produced by Donk Co. for their limited-time celebratory evides. It provides protection for its jolly gift-giver to sleighride safely in space without worrying about asteroid strikes. It feels incredibly light.
+ent-ClothingOuterHardsuitSanta = DNK-31 - «Jolly», скафандр
+    .desc = Святковий скафандр від Donk Co. для їхньої обмеженої святкової серії. Він захищає веселого дарувальника, щоб той безпечно катався в космосі й не боявся астероїдів. Він неймовірно легкий.
 
-ent-ClothingOuterHardsuitPilot = RI-4202 - "Icarus" Piloting Hardsuit
-    .desc = A hardsuit tailored for pilots, and also Robust Industries' first and only hardsuit on the market. The tags indicate it protects from high radiation exposure, mild physical trauma, and mild chemical spills. It feels somewhat light.
+ent-ClothingOuterHardsuitPilot = RI-4202 - «Icarus», пілотський скафандр
+    .desc = Скафандр, створений для пілотів, а також перший і єдиний скафандр Robust Industries на ринку. Бірки вказують на захист від сильної радіації, легких фізичних травм і легких хімічних розливів. Він досить легкий.
 
-ent-ClothingOuterHardsuitCybersunStealth = CSA-91OX "Èguǐ" Stealthsuit
-    .desc = A stealthsuit reverse-engineered from Spider Clan technology by the Cybersun Armaments Corporation. The armor appears to be lined with a resonating alloy, reducing its effectiveness but allowing it to go invisible while standing still. It doesn't seem to have any weight.
+ent-ClothingOuterHardsuitCybersunStealth = CSA-91OX «Èguǐ», стелс-костюм
+    .desc = Стелс-костюм, зворотно розроблений Cybersun Armaments Corporation на основі технологій клану Павука. Броня ніби вкрита резонансним сплавом, що знижує її ефективність, але дає змогу ставати невидимим, стоячи на місці. Він не має ваги.
 
-ent-ClothingOuterHardsuitSurgeonGeneral = NT-444SG - "Jegudiel" Hardsuit
-    .desc = An advanced medical hardsuit made for the Surgeon General. It is branded with the NanoTrasen logo and a strange-looking series number. The armor appears to be lined with a very sturdy alloy, and it feels incredibly light.
+ent-ClothingOuterHardsuitSurgeonGeneral = NT-444SG - «Jegudiel», скафандр
+    .desc = Досконалий медичний скафандр для генерального хірурга. На ньому логотип NanoTrasen і дивний серійний номер. Броня ніби вкрита дуже міцним сплавом, і він неймовірно легкий.
 
-ent-ClothingOuterHardsuitFreelancerLegion = FLC-03A - "Legion" Freelancer Softsuit
-    .desc = A Freelancer Cooperative-made softsuit with labels that claim it's protective against moderate physical trauma. There's a patch that reads "You ask if its reliable? We say a ton" on the right arm.
+ent-ClothingOuterHardsuitFreelancerLegion = FLC-03A - «Legion», м'який костюм Freelancer
+    .desc = М'який костюм виробництва Freelancer Cooperative; бірки стверджують, що він захищає від середніх фізичних травм. На правому рукаві нашивка: «Питаєте, чи він надійний? Кажемо: на тонну».
 
-ent-ClothingOuterHardsuitFreelancerPilot = FLC-02BT - "Pilot" Freelancer Softsuit
-    .desc = A Freelancer Cooperative-made softsuit with the bare minimum of thermal protection to be useful in space. There's a patch that reads "Maximum speed for minimal protection" on the right arm.
+ent-ClothingOuterHardsuitFreelancerPilot = FLC-02BT - «Pilot», м'який костюм Freelancer
+    .desc = М'який костюм виробництва Freelancer Cooperative з мінімальним тепловим захистом, щоб бути корисним у космосі. На правому рукаві нашивка: «Максимальна швидкість за мінімальний захист».
 
-ent-CrateSecurityAraaTacsuit = FPA-41SE - "Araa" Tacsuit Crate
-    .desc = Contains a single FPA-41SE - "Araa" Tacsuit. Requires Security access to open.
+ent-CrateSecurityAraaTacsuit = FPA-41SE - «Araa», ящик із тактичним костюмом
+    .desc = Містить один тактичний костюм FPA-41SE «Araa». Для відкриття потрібен доступ служби безпеки.
 
-ent-ClothingOuterHardsuitCombatStandard = FPA-85 - "Baghatur MK II" Tacsuit
-    .desc = A sturdy tactical combat hardsuit mass-produced by Five-Points Armory. The tags on the suit indicate that it's rated for moderate amounts of physical and explosive damage. It feels heavy.
+ent-ClothingOuterHardsuitCombatStandard = FPA-85 - «Baghatur MK II», тактичний костюм
+    .desc = Міцний тактичний бойовий скафандр масового випуску від Five-Points Armory. Бірки вказують, що він розрахований на середні фізичні й вибухові ушкодження. Він важкий.
 
-ent-ClothingOuterHardsuitCombatOfficer = FPA-85S - "Baghatur MK II" Tacsuit
-    .desc = A sturdy tactical combat hardsuit mass-produced by Five-Points Armory, painted with the colors of Station Security. The tags on the suit indicate that it's rated for moderate amounts of physical and explosive damage. It feels heavy.
+ent-ClothingOuterHardsuitCombatOfficer = FPA-85S - «Baghatur MK II», тактичний костюм
+    .desc = Міцний тактичний бойовий скафандр масового випуску від Five-Points Armory, пофарбований у кольори станційної безпеки. Бірки вказують, що він розрахований на середні фізичні й вибухові ушкодження. Він важкий.
 
-ent-ClothingOuterHardsuitCombatMedical = FPA-86 - "Tsagaan MK II" Tacsuit
-    .desc = A sturdy tactical combat medic hardsuit mass-produced by Five-Points Armory. The tags on the suit indicate that it's rated for moderate amounts of physical and explosive damage. It feels heavy.
+ent-ClothingOuterHardsuitCombatMedical = FPA-86 - «Tsagaan MK II», тактичний костюм
+    .desc = Міцний тактичний скафандр бойового медика масового випуску від Five-Points Armory. Бірки вказують, що він розрахований на середні фізичні й вибухові ушкодження. Він важкий.
 
-ent-ClothingOuterHardsuitCombatCorpsman = FPA-86SM - "Tsagaan MK II" Tacsuit
-    .desc = A sturdy tactical combat medic hardsuit mass-produced by Five-Points Armory, painted with the colors of Station Security and Medical staff. The tags on the suit indicate that it's rated for moderate amounts of physical and explosive damage. It feels heavy.
+ent-ClothingOuterHardsuitCombatCorpsman = FPA-86SM - «Tsagaan MK II», тактичний костюм
+    .desc = Міцний тактичний скафандр бойового медика масового випуску від Five-Points Armory, пофарбований у кольори станційної безпеки та медичного персоналу. Бірки вказують, що він розрахований на середні фізичні й вибухові ушкодження. Він важкий.
 
-ent-ClothingOuterHardsuitCombatRiot = FPA-93 - "Sulde MK II" Tacsuit
-    .desc = A specialized tactical combat hardsuit produced by Five-Points Armory. The tags on the suit indicate that it's rated for moderate amounts of physical and explosive damage. It feels EXTREMELY heavy.
+ent-ClothingOuterHardsuitCombatRiot = FPA-93 - «Sulde MK II», тактичний костюм
+    .desc = Спеціалізований тактичний бойовий скафандр від Five-Points Armory. Бірки вказують, що він розрахований на середні фізичні й вибухові ушкодження. Він НАДЗВИЧАЙНО важкий.
 
-ent-ClothingOuterHardsuitCombatWarden = FPA-93SW - "Sulde MK II" Tacsuit
-    .desc = A specialized tactical combat hardsuit produced by Five-Points Armory, painted with the colors of Station Security and Warden's rank markings. The tags on the suit indicate that it's rated for moderate amounts of physical and explosive damage. It feels EXTREMELY heavy.
+ent-ClothingOuterHardsuitCombatWarden = FPA-93SW - «Sulde MK II», тактичний костюм
+    .desc = Спеціалізований тактичний бойовий скафандр від Five-Points Armory, пофарбований у кольори станційної безпеки, зі знаками рангу наглядача. Бірки вказують, що він розрахований на середні фізичні й вибухові ушкодження. Він НАДЗВИЧАЙНО важкий.
 
-ent-ClothingOuterHardsuitCombatAdvanced = FPA-99 - "Dayicin MK II Tacsuit"
-    .desc = A top-of-the-line tactical combat hardsuit produced by Five-Points Armory. The tags on the suit indicate that it's rated for moderate amounts of physical and explosive damage. It feels somewhat light.
+ent-ClothingOuterHardsuitCombatAdvanced = FPA-99 - «Dayicin MK II», тактичний костюм
+    .desc = Найкращий тактичний бойовий скафандр від Five-Points Armory. Бірки вказують, що він розрахований на середні фізичні й вибухові ушкодження. Він досить легкий.
 
-ent-ClothingOuterHardsuitCombatHoS = FPA-99SC - "Dayicin MK II" Tacsuit
-    .desc = A top-of-the-line tactical combat hardsuit produced by Five-Points Armory, painted with the colors of Station Security and Commander's rank markings. The tags on the suit indicate that it's rated for moderate amounts of physical and explosive damage. It feels somewhat light.
+ent-ClothingOuterHardsuitCombatHoS = FPA-99SC - «Dayicin MK II», тактичний костюм
+    .desc = Найкращий тактичний бойовий скафандр від Five-Points Armory, пофарбований у кольори станційної безпеки, зі знаками рангу командира. Бірки вказують, що він розрахований на середні фізичні й вибухові ушкодження. Він досить легкий.
 
-ent-ClothingOuterHardsuitERTLeaderBase = NT-444EL - "Michael" Tacsuit
-    .desc = A highly-advanced tactical combat hardsuit used by Leaders of an Emergency Response Team. It's branded with the NanoTrasen logo and a strange-looking series number. The armor appears to be lined with a very sturdy alloy. It doesn't seem to have any weight.
+ent-ClothingOuterHardsuitERTLeaderBase = NT-444EL - «Michael», тактичний костюм
+    .desc = Дуже досконалий тактичний бойовий скафандр для керівників групи екстреного реагування. На ньому логотип NanoTrasen і дивний серійний номер. Броня ніби вкрита дуже міцним сплавом. Він не має ваги.
 
-ent-ClothingOuterHardsuitERTChaplainBase = NT-444EC - "Barachiel" Hardsuit
-    .desc = A highly-advanced tactical combat hardsuit used by Chaplains of an Emergency Response Team. It's branded with the NanoTrasen logo and a strange-looking series number. The armor appears to be lined with a very sturdy alloy. It feels VERY heavy.
+ent-ClothingOuterHardsuitERTChaplainBase = NT-444EC - «Barachiel», скафандр
+    .desc = Дуже досконалий тактичний бойовий скафандр для капеланів групи екстреного реагування. На ньому логотип NanoTrasen і дивний серійний номер. Броня ніби вкрита дуже міцним сплавом. Він ДУЖЕ важкий.
 
-ent-ClothingOuterHardsuitERTEngineerBase = NT-444EE - "Uriel" Hardsuit
-    .desc = A highly-advanced hardsuit used by Engineers of an Emergency Response team. It's branded with the NanoTrasen logo and a strange-looking series number. The armor appears to be lined with a somewhat sturdy alloy that is highly resistant to radiation and thermal exposure. It doesn't seem to have any weight.
+ent-ClothingOuterHardsuitERTEngineerBase = NT-444EE - «Uriel», скафандр
+    .desc = Дуже досконалий скафандр для інженерів групи екстрегеного реагування. На ньому логотип NanoTrasen і дивний серійний номер. Броня ніби вкрита досить міцним сплавом, що добре тримає радіацію й тепло. Він не має ваги.
 
-ent-ClothingOuterHardsuitERTMedicalBase = NT-444EM - "Raphael" Tacsuit
-    .desc = A highly-advanced tactical combat hardsuit used by Medics of an Emergency Response Team. It's branded with the NanoTrasen logo and a strange-looking series number. The armor appears to be lined with a sturdy alloy. It feels incredibly light.
+ent-ClothingOuterHardsuitERTMedicalBase = NT-444EM - «Raphael», тактичний костюм
+    .desc = Дуже досконалий тактичний бойовий скафандр для медиків групи екстреного реагування. На ньому логотип NanoTrasen і дивний серійний номер. Броня ніби вкрита міцним сплавом. Він неймовірно легкий.
 
-ent-ClothingOuterHardsuitERTSecurityBase = NT-444ES - "Gabriel" Tacsuit
-    .desc = A highly-advanced tactical combat hardsuit used by Security Officers of an Emergency Response Team. It's branded with the NanoTrasen logo and a strange-looking series number. The armor appears to be lined with a sturdy alloy. It feels incredibly light.
+ent-ClothingOuterHardsuitERTSecurityBase = NT-444ES - «Gabriel», тактичний костюм
+    .desc = Дуже досконалий тактичний бойовий скафандр для офіцерів безпеки групи екстреного реагування. На ньому логотип NanoTrasen і дивний серійний номер. Броня ніби вкрита міцним сплавом. Він неймовірно легкий.
 
-ent-ClothingOuterHardsuitERTJanitorBase = NT-444EJ - "Sandalphon" Hardsuit
-    .desc = A highly-advanced hardsuit used by Janitors of an Emergency Response Team. It's branded with the NanoTrasen logo and a strange-looking series number. The armor appears to be lined with a somewhat sturdy alloy that is highly resistant to radiation and thermal exposure. It doesn't seem to have any weight.
+ent-ClothingOuterHardsuitERTJanitorBase = NT-444EJ - «Sandalphon», скафандр
+    .desc = Дуже досконалий скафандр для прибиральників групи екстреного реагування. На ньому логотип NanoTrasen і дивний серійний номер. Броня ніби вкрита досить міцним сплавом, що добре тримає радіацію й тепло. Він не має ваги.
 
-ent-ClothingOuterHardsuitERTLeaderElite = SDC-E101 - "Carter" Tacsuit
-    .desc = A highly-advanced tactical combat suit used by Elite Leaders of an Emergency Response Team. It's branded with the Sentinel Defence Contracting logo and a strange-looking series number. The armor appears to be lined with a very sturdy alloy. It doesn't seem to have any weight.
+ent-ClothingOuterHardsuitERTLeaderElite = SDC-E101 - «Carter», тактичний костюм
+    .desc = Дуже досконалий тактичний бойовий костюм для елітних керівників групи екстреного реагування. На ньому логотип Sentinel Defence Contracting і дивний серійний номер. Броня ніби вкрита дуже міцним сплавом. Він не має ваги.
 
-ent-ClothingOuterHardsuitERTChaplainElite = SDC-E102 - "Thom" Tacsuit
-    .desc = A highly-advanced tactical combat hardsuit used by Elite Chaplains of an Emergency Response Team. It's branded with the Sentinel Defence Contracting logo and a strange-looking series number. The armor appears to be lined with a very sturdy alloy. It doesn't seem to have any weight.
+ent-ClothingOuterHardsuitERTChaplainElite = SDC-E102 - «Thom», тактичний костюм
+    .desc = Дуже досконалий тактичний бойовий скафандр для елітних капеланів групи екстреного реагування. На ньому логотип Sentinel Defence Contracting і дивний серійний номер. Броня ніби вкрита дуже міцним сплавом. Він не має ваги.
 
-ent-ClothingOuterHardsuitERTEngineerElite = SDC-E103 - "Jorge" Tacsuit
-    .desc = A highly-advanced tactical combat hardsuit used by Elite Engineers of an Emergency Response team. It's branded with the Sentinel Defence Contracting logo and a strange-looking series number. The armor appears to be lined with a very sturdy alloy. It doesn't seem to have any weight.
+ent-ClothingOuterHardsuitERTEngineerElite = SDC-E103 - «Jorge», тактичний костюм
+    .desc = Дуже досконалий тактичний бойовий скафандр для елітних інженерів групи екстреного реагування. На ньому логотип Sentinel Defence Contracting і дивний серійний номер. Броня ніби вкрита дуже міцним сплавом. Він не має ваги.
 
-ent-ClothingOuterHardsuitERTMedicalElite = SDC-E104 - "Catherine" Tacsuit
-    .desc = A highly-advanced tactical combat hardsuit used by Elite Medics of an Emergency Response team. It's branded with the Sentinel Defence Contracting logo and a strange-looking series number. The armor appears to be lined with a very sturdy alloy. It doesn't seem to have any weight.
+ent-ClothingOuterHardsuitERTMedicalElite = SDC-E104 - «Catherine», тактичний костюм
+    .desc = Дуже досконалий тактичний бойовий скафандр для елітних медиків групи екстреного реагування. На ньому логотип Sentinel Defence Contracting і дивний серійний номер. Броня ніби вкрита дуже міцним сплавом. Він не має ваги.
 
-ent-ClothingOuterHardsuitERTSecurityElite = SDC-E105 - "Emile" Tacsuit
-    .desc = A highly-advanced tactical combat hardsuit used by Elite Security Officers of an Emergency Response team. It's branded with the Sentinel Defence Contracting logo and a strange-looking series number. The armor appears to be lined with a very sturdy alloy. It doesn't seem to have any weight.
+ent-ClothingOuterHardsuitERTSecurityElite = SDC-E105 - «Emile», тактичний костюм
+    .desc = Дуже досконалий тактичний бойовий скафандр для елітних офіцерів безпеки групи екстреного реагування. На ньому логотип Sentinel Defence Contracting і дивний серійний номер. Броня ніби вкрита дуже міцним сплавом. Він не має ваги.
 
-ent-ClothingOuterHardsuitERTJanitorElite = SDC-E106 - "Jun" Hardsuit
-    .desc = A highly-advanced tactical combat hardsuit used by Elite Janitors of an Emergency Response team. It's branded with the Sentinel Defence Contracting logo and a strange-looking series number. The armor appears to be lined with a very sturdy alloy. It doesn't seem to have any weight.
+ent-ClothingOuterHardsuitERTJanitorElite = SDC-E106 - «Jun», скафандр
+    .desc = Дуже досконалий тактичний бойовий скафандр для елітних прибиральників групи екстреного реагування. На ньому логотип Sentinel Defence Contracting і дивний серійний номер. Броня ніби вкрита дуже міцним сплавом. Він не має ваги.
 
-ent-ClothingOuterHardsuitSyndieReverseEngineered = Reverse-Engineered CSA-54O - "Shanlin" Tacsuit
-    .desc = A tactical combat hardsuit originally produced by the Cybersun Armaments Corporation, now reverse-engineered. The suit's tags indicate it provides moderate protection against most forms of damage. It feels incredibly light.
+ent-ClothingOuterHardsuitSyndieReverseEngineered = Зворотно розроблений CSA-54O - «Shanlin», тактичний костюм
+    .desc = Тактичний бойовий скафандр, який раніше випускала Cybersun Armaments Corporation, а тепер зворотно розроблений. Бірки вказують, що він дає середній захист від більшості ушкоджень. Він неймовірно легкий.
 
-ent-ClothingOuterHardsuitJuggernautReverseEngineered = Reverse-Engineered CSA-80OUA - "Guan Yu" Tacsuit
-    .desc = The former pride and joy of the Cybersun Armaments Corporation, now reverse-engineered. The suit's tags indicate that it protects excellently against all forms of damage. It feels VERY heavy.
+ent-ClothingOuterHardsuitJuggernautReverseEngineered = Зворотно розроблений CSA-80OUA - «Guan Yu», тактичний костюм
+    .desc = Колишня гордість Cybersun Armaments Corporation, тепер зворотно розроблена. Бірки вказують, що він чудово захищає від усіх видів ушкоджень. Він ДУЖЕ важкий.

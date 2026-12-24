@@ -1,15 +1,15 @@
 - type: gameMap
-  id: ERPIsland
+  id: Island
   mapName: 'Острів'
-  mapPath: /Maps/_ERP/Island.yml
+  mapPath: /Maps/_JustDecor/Island.yml
   minPlayers: 0 #
   maxPlayers: 13 #
   stations:
-    ERPIsland:
+    Island:
       stationProto: StandardNanotrasenStation
       components:
       - type: StationNameSetup
-        mapNameTemplate: '{0} ERP Island {1}'
+        mapNameTemplate: '{0} Острів {1}'
         nameGenerator:
           !type:NanotrasenNameGenerator
           prefixCreator: 'TG'

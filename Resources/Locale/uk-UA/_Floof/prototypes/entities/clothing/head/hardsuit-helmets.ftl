@@ -1,152 +1,152 @@
-ent-ClothingHeadHelmetHardsuitSecTech = FPA-41SE Helmet
-    .desc = The sturdy helmet of the security technician's hardsuit. Specialized lenses help prevent eye damage from welding arcs.
+ent-ClothingHeadHelmetHardsuitSecTech = FPA-41SE, шолом
+    .desc = Міцний шолом скафандра техніка безпеки. Спеціальні лінзи допомагають захистити очі від зварювальних дуг.
 
-ent-ClothingHeadHelmetHardsuitMystagogue = NT-46EC Helmet
-    .desc = An equally-advanced helmet for an advanced hardsuit. This one has psionic insulation, allowing Mystagogues to go about their duties even with absurd glimmer amounts.
+ent-ClothingHeadHelmetHardsuitMystagogue = NT-46EC, шолом
+    .desc = Не менш досконалий шолом для досконалого скафандра. Цей має псіонічну ізоляцію, тож містагоги можуть працювати навіть при абсурдному рівні мерехтіння.
 
-ent-ClothingHeadHelmetHardsuitERTCentcomm = NT-444CC Helmet
-    .desc = A highly-specialized tacsuit helmet adorned in green and gold, worn by Central Command Officers. Designed to keep you safe in your cushy office.
+ent-ClothingHeadHelmetHardsuitERTCentcomm = NT-444CC, шолом
+    .desc = Дуже спеціалізований шолом тактичного костюма в зелених і золотих кольорах, який носять офіцери Центрального командування. Створений, щоб ви були в безпеці у своєму затишному кабінеті.
 
-ent-ClothingHeadHelmetHardsuitAtmos = HpI-19A Helmet
-    .desc = The Fotia's standard helmet. It features the same heat protection as the suit, along with some integrated protective gear for the wearer's head.
+ent-ClothingHeadHelmetHardsuitAtmos = HpI-19A, шолом
+    .desc = Стандартний шолом Fotia. Має той самий тепловий захист, що й костюм, плюс вбудований захист голови.
 
-ent-ClothingHeadHelmetHardsuitEngineering = HpI-19E Helmet
-    .desc = The Lampsi's standard helmet. It features the same radiation protection as the suit, along with some integrated protective gear for the wearer's head.
+ent-ClothingHeadHelmetHardsuitEngineering = HpI-19E, шолом
+    .desc = Стандартний шолом Lampsi. Має той самий радіаційний захист, що й костюм, плюс вбудований захист голови.
 
-ent-ClothingHeadHelmetHardsuitSpatio = HpI-20LS Helmet
-    .desc = A lightweight helmet designed for the Kriti hardsuit. It allows for better mobility, along with some protection against radiation.
+ent-ClothingHeadHelmetHardsuitSpatio = HpI-20LS, шолом
+    .desc = Легкий шолом для скафандра Kriti. Дає кращу рухливість і трохи захисту від радіації.
 
-ent-ClothingHeadHelmetHardsuitSalvage = HpI-20LM Helmet
-    .desc = A bulky helmet designed for the Lavrion hardsuit. It has reinforced plating to protect the wearer's head in wildlife encounters.
+ent-ClothingHeadHelmetHardsuitSalvage = HpI-20LM, шолом
+    .desc = Масивний шолом для скафандра Lavrion. Має посилені пластини, щоб захистити голову власника під час зустрічей із дикою природою.
 
-ent-ClothingHeadHelmetHardsuitGoliath = HpI-20LS (M) Helmet
-    .desc = A modified Kriti helmet, infused with a goliath's hide for better protection, and an eerie, unblinking eye cut from a goliath's mass.
+ent-ClothingHeadHelmetHardsuitGoliath = HpI-20LS (M), шолом
+    .desc = Доопрацьований шолом Kriti, просочений шкурою голиафа для кращого захисту, з моторошним незмигним оком, вирізаним із тіла голиафа.
 
-ent-ClothingHeadHelmetHardsuitMaxim = FPA/HpI-18ELS Helmet
-    .desc = An old, sturdy helmet for an old, sturdy hardsuit. Designed with the Maxim in mind, it boasts an eccentric design and hefty plating. A predication of decay washes over your mind.
+ent-ClothingHeadHelmetHardsuitMaxim = FPA/HpI-18ELS, шолом
+    .desc = Старий міцний шолом для старого міцного скафандра. Створений під Maxim, має ексцентричний дизайн і важкі пластини. Відчуття занепаду накочується на думки.
 
-ent-ClothingHeadHelmetHardsuitSecurity = FPA-83S Helmet
-    .desc = A bulky helmet deployed with the old Baghatur MK I tacsuit. Protects its wearer against ballistics and explosive ordnance, at the cost of some mobility.
+ent-ClothingHeadHelmetHardsuitSecurity = FPA-83S, шолом
+    .desc = Масивний шолом, що постачався зі старим тактичним костюмом Baghatur MK I. Захищає власника від куль і вибухівки ціною рухливості.
 
-ent-ClothingHeadHelmetHardsuitBrigmedic = FPA-84SM Helmet
-    .desc = A bulky helmet deployed with the old Tsagaan MK I tacsuit. Protects its wearer against ballistics, explosives, and viruses, at the cost of mobility.
+ent-ClothingHeadHelmetHardsuitBrigmedic = FPA-84SM, шолом
+    .desc = Масивний шолом, що постачався зі старим тактичним костюмом Tsagaan MK I. Захищає власника від куль, вибухів і вірусів ціною рухливості.
 
-ent-ClothingHeadHelmetHardsuitWarden = FPA-92SW Helmet
-    .desc = A modified riot-control helmet for use with the older Sulde MK I tacsuit. Offers better overall protection than standard tacsuits at the expense of mobility.
+ent-ClothingHeadHelmetHardsuitWarden = FPA-92SW, шолом
+    .desc = Доопрацьований шолом для контролю заворушень до старішого тактичного костюма Sulde MK I. Дає кращий загальний захист, ніж стандартні костюми, ціною рухливості.
 
-ent-ClothingHeadHelmetHardsuitCap = NT-42C Helmet
-    .desc = A special helmet for the Tengri tacsuit. Despite its lightweight appearance, it provides good all-around protection to its wearer.
+ent-ClothingHeadHelmetHardsuitCap = NT-42C, шолом
+    .desc = Спеціальний шолом для тактичного костюма Tengri. Попри легкий вигляд, добре захищає власника з усіх боків.
 
-ent-ClothingHeadHelmetHardsuitEngineeringWhite = HpI-24EC Helmet
-    .desc = A high-grade helmet used with the Daedalus hardsuit. It has a lighter construction than its standard counterparts, along with more radiation protection.
+ent-ClothingHeadHelmetHardsuitEngineeringWhite = HpI-24EC, шолом
+    .desc = Високоякісний шолом для скафандра Daedalus. Легший за стандартні аналоги й з кращим радіаційним захистом.
 
-ent-ClothingHeadHelmetHardsuitMedical = ZhP-25MC Helmet
-    .desc = An extraordinarily lightweight helmet designed for use with the Okuninushi hardsuit. It's primarily made from transparent hard plastics, providing complete freedom of vision.
+ent-ClothingHeadHelmetHardsuitMedical = ZhP-25MC, шолом
+    .desc = Надзвичайно легкий шолом для скафандра Okuninushi. Зроблений переважно з прозорого твердого пластику, тож огляд вільний з усіх боків.
 
-ent-ClothingHeadHelmetHardsuitRd = NT-45EC Helmet
-    .desc = A heavily-armored helmet worn over the Sophia hardsuit. it boasts the same near-immunity to explosives, heat, and radiation as the suit. Though it heavily restricts the wearer's mobility.
+ent-ClothingHeadHelmetHardsuitRd = NT-45EC, шолом
+    .desc = Важко броньований шолом, який носять поверх скафандра Sophia. Має таку саму майже несприйнятливість до вибухів, тепла й радіації, як і костюм. Але сильно обмежує рухливість.
 
-ent-ClothingHeadHelmetHardsuitSecurityRed = FPA-98SC Helmet
-    .desc = A high-quality helmet for the outdated Dayicin MK I tacsuit. It offers better overall protection than it's similarly-aged peers without impacting mobility as much. Implemented with last-gen NT-HUD software.
+ent-ClothingHeadHelmetHardsuitSecurityRed = FPA-98SC, шолом
+    .desc = Якісний шолом до застарілого тактичного костюма Dayicin MK I. Дає кращий загальний захист, ніж ровесники, і не так сильно обмежує рухливість. Має HUD-софт NT минулого покоління.
 
-ent-ClothingHeadHelmetHardsuitLuxury = HpI-20LC Helmet
-    .desc = A modified helmet for the Minos hardsuit, fashioned after the Logistics Officer's colors. It's been modified with graphene lining for greater mobility at the expense of physical trauma protection. Additionally it has an extra (non-functioning) antenna, because you're just that extra.
+ent-ClothingHeadHelmetHardsuitLuxury = HpI-20LC, шолом
+    .desc = Доопрацьований шолом для скафандра Minos у кольорах логістичного офіцера. Має графенову підкладку для кращої рухливості ціною захисту від фізичних травм. Ще має зайву (неробочу) антену, бо ви просто такі.
 
-ent-ClothingHeadHelmetHardsuitSyndie = CSA-51O Helmet
-    .desc = An armored helmet deployed over a Shanlin tacsuit. This one is painted in a blood red. Designed to enable the survival of Operatives in the most dangerous of environments.
+ent-ClothingHeadHelmetHardsuitSyndie = CSA-51O, шолом
+    .desc = Броньований шолом до тактичного костюма Shanlin. Цей пофарбований у криваво-червоний. Створений, щоб оперативники виживали в найнебезпечніших умовах.
 
-ent-ClothingHeadHelmetHardsuitSyndieMedic = CSA-51OM Helmet
-    .desc = An armored helmet deployed over a Zhongyao tacsuit. Featuring optic integrations for nearly every medical hud on the market. This one is painted in a blood red. Designed to enable the survival of combat medics in the most dangerous of environments.
+ent-ClothingHeadHelmetHardsuitSyndieMedic = CSA-51OM, шолом
+    .desc = Броньований шолом до тактичного костюма Zhongyao. Має оптичні вставки майже під усі медичні HUD на ринку. Цей пофарбований у криваво-червоний. Створений, щоб бойові медики виживали в найнебезпечніших умовах.
 
-ent-ClothingHeadHelmetHardsuitSyndieElite = CSA-54OE Helmet
-    .desc = An elite version of the Shanlin tacsuit's helmet, featuring improved armor and fireproofing for even greater survivability for the Elite Operatives in the especially dangerous of the most dangerous environments.
+ent-ClothingHeadHelmetHardsuitSyndieElite = CSA-54OE, шолом
+    .desc = Елітна версія шолома тактичного костюма Shanlin: краща броня й вогнестійкість, щоб елітні оперативники виживали в особливо небезпечних місцях.
 
-ent-ClothingHeadHelmetHardsuitSyndieCommander = CSA-54OC Helmet
-    .desc = A bulked up version of the Shanlin tacsuit's helmet, purpose-built for the Commander of a Syndicate Operative squad. This one is painted in a blood red. Has significantly improved armor for those deadly front-lines firefights.
+ent-ClothingHeadHelmetHardsuitSyndieCommander = CSA-54OC, шолом
+    .desc = Посилений варіант шолома тактичного костюма Shanlin, створений спеціально для командира загону оперативників Синдикату. Цей пофарбований у криваво-червоний. Має значно кращу броню для смертельних боїв на передовій.
 
-ent-ClothingHeadHelmetHardsuitCybersun = CSA-80OUA Helmet
-    .desc = Made of compressed red matter, this helmet was designed in the Tau chromosphere facility for the Guan Yu tacsuit. Bullets will have a tough time getting through this one.
+ent-ClothingHeadHelmetHardsuitCybersun = CSA-80OUA, шолом
+    .desc = Зроблений зі стисненої червоної матерії, цей шолом створили на хромосферному об'єкті Тау для тактичного костюма Guan Yu. Кулі матимуть проблеми з ним.
 
-ent-ClothingHeadHelmetHardsuitWizard = WZD-84 Helmet
-    .desc = A bizarre gem-encrusted helmet from unknown origins. It provides some protection to its wearer without restricting their movements.
+ent-ClothingHeadHelmetHardsuitWizard = WZD-84, шолом
+    .desc = Дивний шолом, оздоблений самоцвітами, невідомого походження. Дає деякий захист власнику, не обмежуючи рухів.
 
-ent-ClothingHeadHelmetHardsuitERTLeader = NT-444EL Helmet
-    .desc = A special hardsuit helmet worn by Leaders of an Emergency Response Team. Designed to keep you alive in the confines of a collapsing Station.
+ent-ClothingHeadHelmetHardsuitERTLeader = NT-444EL, шолом
+    .desc = Спеціальний шолом скафандра для керівників групи екстреного реагування. Створений, щоб ви вижили в межах станції, що руйнується.
 
-ent-ClothingHeadHelmetHardsuitERTChaplain = NT-444EC Helmet
-    .desc = A special hardsuit helmet worn by Chaplains of an Emergency Response Team. Designed to keep you alive in the confines of a collapsing Station.
+ent-ClothingHeadHelmetHardsuitERTChaplain = NT-444EC, шолом
+    .desc = Спеціальний шолом скафандра для капеланів групи екстреного реагування. Створений, щоб ви вижили в межах станції, що руйнується.
 
-ent-ClothingHeadHelmetHardsuitERTEngineer = NT-444EE Helmet
-    .desc = A special hardsuit helmet worn by Engineers of an Emergency Response Team. Designed to keep you alive in the confines of a collapsing Station.
+ent-ClothingHeadHelmetHardsuitERTEngineer = NT-444EE, шолом
+    .desc = Спеціальний шолом скафандра для інженерів групи екстреного реагування. Створений, щоб ви вижили в межах станції, що руйнується.
 
-ent-ClothingHeadHelmetHardsuitERTMedical = NT-444EM Helmet
-    .desc = A special hardsuit helmet worn by Medics of an Emergency Response Team. Designed to keep you alive in the confines of a collapsing Station.
+ent-ClothingHeadHelmetHardsuitERTMedical = NT-444EM, шолом
+    .desc = Спеціальний шолом скафандра для медиків групи екстреного реагування. Створений, щоб ви вижили в межах станції, що руйнується.
 
-ent-ClothingHeadHelmetHardsuitERTSecurity = NT-444ES Helmet
-    .desc = A special hardsuit helmet worn by Security Officers of an Emergency Response Team. Designed to keep you alive in the confines of a collapsing Station.
+ent-ClothingHeadHelmetHardsuitERTSecurity = NT-444ES, шолом
+    .desc = Спеціальний шолом скафандра для офіцерів безпеки групи екстреного реагування. Створений, щоб ви вижили в межах станції, що руйнується.
 
-ent-ClothingHeadHelmetHardsuitERTJanitor = NT-444EJ Helmet
-    .desc = A special hardsuit helmet worn by Janitors of an emergency response team. Designed to keep you alive in the filthiest of messes.
+ent-ClothingHeadHelmetHardsuitERTJanitor = NT-444EJ, шолом
+    .desc = Спеціальний шолом скафандра для прибиральників групи екстреного реагування. Створений, щоб ви вижили в найбруднішому безладі.
 
-ent-ClothingHeadHelmetCBURN = NT-444-CBRN Helmet
-    .desc = A pressure resistant and fireproof hood worn by special cleanup units. Designed to keep you alive while fighting biological horrors.
+ent-ClothingHeadHelmetCBURN = NT-444-CBRN, шолом
+    .desc = Стійкий до тиску й вогню каптур спеціальних загонів очищення. Створений, щоб ви вижили в боротьбі з біологічними жахіттями.
 
-ent-ClothingHeadHelmetHardsuitDeathsquad = TSN-M100 Helmet
-    .desc = A highly-advanced, top-of-the-line, robust helmet for special operations. Owned by the Trans-Solar Navy.
+ent-ClothingHeadHelmetHardsuitDeathsquad = TSN-M100, шолом
+    .desc = Дуже досконалий, найкращий міцний шолом для спеціальних операцій. Належить Транссоларійському флоту.
 
-ent-ClothingHeadHelmetHardsuitSanta = DNK-31 Helmet
-    .desc = A festive-looking hardsuit helmet that provides the jolly gift-giver protection from low-pressure environments.
+ent-ClothingHeadHelmetHardsuitSanta = DNK-31, шолом
+    .desc = Святковий шолом скафандра, що захищає веселого дарувальника від середовищ низького тиску.
 
-ent-ClothingHeadHelmetHardsuitPilot = RI-4202 Helmet
-    .desc = Light hardsuit helmet for 'Robust' pilots. Produced by Robust Industries.
+ent-ClothingHeadHelmetHardsuitPilot = RI-4202, шолом
+    .desc = Легкий шолом скафандра для пілотів «Robust». Виробництво Robust Industries.
 
-ent-ClothingHeadHelmetHardsuitCybersunStealth = CSA-91OX Stealthsuit Helmet
-    .desc = The Ronin's helmet. Lightly armored and required for the stealth capabilities to work.
+ent-ClothingHeadHelmetHardsuitCybersunStealth = CSA-91OX, шолом стелс-костюма
+    .desc = Шолом Ronin. Легка броня, без нього стелс-можливості не працюють.
 
-ent-ClothingHeadHelmetHardsuitCombatStandard = FPA-85 Helmet
-    .desc = An armoured helmet with a yellow visor and dual head-mounted lights. Meant to keep your noggin from busting open.
+ent-ClothingHeadHelmetHardsuitCombatStandard = FPA-85, шолом
+    .desc = Броньований шолом із жовтим забралом і двома ліхтарями. Щоб голова не розвалилася.
 
-ent-ClothingHeadHelmetHardsuitCombatOfficer = FPA-85S Helmet
-    .desc = An armoured helmet with a yellow visor and dual head-mounted lights. Meant to keep your noggin from busting open. This one is painted in Station Security colors.
+ent-ClothingHeadHelmetHardsuitCombatOfficer = FPA-85S, шолом
+    .desc = Броньований шолом із жовтим забралом і двома ліхтарями. Щоб голова не розвалилася. Цей пофарбований у кольори станційної безпеки.
 
-ent-ClothingHeadHelmetHardsuitCombatMedical = FPA-86 Helmet
-    .desc = A lightweight armoured helmet with full-face blue visor and head-mounted light. Meant to keep your noggin from busting open while doing field surgery.
+ent-ClothingHeadHelmetHardsuitCombatMedical = FPA-86, шолом
+    .desc = Легкий броньований шолом із синім забралом на все обличчя й ліхтарем. Щоб голова не розвалилася під час польової операції.
 
-ent-ClothingHeadHelmetHardsuitCombatCorpsman = FPA-86SM Helmet
-    .desc = A lightweight armoured helmet with full-face blue visor and head-mounted light. Meant to keep your noggin from busting open while doing field surgery. This one is painted in Station Security and Medical colors.
+ent-ClothingHeadHelmetHardsuitCombatCorpsman = FPA-86SM, шолом
+    .desc = Легкий броньований шолом із синім забралом на все обличчя й ліхтарем. Щоб голова не розвалилася під час польової операції. Цей пофарбований у кольори станційної безпеки та медиків.
 
-ent-ClothingHeadHelmetHardsuitCombatRiot = FPA-93 Helmet
-    .desc = A heavy armoured helmet with a sealed visor with yellow slits and dual head-mounted lights. Meant to keep your noggin from busting open while dealing with heavy opposition.
+ent-ClothingHeadHelmetHardsuitCombatRiot = FPA-93, шолом
+    .desc = Важкий броньований шолом із герметичним забралом із жовтими щілинами та двома ліхтарями. Щоб голова не розвалилася під час серйозного опору.
 
-ent-ClothingHeadHelmetHardsuitCombatWarden = FPA-93SW Helmet
-    .desc = A heavy armoured helmet with a sealed visor with yellow slits and dual head-mounted lights. Meant to keep your noggin from busting open while dealing with heavy opposition. This one is painted with the colors of Station Security and Warden's rank markings.
+ent-ClothingHeadHelmetHardsuitCombatWarden = FPA-93SW, шолом
+    .desc = Важкий броньований шолом із герметичним забралом із жовтими щілинами та двома ліхтарями. Щоб голова не розвалилася під час серйозного опору. Цей пофарбований у кольори станційної безпеки, зі знаками рангу наглядача.
 
-ent-ClothingHeadHelmetHardsuitCombatAdvanced = FPA-99 Helmet
-    .desc = A light but durable helmet with full-face protection and four head-mounted lights. Meant to keep your noggin from busting open while leading.
+ent-ClothingHeadHelmetHardsuitCombatAdvanced = FPA-99, шолом
+    .desc = Легкий, але міцний шолом із захистом усього обличчя й чотирма ліхтарями. Щоб голова не розвалилася, поки ви командуєте.
 
-ent-ClothingHeadHelmetHardsuitCombatHoS = FPA-99SC Helmet
-    .desc = A light but durable helmet with full-face protection and four head-mounted lights. Meant to keep your noggin from busting open while leading. This one is painted with the colors of Station Security and Commander's rank markings.
+ent-ClothingHeadHelmetHardsuitCombatHoS = FPA-99SC, шолом
+    .desc = Легкий, але міцний шолом із захистом усього обличчя й чотирма ліхтарями. Щоб голова не розвалилася, поки ви командуєте. Цей пофарбований у кольори станційної безпеки, зі знаками рангу командира.
 
-ent-ClothingHeadHelmetHardsuitERTLeaderElite = SDC-E101 Helmet
-    .desc = A special tactical combat hardsuit helmet worn by Elite Leaders of an Emergency Response Team. Designed to keep you alive in the confines of a post-collapse Station.
+ent-ClothingHeadHelmetHardsuitERTLeaderElite = SDC-E101, шолом
+    .desc = Спеціальний шолом тактичного бойового скафандра для елітних керівників групи екстреного реагування. Створений, щоб ви вижили в межах станції після колапсу.
 
-ent-ClothingHeadHelmetHardsuitERTChaplainElite = SDC-E102 Helmet
-    .desc = A special tactical combat hardsuit helmet worn by Elite Chaplains of an Emergency Response Team. Designed to keep you alive in the confines of a post-collapse Station.
+ent-ClothingHeadHelmetHardsuitERTChaplainElite = SDC-E102, шолом
+    .desc = Спеціальний шолом тактичного бойового скафандра для елітних капеланів групи екстреного реагування. Створений, щоб ви вижили в межах станції після колапсу.
 
-ent-ClothingHeadHelmetHardsuitERTEngineerElite = SDC-E103 Helmet
-    .desc = A special tactical combat hardsuit helmet worn by Elite Engineers of an Emergency Response Team. Designed to keep you alive in the confines of a post-collapse Station.
+ent-ClothingHeadHelmetHardsuitERTEngineerElite = SDC-E103, шолом
+    .desc = Спеціальний шолом тактичного бойового скафандра для елітних інженерів групи екстреного реагування. Створений, щоб ви вижили в межах станції після колапсу.
 
-ent-ClothingHeadHelmetHardsuitERTMedicalElite = SDC-E104 Helmet
-    .desc = A special tactical combat hardsuit helmet worn by Elite Medics of an Emergency Response Team. Designed to keep you alive in the confines of a post-collapse Station.
+ent-ClothingHeadHelmetHardsuitERTMedicalElite = SDC-E104, шолом
+    .desc = Спеціальний шолом тактичного бойового скафандра для елітних медиків групи екстреного реагування. Створений, щоб ви вижили в межах станції після колапсу.
 
-ent-ClothingHeadHelmetHardsuitERTSecurityElite = SDC-E105 Helmet
-    .desc = A special tactical combat hardsuit helmet worn by Elite Security Officers of an Emergency Response Team. Designed to keep you alive in the confines of a post-collapse Station.
+ent-ClothingHeadHelmetHardsuitERTSecurityElite = SDC-E105, шолом
+    .desc = Спеціальний шолом тактичного бойового скафандра для елітних офіцерів безпеки групи екстреного реагування. Створений, щоб ви вижили в межах станції після колапсу.
 
-ent-ClothingHeadHelmetHardsuitERTJanitorElite = SDC-E106 Helmet
-    .desc = A special tactical combat hardsuit helmet worn by Elite Janitors of an Emergency Response Team. Designed to keep you alive in the confines of a post-collapse Station that's filthier than a nuclear wasteland.
+ent-ClothingHeadHelmetHardsuitERTJanitorElite = SDC-E106, шолом
+    .desc = Спеціальний шолом тактичного бойового скафандра для елітних прибиральників групи екстреного реагування. Створений, щоб ви вижили на станції після колапсу, яка брудніша за ядерну пустелю.
 
-ent-ClothingHeadHelmetHardsuitSyndieReverseEngineered = Reverse-Engineered CSA-51O Helmet
-    .desc = A reverse-engineered "Shanlin" helmet designed for use in special operations.
+ent-ClothingHeadHelmetHardsuitSyndieReverseEngineered = Зворотно розроблений CSA-51O, шолом
+    .desc = Зворотно розроблений шолом «Shanlin» для використання в спеціальних операціях.
 
-ent-ClothingHeadHelmetHardsuitJuggernautReverseEngineered = Reverse-Engineered CSA-80OUA Helmet
-    .desc = A reverse-engineered "Guan Yu" helmet meant for use with the Reverse-Engineered CSA-80OUA. Its armor plating is nigh-impenetrable.
+ent-ClothingHeadHelmetHardsuitJuggernautReverseEngineered = Зворотно розроблений CSA-80OUA, шолом
+    .desc = Зворотно розроблений шолом «Guan Yu» для зворотно розробленого CSA-80OUA. Його броня майже непробивна.

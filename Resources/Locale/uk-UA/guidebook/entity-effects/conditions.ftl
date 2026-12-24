@@ -1,94 +1,94 @@
 entity-condition-guidebook-total-damage =
     { $max ->
-        [2147483648] it has at least {NATURALFIXED($min, 2)} total damage
+        [2147483648] у нього щонайменше {NATURALFIXED($min, 2)} загальної шкоди
         *[other] { $min ->
-                    [0] it has at most {NATURALFIXED($max, 2)} total damage
-                    *[other] it has between {NATURALFIXED($min, 2)} and {NATURALFIXED($max, 2)} total damage
+                    [0] у нього щонайбільше {NATURALFIXED($max, 2)} загальної шкоди
+                    *[other] у нього від {NATURALFIXED($min, 2)} до {NATURALFIXED($max, 2)} загальної шкоди
                  }
     }
 
 entity-condition-guidebook-type-damage =
     { $max ->
-        [2147483648] it has at least {NATURALFIXED($min, 2)} of {$type} damage
+        [2147483648] у нього щонайменше {NATURALFIXED($min, 2)} шкоди типу {$type}
         *[other] { $min ->
-                    [0] it has at most {NATURALFIXED($max, 2)} of {$type} damage
-                    *[other] it has between {NATURALFIXED($min, 2)} and {NATURALFIXED($max, 2)} of {$type} damage
+                    [0] у нього щонайбільше {NATURALFIXED($max, 2)} шкоди типу {$type}
+                    *[other] у нього від {NATURALFIXED($min, 2)} до {NATURALFIXED($max, 2)} шкоди типу {$type}
                  }
     }
 
 entity-condition-guidebook-group-damage =
     { $max ->
-        [2147483648] it has at least {NATURALFIXED($min, 2)} of {$type} damage.
+        [2147483648] у нього щонайменше {NATURALFIXED($min, 2)} шкоди типу {$type}.
         *[other] { $min ->
-                    [0] it has at most {NATURALFIXED($max, 2)} of {$type} damage.
-                    *[other] it has between {NATURALFIXED($min, 2)} and {NATURALFIXED($max, 2)} of {$type} damage
+                    [0] у нього щонайбільше {NATURALFIXED($max, 2)} шкоди типу {$type}.
+                    *[other] у нього від {NATURALFIXED($min, 2)} до {NATURALFIXED($max, 2)} шкоди типу {$type}
                  }
     }
 
 entity-condition-guidebook-total-hunger =
     { $max ->
-        [2147483648] the target has at least {NATURALFIXED($min, 2)} total hunger
+        [2147483648] у цілі щонайменше {NATURALFIXED($min, 2)} загального голоду
         *[other] { $min ->
-                    [0] the target has at most {NATURALFIXED($max, 2)} total hunger
-                    *[other] the target has between {NATURALFIXED($min, 2)} and {NATURALFIXED($max, 2)} total hunger
+                    [0] у цілі щонайбільше {NATURALFIXED($max, 2)} загального голоду
+                    *[other] у цілі від {NATURALFIXED($min, 2)} до {NATURALFIXED($max, 2)} загального голоду
                  }
     }
 
 entity-condition-guidebook-reagent-threshold =
     { $max ->
-        [2147483648] there's at least {NATURALFIXED($min, 2)}u of {$reagent}
+        [2147483648] є щонайменше {NATURALFIXED($min, 2)}u {$reagent}
         *[other] { $min ->
-                    [0] there's at most {NATURALFIXED($max, 2)}u of {$reagent}
-                    *[other] there's between {NATURALFIXED($min, 2)}u and {NATURALFIXED($max, 2)}u of {$reagent}
+                    [0] є щонайбільше {NATURALFIXED($max, 2)}u {$reagent}
+                    *[other] є від {NATURALFIXED($min, 2)}u до {NATURALFIXED($max, 2)}u {$reagent}
                  }
     }
 
 entity-condition-guidebook-mob-state-condition =
-    the mob is { $state }
+    істота в стані { $state }
 
 entity-condition-guidebook-job-condition =
-    the target's job is { $job }
+    посада цілі — { $job }
 
 entity-condition-guidebook-solution-temperature =
-    the solution's temperature is { $max ->
-            [2147483648] at least {NATURALFIXED($min, 2)}k
+    температура розчину { $max ->
+            [2147483648] щонайменше {NATURALFIXED($min, 2)}k
             *[other] { $min ->
-                        [0] at most {NATURALFIXED($max, 2)}k
-                        *[other] between {NATURALFIXED($min, 2)}k and {NATURALFIXED($max, 2)}k
+                        [0] щонайбільше {NATURALFIXED($max, 2)}k
+                        *[other] від {NATURALFIXED($min, 2)}k до {NATURALFIXED($max, 2)}k
                      }
     }
 
 entity-condition-guidebook-body-temperature =
-    the body's temperature is { $max ->
-            [2147483648] at least {NATURALFIXED($min, 2)}k
+    температура тіла { $max ->
+            [2147483648] щонайменше {NATURALFIXED($min, 2)}k
             *[other] { $min ->
-                        [0] at most {NATURALFIXED($max, 2)}k
-                        *[other] between {NATURALFIXED($min, 2)}k and {NATURALFIXED($max, 2)}k
+                        [0] щонайбільше {NATURALFIXED($max, 2)}k
+                        *[other] від {NATURALFIXED($min, 2)}k до {NATURALFIXED($max, 2)}k
                      }
     }
 
 entity-condition-guidebook-organ-type =
-    the metabolizing organ { $shouldhave ->
-                                [true] is
-                                *[false] is not
-                           } {INDEFINITE($name)} {$name} organ
+    орган, що метаболізує, { $shouldhave ->
+                                [true] є
+                                *[false] не є
+                           } органом {INDEFINITE($name)} {$name}
 
 entity-condition-guidebook-has-tag =
-    the target { $invert ->
-                 [true] does not have
-                 *[false] has
-                } the tag {$tag}
+    ціль { $invert ->
+                 [true] не має
+                 *[false] має
+                } тег {$tag}
 
-entity-condition-guidebook-this-reagent = this reagent
+entity-condition-guidebook-this-reagent = цей реагент
 
 entity-condition-guidebook-breathing =
-    the metabolizer is { $isBreathing ->
-                [true] breathing normally
-                *[false] suffocating
+    метаболізатор { $isBreathing ->
+                [true] дихає нормально
+                *[false] задихається
                }
 
 entity-condition-guidebook-internals =
-    the metabolizer is { $usingInternals ->
-                [true] using internals
-                *[false] breathing atmospheric air
+    метаболізатор { $usingInternals ->
+                [true] використовує кисневий балон
+                *[false] дихає атмосферним повітрям
                }

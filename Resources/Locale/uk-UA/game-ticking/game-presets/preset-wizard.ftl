@@ -1,50 +1,50 @@
 ## Survivor
 
-roles-antag-survivor-name = Survivor
+roles-antag-survivor-name = Той, хто вижив
 # It's a Halo reference
-roles-antag-survivor-objective = Current Objective: Survive
+roles-antag-survivor-objective = Поточна ціль: вижити
 
 survivor-role-greeting =
-    You are a Survivor. Above all you need to make it back to Central Command alive.
-    Collect as much firepower as needed to guarantee your survival.
-    Trust no one.
+    Ви — той, хто вижив. Понад усе вам треба дістатися Центрального командування живим.
+    Зберіть стільки вогневої сили, скільки потрібно для гарантованого виживання.
+    Не довіряйте нікому.
 
 survivor-round-end-dead-count =
 {
     $deadCount ->
-        [one] [color=red]{$deadCount}[/color] survivor died.
-        *[other] [color=red]{$deadCount}[/color] survivors died.
+        [one] [color=red]{$deadCount}[/color] той, хто вижив, загинув.
+        *[other] [color=red]{$deadCount}[/color] тих, хто вижив, загинули.
 }
 
 survivor-round-end-alive-count =
 {
     $aliveCount ->
-        [one] [color=yellow]{$aliveCount}[/color] survivor was marooned on the station.
-        *[other] [color=yellow]{$aliveCount}[/color] survivors were marooned on the station.
+        [one] [color=yellow]{$aliveCount}[/color] той, хто вижив, залишився на станції.
+        *[other] [color=yellow]{$aliveCount}[/color] тих, хто вижив, залишилися на станції.
 }
 
 survivor-round-end-alive-on-shuttle-count =
 {
     $aliveCount ->
-        [one] [color=green]{$aliveCount}[/color] survivor made it out alive.
-        *[other] [color=green]{$aliveCount}[/color] survivors made it out alive.
+        [one] [color=green]{$aliveCount}[/color] той, хто вижив, врятувався.
+        *[other] [color=green]{$aliveCount}[/color] тих, хто вижив, врятувалися.
 }
 
 ## Wizard
 
-objective-issuer-swf = [color=turquoise]The Space Wizards Federation[/color]
+objective-issuer-swf = [color=turquoise]Федерація космічних чарівників[/color]
 
-wizard-title = Wizard
-wizard-description = There's a Wizard on the station! You never know what they might do.
+wizard-title = Чарівник
+wizard-description = На станції є чарівник! Ніколи не знаєш, що він зробить.
 
-roles-antag-wizard-name = Wizard
-roles-antag-wizard-objective = Teach them a lesson they'll never forget.
+roles-antag-wizard-name = Чарівник
+roles-antag-wizard-objective = Дайте їм урок, який вони не забудуть.
 
 wizard-role-greeting =
-    It's wizard time, fireball!
-    There's been tensions between the Space Wizards Federation and NanoTrasen. You've been selected by the Space Wizards Federation to pay a visit to the station and "remind them" why spellcasters are not to be trifled with.
-    Cause mayhem and destruction! What you do is up to you, but remember that the Space Wizards want you to make it out alive.
+    Час чарів, вогняна кулю!
+    Між Федерацією космічних чарівників і NanoTrasen була напруга. Федерація обрала вас, щоб ви відвідали станцію і «нагадали», чому з чаклунами не варто жартувати.
+    Сійте хаос і руйнування! Робіть що хочете, але пам'ятайте: Федерація хоче, щоб ви вийшли живим.
 
-wizard-round-end-name = wizard
+wizard-round-end-name = чарівник
 
 ## TODO: Wizard Apprentice (Coming sometime post-wizard release)

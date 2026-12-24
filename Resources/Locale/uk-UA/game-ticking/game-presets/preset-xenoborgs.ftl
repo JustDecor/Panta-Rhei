@@ -1,26 +1,25 @@
-xenoborgs-title = Xenoborgs
-xenoborgs-description = A Xenoborg Mothership was detected near the station. Stop them from turning every sentient being into a xenoborg.
+xenoborgs-title = Ксеноборги
+xenoborgs-description = Біля станції виявлено материнський корабель ксеноборгів. Не дайте їм перетворити всі розумні істоти на ксеноборгів.
 
-xenoborgs-welcome = You're a xenoborg. Protect and help the mothership core to make more xenoborgs. and eventually turn all carbon-based life form into silicon.
+xenoborgs-welcome = Ви ксеноборг. Захищайте ядро материнського корабля та допомагайте йому робити нових ксеноборгів, а зрештою перетворіть усе вуглецеве життя на кремній.
 
-mothership-welcome = You're the mothership core. Guide the xenoborgs so they can bring your materials and sentient brains so you can grow the xenoborg army and turn all carbon-based life form into silicon.
+mothership-welcome = Ви — ядро материнського корабля. Керуйте ксеноборгами, щоб вони приносили матеріали й мозки розумних істот. Так ви виростите армію ксеноборгів і перетворите все вуглецеве життя на кремній.
 
-xenoborg-shuttle-call = We have detected that Xenoborgs have overtaken the station. Dispatching an emergency shuttle to collect remaining personnel.
+xenoborg-shuttle-call = Ми виявили, що ксеноборги захопили станцію. Надсилаємо аварійний шатл, щоб забрати тих, хто лишився.
 
-xenoborgs-borgsmajor = [color=deepskyblue]Xenoborg major victory![/color]
-xenoborgs-borgsminor = [color=deepskyblue]Xenoborg minor victory![/color]
-xenoborgs-neutral = [color=white]Neutral outcome![/color]
-xenoborgs-crewminor = [color=yellow]Crew minor victory![/color]
-xenoborgs-crewmajor = [color=yellow]Crew major victory![/color]
+xenoborgs-borgsmajor = [color=deepskyblue]Велика перемога ксеноборгів![/color]
+xenoborgs-borgsminor = [color=deepskyblue]Мала перемога ксеноборгів![/color]
+xenoborgs-neutral = [color=white]Нічия![/color]
+xenoborgs-crewminor = [color=yellow]Мала перемога екіпажу![/color]
+xenoborgs-crewmajor = [color=yellow]Велика перемога екіпажу![/color]
 
-xenoborgs-cond-all-xenoborgs-dead-core-alive = All xenoborgs were destroyed. The mothership core remains adrift in space.
-xenoborgs-cond-all-xenoborgs-dead-core-dead = The mothership core was destroyed and there are no xenoborgs left.
+xenoborgs-cond-all-xenoborgs-dead-core-alive = Усіх ксеноборгів знищено. Ядро материнського корабля досі дрейфує в космосі.
+xenoborgs-cond-all-xenoborgs-dead-core-dead = Ядро материнського корабля знищено, ксеноборгів не лишилося.
 
-xenoborg-number-xenoborg-alive-end = Number of xenoborgs alive: {$count}
-xenoborg-number-crew-alive-end = Number of crew alive: {$count}
+xenoborg-number-xenoborg-alive-end = Живих ксеноборгів: {$count}
+xenoborg-number-crew-alive-end = Живих членів екіпажу: {$count}
 
-xenoborg-max-number = The highest number of xenoborgs was: {$count}
+xenoborg-max-number = Найбільша кількість ксеноборгів: {$count}
 
-xenoborgs-list-start = The starting xenoborg team were:
+xenoborgs-list-start = Початковий загін ксеноборгів:
 xenoborgs-list = - [color=White]{$name}[/color] ([color=gray]{$user}[/color])
-
