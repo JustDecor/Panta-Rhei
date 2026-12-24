@@ -1,1 +1,1 @@
-﻿vessel-category-ert-filled = ERT Ghost Ready
+vessel-category-ert-filled = ERT готовий до привида

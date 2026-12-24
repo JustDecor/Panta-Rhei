@@ -1,2 +1,2 @@
-truncheon-bundle-name = Advanced truncheon
-truncheon-bundle-description = A large, plasteel studded club designed for bludgeoning. Designed for use by Oni and other morphotypes of similar stature.
+truncheon-bundle-name = Покращена палиця
+truncheon-bundle-description = Велика палиця з пласталевими шипами для ударів. Створена для Она та інших морфотипів подібної статури.

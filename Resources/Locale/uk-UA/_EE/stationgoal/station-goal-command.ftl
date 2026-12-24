@@ -1,5 +1,5 @@
 send-station-goal-command-description = Sends the selected station target to all faxes that can receive it
-send-station-goal-command-help-text = Usage: { $command } <Goal Prototype ID>
+send-station-goal-command-help-text = Використання: { $command } <Goal Prototype ID>
 send-station-goal-command-arg-id = Goal Prototype ID
 
 send-station-goal-command-error-no-goal-proto = No station goal found with ID {$id}

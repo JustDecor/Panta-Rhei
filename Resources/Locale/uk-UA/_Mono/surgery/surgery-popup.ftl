@@ -1,1 +1,1 @@
-surgery-popup-step-SurgeryStepRemoveCorticalBorer = {$user} is removing the Cortical Borer from {$target}'s {$part}!
+surgery-popup-step-SurgeryStepRemoveCorticalBorer = {$user} виймає кортикального бурильника з {$part} {$target}!

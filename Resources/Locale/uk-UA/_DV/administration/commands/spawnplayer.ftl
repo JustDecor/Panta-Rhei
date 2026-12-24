@@ -1,5 +1,5 @@
 cmd-spawnplayer-desc = Spawns the selected player as their current character at the ADMIN's position.
-cmd-spawnplayer-help = Usage: spawnplayer [player_name] [job_id] [transfer_mind?]
+cmd-spawnplayer-help = Використання: spawnplayer [player_name] [job_id] [transfer_mind?]
 cmd-spawnplayer-complete = Player character spawned.
 cmd-spawnplayer-arg-player = [player name]
 cmd-spawnplayer-arg-job = [job id]

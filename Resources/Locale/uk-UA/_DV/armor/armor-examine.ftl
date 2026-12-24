@@ -1,13 +1,13 @@
-armor-stamina-projectile-coefficient-value = - [color=yellow]Stamina projectile[/color] damage reduced by [color=lightblue]{$value}%[/color].
-armor-stamina-melee-coefficient-value = - [color=yellow]Stamina melee[/color] damage reduced by [color=lightblue]{$value}%[/color].
-armor-damage-type-shadow = Shadow
+armor-stamina-projectile-coefficient-value = - [color=yellow]Снарядна[/color] шкода витривалості зменшена на [color=lightblue]{$value}%[/color].
+armor-stamina-melee-coefficient-value = - [color=yellow]Ближня[/color] шкода витривалості зменшена на [color=lightblue]{$value}%[/color].
+armor-damage-type-shadow = Тінь
 
-held-armor-examine = [color=cyan]Holding[/color] it provides the following protection:
+held-armor-examine = [color=cyan]Тримаючи[/color] його, ви отримуєте такий захист:
 
-held-armor-fail-examine = You do not pass the following requirements to profit from its protection:
-held-armor-whitelist-fail = You are not [color=yellow]{$reason}[/color].
-held-armor-blacklist-fail = You are [color=red]{$reason}[/color].
+held-armor-fail-examine = Ви не відповідаєте таким вимогам, щоб отримати захист:
+held-armor-whitelist-fail = Ви не [color=yellow]{$reason}[/color].
+held-armor-blacklist-fail = Ви [color=red]{$reason}[/color].
 
-held-armor-bible-user-fail = faithful
+held-armor-bible-user-fail = вірянин
 
-armor-damage-type-ion = Ion
+armor-damage-type-ion = Іон

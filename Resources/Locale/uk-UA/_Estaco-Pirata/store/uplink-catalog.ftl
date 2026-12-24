@@ -1,2 +1,2 @@
-uplink-syndicate-deck-name = Syndicate Deck Box
-uplink-syndicate-deck-desc = A deck box with the standard 53 playing cards with syndicate branding. Please gamble responsibly.
+uplink-syndicate-deck-name = Коробка колоди Syndicate
+uplink-syndicate-deck-desc = Коробка зі стандартними 53 гральними картами в брендингу Syndicate. Грайте відповідально.

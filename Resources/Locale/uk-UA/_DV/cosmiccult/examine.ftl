@@ -1,6 +1,6 @@
 ## CREW EXAMINES
-cosmic-examine-text-contraband = [color=#4cabb3]This is highly illegal contraband with unknown properties![/color]
-cosmic-examine-text-structures = [color=#4cabb3]This object should not be on the station![/color]
+cosmic-examine-text-contraband = [color=#4cabb3]Це дуже незаконна контрабанда з невідомими властивостями![/color]
+cosmic-examine-text-structures = [color=#4cabb3]Цього предмета не має бути на станції![/color]
 cosmic-examine-text-entities = [color=#4cabb3]This entity should not be on the station![/color]
 cosmic-examine-text-glyphs = [color=#4cabb3]The etched lines are deeply unnerving to gaze upon.[/color]
 cosmic-examine-text-abilityblank = [color=#4cabb3]Their catatonic eyes pulse with wicked light![/color]

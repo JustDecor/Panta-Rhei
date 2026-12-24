@@ -1,2 +1,2 @@
-damage-type-ion = Ion
-damage-type-shadow = Shadow
+damage-type-ion = Іон
+damage-type-shadow = Тінь

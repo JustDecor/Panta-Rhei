@@ -1,2 +1,2 @@
 command-description-addaccesslog =
-    Adds an access log to this entity. Do note that this bypasses the log's default limit and pause check.
+    Додає журнал доступу до цієї сутності. Зверніть увагу: це обходить типовий ліміт журналу і перевірку паузи.

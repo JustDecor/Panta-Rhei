@@ -1,1 +1,1 @@
-bible-summon-respawn-gone = {CAPITALIZE(THE($book))} power has faded. {CAPITALIZE(POSS-ADJ($book))} resident will not return.
+bible-summon-respawn-gone = Сила {CAPITALIZE(THE($book))} згасла. {CAPITALIZE(POSS-ADJ($book))} мешканець не повернеться.

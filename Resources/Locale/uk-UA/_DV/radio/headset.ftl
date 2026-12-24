@@ -1,1 +1,1 @@
-headset-cant-reach = You can't reach your headset!
+headset-cant-reach = Ви не можете дістатися до гарнітури!

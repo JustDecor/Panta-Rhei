@@ -1,1 +1,1 @@
-reagent-mix-arithrazine-bicaridine = arithrazine/bicaridine mix
+reagent-mix-arithrazine-bicaridine = суміш аритразину і бікаридину

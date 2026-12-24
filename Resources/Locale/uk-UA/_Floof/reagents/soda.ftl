@@ -1,2 +1,2 @@
-﻿reagent-name-bepis = Bepis
-reagent-desc-bepis = A sweet, carbonated soft drink.
+reagent-name-bepis = Bepis
+reagent-desc-bepis = Солодкий газований безалкогольний напій.

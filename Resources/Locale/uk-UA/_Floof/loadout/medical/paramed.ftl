@@ -1,1 +1,1 @@
-﻿loadout-group-medical-paramedic-gloves = Paramedic gloves
+loadout-group-medical-paramedic-gloves = Рукавиці парамедика

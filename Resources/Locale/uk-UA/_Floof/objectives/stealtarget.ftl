@@ -1,1 +1,1 @@
-salvshuttleboard = salvage shuttle console board
+salvshuttleboard = плата консолі утилізаційного шатла

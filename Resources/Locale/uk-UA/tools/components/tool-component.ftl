@@ -1,1 +1,1 @@
-tool-component-qualities = This item can be used for [color=yellow]{ $qualities }[/color].
+tool-component-qualities = Цей предмет можна використати для [color=yellow]{ $qualities }[/color].

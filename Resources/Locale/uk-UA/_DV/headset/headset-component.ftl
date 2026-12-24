@@ -1,4 +1,4 @@
-chat-radio-justice = Justice
+chat-radio-justice = Юстиція
 chat-radio-prison = Prison
 chat-radio-admeme-1 = Channel 1
 chat-radio-admeme-2 = Channel 2

@@ -1,1 +1,1 @@
-chemistry-bottle-firebugs-friend = Firebug's Friend
+chemistry-bottle-firebugs-friend = Друг вогняного жука

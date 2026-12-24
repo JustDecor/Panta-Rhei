@@ -1,1 +1,1 @@
-﻿loadout-group-logistics-officer-gloves = Logistics Officer gloves
+loadout-group-logistics-officer-gloves = Рукавиці офіцера логістики

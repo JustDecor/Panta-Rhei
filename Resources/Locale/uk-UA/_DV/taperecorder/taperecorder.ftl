@@ -8,7 +8,7 @@ tape-recorder-empty = The tape recorder is empty.
 tape-recorder-recording = The tape recorder is in [color=red]recording[/color] mode.
 tape-recorder-rewinding = The tape recorder is in [color=yellow]rewinding[/color] mode.
 tape-recorder-locked = Cant eject while the tape recorder is running.
-tape-recorder-voice-unknown = Unknown
+tape-recorder-voice-unknown = Невідомо
 tape-recorder-voice-unintelligible = Unintelligible
 tape-recorder-message-corruption = #
 

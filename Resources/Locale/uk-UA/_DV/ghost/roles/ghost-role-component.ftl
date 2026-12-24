@@ -1,1 +1,1 @@
-ghost-role-information-rat-king-description = You are the Rat King, an evil creature bent on devouring all food on the station. Lay claim to your new kingdom with your army of rats!
+ghost-role-information-rat-king-description = Ви Король щурів, зла істота, що прагне з'їсти всю їжу на станції. Заявіть права на своє нове королівство з армією щурів!

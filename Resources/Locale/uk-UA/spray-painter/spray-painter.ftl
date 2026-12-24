@@ -79,7 +79,7 @@ spray-painter-style-airlockstandard-science = Epistemics
 spray-painter-style-airlockstandard-security = Security
 spray-painter-style-airlockstandard-virology = Virology
 
-spray-painter-style-airlockglass-atmospherics = Atmospherics
+spray-painter-style-airlockglass-atmospherics = Атмосферика
 spray-painter-style-airlockglass-basic = Basic
 # DeltaV: Logistics
 spray-painter-style-airlockglass-cargo = Logistics
@@ -96,7 +96,7 @@ spray-painter-style-airlockglass-security = Security
 spray-painter-style-airlockglass-virology = Virology
 
 # Lockers
-spray-painter-style-locker-atmospherics = Atmospherics
+spray-painter-style-locker-atmospherics = Атмосферика
 spray-painter-style-locker-basic = Basic
 spray-painter-style-locker-botanist = Botanist
 spray-painter-style-locker-brigmedic = Brigmedic
@@ -141,7 +141,7 @@ spray-painter-style-closet-oxygen = Internals (oxygen)
 spray-painter-style-closet-radiation = Radiation suit
 spray-painter-style-closet-tool = Tools
 
-spray-painter-style-wallcloset-atmospherics = Atmospherics
+spray-painter-style-wallcloset-atmospherics = Атмосферика
 spray-painter-style-wallcloset-basic = Basic
 spray-painter-style-wallcloset-black = Black
 spray-painter-style-wallcloset-blue = Blue
@@ -191,7 +191,7 @@ spray-painter-style-cratesecure-weapon = Weapon
 # Canisters
 spray-painter-style-canisters-air = Air
 # DeltaV: Miasma
-spray-painter-style-canisters-ammonia = Miasma
+spray-painter-style-canisters-ammonia = Міазма
 spray-painter-style-canisters-carbon-dioxide = Carbon dioxide
 spray-painter-style-canisters-frezon = Frezon
 spray-painter-style-canisters-nitrogen = Nitrogen

@@ -1,2 +1,2 @@
-ent-RCDRecharging = experimental RCD
-  .desc = A rapid construction device which creates compressed matter on the fly using an internal fabricator.
+ent-RCDRecharging = експериментальний РШБ
+  .desc = Пристрій швидкого будівництва, який створює стиснуту матерію на ходу за допомогою внутрішнього фабрикатора.

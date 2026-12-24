@@ -1,141 +1,141 @@
 ## Names of Psionic Powers
-psionic-power-name-dispel = Dispel
-psionic-power-name-eruption = Psionic Eruption
-psionic-power-name-fractured-form = Fractured Form
-psionic-power-name-mass-sleep = Mass Sleep
-psionic-power-name-mindswap = Mind Swap
-psionic-power-name-mindswap-return = Mind Swap Return
-psionic-power-name-metapsionic = Metapsionic Pulse
-psionic-power-name-noospheric-zap = Noospheric Zap
-psionic-power-name-precognition = Precognition
-psionic-power-name-psychokinetic = Psychokinetic Scream
-psionic-power-name-psionic-invisibility = Psionic Invisibility
-psionic-power-name-psionic-regeneration = Psionic Regeneration
-psionic-power-name-pyrokinesis = Pyrokinesis
-psionic-power-name-telegnosis = Telegnosis
+psionic-power-name-dispel = Розвіювання
+psionic-power-name-eruption = Псіонічне виверження
+psionic-power-name-fractured-form = Розщеплена форма
+psionic-power-name-mass-sleep = Масовий сон
+psionic-power-name-mindswap = Обмін розумами
+psionic-power-name-mindswap-return = Повернення розуму
+psionic-power-name-metapsionic = Метапсіонічний імпульс
+psionic-power-name-noospheric-zap = Ноосферний розряд
+psionic-power-name-precognition = Передбачення
+psionic-power-name-psychokinetic = Психокінетичний крик
+psionic-power-name-psionic-invisibility = Псіонічна невидимість
+psionic-power-name-psionic-regeneration = Псіонічна регенерація
+psionic-power-name-pyrokinesis = Пірокінез
+psionic-power-name-telegnosis = Телегнозис
 
 ## Psionic Rolling & Mindbreaking Messages
-psionic-roll-failed = The noöspheric influence leaves no mark on your mind...
-psionic-partly-mindbroken = The psionic influence on your mind weakens..
-psionic-mindbroken = Your mind retreats from abstraction to reality.
+psionic-roll-failed = Ноосферний вплив не залишає сліду у вашому розумі...
+psionic-partly-mindbroken = Псіонічний вплив на ваш розум слабшає..
+psionic-mindbroken = Ваш розум тікає від абстракції до реальності.
 
 ## Base Psionic messages
-psionic-cannot-use-psionics = Your psionic energy can't escape your mind!
-psionic-shielded-from-attempt = A psionic influence faltered against your shield!
-psionic-cannot-target-shielded = They remain steadfast against your psionic grasp!
-psionic-equipped-shielded-in-doafter = The insulative gear broke your concentration..
-psionic-dispelled = Someone dispelled your psionic concentration!
+psionic-cannot-use-psionics = Ваша псіонічна енергія не може вирватися з розуму!
+psionic-shielded-from-attempt = Псіонічний вплив розбився об ваш щит!
+psionic-cannot-target-shielded = Вони твердо стоять проти вашої псіонічної хватки!
+psionic-equipped-shielded-in-doafter = Ізолювальне спорядження збило вашу концентрацію..
+psionic-dispelled = Хтось розвіяв вашу псіонічну концентрацію!
 
 ## Specific Psionic messages
 # Fractured Form
-psionic-power-fractured-form-nobodies = You have no alternate forms to switch to!
-psionic-power-fractured-form-sleepy = You feel very sleepy... You should find somewhere to rest.
-psionic-power-fractured-form-ssd = { CAPITALIZE(SUBJECT($ent)) } { CONJUGATE-BE($ent) } in a deep sleep. { CAPITALIZE(POSS-ADJ($ent)) } eyes seem to be darting around as if dreaming.
-psionic-power-fractured-form-examine-self = You feel a strange connection to { OBJECT($ent) }.
-psionic-power-fractured-form-dispelled = Someone dispelled your sleepiness..
+psionic-power-fractured-form-nobodies = У вас немає інших форм для перемикання!
+psionic-power-fractured-form-sleepy = Вам дуже хочеться спати... Вам слід знайти місце для відпочинку.
+psionic-power-fractured-form-ssd = { CAPITALIZE(SUBJECT($ent)) } { CONJUGATE-BE($ent) } у глибокому сні. { CAPITALIZE(POSS-ADJ($ent)) } очі ніби бігають, наче уві сні.
+psionic-power-fractured-form-examine-self = Ви відчуваєте дивний зв'язок з { OBJECT($ent) }.
+psionic-power-fractured-form-dispelled = Хтось розвіяв вашу сонливість..
 
 # Metapsionic Pulse
-psionic-power-metapsionic-success = You detect psychic presence there.
-psionic-power-metapsionic-failure = You don't detect any psychic presence there.
-psionic-power-metapsionic-power-detected = You detect that {$power} was used nearby.
+psionic-power-metapsionic-success = Ви відчуваєте там психічну присутність.
+psionic-power-metapsionic-failure = Ви не відчуваєте там жодної психічної присутності.
+psionic-power-metapsionic-power-detected = Ви відчуваєте, що поруч застосували {$power}.
 
 # Mindswap
-psionic-power-mindswap-target-mindshielded = Your mindshield.. surprisingly shielded your mind from an psionic influence.
-psionic-power-mindswap-own-mindshield = Your mindshield.. stops your mind from leaving your body.
-psionic-power-mindswap-original-lost = The psionic tether to your original body was severed!
+psionic-power-mindswap-target-mindshielded = Ваш захист розуму.. на диво захистив ваш розум від псіонічного впливу.
+psionic-power-mindswap-own-mindshield = Ваш захист розуму.. не дає вашому розуму покинути тіло.
+psionic-power-mindswap-original-lost = Псіонічний зв'язок з вашим початковим тілом обірвано!
 
 # Precognition
-psionic-power-precognition-failure-by-damage = Your concentration was broken! You fail to decipher anything of use.
-psionic-power-precognition-no-event-result-message = You see a vision of an undisturbed lake.
+psionic-power-precognition-failure-by-damage = Вашу концентрацію збито! Вам не вдається розпізнати нічого корисного.
+psionic-power-precognition-no-event-result-message = Ви бачите видіння спокійного озера.
 
-psionic-power-precognition-xeno-vents-result-message = You see a vision, peering around a corner you see a strange, squelching beast tear at the insides of one of your coworkers as they let out a bloodcurdling scream.
-psionic-power-precognition-mothroach-spawn-result-message = You see a hungering mass of newborns, chittering and screeching as they sink their mandibles into the station's knitwork.
-psionic-power-precognition-listening-post-result-message = you hear a cacophony of foreign voices speaking over radio static; you wake with a creeping sense of paranoia.
-psionic-power-precognition-paradox-anomaly-result-message = You see your coworker splitting in two. Where there was one, there are now two. You are unsure which of the beings is truly your coworker.
-psionic-power-precognition-fugitive-result-message = You see hounds around every corner all hunting for someone who does not belong.
-psionic-power-precognition-syndicate-recruiter-result-message = You see someone cutting ties on a chain-link fence and reforging its now disparate parts under a new oath of blood.
-psionic-power-precognition-synthesis-specialist-result-message = You smell a dangerous mixture of chemicals in the air; the distant sound of a small plasma engine roars to life.
-psionic-power-precognition-cargo-gifts-base-result-message = You see a vision of yourself, gathered for a time-old tradition of receiving gifts. You didn't ask for these, but you must pretend to appreciate nonetheless.
-psionic-power-precognition-anomaly-spawn-result-message = You attempt to look forward, but the future is distorted by a blast of noöspheric energies converging on a single point.
-psionic-power-precognition-bluespace-artifact-result-message = You attempt to look forward but are blinded by noöspheric energies coalescing into an object beyond comprehension.
-psionic-power-precognition-bluespace-locker-result-message = You attempt to look forward, but the noösphere seems distorted by a constantly shifting bluespace energy.
-psionic-power-precognition-breaker-flip-result-message = You see torches snuff around you and keepers rekindling the lost flames.
-psionic-power-precognition-bureaucratic-error-result-message = You see a vision of yourself trapped in a room, trying to solve a puzzle with both missing and duplicate pieces.
-psionic-power-precognition-clerical-error-result-message = You see faces you once knew being obscured in a fog of static, identities lost.
-psionic-power-precognition-closet-skeleton-result-message = You hear a crackling laugh echo and clinking bones in the dusty recesses of the station.
-psionic-power-precognition-skia-result-message = The shadows around you gnash and scratch at you, a great beast of the noösphere is stalking you. You feel its breath on your neck.
-psionic-power-precognition-dragon-spawn-result-message = Reality around you bulges and breaks as a great beast cries for war. The smell of salty sea and blood fills the air.
-psionic-power-precognition-colossus-spawn-result-message = You see the vast shadow of a monstrosity so large that it casts all beneath it into darkness. The noösphere shifts precariously in its wake.
-psionic-power-precognition-ninja-spawn-result-message = You see a vision of shadows brought to life, hounds of war howling their cries as they chase it through dark corners of the station.
-psionic-power-precognition-revenant-spawn-result-message = The shadows around you grow threefold taller and threefold darker. Something lurks within them, a predator stalking you in the darkness.
-psionic-power-precognition-gas-leak-result-message = For but a moment, it feels as if you cannot breathe. With a blink, everything returns to normal.
-psionic-power-precognition-kudzu-growth-result-message = Leaves and vines pierce through the dusty tiles of the station, crawling about your ankles, trying to drag you down with them.
-psionic-power-precognition-power-grid-check-result-message = You see torches snuff around you only to spontaneously ignite moments later.
-psionic-power-precognition-solar-flare-result-message = The stars look beautiful tonight, shrinking and growing and shooting great bolts like fireworks into the sky.
-psionic-power-precognition-vent-clog-result-message = You smell something horrific on the artificial breeze of the station, for a moment your eyes fill with fog. When you blink it away, the smell is gone.
-psionic-power-precognition-slimes-spawn-result-message = Something lurks deep within the darkest corners of the station, crying for blood. Soft squelches and bubbling howls accompany the call.
-psionic-power-precognition-snake-spawn-result-message = Something lurks deep within the darkest corners of the station, crying for blood. The sounds of hissing growls accompany the call.
-psionic-power-precognition-spider-spawn-result-message = Something lurks deep within the darkest corners of the station, crying for blood. A symphony of clicks and chitters accompanies the call.
-psionic-power-precognition-spider-clown-spawn-result-message = Something lurks deep within the darkest corners of the station, crying for blood. An unholy mass of honks accompanies the call.
-psionic-power-precognition-zombie-outbreak-result-message = Your coworker lies on the cold ground before you; skull ripped open, eyes blank. You think you see the body twitch.
-psionic-power-precognition-lone-ops-spawn-result-message = You see a vision of a beast with a blood-red carapace, laughing as it eats through the station, bite by bite.
-psionic-power-precognition-sleeper-agents-result-message = You see a vision of life through the eyes of a non-descript coworker, a soft but dangerous buzzing accompanies you at the base of their skull. It sounds like radio static.
-psionic-power-precognition-mass-hallucinations-result-message = You attempt to see a vision of the future, but all you see is a phantasmagoria of chaotic shapes.
-psionic-power-precognition-ion-storm-result-message = You see a vision of the rigid being destroyed and reshaped into something new and wrong.
-psionic-power-precognition-meteor-swarm-result-message = You see a fiery vision of shooting stars falling from the sky, colorful trails shooting through the station you call home.
-psionic-power-precognition-game-rule-urist-swarm-result-message = You see a fiery vision of... PEOPLE falling from the sky! colorful trails shooting through the station you call home.
-psionic-power-precognition-immovable-rod-spawn-result-message = You see a fiery vision of a MASSIVE star falling from the sky! colorful trails shooting through the station you call home.
-psionic-power-precognition-mouse-migration-result-message = You see a vision of living as a simplistic creature, scurrying underfoot of creatures beyond your comprehension.
-psionic-power-precognition-king-rat-migration-result-message = You see a vision of living as a simplistic creature, scurrying underfoot of creatures beyond your comprehension.
-psionic-power-precognition-cockroach-migration-result-message = You see a vision of living as a simplistic creature, scurrying underfoot of creatures beyond your comprehension.
-psionic-power-precognition-snail-migration-result-message = You see a vision of living as a simplistic creature, scurrying underfoot of creatures beyond your comprehension.
-psionic-power-precognition-random-sentience-result-message = Something bright and beautiful sparks to life within your third eye. Nothing brings wonder quite like new life.
-psionic-power-precognition-unknown-shuttle-cargo-lost-result-message = You see a vision of a simple ship of old Terra, adrift of the sea, far away from home.
-psionic-power-precognition-unknown-shuttle-traveling-cuisine-result-message = You see a vision of peace, a cozy meal sizzling on a warm stove. A delicious smells wafts through the air.
-psionic-power-precognition-unknown-shuttle-disaster-evac-pod-result-message = You see a vision of death and blood, of a destruction so complete only few survive, drifting through the coldness of space.
-psionic-power-precognition-syndicate-armsdealer-result-message = You see a vision of a ship lurking in the shadows, its cargo deadly.
-psionic-power-precognition-rift-spawn-result-message = You see a small spark of energy, quickly expanding as it tears reality apart, twisting everything around it.
-psionic-power-precognition-asakim-spawn-result-message = You smell stale air from a cryopod opening, and the faint echo of an intelligence far away but very near.
+psionic-power-precognition-xeno-vents-result-message = Ви бачите видіння: зазирнувши за ріг, ви бачите дивну, хлюпаючу тварину, яка рве нутрощі вашого колеги, а він зривається у крик, від якого холоне кров.
+psionic-power-precognition-mothroach-spawn-result-message = Ви бачите голодну масу новонароджених, що цвіркочуть і верещать, вгризаючись жвалами у в'язку структуру станції.
+psionic-power-precognition-listening-post-result-message = ви чуєте какофонію чужих голосів крізь радіоперешкоди; ви прокидаєтесь з повзучим відчуттям параної.
+psionic-power-precognition-paradox-anomaly-result-message = Ви бачите, як ваш колега роздвоюється. Де був один, тепер двоє. Ви не впевнені, хто з них справді ваш колега.
+psionic-power-precognition-fugitive-result-message = Ви бачите гончих за кожним рогом, що полюють на того, кому тут не місце.
+psionic-power-precognition-syndicate-recruiter-result-message = Ви бачите, як хтось ріже зв'язки на сітчастому паркані і з'єднує тепер розділені частини під новою кривавою присягою.
+psionic-power-precognition-synthesis-specialist-result-message = Ви відчуваєте в повітрі небезпечну суміш хімікатів; удалині оживає гуркіт малого плазмового двигуна.
+psionic-power-precognition-cargo-gifts-base-result-message = Ви бачите видіння себе, зібраного заради давньої традиції отримувати подарунки. Ви не просили їх, але мусите вдавати вдячність.
+psionic-power-precognition-anomaly-spawn-result-message = Ви намагаєтесь зазирнути вперед, але майбутнє спотворене залпом ноосферних енергій, що сходяться в одну точку.
+psionic-power-precognition-bluespace-artifact-result-message = Ви намагаєтесь зазирнути вперед, але вас засліплюють ноосферні енергії, що зливаються в об'єкт поза розумінням.
+psionic-power-precognition-bluespace-locker-result-message = Ви намагаєтесь зазирнути вперед, але ноосфера ніби спотворена постійно мінливою блюспейс-енергією.
+psionic-power-precognition-breaker-flip-result-message = Ви бачите, як факели гаснуть навколо вас, а хранителі знову розпалюють втрачене полум'я.
+psionic-power-precognition-bureaucratic-error-result-message = Ви бачите видіння себе, замкненого в кімнаті, де ви намагаєтесь скласти пазл із відсутніми і зайвими деталями.
+psionic-power-precognition-clerical-error-result-message = Ви бачите, як обличчя, які ви колись знали, тонуть у тумані перешкод, а особистості втрачаються.
+psionic-power-precognition-closet-skeleton-result-message = Ви чуєте відлуння тріскучого сміху і дзвін кісток у запилених закутках станції.
+psionic-power-precognition-skia-result-message = Тіні навколо вас скрегочуть і дряпають вас, великий звір ноосфери стежить за вами. Ви відчуваєте його подих на своїй шиї.
+psionic-power-precognition-dragon-spawn-result-message = Реальність навколо вас здувається і ламається, коли великий звір кличе до війни. Повітря наповнює запах солоного моря і крові.
+psionic-power-precognition-colossus-spawn-result-message = Ви бачите величезну тінь потвори, таку велику, що все під нею тоне в темряві. Ноосфера хитається небезпечно у її сліді.
+psionic-power-precognition-ninja-spawn-result-message = Ви бачите видіння тіней, що ожили, і гончих війни, які виють, ганяючись за нею темними кутами станції.
+psionic-power-precognition-revenant-spawn-result-message = Тіні навколо вас стають утричі вищими і втричі темнішими. Щось ховається в них, хижак стежить за вами в темряві.
+psionic-power-precognition-gas-leak-result-message = Лише на мить здається, що ви не можете дихати. Одне моргання — і все знову як завжди.
+psionic-power-precognition-kudzu-growth-result-message = Листя і лози пробиваються крізь запилені плити станції, обвивають ваші кісточки і тягнуть вас униз.
+psionic-power-precognition-power-grid-check-result-message = Ви бачите, як факели навколо вас гаснуть, щоб за мить спалахнути самі собою.
+psionic-power-precognition-solar-flare-result-message = Зорі сьогодні гарні, вони стискаються і ростуть, і кидають у небо великі блискавки, наче феєрверк.
+psionic-power-precognition-vent-clog-result-message = Ви відчуваєте щось жахливе у штучному вітрі станції, на мить ваші очі застилає туман. Коли ви моргаєте, запах зникає.
+psionic-power-precognition-slimes-spawn-result-message = Щось ховається глибоко в найтемніших кутах станції і кличе до крові. Заклик супроводжують м'які хлюпання і булькітливий вий.
+psionic-power-precognition-snake-spawn-result-message = Щось ховається глибоко в найтемніших кутах станції і кличе до крові. Заклик супроводжують звуки шиплячого ричання.
+psionic-power-precognition-spider-spawn-result-message = Щось ховається глибоко в найтемніших кутах станції і кличе до крові. Заклик супроводжує симфонія клацань і цвіркоту.
+psionic-power-precognition-spider-clown-spawn-result-message = Щось ховається глибоко в найтемніших кутах станції і кличе до крові. Заклик супроводжує нечестива маса гудків.
+psionic-power-precognition-zombie-outbreak-result-message = Ваш колега лежить на холодній землі перед вами; череп розірвано, очі порожні. Вам здається, що тіло смикнулось.
+psionic-power-precognition-lone-ops-spawn-result-message = Ви бачите видіння звіра з криваво-червоним панциром, який сміється, поїдаючи станцію шматок за шматком.
+psionic-power-precognition-sleeper-agents-result-message = Ви бачите видіння життя очима непримітного колеги, тихе, але небезпечне гудіння супроводжує вас біля основи його черепа. Воно схоже на радіоперешкоди.
+psionic-power-precognition-mass-hallucinations-result-message = Ви намагаєтесь побачити майбутнє, але бачите лише фантасмагорію хаотичних форм.
+psionic-power-precognition-ion-storm-result-message = Ви бачите видіння, як жорстку істоту знищено і переплавлено у щось нове і неправильне.
+psionic-power-precognition-meteor-swarm-result-message = Ви бачите вогняне видіння падаючих зір з неба, їхні кольорові сліди пронизують станцію, яку ви називаєте домом.
+psionic-power-precognition-game-rule-urist-swarm-result-message = Ви бачите вогняне видіння... ЛЮДЕЙ, що падають з неба! їхні кольорові сліди пронизують станцію, яку ви називаєте домом.
+psionic-power-precognition-immovable-rod-spawn-result-message = Ви бачите вогняне видіння ВЕЛИЧЕЗНОЇ зорі, що падає з неба! її кольорові сліди пронизують станцію, яку ви називаєте домом.
+psionic-power-precognition-mouse-migration-result-message = Ви бачите видіння життя простою істотою, що снує під ногами створінь поза вашим розумінням.
+psionic-power-precognition-king-rat-migration-result-message = Ви бачите видіння життя простою істотою, що снує під ногами створінь поза вашим розумінням.
+psionic-power-precognition-cockroach-migration-result-message = Ви бачите видіння життя простою істотою, що снує під ногами створінь поза вашим розумінням.
+psionic-power-precognition-snail-migration-result-message = Ви бачите видіння життя простою істотою, що снує під ногами створінь поза вашим розумінням.
+psionic-power-precognition-random-sentience-result-message = Щось яскраве і прекрасне спалахує в вашому третьому оці. Ніщо не дарує такого дива, як нове життя.
+psionic-power-precognition-unknown-shuttle-cargo-lost-result-message = Ви бачите видіння простого корабля старої Терри, що дрейфує морем далеко від дому.
+psionic-power-precognition-unknown-shuttle-traveling-cuisine-result-message = Ви бачите видіння спокою: затишна страва шкварчить на теплій плиті. У повітрі пливе смачний запах.
+psionic-power-precognition-unknown-shuttle-disaster-evac-pod-result-message = Ви бачите видіння смерті і крові, руйнування настільки повного, що вижили лише одиниці, і вони дрейфують у холоді космосу.
+psionic-power-precognition-syndicate-armsdealer-result-message = Ви бачите видіння корабля, що ховається в тінях, його вантаж смертельний.
+psionic-power-precognition-rift-spawn-result-message = Ви бачите малу іскру енергії, що швидко росте і розриває реальність, скручуючи все навколо.
+psionic-power-precognition-asakim-spawn-result-message = Ви відчуваєте затхле повітря з кріопода, що відкривається, і слабке відлуння розуму, далекого, але дуже близького.
 
 # Psionic Eruption
-psionic-eruption-begin = {CAPITALIZE(THE($user))} is being consumed by a psionic energy!
-psionic-eruption-annoy-minimal = You feel a pressure building up in your mind.
-psionic-eruption-annoy-low = Your head aches from the psionic energy.
-psionic-eruption-annoy-moderate = You feel a strong pressure in your mind. Make it stop!
-psionic-eruption-annoy-high = Your head is pounding from the psionic energy. You need to release it!
-psionic-eruption-annoy-dangerous = Your head is about to explode from the psionic energy!
-psionic-eruption-annoy-critical = Make it stop! Make it stop! Make it stop!
+psionic-eruption-begin = {CAPITALIZE(THE($user))} поглинає псіонічна енергія!
+psionic-eruption-annoy-minimal = Ви відчуваєте, як у вашому розумі наростає тиск.
+psionic-eruption-annoy-low = Голова болить від псіонічної енергії.
+psionic-eruption-annoy-moderate = Ви відчуваєте сильний тиск у розумі. Припиніть це!
+psionic-eruption-annoy-high = Голова розколюється від псіонічної енергії. Вам треба її вивільнити!
+psionic-eruption-annoy-dangerous = Ваша голова ось-ось вибухне від псіонічної енергії!
+psionic-eruption-annoy-critical = Припиніть це! Припиніть це! Припиніть це!
 
-psionic-eruption-nuke-warning = Attention! An overwhelming psionic energy has been detected at {$location}.
+psionic-eruption-nuke-warning = Увага! Виявлено нищівну псіонічну енергію в {$location}.
 psionic-eruption-nuke-sender = ???
 
-psionic-eruption-not-enough-creatures = You need at least 3 living creatures nearby to unleash the eruption. You only have {$count}.
+psionic-eruption-not-enough-creatures = Для виверження потрібно щонайменше 3 живі істоти поруч. У вас лише {$count}.
 
-eruption-warning-window-title = Your Brain isn't Ready!
-eruption-warning-window-prompt-text-part = You feel a strong pressure building up in your mind
-                                            and you need to release it before it overwhelms you.
-                                            When you are ready, you can unleash a psionic eruption.
-                                            Doing so will cause a massive psionic discharge,
-                                            which will destroy yourself and the station around you.
-                                            THIS ALONE DOES NOT MAKE YOU AN ANTAGONIST.
-                                            Do not detonately randomly, ensure proper buildup.
-                                            Do you understand?
-eruption-warning-window-acknowledge-button = I Understand
+eruption-warning-window-title = Ваш мозок не готовий!
+eruption-warning-window-prompt-text-part = Ви відчуваєте, як у вашому розумі наростає сильний тиск,
+                                            і вам треба його вивільнити, перш ніж він вас переповнить.
+                                            Коли будете готові, ви можете влаштувати псіонічне виверження.
+                                            Це спричинить масовий псіонічний розряд,
+                                            який знищить вас і станцію навколо вас.
+                                            САМЕ ЦЕ НЕ РОБИТЬ ВАС АНТАГОНІСТОМ.
+                                            Не підривайте випадково, забезпечте належну підготовку.
+                                            Ви розумієте?
+eruption-warning-window-acknowledge-button = Я розумію
 
 ## Psionic Gamerule Messages
-gamerule-noospheric-zap-seize = An external eruption overwhelms your mind!
-gamerule-noospheric-zap-seize-potential-regained = Your mind restructures.. it demands knowledge...
+gamerule-noospheric-zap-seize = Зовнішнє виверження переповнює ваш розум!
+gamerule-noospheric-zap-seize-potential-regained = Ваш розум перебудовується.. він вимагає знань...
 
-psionic-nosebleed-message = Your nose starts gushing blood!
+psionic-nosebleed-message = У вас починає текти кров з носа!
 
-mass-mind-swap-event-announcement = Warning: abnormal glimmer discharge detected. Mass consciousness transfer event imminent, T-{$time} seconds. Please equip psionically-insulating headwear immediately.
-mass-mind-swap-event-sender = Sophic Grammateus
+mass-mind-swap-event-announcement = Увага: виявлено аномальний викид мерехтіння. Масове перенесення свідомості неминуче, T-{$time} секунд. Негайно вдягніть псіонічно-ізолювальний головний убір.
+mass-mind-swap-event-sender = Софічний Граматеус
 
-minor-mass-mind-swap-event-announcement = Warning: abnormal glimmer discharge detected. Minor Mass Consciousness transfer event imminent, T-{$time} seconds. Please equip psionically-insulating headwear immedieately.
-minor-mass-mind-swap-event-sender = Sophic Grammateus
+minor-mass-mind-swap-event-announcement = Увага: виявлено аномальний викид мерехтіння. Мале масове перенесення свідомості неминуче, T-{$time} секунд. Негайно вдягніть псіонічно-ізолювальний головний убір.
+minor-mass-mind-swap-event-sender = Софічний Граматеус
 
-psionic-power-mass-sleep-warning = Your eyelids begin to droop...
+psionic-power-mass-sleep-warning = Ваші повіки починають важчати...
 
-telegnosis-power-ssd = { CAPITALIZE(POSS-ADJ($ent)) } eyes are unfocused and darting around, as if trying to see something that isn't there.
+telegnosis-power-ssd = { CAPITALIZE(POSS-ADJ($ent)) } очі розфокусовані і бігають, ніби намагаються побачити те, чого немає.
 
-glimmer-restyle-event = You feel like something changed about your looks...
+glimmer-restyle-event = Вам здається, що у вашій зовнішності щось змінилося...

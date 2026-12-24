@@ -1,2 +1,2 @@
-﻿cmd-nukecodes-desc = Send nuke codes to a station's communication consoles.
-cmd-nukecodes-help = Usage: nukecodes <entityUid>
+cmd-nukecodes-desc = Надсилає ядерні коди на консолі зв'язку станції.
+cmd-nukecodes-help = Використання: nukecodes <entityUid>

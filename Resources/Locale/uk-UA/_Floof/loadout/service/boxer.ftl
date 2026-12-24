@@ -1,1 +1,1 @@
-﻿loadout-group-boxer-pdas = Boxer pda
+loadout-group-boxer-pdas = КПК боксера

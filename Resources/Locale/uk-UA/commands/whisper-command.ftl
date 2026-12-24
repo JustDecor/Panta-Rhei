@@ -1,2 +1,2 @@
-﻿cmd-whisper-desc = Send chat messages to the local channel as a whisper.
-cmd-whisper-help = Usage: whisper <text>
+cmd-whisper-desc = Надсилає повідомлення в локальний канал пошепки.
+cmd-whisper-help = Використання: whisper <text>
