@@ -31,6 +31,13 @@
   - type: EmitSoundOnLand
     sound:
       collection: OrganInteraction
+  - type: Extractable
+    juiceSolution:
+      reagents:
+      - ReagentId: Fat
+        Quantity: 5
+      - ReagentId: UncookedAnimalProteins
+        Quantity: 5
   # End Euphoria additions
 
 - type: entity
@@ -348,6 +355,8 @@
   name: lungs
   abstract: true
   components:
+  - type: SurgeryOrganDamage #Euphoria - needed for surgery to move damage to organs and vice versa
+    damageType: Asphyxiation
   - type: GibbableOrgan
   - type: Organ
     category: Lungs
@@ -411,6 +420,8 @@
   name: liver
   abstract: true
   components:
+  - type: SurgeryOrganDamage #Euphoria - needed for surgery to move damage to organs and vice versa
+    damageType: Poison
   - type: GibbableOrgan
   - type: Organ
     category: Liver
