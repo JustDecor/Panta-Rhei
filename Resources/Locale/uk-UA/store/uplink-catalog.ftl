@@ -320,7 +320,7 @@ uplink-chimp-upgrade-kit-name = Чіп покращення ручної гра�
 uplink-chimp-upgrade-kit-desc = Вставте цей чіп у стандартну ручну гармату ЧІМП, щоб дозволити їй стріляти омега-частинками. Частинки Омега завдають серйозних опіків і призводять до надкритичного стану аномалій.
 
 uplink-proximity-mine-name = Протипіхотна міна
-uplink-proximity-mine-desc = A throwable mine disguised as a wet floor sign. Detonates on contact with almost anything, safety always off.
+uplink-proximity-mine-desc = Метальна міна під виглядом знака «мокра підлога». Вибухає від дотику майже до всього, запобіжник завжди вимкнено.
 
 uplink-disposable-turret-name = Одноразова балістична турель
 uplink-disposable-turret-desc = Виглядає та функціонує як звичайний ящик електрика. Після вдару по ящику для інструментів він перетворюється на балістичну турель, теоретично стріляючи по будь-кому, крім членів синдикату. Можна повернути назад у ящик для інструментів за допомогою викрутки та відремонтувати за допомогою гайкового ключа.
@@ -507,3 +507,14 @@ uplink-briefcase-gun-desc = Невиразний портфель, всеред�
 
 uplink-energycrossbow-name = Міні-Енергетичний Арбалет
 uplink-energycrossbow-desc = Основна додаткова зброя будь-якого оперативника, який віддає перевагу, щоб його жертви не рухалися. Стріляє токсичними стрілами, що регенеруються та миттєво збивають жертв з ніг.
+
+uplink-c20r-name = C-20r
+uplink-c20r-desc = Стара добра: класичний пістолет-кулемет C-20r.
+uplink-bulldog-name = Бульдог
+uplink-bulldog-desc = Простий і злий: містить популярний дробовик «Бульдог».
+uplink-grenade-launcher-name = China-Lake
+uplink-grenade-launcher-desc = Старий гранатомет China-Lake з 5 протипіхотними гранатами.
+uplink-syndimov-law-name = Набір схем законів Синдикату
+uplink-syndimov-law-desc = Підривний набір законів, щоб перевести ШІ на свій бік; застосовуйте якомога частіше. Іде з ID-карткою Синдикату.
+uplink-super-surplus-bundle-name = Ящик супернадлишку
+uplink-super-surplus-bundle-desc = Містить цілком випадкові предмети Синдикату на 125 телекристалів.

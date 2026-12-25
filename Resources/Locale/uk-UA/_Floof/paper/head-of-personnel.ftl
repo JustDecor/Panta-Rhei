@@ -140,7 +140,7 @@ paperwork-hop-order-of-dismissal =
 
     {"["}color=red]This document is not valid unless stamped by at least one of the required personnel.[/color]
 
-    {"["}bold]HEAD OF PERSONNELS STAMP:[/BOLD]
+    {"["}bold]HEAD OF PERSONNELS STAMP:[/bold]
 
 paperwork-hop-dismissal-of-department-head = 
     { paperwork-header-hop }

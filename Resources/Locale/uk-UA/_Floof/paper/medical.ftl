@@ -35,7 +35,7 @@ paperwork-medical-order-of-dismissal =
         {"["}bold]ЧАС ЗМІНИ:[/bold] XX:XX
         {"["}bold]КАПІТАН:[/bold]
         {"["}bold]ГОЛОВНИЙ ЛІКАР:[/bold]
-        {"["}bold]ГЛАВА ПЕРСОНАЛУ:
+        {"["}bold]ГЛАВА ПЕРСОНАЛУ:[/bold]
         {"["}bold]ГЛАВА СЛУЖБИ БЕЗПЕКИ:[/bold]
     { paperwork-separator-medical }
     • Причина звільнення:

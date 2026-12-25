@@ -21,7 +21,7 @@ paperwork-separator-engineering-building-permit =
 
     {"["}color=red]This document is not valid unless stamped by at least one of the required personnel.[/color]
 
-    {"["}italic][colour=gray]NOTE: Completion of this form may require you to fill out an addtional form for additional resources.[/color][/italic]
+    {"["}italic][color=gray]NOTE: Completion of this form may require you to fill out an addtional form for additional resources.[/color][/italic]
 
     • Chief Engineer Signature:
     • Head of Personnel Stamp:

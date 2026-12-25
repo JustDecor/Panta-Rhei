@@ -85,7 +85,7 @@ paperwork-security-arrest-report =
 
 paperwork-security-arrest-warrant =
     { paperwork-header-security }
-        {"["}mono] █ █ █▄█ ▄█▄ [/mono][/color][head=2]ОРДЕР НА АРЕШТ[/head]
+        {"["}mono] █ █ █▄█ ▄█▄ [/mono][head=2]ОРДЕР НА АРЕШТ[/head]
     { paperwork-separator-security }
     { paperwork-duplication-notice }
         {"["}head=3]Розділ A[/head]
