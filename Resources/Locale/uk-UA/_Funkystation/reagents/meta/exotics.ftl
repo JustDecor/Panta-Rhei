@@ -1,20 +1,20 @@
-﻿reagent-name-exotic = liquid exotium
-reagent-desc-exotic = A precursor to many different rare chemicals. Use wisely.
+reagent-name-exotic = рідкий екзотіум
+reagent-desc-exotic = Попередник багатьох рідкісних хімікатів. Використовуйте розумно.
 
-reagent-name-stasicillin = stasicillin
-reagent-desc-stasicillin = A very rare chemical used by both top-level medbays and Nanotrasen secret agents.
+reagent-name-stasicillin = стасицилін
+reagent-desc-stasicillin = Дуже рідкісний хімікат. Його використовують і найкращі медвідділи, і таємні агенти Nanotrasen.
 
-reagent-name-negacordrazine = negacordrazine
-reagent-desc-negacordrazine = A strange, completely reversed tricordrazine. Heals nearly all damage types above 30 damage.
+reagent-name-negacordrazine = негакордразин
+reagent-desc-negacordrazine = Дивний, повністю обернений трикордразин. Лікує майже всі види ушкоджень понад 30 одиниць.
 
-reagent-name-stabilisedstimulants = stabilised stimulants
-reagent-desc-stabilisedstimulants = You have zero clue what this is, but it really gets you going!
+reagent-name-stabilisedstimulants = стабілізовані стимулянти
+reagent-desc-stabilisedstimulants = Ви геть не знаєте, що це, але воно справді додає снаги!
 
-reagent-name-revivopine = revivopine
-reagent-desc-revivopine = An extremely effective medicine for combat purposes of getting fellow combatants up quickly.
+reagent-name-revivopine = ревіопін
+reagent-desc-revivopine = Надзвичайно дієві ліки для бою: швидко піднімають товаришів по зброї.
 
-reagent-name-corgium = corgium
-reagent-desc-corgium = A strange chemical imbued with the power to create life, specifically the cutest!
+reagent-name-corgium = коргіум
+reagent-desc-corgium = Дивний хімікат, наділений силою створювати життя, і то наймиліше!
 
-reagent-name-muigroc = muigroc
-reagent-desc-muigroc = For very, very evil people who love corgis very, very much.
+reagent-name-muigroc = муігрок
+reagent-desc-muigroc = Для дуже, дуже злих людей, які дуже, дуже люблять коргі.

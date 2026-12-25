@@ -1,11 +1,11 @@
-﻿reagent-name-heparin = heparin
-reagent-desc-heparin = A fast-acting toxin that rapidly thins blood and opens wounds.
+reagent-name-heparin = гепарин
+reagent-desc-heparin = Швидкодійна отрута, яка стрімко розріджує кров і відкриває рани.
 
-reagent-name-rhigoxane = rhigoxane
-reagent-desc-rhigoxane = A toxin that rapidly freezes anything it comes into contact with.
+reagent-name-rhigoxane = ригоксан
+reagent-desc-rhigoxane = Отрута, яка стрімко заморожує все, з чим стикається.
 
-reagent-name-spewium = spewium
-reagent-desc-spewium = A chemical that rapidly causes the metabolizer to expel anything in their digestive system.
+reagent-name-spewium = блювотин
+reagent-desc-spewium = Хімікат, який змушує того, хто його засвоює, швидко вивергати все зі своєї травної системи.
 
-reagent-name-pestiline = pestiline
-reagent-desc-pestiline = A subtle, slow-acting toxin that damages the body on a cellular level.
+reagent-name-pestiline = пестилін
+reagent-desc-pestiline = Непомітна повільнодійна отрута, яка пошкоджує тіло на клітинному рівні.
