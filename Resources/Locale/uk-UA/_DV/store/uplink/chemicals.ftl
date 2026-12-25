@@ -1,5 +1,5 @@
 uplink-omnipatch-kit-name = OmniPatch Kit
-uplink-omnipatch-kit-desc = A collection of microbots specifically curated to repair machine entities, crucial for any long term operation.
+uplink-omnipatch-kit-desc = Набір мікроботів, спеціально підібраних для ремонту машинних сутностей, незамінний для будь-якої довготривалої операції.
 
 uplink-firebugs-friend-name = Друг вогняного жука
 uplink-firebugs-friend-desc = Пляшка з легкозаймистим хімічним коктейлем, ідеальна для кидання у ворогів.

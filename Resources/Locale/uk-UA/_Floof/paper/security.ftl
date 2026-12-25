@@ -74,12 +74,12 @@ paperwork-security-arrest-report =
     \[  ] Надзвичайна ситуація - Зменшення терміну або повне помилування.
     \[  ] Самооборона - Зменшення терміну або повне помилування.
 
-    {"["}color=red]This document is not valid unless stamped by at least one of the required personnel.[/color]
-    {"["}color=gray]This form follows NT space law.[/color]
-    {"["}color=gray]Those who abuse granted permission can be fined up to 5000 Spesos.[/color]
-    {"["}bold]Warden or Head of Securiy's Signature:[/bold]
-    {"["}bold]Attorney's Signature:[/bold]
-    {"["}bold]Prosecutor's Signature:[/bold]
+    {"["}color=red]Цей документ недійсний, якщо не проштампований принаймні одним із необхідних осіб.[/color]
+    {"["}color=gray]Ця форма відповідає космічному праву NT.[/color]
+    {"["}color=gray]Ті, хто зловживає наданим дозволом, можуть бути оштрафовані до 5000 спесо.[/color]
+    {"["}bold]Підпис наглядача або глави служби безпеки:[/bold]
+    {"["}bold]Підпис адвоката:[/bold]
+    {"["}bold]Підпис прокурора:[/bold]
 
 
 
@@ -134,18 +134,18 @@ paperwork-security-department-search-warrant =
     { paperwork-separator-security }
     • Офіцер, що робить запит:
 
-    • Reason for the search:
+    • Причина обшуку:
     { paperwork-separator-security }
-    If illegal items are found in the searched department they will be confiscated and the owner of these items may be detained at the officer's discretion. Search Warrants should include an area, a brief description of the probable cause, and a list of individuals if applicable.
+    Якщо у обшукуваному відділі виявлено незаконні предмети, їх буде конфісковано, а власника цих предметів може бути затримано на розсуд офіцера. Ордер на обшук має містити ділянку, короткий опис ймовірної причини та список осіб, якщо застосовно.
 
-    {"["}bold]Warrants are only valid when issued by either the Chief Justice or the Clerk of Court, or in their absence, the Commanding Officer, the Head of Security, or the Warden.[/bold]
-    {"["}color=#cb0000]This document is not valid unless stamped by at least one of the required personnel.[/color]
+    {"["}bold]Ордери дійсні лише якщо видані головним суддею або секретарем суду, або за їхньої відсутності — командиром, главою служби безпеки чи наглядачем.[/bold]
+    {"["}color=#cb0000]Цей документ недійсний, якщо не проштампований принаймні одним із необхідних осіб.[/color]
 
-    {"["}color=gray]This form follows NT space law.[/color]
-    {"["}color=gray]Those who abuse granted permission can be fined up to 5000 Spesos.[/color]
+    {"["}color=gray]Ця форма відповідає космічному праву NT.[/color]
+    {"["}color=gray]Ті, хто зловживає наданим дозволом, можуть бути оштрафовані до 5000 спесо.[/color]
 
     { paperwork-separator-security }
-    {"["}bold]Issuer's Signature:[/bold]
+    {"["}bold]Підпис видавця:[/bold]
 
 paperwork-security-detective-report = 
     { paperwork-header-security }
@@ -157,18 +157,18 @@ paperwork-security-detective-report =
     { paperwork-separator-security }
     Деталі справи:
 
-    Evidence Collected:
+    Зібрані докази:
 
     { paperwork-separator-security }
-    {"["}color=red]This document is not valid unless stamped by at least one of the required personnel.[/color]
+    {"["}color=red]Цей документ недійсний, якщо не проштампований принаймні одним із необхідних осіб.[/color]
 
-    {"["}color=gray]Evidence not provided to the Clerk of Court for certification prior to the court proceedings, if available, will not be accepted into the record. All evidence collected should be shared with the Defendant's Attorney.[/color]
+    {"["}color=gray]Докази, не надані секретарю суду для засвідчення до судового процесу, якщо доступні, не будуть прийняті до матеріалів справи. Усі зібрані докази мають бути передані адвокату відповідача.[/color]
 
-    {"["}color=gray]Failure to appear to a Court Summons is a violation of Space Law and will be considered Contempt of Court.[/color]
+    {"["}color=gray]Нез'явлення на судову повістку є порушенням космічного права та вважатиметься неповагою до суду.[/color]
 
     { paperwork-separator-security }
-    {"["}bold]Prosecutor's Signature:[/bold]
-    {"["}bold]Detective's Signature:[/bold]
+    {"["}bold]Підпис прокурора:[/bold]
+    {"["}bold]Підпис детектива:[/bold]
 
 paperwork-security-furlough-request = 
     { paperwork-header-security }
@@ -178,33 +178,33 @@ paperwork-security-furlough-request =
     Цей документ, якщо схвалений, дозволяє ув'язненому покинути свою камеру під прямим наглядом охоронного персоналу не більше ніж на 20 хвилин. Ув'язнений погоджується на повний обшук після закінчення відпустки, щоб переконатися, що немає контрабанди.
     {"["}color=red][bold]Цей документ повинен бути затверджений і проштампований наглядачем або главою служби безпеки, і підписаний ув'язненим, щоб бути дійсним![/bold][/color]
 
-    Inmate:  [color=#002AAF]Name Here[/color]
+    Ув'язнений:  [color=#002AAF]Ім'я тут[/color]
                 ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
-    Warden: [color=#002AAF]Name Here[/color]
+    Наглядач: [color=#002AAF]Ім'я тут[/color]
                  ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
-    Head of Security:   [color=#002AAF]Name Here[/color]
+    Глава служби безпеки:   [color=#002AAF]Ім'я тут[/color]
                                ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
-    If contraband is discovered or given to the inmate, sentences may be applied or extended.
-    Furlough may end early at the Warden's discretion, for the safety of employees and inmates. Public displays of affection must be limited to single kiss, or hug.
+    Якщо виявлено контрабанду або її передано ув'язненому, терміни можуть бути застосовані або продовжені.
+    Відпустка може закінчитися раніше на розсуд наглядача, заради безпеки працівників та ув'язнених. Публічні прояви прихильності мають обмежуватися одним поцілунком або обіймами.
     { paperwork-separator-security }
-    {"["}bold]Inmate's reason for furlough:[/bold]
+    {"["}bold]Причина відпустки ув'язненого:[/bold]
 
 
-    {"["}color=red][bold]DO NOT SIGN UNTIL WARDEN/HoS REVIEWS!!![/color][/bold]
+    {"["}color=red][bold]НЕ ПІДПИСУВАТИ, ПОКИ НАГЛЯДАЧ/ГЛАВА СБ НЕ ПЕРЕВІРЯТЬ!!![/color][/bold]
     { paperwork-separator-security }
-    {"["}bold]Reason for denial (if denied):[/bold]
+    {"["}bold]Причина відмови (якщо відмовлено):[/bold]
 
 
-
-    { paperwork-separator-security }
-    {"["}color=#aaaaaa]This document is not valid unless stamped by at least one of the listed required personnel.
-    This form follows NT Space Law.
-    Those who abuse granted permission can be fined up to 5000 spesos pursuant NT Handbook §16-8.7c[/color]
 
     { paperwork-separator-security }
-    {"["}color=red][italic]By signing here, the Inmate agrees to adheare to the conditions listed within this form.[/color][/italic]
-    {"["}bold]Approver's Signature:[/bold]
-    {"["}bold]Inmate's Signature:[/bold]
+    {"["}color=#aaaaaa]Цей документ недійсний, якщо не проштампований принаймні одним із перелічених необхідних осіб.
+    Ця форма відповідає космічному праву NT.
+    Ті, хто зловживає наданим дозволом, можуть бути оштрафовані до 5000 спесо згідно з довідником NT §16-8.7c[/color]
+
+    { paperwork-separator-security }
+    {"["}color=red][italic]Підписуючи тут, ув'язнений погоджується дотримуватися умов, викладених у цій формі.[/color][/italic]
+    {"["}bold]Підпис затверджувача:[/bold]
+    {"["}bold]Підпис ув'язненого:[/bold]
 
 
 paperwork-security-individual-search-warrant = 
@@ -222,18 +222,18 @@ paperwork-security-individual-search-warrant =
     { paperwork-separator-security }
     • Офіцер, що робить запит:
 
-    • Reason for the search:
+    • Причина обшуку:
     { paperwork-separator-security }
-    If illegal items are found in the posession of the searched individual they will be confiscated and the owner of these items may be detained at the officer's discretion.
+    Якщо у обшукуваної особи виявлено незаконні предмети, їх буде конфісковано, а власника цих предметів може бути затримано на розсуд офіцера.
 
-    {"["}bold]Warrants are only valid when issued by either the Chief Justice or the Clerk of Court, or in their absence, the Commanding Officer, the Head of Security, or the Warden.[/bold]
-    {"["}color=#cb0000]This document is not valid unless stamped by at least one of the required personnel.[/color]
+    {"["}bold]Ордери дійсні лише якщо видані головним суддею або секретарем суду, або за їхньої відсутності — командиром, главою служби безпеки чи наглядачем.[/bold]
+    {"["}color=#cb0000]Цей документ недійсний, якщо не проштампований принаймні одним із необхідних осіб.[/color]
 
-    {"["}color=gray]This form follows NT space law.[/color]
-    {"["}color=gray]Those who abuse granted permission can be fined up to 5000 Spesos.[/color]
+    {"["}color=gray]Ця форма відповідає космічному праву NT.[/color]
+    {"["}color=gray]Ті, хто зловживає наданим дозволом, можуть бути оштрафовані до 5000 спесо.[/color]
 
     { paperwork-separator-security }
-    {"["}bold]Issuer's Signature:[/bold]
+    {"["}bold]Підпис видавця:[/bold]
 
 
 paperwork-security-inmate-request = 
@@ -251,14 +251,14 @@ paperwork-security-inmate-request =
 
 
 
-    {"["}italic]NOTE: Please place an X with the number of items desired.[/italic]
+    {"["}italic]ПРИМІТКА: Будь ласка, поставте X у кількості бажаних предметів.[/italic]
     { paperwork-separator-security }
-    {"["}color=red]This document is not valid unless stamped by either the Warden or Head of Security.[/color]
+    {"["}color=red]Цей документ недійсний, якщо не проштампований наглядачем або главою служби безпеки.[/color]
 
-    {"["}color=gray]Your request will be considered and approved within reason.[/color]
+    {"["}color=gray]Ваш запит буде розглянуто і схвалено у межах розумного.[/color]
     { paperwork-separator-security }
-    {"["}bold]Inmate's Signature:[/bold]
-    {"["}bold]Approver's Signature:[/bold]
+    {"["}bold]Підпис ув'язненого:[/bold]
+    {"["}bold]Підпис затверджувача:[/bold]
 
 paperwork-security-visitation-request = 
     { paperwork-header-security }
@@ -268,30 +268,30 @@ paperwork-security-visitation-request =
     Цей документ, якщо схвалений, дозволяє одноразове відвідування між ув'язненим і працівником станцій НаноТрейзен. Відвідувач погоджується на обшук перед входом до зони відвідувань. Ув'язнений також погоджується на повний обшук після закінчення відвідування.
     {"["}color=red][bold]Цей документ повинен бути затверджений і проштампований наглядачем, і підписаний як відвідувачем, так і ув'язненим, щоб бути дійсним![/bold][/color]
 
-    Inmate: [color=#002AAF]Name Here[/color]
+    Ув'язнений: [color=#002AAF]Ім'я тут[/color]
                   ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
-    Warden: [color=#002AAF]Name Here[/color]
+    Наглядач: [color=#002AAF]Ім'я тут[/color]
                    ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
-    Visitor: [color=#002AAF]Name Here[/color]
+    Відвідувач: [color=#002AAF]Ім'я тут[/color]
                 ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
-    {"["}bold]General visitation will not exceed 10 minutes. If contraband is discovered on the vistior or inmate, sentences may be applied or extended.[/bold]
+    {"["}bold]Загальне відвідування не перевищуватиме 10 хвилин. Якщо у відвідувача або ув'язненого виявлять контрабанду, терміни можуть бути застосовані або продовжені.[/bold]
 
     { paperwork-separator-security }
-    {"["}bold]Guest's reason for visitation:[/bold]
+    {"["}bold]Причина відвідування гостя:[/bold]
 
-    /[ ]Conjugal - [color=red]STRICTLY 1HR MAX[/color]
-    {"["}color=red][bold]DO NOT SIGN UNTIL INMATE SIGNS!!![/color][/bold]
+    /[ ]Подружній - [color=red]СУВОРО 1 ГОД МАКС[/color]
+    {"["}color=red][bold]НЕ ПІДПИСУВАТИ, ПОКИ УВ'ЯЗНЕНИЙ НЕ ПІДПИШЕ!!![/color][/bold]
     { paperwork-separator-security }
-    {"["}bold]Inmate's reason for denial (if denied):[/bold]
+    {"["}bold]Причина відмови (якщо відмовлено):[/bold]
 
     { paperwork-separator-security }
-    {"["}color=#aaaaaa]This document is not valid unless stamped by at least one of the listed required personnel.
-    This form follows NT Space Law.
-    Those who abuse granted permission can be fined up to 5000 spesos pursuant NT Handbook §16-8.7c[/color]
+    {"["}color=#aaaaaa]Цей документ недійсний, якщо не проштампований принаймні одним із перелічених необхідних осіб.
+    Ця форма відповідає космічному праву NT.
+    Ті, хто зловживає наданим дозволом, можуть бути оштрафовані до 5000 спесо згідно з довідником NT §16-8.7c[/color]
     { paperwork-separator-security }
-    {"["}color=red][italic]By signing here, the visitor and Inmate agree to adheare to the conditions listed within this form.[/color][/italic]
-    {"["}bold]Requesting Visitor's Signature:[/bold]
-    {"["}bold]Inmate's Signature:[/bold]
+    {"["}color=red][italic]Підписуючи тут, відвідувач і ув'язнений погоджуються дотримуватися умов, викладених у цій формі.[/color][/italic]
+    {"["}bold]Підпис відвідувача, що робить запит:[/bold]
+    {"["}bold]Підпис ув'язненого:[/bold]
 
 paperwork-security-search-warrant = 
 paperwork-security-departmental-search-warrant = 
