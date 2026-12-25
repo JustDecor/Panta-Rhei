@@ -35,3 +35,5 @@ construction-graph-tag-techalanaomlycore = ядро аномалії
 
 #ammo
 construction-graph-tag-coconut-pellet = кокос
+
+construction-graph-tag-condomhat = будь-який презерватив

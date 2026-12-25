@@ -21,3 +21,8 @@ phrase-location-northeast = на північний схід
 phrase-location-southeast = на південний схід
 phrase-location-southwest = на південний захід
 phrase-location-northwest = на північний захід
+
+phrase-location-up = Вгору
+phrase-location-down = Вниз
+phrase-location-left = Ліворуч
+phrase-location-right = Праворуч

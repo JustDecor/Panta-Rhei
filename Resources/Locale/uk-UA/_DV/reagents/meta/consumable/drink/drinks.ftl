@@ -27,3 +27,6 @@ reagent-desc-double-ice-cream = Морозиво, але тепер із ще б
 
 reagent-name-lemon-lime-bitters = бітер із лимона й лайма
 reagent-desc-lemon-lime-bitters = Західні австралійці обожнюють цю штуку.
+
+reagent-name-coffee-nocaf = безкофеїнова кава
+reagent-desc-coffee-nocaf = Напій з завареної цикорії та інжиру. Не містить кофеїну.

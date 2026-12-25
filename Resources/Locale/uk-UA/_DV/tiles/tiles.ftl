@@ -5,3 +5,6 @@ tiles-mowed-astro-snow = скошений астро-сніг
 
 tiles-astro-snow-dug = викопаний астро-сніг
 tiles-mowed-astro-snow-dug = скошений викопаний астро-сніг
+
+tiles-pool = басейн
+tiles-pool-dark = темний басейн

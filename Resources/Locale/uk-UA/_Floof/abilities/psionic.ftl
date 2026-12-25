@@ -12,3 +12,10 @@ psionic-power-precognition-unknown-shuttle-casino = На коротку мить
 role-subtype-casino-manager = Менеджер казино
 ghost-role-information-casino-manager-name = Менеджер казино
 ghost-role-information-casino-manager-description = Заохочуйте «етичні та безпечні» азартні ігри будь-якими засобами.
+
+food-critic-round-end-agent-name = Харчовий критик
+food-critic-role-greeting = Ви — професійний харчовий критик, надісланий оцінити нібито найкращу кухню галактики. Ви тут, щоб написати рецензію на харчову службу HGI. Поставте їх на остаточне випробування.
+roles-antag-food-critic-objective = Напишіть рецензію на кулінарні можливості станції.
+roles-antag-food-critic-name = Харчовий критик
+objective-issuer-donk-co = [color=orange]Donk Co![/color]
+ghost-role-information-civil-antagonist-rules = Ваші завдання описано вам. Ви тут, щоб виконати роботу, як і будь-хто. Удачі!

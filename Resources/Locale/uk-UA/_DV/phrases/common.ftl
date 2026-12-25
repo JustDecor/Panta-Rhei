@@ -105,3 +105,5 @@ phrase-actiondrink = Пий
 phrase-know = Знаю
 phrase-think = Думаю
 phrase-eat = Їж
+
+phrase-teach = Навчити

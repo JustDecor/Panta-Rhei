@@ -40,3 +40,6 @@ guide-entry-cargo = Логістика
 guide-entry-frequently-used-chemicals = Часто використовувані хімікати
 
 guide-entry-deepfried-recipes = Рецепти страв у фритюрі
+
+guide-entry-mantis = Псіонічний богомол
+guide-entry-frozentreat-recipes = Заморожені ласощі

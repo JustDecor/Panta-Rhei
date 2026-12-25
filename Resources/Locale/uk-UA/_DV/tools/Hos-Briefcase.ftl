@@ -3,3 +3,6 @@ energy-magnum-bundle-description = Важкий енергетичний рев�
 
 x01-bundle-name = X-01
 x01-bundle-description = Компактний енергопістолет із високою швидкістроку і великим боєзапасом — ідеальний для стабільної швидкої шкоди.
+
+grav-gauntlet-bundle-name = Гравітаційна рукавиця
+grav-gauntlet-bundle-description = Міцна, повільна рукавиця, що може притягувати цілі, вражені нею.

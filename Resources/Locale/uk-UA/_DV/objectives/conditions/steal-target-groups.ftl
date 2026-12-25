@@ -15,3 +15,6 @@ steal-target-groups-logistics-techfab-circuitboard = плата логістич
 steal-target-groups-service-techfab-circuitboard = плата сервісного техфабрикатора
 steal-target-groups-epistemics-techfab-circuitboard = плата техфабрикатора епістеміки
 steal-target-groups-hardsuit-rhino = важкий скафандр «Носоріг» офіцера логістики
+
+steal-target-groups-energy-shotgun = енергетична рушниця
+steal-target-groups-hardsuit-CE = удосконалений скафандр головного інженера

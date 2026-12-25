@@ -10,3 +10,6 @@ seeds-coconut-gun-name = кокосова гармата
 seeds-coconut-gun-display-name = кокосова гармата
 seeds-peanut-name = арахіс
 seeds-peanut-display-name = арахіс
+
+seeds-strawberry-name = полуниця
+seeds-strawberry-display-name = полуниця

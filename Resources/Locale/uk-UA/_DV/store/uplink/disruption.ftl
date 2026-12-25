@@ -12,3 +12,6 @@ uplink-syndie-autodoc-desc = Містить усе потрібне для ми�
 
 uplink-universal-pinpointer-name = Універсальний пінпоінтер
 uplink-universal-pinpointer-desc = Для тих, хто постійно забуває, де залишив свої схованки в космосі.
+
+uplink-syndicate-law-name = Синдикатська правова плата
+uplink-syndicate-law-desc = "Вербуйте" ШІ на бік Синдикату. Обов'язково представтеся і вкажіть інших агентів як друзів.

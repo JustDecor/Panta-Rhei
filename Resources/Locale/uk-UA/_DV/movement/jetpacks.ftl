@@ -2,3 +2,5 @@ jetpack-activated-on-grid = Реактивний ранець увімкнеть
 jetpack-activated-off-grid = Реактивний ранець увімкнувся.
 jetpack-activates-automatically = Реактивний ранець увімкнувся сам.
 jetpack-deactivated = Реактивний ранець більше не вмикатиметься.
+
+jetpack-too-complex = Джетпак здається надто складним для керування.

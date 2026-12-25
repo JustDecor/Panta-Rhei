@@ -32,3 +32,7 @@ research-technology-incendiary-laser-weapons = Запалювальна лазе
 research-technology-security-eva = Броньовані костюми ЕВА
 research-technology-salvage-eva = Костюми ЕВА для боротьби з ксеносами
 research-technology-offensive-psionic-prosthetics = Наступальні психічні протези
+
+research-technology-advanced-construction = Удосконалене будівництво
+research-technology-service-borg-module = Удосконалені сервісні модулі боргів
+research-technology-medical-tracking = Віддалене медичне стеження

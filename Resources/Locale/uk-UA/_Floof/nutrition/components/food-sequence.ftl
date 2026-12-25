@@ -1,4 +1,4 @@
-﻿food-sequence-content-appendix = апендикс
+food-sequence-content-appendix = апендикс
 food-sequence-content-baseballbat = бейсбольна бита
 food-sequence-content-catears = котячі вушка
 food-sequence-content-clownmask = маска клоуна
@@ -15,3 +15,4 @@ food-sequence-content-manipulator = модульна частина машини
 food-sequence-content-wizardhat = капелюх чарівника
 food-sequence-burger-content-mothroach = тарган-міль
 
+food-sequence-content-strawberry = полуниця

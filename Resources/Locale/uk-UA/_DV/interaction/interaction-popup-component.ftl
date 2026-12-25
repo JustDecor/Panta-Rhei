@@ -13,3 +13,6 @@ petting-failure-supplybot = Ви тягнетеся погладити {THE($tar
 
 petting-success-whimperlet = Ви гладите {THE($target)} по жалюгідній маленькій голові.
 petting-failure-whimperlet = Ви тягнетеся погладити {THE($target)}, але {SUBJECT($target)} відсахується від вас.
+
+petting-success-pibble = Ви гладите {THE($target)} по голові.
+petting-failure-pibble = Ви намагаєтеся погладити {THE($target)} по голові, але {SUBJECT($target)} різко обертається і гарчить на вас!

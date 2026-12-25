@@ -139,3 +139,9 @@ psionic-power-mass-sleep-warning = Ваші повіки починають ва
 telegnosis-power-ssd = { CAPITALIZE(POSS-ADJ($ent)) } очі розфокусовані і бігають, ніби намагаються побачити те, чого немає.
 
 glimmer-restyle-event = Вам здається, що у вашій зовнішності щось змінилося...
+
+psionic-power-noospheric-zap-user = Блискавка виривається з пальців {THE($user)}!
+psionic-power-noospheric-zap-battery = Заряд {CAPITALIZE(THE($battery))} зростає!
+psionic-power-precognition-gnome-spawn-result-message = Ви чуєте сміх зі стін і швидкі кроки, коли відвертаєтесь.
+psionic-power-precognition-pitbull-spawn-result-message = Ви бачите видіння: сотні маленьких істот розривають кривожерні звірі в лабіринті сталі.
+psionic-power-precognition-hitman-spawn-result-message = Ви бачите чоловіка в діловому костюмі, біля його ніг — труп.

@@ -46,3 +46,10 @@ construction-graph-tag-ancientbook = пошкоджена стародавня �
 
 # Weapons
 construction-graph-tag-silversword = срібний меч
+
+construction-graph-tag-jug = глек
+construction-graph-tag-beaker = мензурка
+construction-graph-tag-eletricguitar = електрогітара
+construction-graph-tag-harmonica = губна гармоніка
+construction-graph-tag-daw = плата цифрової аудіоробочої станції
+construction-graph-tag-Synthesizer = синтезатор

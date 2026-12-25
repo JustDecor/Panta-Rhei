@@ -19,3 +19,5 @@ cult-glyph-name-cessation = Конкорд припинення
 cult-glyph-description-cessation = Припинення. Перетворює різні механізми на таємничі пристрої для наших потреб.
 cult-glyph-name-truth = Конкорд істини
 cult-glyph-description-truth = Істина. Укорінює чисту, незабутню істину. Здатен привести до наших лав будь-кого.
+
+cult-glyph-verb-erase = Стерти гліф

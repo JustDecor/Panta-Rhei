@@ -15,3 +15,6 @@ reagent-desc-five-oclock = У космосі навіть чаювання з а
 
 reagent-name-mliko = Мліко
 reagent-desc-mliko = Хворий жарт бармена. Уся склянка наповнена пивною піною!
+
+reagent-name-firebolt = Вогняний болт
+reagent-desc-firebolt = Улюблена суміш чарівника.

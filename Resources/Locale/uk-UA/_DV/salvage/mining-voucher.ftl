@@ -35,3 +35,6 @@ mining-voucher-conscription-name = Набір мобілізації шахта�
 mining-voucher-conscription-description =
     Містить цілий новий стартовий набір шахтаря для одного члена екіпажу, зокрема
     протокінетичний прискорювач, сканер мінералів та інше корисне спорядження.
+
+mining-voucher-dagger-name = Набір стрілецької зброї
+mining-voucher-dagger-description = 

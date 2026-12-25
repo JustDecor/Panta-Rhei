@@ -292,3 +292,14 @@ paperwork-security-visitation-request =
     {"["}color=red][italic]By signing here, the visitor and Inmate agree to adheare to the conditions listed within this form.[/color][/italic]
     {"["}bold]Requesting Visitor's Signature:[/bold]
     {"["}bold]Inmate's Signature:[/bold]
+
+paperwork-security-search-warrant = 
+paperwork-security-departmental-search-warrant = 
+paperwork-security-implant-search-warrant = 
+paperwork-security-warden-appointment = 
+paperwork-security-do-not-resuscitate = 
+paperwork-security-interrogation-authorization = 
+security-paperwork-stasis-order = 
+paperwork-security-visitation-form = 
+
+paperwork-duplication-notice = [color=OrangeRed][bold]ЦЮ ФОРМУ ТРЕБА ДУБЛЮВАТИ ПІСЛЯ ЗАПОВНЕННЯ[/color]

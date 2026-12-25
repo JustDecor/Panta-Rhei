@@ -123,3 +123,10 @@ interaction-LewdSpillPenis-success-self-popup = Ти кінчаєш, розли�
 # Others
 interaction-LewdSpillPenis-delayed-others-popup = {THE($user)}, схоже, {SUBJECT($user)} от-от кінчить, і {THE($target)} це бачить...
 interaction-LewdSpillPenis-success-others-popup = {THE($user)} кінчає, розбризкуючи щось на підлогу!
+
+interaction-LewdFillStructurePenis-name = Випустити (у структуру)
+
+interaction-LewdFillStructurePenis-delayed-self-popup = {interaction-LewdFillContainerPenis-delayed-self-popup}
+interaction-LewdFillStructurePenis-success-self-popup = {interaction-LewdFillContainerPenis-success-self-popup}
+interaction-LewdFillStructurePenis-delayed-others-popup = {interaction-LewdFillContainerBreast-delayed-others-popup}
+interaction-LewdFillStructurePenis-success-others-popup = {interaction-LewdFillContainerBreast-success-others-popup}

@@ -75,3 +75,9 @@ holopad-security-hallway = Безпека - Коридор
 holopad-security-bomb-training = Безпека - Навчання з бомб
 holopad-security-solitary = Безпека - Одиночне ув'язнення
 holopad-general-zoo = Загальні - Зоопарк
+
+holopad-justice-detective = Юстиція — Детектив
+holopad-justice-warden = Юстиція — Наглядач
+holopad-justice-marshal = Юстиція — Маршал
+holopad-justice-justice-armory = Юстиція — Збройова
+holopad-security-armorer = Безпека — Зброяр

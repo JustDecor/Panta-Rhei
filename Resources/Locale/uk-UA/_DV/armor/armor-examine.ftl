@@ -11,3 +11,6 @@ held-armor-blacklist-fail = Ви [color=red]{$reason}[/color].
 held-armor-bible-user-fail = вірянин
 
 armor-damage-type-ion = Іон
+
+armor-damage-type-soul = Душа
+armor-damage-type-holy = Сяйво

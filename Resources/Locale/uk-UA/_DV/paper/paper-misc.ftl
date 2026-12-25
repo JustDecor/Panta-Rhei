@@ -66,3 +66,7 @@ paper-viral-care-package-manual = [color=#134975]░░██░░ [head=2]Ін
       ​[color=darkblue][bolditalic]Nanotrasen™[/bolditalic][/color] не може постачати станціям [bolditalic][color=#86caf7]амбузол[/color][/bolditalic], бо кожна вірусна інфекція потребує конкретного штаму вірусу для синтезу ліків.
       ​[color=darkblue][bolditalic]Nanotrasen™[/bolditalic][/color] не несе відповідальності за жодну шкоду, спричинену неправильним використанням або введенням хімікатів.
       Ця інструкція буде використана як «Доказ А», якщо ви подасте до суду на [color=darkblue][bolditalic]Nanotrasen™[/bolditalic][/color].[/italic][/color]
+
+paper-hitman-business-card = [color=#FFFFFF]Це просто бізнес[/color]
+paper-misc-hydroco-notice = [head=1]HydroCo — Пийте смачно[/head][bold]
+paper-misc-hydroco-trial = [head=1]HydroCo — Пийте смачно[/head][bold]
