@@ -1,15 +1,15 @@
-grapple-start = Your {LOC($part)} clamp down on {$victim}!
-grapple-start-victim = The {$grappler}'s {LOC($part)} clamps down on you!
+grapple-start = Ваші {LOC($part)} затискають {$victim}!
+grapple-start-victim = {LOC($part)} {$grappler} затискають вас!
 
-grapple-start-escaping = {THE($victim)} is attempting to get free!
-grapple-start-escaping-victim = You start trying to escape from their {LOC($part)}!
+grapple-start-escaping = {THE($victim)} намагається вирватися!
+grapple-start-escaping-victim = Ви починаєте вириватися з їхніх {LOC($part)}!
 
-grapple-manual-release = You gently release {$victim} from your {LOC($part)}.
-grapple-manual-release-victim = {THE($grappler)} releases you from their {LOC($part)}.
+grapple-manual-release = Ви обережно звільняєте {$victim} зі своїх {LOC($part)}.
+grapple-manual-release-victim = {THE($grappler)} звільняє вас зі своїх {LOC($part)}.
 
-grapple-finished-escaping = {$victim} has escaped from your {LOC($part)}!
-grapple-finished-escaping-victim = You escape from their {LOC($part)}!
+grapple-finished-escaping = {$victim} вирвався з ваших {LOC($part)}!
+grapple-finished-escaping-victim = Ви вирвалися з їхніх {LOC($part)}!
 
-grapple-part-hands = hands
-grapple-part-jaws = jaws
-grapple-part-claws = claws
+grapple-part-hands = рук
+grapple-part-jaws = щелеп
+grapple-part-claws = кігтів

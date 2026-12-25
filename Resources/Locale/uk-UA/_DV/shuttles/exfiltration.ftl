@@ -1,8 +1,8 @@
 exfiltration-shuttle-sender = GALPOL
-exfiltration-shuttle-failed = Request received. An exfiltration shuttle could not be prepared to be sent to {$station}.
-exfiltration-shuttle-called = Request received. An exfiltration has been called for {$station}. Estimate {$time} seconds until arrival.
-exfiltration-shuttle-recalled = Request received. The exfiltration shuttle has been recalled for {$station}.
-exfiltration-shuttle-docked-nearby-station = The exfiltration shuttle is unable to dock with {$station}. It has warped in {$direction} of the station, {$location}. It will leave in {$time} seconds.
-exfiltration-shuttle-docked-at-station = The exfiltration shuttle docked {$direction} of {$station}, {$location}. It will depart in {$time} seconds.
-exfiltration-shuttle-about-to-leave = The exfiltration shuttle will depart from {$station} in {$time} seconds.
-exfiltration-shuttle-left = The exfiltration shuttle has left {$station}.
+exfiltration-shuttle-failed = Запит отримано. Не вдалося підготувати шатл евакуації для {$station}.
+exfiltration-shuttle-called = Запит отримано. Для {$station} викликано евакуацію. Прибуття приблизно через {$time} секунд.
+exfiltration-shuttle-recalled = Запит отримано. Шатл евакуації для {$station} відкликано.
+exfiltration-shuttle-docked-nearby-station = Шатл евакуації не може пристикуватися до {$station}. Він вийшов зі стрибка {$direction} від станції, {$location}. Він відлетить через {$time} секунд.
+exfiltration-shuttle-docked-at-station = Шатл евакуації пристикувався {$direction} від {$station}, {$location}. Він відлетить через {$time} секунд.
+exfiltration-shuttle-about-to-leave = Шатл евакуації відлетить від {$station} через {$time} секунд.
+exfiltration-shuttle-left = Шатл евакуації покинув {$station}.

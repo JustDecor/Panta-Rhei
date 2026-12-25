@@ -1,22 +1,22 @@
-shipyard-console-menu-title = Shipyard Console
+shipyard-console-menu-title = Консоль верфі
 
-shipyard-console-error = Temporary embargo is in place. Try again later?
-shipyard-console-error-bank = Cannot access station funds from this location.
-shipyard-console-docking = {$vessel} is en route to the station. ETA approximately 60 seconds.
-shipyard-console-purchase = Purchase
-shipyard-console-price-free = Free
+shipyard-console-error = Діє тимчасове ембарго. Спробуйте пізніше?
+shipyard-console-error-bank = Звідси немає доступу до коштів станції.
+shipyard-console-docking = {$vessel} прямує до станції. Прибуття приблизно через 60 секунд.
+shipyard-console-purchase = Придбати
+shipyard-console-price-free = Безкоштовно
 
 # Vessel Categories
-vessel-category-civilian = Civilian
-vessel-category-military = Military
-vessel-category-experimental = Experimental
-vessel-category-small = Small
-vessel-category-medium = Medium
-vessel-category-large = Large
-vessel-category-medical = Medical
-vessel-category-mining = Mining
-vessel-category-research = Research
-vessel-category-shipping = Shipping
-vessel-category-transport = Transport
-vessel-category-centcomm = CentComm
+vessel-category-civilian = Цивільний
+vessel-category-military = Військовий
+vessel-category-experimental = Експериментальний
+vessel-category-small = Малий
+vessel-category-medium = Середній
+vessel-category-large = Великий
+vessel-category-medical = Медичний
+vessel-category-mining = Гірничий
+vessel-category-research = Дослідницький
+vessel-category-shipping = Вантажний
+vessel-category-transport = Транспортний
+vessel-category-centcomm = ЦентКом
 vessel-category-ert = ERT

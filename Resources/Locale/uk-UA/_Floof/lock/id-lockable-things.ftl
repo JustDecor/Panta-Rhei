@@ -1,7 +1,7 @@
-secure-crate-id-lock = secure crate (id-lock)
-secure-crate-id-lock-descrption = A secure metal crate for storing things. Can be locked to a specific ID. Note: all secure crates can be upgraded to this version!
-closet-Steel-ecure-id-lockable = secure closet (id-lock)
-closet-Steel-ecure-id-lockable-descrption = A tall steel box that can be locked. Can be locked to a specific ID. Note: all closets can be upgraded to this version!
-gunsafes-steel-secure-id-lockable-name = gun safe (id lock)
-gunsafes-steel-secure-id-lockable-desc = A gun safe that can be locked can be locked. Can be locked to a specific ID.
-construction-step-condition-wire-panel-unlock = Creating ID Lock Panel
+secure-crate-id-lock = захищений ящик (замок на ID)
+secure-crate-id-lock-descrption = Захищений металевий ящик для зберігання речей. Можна замкнути на конкретну ID-картку. Примітка: усі захищені ящики можна оновити до цієї версії!
+closet-Steel-ecure-id-lockable = захищена шафа (замок на ID)
+closet-Steel-ecure-id-lockable-descrption = Висока сталева коробка, яку можна замкнути. Можна замкнути на конкретну ID-картку. Примітка: усі шафи можна оновити до цієї версії!
+gunsafes-steel-secure-id-lockable-name = сейф для зброї (замок на ID)
+gunsafes-steel-secure-id-lockable-desc = Сейф для зброї, який можна замкнути. Можна замкнути на конкретну ID-картку.
+construction-step-condition-wire-panel-unlock = Створення панелі замка на ID

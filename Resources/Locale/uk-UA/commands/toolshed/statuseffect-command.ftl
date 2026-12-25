@@ -1,8 +1,8 @@
 command-description-statuseffect-add =
-    Adds time in seconds to a given status effect's duration, or creates one with a duration equal to time.
+    Додає секунди до тривалості вказаного статус-ефекту або створює його з тривалістю, рівною часу.
 command-description-statuseffect-update =
-    Sets the duration of a status effect to the higher of the inputted time or existing time. If time is 0, duration will be infinite.
+    Встановлює тривалість статус-ефекту на більше з введеного часу й наявного. Якщо час 0, тривалість буде нескінченною.
 command-description-statuseffect-set =
-    Sets the duration of a status effect to the inputted time in seconds. If time is 0, duration will be infinite.
+    Встановлює тривалість статус-ефекту на введений час у секундах. Якщо час 0, тривалість буде нескінченною.
 command-description-statuseffect-remove =
-    Removes a time from a given status effect by prototype. If time isn't set, removes the status effect. 
+    Прибирає час із вказаного статус-ефекту за прототипом. Якщо час не вказано, прибирає статус-ефект.

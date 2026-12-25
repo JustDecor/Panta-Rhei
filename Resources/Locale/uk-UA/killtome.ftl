@@ -1,11 +1,11 @@
 killtome-rules =
-    Kill Tome Rules:
-    1. The humanoid whose name is written in this note shall die.
-    2. If the name is shared by multiple humanoids, a random humanoid with that name will die.
-    3. Each name shall be written on a new line.
-    4. Names must be written in the format: "Name, Delay (in seconds)" (e.g., John Doe, 40).
-    5. A humanoid can be killed by the same Kill Tome only once.
+    Правила книги смерті:
+    1. Гуманоїд, чиє ім'я записане в цій книзі, помре.
+    2. Якщо ім'я мають кілька гуманоїдів, помре випадковий гуманоїд з цим ім'ям.
+    3. Кожне ім'я слід писати з нового рядка.
+    4. Імена треба писати у форматі: «Ім'я, Затримка (у секундах)» (наприклад, Джон Доу, 40).
+    5. Одна й та сама книга смерті може вбити гуманоїда лише один раз.
 
-killtome-kill-success = The name is written. The countdown begins.
-killtome-death = You feel sudden pain in your chest!
-killtome-death-others = {CAPITALIZE($target)} grabs onto {POSS-ADJ($target)} chest and falls to the ground!
+killtome-kill-success = Ім'я записано. Відлік почався.
+killtome-death = Ви відчуваєте раптовий біль у грудях!
+killtome-death-others = {CAPITALIZE($target)} хапається за {POSS-ADJ($target)} груди й падає на землю!

@@ -1,4 +1,4 @@
 command-description-laws-list =
-    Returns a list of all law bound entities.
+    Повертає список усіх сутностей, пов'язаних із законами.
 command-description-laws-get =
-    Returns all of the laws for a given entity.
+    Повертає всі закони для вказаної сутності.

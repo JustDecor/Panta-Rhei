@@ -1,6 +1,6 @@
-﻿admin-alert-shared-connection = {$player} is sharing a connection with {$otherCount} connected player(s): {$otherList}
-admin-alert-ipintel-blocked = {$player} was rejected from joining due to their IP having a {TOSTRING($percent, "P2")} confidence of being a VPN/Datacenter.
-admin-alert-ipintel-warning = {$player} IP has a {TOSTRING($percent, "P2")} confidence of being a VPN/Datacenter. Please watch them.
-admin-alert-antag-label = {$message} [ANTAG: {$name}, {$subtype}]
-admin-alert-tp-to-players-header = Players:{" "}
-admin-alert-tp-to-coords-header = Coords:{" "}
+﻿admin-alert-shared-connection = {$player} має спільне з'єднання з {$otherCount} підключеними гравцями: {$otherList}
+admin-alert-ipintel-blocked = {$player} не пущено на сервер, бо його IP має {TOSTRING($percent, "P2")} впевненості, що це VPN/датацентр.
+admin-alert-ipintel-warning = IP {$player} має {TOSTRING($percent, "P2")} впевненості, що це VPN/датацентр. Пильнуйте за ним.
+admin-alert-antag-label = {$message} [АНТАГ: {$name}, {$subtype}]
+admin-alert-tp-to-players-header = Гравці:{" "}
+admin-alert-tp-to-coords-header = Координати:{" "}

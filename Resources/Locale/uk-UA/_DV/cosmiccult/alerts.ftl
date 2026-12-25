@@ -1,3 +1,3 @@
-alerts-cosmiccult-entropy-name = Entropy
+alerts-cosmiccult-entropy-name = Ентропія
 alerts-cosmiccult-entropy-desc =
-    We can infuse Entropy into The Monument to gain Influences. Siphon people to gain more Entropy.
+    Ми можемо вливати ентропію в Монумент, щоб отримувати впливи. Висмоктуйте людей, щоб отримати більше ентропії.

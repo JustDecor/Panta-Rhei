@@ -1,8 +1,8 @@
-ent-CrateFoodKvassTank = Kvass tank crate
-    .desc = A tank with refreshing kvass, which helps so much in the heat.
+ent-CrateFoodKvassTank = ящик-бак із квасом
+    .desc = Бак з освіжальним квасом, що так допомагає в спеку.
 
-ent-CrateFoodDonkpocketSavory = Donk Pocket shipment (Savory)
-    .desc = A shipment of five boxes from the savory Donk Pocket variety selection.
+ent-CrateFoodDonkpocketSavory = поставка Donk Pocket (солоні)
+    .desc = Поставка з п'яти коробок солоних Donk Pocket.
 
-ent-CrateFoodDonkpocketSweet = Donk Pocket shipment (Sweet)
-    .desc = A shipment of five boxes from the sweet Donk Pocket variety selection.
+ent-CrateFoodDonkpocketSweet = поставка Donk Pocket (солодкі)
+    .desc = Поставка з п'яти коробок солодких Donk Pocket.

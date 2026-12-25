@@ -1,14 +1,14 @@
-uplink-recruiter-realcapfruit-name = Capfruit seeds
-uplink-recruiter-realcapfruit-desc = We're 99% sure these don't make guns, but you don't need to tell that to whoever you're giving these.
+uplink-recruiter-realcapfruit-name = Насіння шапкофрукта
+uplink-recruiter-realcapfruit-desc = Ми на 99% впевнені, що з них не виростають пістолети, але тому, кому ви їх даєте, про це знати не треба.
 
-uplink-recruiter-maid-name = Tactical Maid kit
-uplink-recruiter-maid-desc = A full tactical maid uniform. The gloves are insulated! Comes in a snazzy lunchbox.
+uplink-recruiter-maid-name = Набір тактичної покоївки
+uplink-recruiter-maid-desc = Повна тактична форма покоївки. Рукавиці ізольовані! Постачається в елегантному ланч-боксі.
 
-uplink-recruiter-cyberpen-name = Cybersun pen
-uplink-recruiter-cyberpen-desc = Cybersun's legal department pen with a hard-light tip. Can forge documents, act as a screwdriver or emergency weapon. Pricey.
+uplink-recruiter-cyberpen-name = Ручка Cybersun
+uplink-recruiter-cyberpen-desc = Ручка юридичного відділу Cybersun з наконечником із твердого світла. Підробляє документи, працює як викрутка чи аварійна зброя. Дорога.
 
-uplink-recruiter-microwave-name = Donk Co. microwave
-uplink-recruiter-microwave-desc = An advanced microwave that cooks at double speed. If somebody knew how, they could also use it to make edible weapons, but how would they?
+uplink-recruiter-microwave-name = Мікрохвильовка Donk Co.
+uplink-recruiter-microwave-desc = Покращена мікрохвильовка, що готує вдвічі швидше. Якби хтось знав як, нею можна було б робити їстівну зброю, але хто б це робив?
 
-uplink-recruiter-bribe5k-name = 5000 Spesos
-uplink-recruiter-bribe5k-desc = A 5000 Speso dividend, for use in bribing security or as a tempting sign-on bonus. We are only giving you up to 5 of these.
+uplink-recruiter-bribe5k-name = 5000 спесо
+uplink-recruiter-bribe5k-desc = Дивіденди на 5000 спесо для підкупу охорони або як привабливий бонус за приєднання. Ми даємо вам не більше 5 таких.
