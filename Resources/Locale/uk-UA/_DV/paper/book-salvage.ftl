@@ -2,36 +2,36 @@ book-text-fishops = КАРПЛЕННЯ РОЗШИРЕНИЙ ПОСІБНИК К�
 
      -----------------------------------------------------------------------------
 
-     fishops (v.)
-       Summoning many carp on someone.
-       "I got fishopsed!" (said post revival as the subject died)
-     fishops (n.)
-       The act of war in which the majority of a nuclear task force's budget is put towards fishopsing the station.
-       Alternatively it can be used to refer to the operatives doing fishops.
-       "We are doing fishops."
-       "It's the dreaded fishops!"
+     карплення (дієсл.)
+       Викликання багатьох коропів на когось.
+       "Мене закарпили!" (сказано після відродження, коли суб'єкт помер)
+     карплення (ім.)
+       Акт війни, під час якої більшість бюджету ядерного загону спрямовується на карплення станції.
+       Або може стосуватися оперативців, які займаються карпленням.
+       "Ми займаємося карпленням."
+       "Це жахливе карплення!"
 
-     This manual will teach you the mechanics of both kinds of fishops.
+     Цей посібник навчить вас механіці обох видів карплення.
 
-     CHAPTER 1: The Old Man and the Fish
-     What is a carp? A carp is a space creature that only has one desire: to attack the enemy. Once it finds a suitable target, it will home in and viciously attack. The manner in which it attacks is fairly simple: it will move in, bite the target, then move back out. This is referred to as kiting.
-     This makes a single fish challenging to fight, let alone a group of them. A carp does not need food or water, it attacks for pleasure alone. Unfortunately it will not attack past critical condition, a single carp will refuse to finish off a target. Many carp however will, around 20 will instantly kill just about anything.
+     РОЗДІЛ 1: Старий і риба
+     Що таке короп? Короп — космічна істота, що має лише одне бажання: атакувати ворога. Знайшовши відповідну ціль, він наводиться та жорстоко атакує. Спосіб атаки досить простий: підпливає, кусає ціль, потім відпливає. Це називається кайтингом.
+     Одну рибу складно перемогти, не кажучи вже про групу. Коропу не потрібна їжа чи вода, він атакує заради задоволення. На жаль, він не атакує нижче критичного стану; один короп відмовиться добивати ціль. Але багато коропів — близько 20 — миттєво вбивають майже будь-що.
 
-     CHAPTER 2: Under the Sea
-     Knowing what a carp is good and all, but how does one summon a carp on command? The dehydrated space carp, found rarely on wreckages in space or supplied by the syndicate to its agents and operatives. It is a simple thing: once water is sprayed or poured on it, it will turn into a real space carp. Slipping in a puddle of water will instantly hydrate all the dehydrated carp in your inventory, which can be lucrative for instant "fishbombing".
+     РОЗДІЛ 2: Під морем
+     Знати, що таке короп, добре, але як викликати коропа за командою? Зневоднений космічний короп, що рідко трапляється на уламках у космосі або постачається Синдикатом своїм агентам та оперативцям. Це проста річ: як тільки на нього розпорошать або наллють води, він перетвориться на справжнього космічного коропа. Послизнувшись у калюжі води, ви миттєво зволожите всіх зневоднених коропів у вашому інвентарі, що може бути вигідним для миттєвого "рибобомбардування".
 
-     CHAPTER 3: Best Friends Forever
-     Summoning a carp that attacks you is rarely useful, so there is a way to make them friendly to you. Before hydration, you stroke the dehydrated carp's head like petting a cat. Once hydrated, it will never attack you. This applies to any number of people that do it, so you can have a whole group of people that the carps are friendly towards. Before this was a thing operatives would remotely detonate literal carp bombs: a locker containing carp, a c4 to blow the locker open and a water foam grenade to hydrate the carp. Once at a safe distance, the c4 and grenade are triggered to unleash the carp.
+     РОЗДІЛ 3: Найкращі друзі назавжди
+     Викликати коропа, що атакує вас, рідко корисно, тому є спосіб зробити їх дружніми до вас. До зволоження погладьте голову зневодненого коропа, як гладячи кота. Після зволоження він ніколи не атакуватиме вас. Це стосується будь-якої кількості людей, що це роблять, тому можна мати цілу групу людей, до яких коропи дружні. До появи цього оперативці дистанційно підривали буквальні короп'яні бомби: шафа з коропами, С4 для підриву шафи та пінна граната для зволоження коропів. На безпечній відстані С4 і граната спрацьовували, випускаючи коропів.
 
-     CHAPTER 4: Fish Petting Pipeline
-     Without an optimal pipeline, not everyone on a team will pet all the fish perfectly. This is where a fish petting pipeline comes in. Each member of the team is only allowed to pet fish in their own pipeline. After everyone has purchased carp, they are put in one large pile. The first member starts petting, putting the petted fish in a second pile. This repeats until there is a pile at the end which everyone has pet at some point. This pile can then be bagged for use.
+     РОЗДІЛ 4: Конвеєр пестування риби
+     Без оптимального конвеєра не всі члени команди ідеально пеститимуть усю рибу. Тут на допомогу приходить конвеєр пестування риби. Кожен член команди може пестити рибу лише у своєму конвеєрі. Після того як усі купили коропів, їх зсипають в одну велику купу. Перший член починає пестити, перекладаючи погладжених риб у другу купу. Це повторюється, доки не вийде купа, яку всі колись погладили. Цю купу можна запакувати для використання.
 
-     CHAPTER 5: Deployment
-     Fishbombs, slipping and other methods are powerful but require large setup. A much easier way to hydrate them is to have a bottle of water. Any bottle stores 100u of liquids so simply empty it and fill it from a sink. Once you see someone that should be attacked, or are in an area that should be secured from the enemy, simply pour a single unit of water onto each carp. A single bottle will have enough for 100 carp, so you can even take a drink if you get thirsty.
-     Each member in a fishops squad should carry a bottle and some fish, as there will be far more than just one member can carry.
+     РОЗДІЛ 5: Розгортання
+     Рибобомби, послизання та інші методи потужні, але потребують великої підготовки. Набагато простіший спосіб зволожити їх — мати пляшку води. Будь-яка пляшка вміщує 100 одиниць рідини, тому просто спорожніть її та наберіть з крана. Побачивши когось, кого варто атакувати, або опинившись у зоні, яку варто захистити від ворога, просто вилийте одну одиницю води на кожного коропа. Однієї пляшки вистачить на 100 коропів, тож навіть можна зробити ковток, якщо спрагли.
+     Кожен член загону карплення має носити з собою пляшку та трохи риби, адже її буде набагато більше, ніж один може перенести.
 
-     CHAPTER 6: Fish War
-     In the event of fish war there will be double the fish, more than could possibly be carried. A reinforcement or two will be required to carry the surplus fish. A fish war has never happened in recorded history, so it is currently purely theoretical. Its destructive power would rival several neutronium bombs.
+     РОЗДІЛ 6: Риб'яча війна
+     У разі риб'ячої війни риби буде вдвічі більше, ніж можна перенести. Знадобиться одне-два підкріплення, щоб перенести надлишок. Риб'яча війна ніколи не траплялася в записаній історії, тому зараз це суто теорія. Її руйнівна сила дорівнювала б кільком нейтронієвим бомбам.
 
 book-text-vulpkanin = Вульпканіни для чайників: вичерпний посібник
 
@@ -46,129 +46,129 @@ book-text-ancientbookuncommon-1 = У цій частині ми переходи
 book-text-ancientbookrare-1 = [head=3]СЕКТОР ДЕЛЬТА, ЛОКАЛЬНИЙ КОСМІЧНИЙ РЕГІОН[head=3]
 
 
-     [italic]"Nuclear Operatives, he premier elite forces of the syndicate, their legends, sung for eons to come."[/italic]
-    It zooms into the specific macro-space of a swirling nebula, as the narration continues.
+     [italic]"Ядерні оперативці — елітні сили Синдикату, їхні легенди співатимуть вічність."[/italic]
+    Камера повільно наближається до певного рукава галактики. Глибокий, гучний, оперний голос починає оповідь.
 
-    "Operator Bravo, the Strongarm"
+    "Оператор Браво, Силач"
 
-     [bolditalic](Sounds of rapid machine gun fire, followed by EXPLOSIONS)[/bolditalic]
+     [bolditalic](Звуки швидкісного кулеметного вогню, а потім ВИБУХИ)[/bolditalic]
 
-    "Agent Kilo, The Butcher"
+    "Агент Кіло, М'ясник"
 
-     [bolditalic](The sounds of blades, HUMAN SCREAMS)[/bolditalic]
+     [bolditalic](Звуки клинків, ЛЮДСЬКІ КРИКИ)[/bolditalic]
 
-    "Commander Hotel, The Mastermind"
+    "Командир Готель, Мозок"
 
-     [bolditalic](Loud deranged LAUGHTER)[/bolditalic]
+     [bolditalic](Гучний божевільний СМІХ)[/bolditalic]
 
-     [italic]"Today's story is focused on none of them. It's about the rejects."[/italic]
+     [italic]"Сьогоднішня історія не про них. Вона про невдах."[/italic]
 
-    The camera starts zipping into a specific part of space, as we see it from a orbital view, a frozen planet. It then zooms into a silhouette, the Narration continues.
+    Камера починає зумити в певну частину космосу, ми бачимо її з орбітального виду — замерзла планета. Потім вона наближається до силуету, оповідь продовжується.
 
-    A man of short stature, COMMANDER TANGO, is sinking into his own bullet shells. He holds his hands up as he looks at a Syndicate Auditor.
+    Чоловік невисокого зросту, КОМАНДИР ТАНГО, тоне у власних гільзах. Він піднімає руки, дивлячись на аудитора Синдикату.
 
-    "Commander Tango, Responsible for Ammo Budget Cuts"
-     ("I DONT CARE WHAT THE SYNDICATE THINKS, THEY GAVE ME A GUN. I AM USING THE WHOLE GUN, AMMO EXPENDITURE BE DAMNED!")
+    "Командир Танго, відповідальний за скорочення бюджету боєприпасів"
+     ("МЕНІ БАЙДУЖЕ, ЩО ДУМАЄ СИНДИКАТ, ВОНИ ДАЛИ МЕНІ ЗБРОЮ. Я ВИКОРИСТОВУЮ ВСЮ ЗБРОЮ, ВИТРАТИ БОЄПРИПАСІВ ПРОКЛЯТТЯ!")
 
-    A stockier man, he is saluting in the direction of a bathroom, he looks utterly terrified. A SYNDICATE COMMANDER is bewildered, staring at him, then at the plunger.
+    Чоловік міцнішої статури, він віддає честь у бік туалету, виглядає жахливо наляканим. КОМАНДИР СИНДИКАТУ збентежено дивиться на нього, потім на праску.
 
-    "Agent India, We . . . .forgot to give him his Vision Tests"
-     ("Sir! I was standhing here because I thought the Toilet Plunger was you, Sir! I kept my arms at Salute!")
+    "Агент Індія, ми... забули дати йому перевірку зору"
+     ("Сер! Я стояв тут, бо думав, що праска — це ви, сер! Я тримав руки по стійці смирно!")
 
-    A woman, she fumbles with a rifle in a shooting range, trying to clear a jam. She flags every other person in the process as they dive for cover.
+    Жінка, вона намагається розрядити заклинену гвинтівку на стрільбищі. Вона наводить зброю на всіх інших, і ті кидаються в укриття.
 
-    "Operative November, Banned from Handling Explosives"
-     ("It's not my fault the gun jammed on me, honest to god Sarge! It uh . . . .decided to fail on me after seeing my positive can do attitude!")
+    "Оперативниця Листопад, позбавлена права поводитися з вибухівкою"
+     ("Це не моя вина, що гвинтівка заклинила, чесне слово, сержанте! Вона... вирішила підвести мене після мого позитивного ставлення 'можу все'!")
 
     2.
-     [bolditalic]BRIDGE CORRIDOR, INT.[/bolditalic]
-    COMMANDER TANGO
-     (Grunting, he is strained)
-    "Stand clear of the blast-zone team!"
+     [bolditalic]КОРИДОР МІСТКА, ІНТ.[/bolditalic]
+    КОМАНДИР ТАНГО
+     (Стогне, напружений)
+    "Розійтися з зони вибуху, команда!"
 
-    He pulls out the secret that he had been hiding in his backpack, a HRISTOV SNIPER RIFLE, it was akwardly placed, it is twice the size of his duffel bag.
+    Він дістає секрет, що ховав у рюкзаку — СНАЙПЕРСЬКУ ГВИНТІВКУ HRISTOV, вона незручно лежала, вдвічі більша за його речовий мішок.
 
-    Heroic music starts to play, Commander Tango has wind somehow whipping past his glorious mane of hair, he crouches, and takes his shot.
+    Заграє героїчна музика, у командира Танго чомусь вітер розвіває розкішну гриву волосся, він присідає і робить постріл.
 
-    He first it, past the faces of Agent Inda and Operative November. The camera follows the projectile as it flies towards the approaching Nanotrasen Security Force.
+    Він стріляє повз обличчя агента Індії та оперативниці Листопад. Камера стежить за снарядом, що летить до наближуваних сил безпеки NanoTrasen.
 
-    The projectile misses its mark, avoiding every member of the SECURITY TEAM that was scrambling for cover.
+    Снаряд промахується, оминаючи кожного члена КОМАНДИ БЕЗПЕКИ, що кидається в укриття.
 
-    The bullet penetrates into the wall next to them, a silence settles for five seconds, only to be cut with a MOTHROACH SCREAM. They go back to trying to kill each other.
+    Куля пробиває стіну поруч з ними, настає тиша на п'ять секунд, яку перериває КРИК МОЛЬОХА. Вони знову беруться вбивати одне одного.
 
-     [bolditalic]MEDBAY, INT[/bolditalic]
-    CHIEF MEDICAL OFFICER:
-    "I NEED MY PAYCHECK! DON'T DIE!"
+     [bolditalic]МЕДБЛОК, ІНТ.[/bolditalic]
+    ГОЛОВНИЙ ЛІКАР:
+    "МЕНІ ПОТРІБНА МОЯ ЗАРПЛАТА! НЕ ПОМИРАЙТЕ!"
 
-    The Chief Medical Officer manages to stabilize the Captain, while [italic]quipping[/italic] about "Suicidal Jetpack Charges"
+    Головному лікарю вдається стабілізувати капітана, паралельно [italic]жартуючи[/italic] про "самогубні реактивні заряди"
 
-    CAPTAIN
-     (His voice is weak, weary)
-    "Did- Did we win? Did we secure the nuclear authentication di-"
+    КАПІТАН
+     (Голос слабкий, втомлений)
+    "Ми- ми перемогли? Ми захопили ядерну автентифікацію-"
 
-    The bullet from before enters the room through a door marked "Morgue" in a SLOW MOTION effect. The camera circles in the Medbay room. A bewildered Security Officer, a Chemist who accidentally mixes Razorium as he sees the bullet enter the Medbay, bewildered and in shock.
+    Куля з попередньої сцени входить у кімнату через двері з написом "Морг" уповільненим ефектом. Камера кружляє в медблоці. Збентежений офіцер безпеки, хімік, що випадково змішує Razorium, бачачи кулю, що входить у медблок, збентежений і в шоці.
 
-    It starts to bounce all around the room, destroying the annoying smart-fridge, then a Security Officer's hard suit helmet at just the right angle, and finally heads for the Captain's bed.
+    Вона починає стрибати по всій кімнаті, руйнуючи дратівливий смарт-холодильник, потім шолом силового костюма офіцера безпеки під ідеальним кутом, і нарешті летить до ліжка капітана.
 
-    The Captain, has a shit-eating grin, he is about to give a rousing speech, takes the bullet to the head.
+    Капітан, із самовдоволеною посмішкою, збирається виголосити піднеслу промову, отримує кулю в голову.
 
     3.
-     [bolditalic]BRIDGE, INT.[/bolditalic]
+     [bolditalic]МІСТОК, ІНТ.[/bolditalic]
 
-    The camera SWEEPS across the ruined Bridge, coffees left untouched, a close up of a ruined sheaf of paper, singed. Only spelling out the words: WHISKEY, TANGO, FOXTROT.
+    Камера ПРОМІТАЄТЬСЯ по зруйнованому містку, кава недоторкана, крупний план зруйнованого аркуша паперу, підгорілого. Лише слова: ВІСКІ, ТАНГО, ФОКСТРОТ.
 
-    Agent India it still firing his machine-gun across the room, mistaking human shaped wrecks for contacts. We hear the ripping sound of [bolditalic]GUNFIRE.[/bolditalic]
+    Агент Індія досі стріляє кулеметом по кімнаті, приймаючи людиноподібні уламки за контакти. Ми чуємо розривний звук [bolditalic]ПОСТРІЛІВ.[/bolditalic]
 
-    AGENT INDIA
-     [bolditalic]"AAAAAAAAAAAAAAAAAAAAAAAAA!!!!!!!!"[/bolditalic]
+    АГЕНТ ІНДІЯ
+     [bolditalic]"ААААААААААААААААААААААА!!!!!!!!"[/bolditalic]
 
-    COMMANDER TANGO
-     (Trying to get India's attention through the sound of ear-ripping gunfire)
-    "GET A GRIP SOLDIER! I APPRECIATE YOUR FORWARD THINKING BUT ALL THE HOSTILES ARE DEAD!"
+    КОМАНДИР ТАНГО
+     (Намагаючись привернути увагу Індії крізь звук розривного вогню)
+    "ВІЗЬМИ СЕБЕ В РУКИ, СОЛДАТЕ! Я ЦІНЮ ТВОЄ ВИПЕРЕДЖАЛЬНЕ МИСЛЕННЯ, АЛЕ ВСІ ВОРОГИ МЕРТВІ!"
 
-    It continues for another solid eight seconds, before the sound of a dry click is heard.
+    Це триває ще вісім секунд, поки не чути сухий клацання.
 
-    Agent India tries looking around by squinting, his ears are still ringing. Before he finall hears the voice of TANGO. He looks around, confused.
+    Агент Індія намагається озирнутися, примружившись, вуха ще дзвонять. Перш ніж нарешті почує голос ТАНГО. Озирається, збентежений.
 
-    AGENT INDIA
-     (Looks down, a few heads taller than TANGO.)
-    "Oh, there you are Sir! I was wondering where that command was coming from! How is the oxygen down the- I mean the situation down the- I mean the situation in general?"
+    АГЕНТ ІНДІЯ
+     (Дивиться вниз, на кілька голів вищий за ТАНГО.)
+    "А, от ви де, сер! Я думав, звідки йде ця команда! Як там кисень внизу- тобто ситуація внизу- тобто ситуація загалом?"
 
-    A sharp, [italic]"yoo-hoo!"[/italic] is heard, as the camera pans to Operative November, looking like a recruitment poster, as she puts her right arm on the NUCLEAR WARHEAD, while leaning on it.
+    Гостре [italic]"ю-ху!"[/italic] чути, коли камера панорамує до оперативниці Листопад, що виглядає як плакат вербування, поклавши праву руку на ЯДЕРНУ БОЄГОЛОВКУ, спираючись на неї.
 
-    AGENT INDIA (CONT'D)
-    "SIR ANOTHER TANGO!"
+    АГЕНТ ІНДІЯ (ПРОДОВЖ.)
+    "СЕР, ЩЕ ОДИН ТАНГО!"
 
-    He slams a fresh magazine and starts firing. As she lets out a short "Eek!" and scrambles for cover BEHIND the NUKE.
+    Він защіпає свіжий магазин і починає стріляти. Вона видає коротке "Ік!" і кидається в укриття ЗА ЯДЕРКОЮ.
 
     4.
-     [bolditalic]BRIDGE, INT.[/bolditalic]
+     [bolditalic]МІСТОК, ІНТ.[/bolditalic]
 
-    Tango, November, and India are trying to figure out how to activate the nuclear device in the ruined Bridge. There are fresh bullet scuffs on it.
+    Танго, Листопад та Індія намагаються зрозуміти, як активувати ядерний пристрій на зруйнованому містку. На ньому свіжі сліди куль.
 
-    COMMANDER TANGO
-    "You idiot! You clearly need to unscrew the Warhead cap! It's like a seltzer, right? The fun time comes after you open it?"
+    КОМАНДИР ТАНГО
+    "Ідіоте! Тобі треба відкрутити ковпак боєголовки! Це ж як сельтер, правда? Веселощі починаються після відкриття?"
 
-    AGENT INDIA
-    "Well Sir! I think we should consult the nuclear manual! Let's see here...uh... ah, it says here to consult General Rick Manuel. Do you know the guy?"
+    АГЕНТ ІНДІЯ
+    "Ну, сер! Думаю, варто проконсультуватися з ядерним посібником! Давайте подивимося... е... а, тут сказано звернутися до генерала Ріка Мануела. Знаєте такого?"
 
-    The shot pans to Agent India's manual, the front cover saying "Generic Manual"
+    Камера панорамує до посібника агента Індії, на обкладинці якого напис "Загальний посібник"
 
-    November ignores them, humming to herself. She uses the shiny Nuclear Authentication Disk to check her reflection. Then tries to use it to file her nails.
+    Листопад ігнорує їх, наспівуючи собі. Вона використовує блискучий Ядерний Диск Автентифікації, щоб перевірити свій відбиток. Потім намагається використати його для підпилювання нігтів.
 
-    A EXPLOSION rocks the station, as it starts to shake violently. November, being the person to hold the Nuke-Disk, accidentally drops it into the floor ventilation shaft.
+    ВИБУХ струшує станцію, вона починає сильно тремтіти. Листопад, яка тримала Ядерний Диск, випадково кидає його у підлоговий вентиляційний отвір.
 
-    OPERATIVE NOVEMBER
-    "Oops."
+    ОПЕРАТИВНИЦЯ ЛИСТОПАД
+    "Упс."
 
-    The camera focuses in on the faces of TANGO and INDIA, the two idiots, as they slowly turn from what they are watching towards November.
+    Камера фокусується на обличчях ТАНГО та ІНДІЇ, двох ідіотів, які повільно повертаються від того, що дивилися, до Листопад.
 
-    November has a cheerful smile, staring at the vent. And then back at them, then back at the vent.
+    У Листопад весела посмішка, вона дивиться на отвір. Потім на них, потім знову на отвір.
 
-    OPERATIVE NOVEMBER (CONT'D)
-    "What? It wasn't like it was important of anything?"
+    ОПЕРАТИВНИЦЯ ЛИСТОПАД (ПРОДОВЖ.)
+    "Що? Це ж не було чимось важливим?"
 
-    The camera closes in on Tango's face specifically. He is about to pop a vein, his face red with anger.
+    Камера наближається до обличчя Танго. Він ось-ось лусне від злості, обличчя червоне від гніву.
 
 book-text-ancientbookrare-2 = Я дивився непохитними, переляканими очима на величезні простори зруйнованого міста переді мною. Імена стоматологів, юристів і лікарів, які, безумовно, уже були мертві, лежали зламані та розкидані на повалених вивісках і білбордах. Частинки пилу і листя танцювали безцільно, збираючись у мініатюрні торнадо, перш ніж безславно розвалюватися самі по собі. Я стиснув забинтоване зап'ястя і пішов вперед крізь бите скло і шматки асфальту.
 
