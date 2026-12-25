@@ -17,7 +17,7 @@ ui-options-value-percent = { TOSTRING($value, "P0") }
 
 # Misc/General menu
 
-ui-options-discordrich = Увімкніть Discord Повну Присутність
+ui-options-discordrich = Увімкнути Discord Rich Presence
 ui-options-general-ui-style = UI Стиль
 ui-options-general-discord = Discord
 ui-options-general-cursor = Курсор
