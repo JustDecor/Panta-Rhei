@@ -584,7 +584,7 @@ accent-medieval-words-180 = круто
 accent-medieval-words-replace-180 = чудово
 
 accent-medieval-words-181 = кухар
-accent-medial-words-replace-181 = кухар
+accent-medieval-words-replace-181 = кухар
 
 accent-medieval-words-182 = кухарі
 accent-medieval-words-replace-182 = кухарі
@@ -664,7 +664,7 @@ accent-medieval-words-replace-206 = негідник
 accent-medieval-words-207 = лайнюки
 accent-medieval-words-replace-207 = негідники
 
-accent-medial-words-208 = злочинці
+accent-medieval-words-208 = злочинці
 accent-medieval-words-replace-208 = негідники
 
 accent-medieval-words-209 = скібіді

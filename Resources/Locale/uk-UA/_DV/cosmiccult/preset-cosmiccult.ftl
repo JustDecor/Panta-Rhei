@@ -2,216 +2,216 @@
 
 cosmiccult-announcement-sender = ???
 
-cosmiccult-title = Cosmic Cult
-cosmiccult-description = Cultists lurk amongst the crew.
+cosmiccult-title = Космічний культ
+cosmiccult-description = Серед екіпажу ховаються культисти.
 
-roles-antag-cosmiccult-name = Cosmic Cultist
-roles-antag-cosmiccult-description = Usher in the end of all things through subterfuge and sabotage, brainwashing those who would oppose you.
+roles-antag-cosmiccult-name = Космічний культист
+roles-antag-cosmiccult-description = Наблизь кінець усього сущого через підступи й саботаж, промиваючи мізки тим, хто вам противиться.
 
-cosmiccult-gamemode-title = The Cosmic Cult
-cosmiccult-gamemode-description = Scanners detect an anomalous increase in Λ-CDM. There is no additional data.
+cosmiccult-gamemode-title = Космічний культ
+cosmiccult-gamemode-description = Сканери виявляють аномальне зростання Λ-CDM. Інших даних немає.
 
-cosmiccult-vote-steward-initiator = The Unknown
-cosmiccult-vote-steward-title = Cosmic Cult Stewardship
+cosmiccult-vote-steward-initiator = Невідоме
+cosmiccult-vote-steward-title = Провід Космічного культу
 cosmiccult-vote-steward-briefing =
-    You are the Cosmic Cult's Steward!
-    Ensure that The Monument is placed in a secure location, and organize the cult to ensure your collective victory.
-    You are not permitted to instruct cultists on how to use or spend their Entropy.
+    Ти Провідник Космічного культу!
+    Подбай, щоб Монумент було встановлено в безпечному місці, і організуй культ для спільної перемоги.
+    Тобі не дозволено вказувати культистам, як використовувати чи витрачати їхню Ентропію.
 
-cosmiccult-finale-autocall-briefing = The Monument has been completed! Gather yourselves, activate it, and prepare for the end.
-cosmiccult-finale-ready = A terrifying light surges forth from The Monument!
-cosmiccult-finale-speedup = The beckoning quickens! Energy surges through the surroundings...
+cosmiccult-finale-autocall-briefing = Монумент завершено! Зберіться, активуйте його та готуйтеся до кінця.
+cosmiccult-finale-ready = З Монумента виривається жахливе світло!
+cosmiccult-finale-speedup = Поклик прискорюється! Енергія б'є крізь усе навколо...
 
-cosmiccult-finale-degen = You feel yourself unravelling!
-cosmiccult-finale-location = Scanners are detecting an enormous Λ-CDM spike {$location}!
-cosmiccult-finale-cancel-begin = Your mind's willpower begins to shatter the ritual...
-cosmiccult-finale-beckon-begin = The whispers in the back of your mind intensify...
-cosmiccult-finale-beckon-success = You beckon for the final curtain call.
+cosmiccult-finale-degen = Ти відчуваєш, як розпадаєшся!
+cosmiccult-finale-location = Сканери виявляють величезний сплеск Λ-CDM {$location}!
+cosmiccult-finale-cancel-begin = Сила волі твого розуму починає руйнувати ритуал...
+cosmiccult-finale-beckon-begin = Шепіт у потилиці твого розуму підсилюється...
+cosmiccult-finale-beckon-success = Ти кличеш фінальний завіс.
 
-cosmiccult-monument-powerdown = The Monument falls eerily silent.
+cosmiccult-monument-powerdown = Монумент моторошно замовкає.
 
 
 ## ROUNDEND TEXT
 
 cosmiccult-roundend-cultist-count = {$initialCount ->
-    [1] There was {$initialCount} [color=#4cabb3]Cosmic Cultist[/color].
-    *[other] There were {$initialCount} [color=#4cabb3]Cosmic Cultists[/color].
+    [1] Був {$initialCount} [color=#4cabb3]космічний культист[/color].
+    *[other] Було {$initialCount} [color=#4cabb3]космічних культистів[/color].
 }
-cosmiccult-roundend-entropy-count = The cult siphoned {$count} Entropy.
-cosmiccult-roundend-cultpop-count = Cultists made up {$count}% of the crew.
+cosmiccult-roundend-entropy-count = Культ викачав {$count} ентропії.
+cosmiccult-roundend-cultpop-count = Культисти становили {$count}% екіпажу.
 cosmiccult-roundend-monument-stage = {$stage ->
-    [1] Alas, the Monument seems abandoned.
-    [2] The Monument progressed, but completion was out of reach.
-    [3] The Monument was completed.
-    *[other] [color=red]Something went REALLY wrong.[/color]
+    [1] На жаль, Монумент, здається, занедбано.
+    [2] Монумент просунувся, але завершення було недосяжним.
+    [3] Монумент було завершено.
+    *[other] [color=red]Щось пішло ДУЖЕ не так.[/color]
 }
 
-cosmiccult-roundend-cultcomplete = [color=#4cabb3]Cosmic Cult complete victory![/color]
-cosmiccult-roundend-cultmajor = [color=#4cabb3]Cosmic Cult major victory![/color]
-cosmiccult-roundend-cultminor = [color=#4cabb3]Cosmic Cult minor victory![/color]
-cosmiccult-roundend-neutral = [color=yellow]Neutral ending![/color]
-cosmiccult-roundend-crewminor = [color=green]Crew minor victory![/color]
-cosmiccult-roundend-crewmajor = [color=green]Crew major victory![/color]
-cosmiccult-roundend-crewcomplete = [color=green]Crew complete victory![/color]
+cosmiccult-roundend-cultcomplete = [color=#4cabb3]Повна перемога Космічного культу![/color]
+cosmiccult-roundend-cultmajor = [color=#4cabb3]Велика перемога Космічного культу![/color]
+cosmiccult-roundend-cultminor = [color=#4cabb3]Мала перемога Космічного культу![/color]
+cosmiccult-roundend-neutral = [color=yellow]Нейтральний фінал![/color]
+cosmiccult-roundend-crewminor = [color=green]Мала перемога екіпажу![/color]
+cosmiccult-roundend-crewmajor = [color=green]Велика перемога екіпажу![/color]
+cosmiccult-roundend-crewcomplete = [color=green]Повна перемога екіпажу![/color]
 
-cosmiccult-summary-cultcomplete = The cosmic cultists ushered in the end!
-cosmiccult-summary-cultmajor = The cult's steward made it to Midpoint unnoticed. The cult will live to see another day.
-cosmiccult-summary-cultminor = Several cultists made it to Midpoint unnoticed. The cult will live to see another day.
-cosmiccult-summary-neutral = No cultists made it to midpoint, but some remain on the station. The struggle continues.
-cosmiccult-summary-crewminor = The Monument did not reach full power.
-cosmiccult-summary-crewmajor = All cosmic cultists were eliminated.
-cosmiccult-summary-crewcomplete = All cosmic cultists were deconverted!
+cosmiccult-summary-cultcomplete = Космічні культисти наблизили кінець!
+cosmiccult-summary-cultmajor = Провідник культу непомітно дістався середини. Культ житиме далі.
+cosmiccult-summary-cultminor = Кілька культистів непомітно дісталися середини. Культ житиме далі.
+cosmiccult-summary-neutral = Жоден культист не дістався середини, але деякі лишилися на станції. Боротьба триває.
+cosmiccult-summary-crewminor = Монумент не досяг повної сили.
+cosmiccult-summary-crewmajor = Усіх космічних культистів знищено.
+cosmiccult-summary-crewcomplete = Усіх космічних культистів розвінчано!
 
-cosmiccult-elimination-shuttle-call = Based on scans from our long-range sensors, the Λ-CDM anomaly has subsided. We thank you for your prudence. An emergency shuttle has been automatically called to the station for decontamination and debriefing procedures. ETA: {$time} {$units}. Please note, if the psychological impact of the anomaly is negligible, you may recall the shuttle to extend the shift.
-cosmiccult-elimination-announcement = Based on scans from our long-range sensors, the Λ-CDM anomaly has subsided. We thank you for your prudence. An emergency shuttle is already inbound. Return to CentComm safely for decontamination and debriefing procedures.
+cosmiccult-elimination-shuttle-call = За скануванням наших далеких сенсорів аномалія Λ-CDM вщухла. Дякуємо за вашу розважливість. Аварійний шаттл автоматично викликано на станцію для дезінфекції та розбору. Час прибуття: {$time} {$units}. Зауважте: якщо психологічний вплив аномалії незначний, ви можете відкликати шаттл, щоб продовжити зміну.
+cosmiccult-elimination-announcement = За скануванням наших далеких сенсорів аномалія Λ-CDM вщухла. Дякуємо за вашу розважливість. Аварійний шаттл уже в дорозі. Повертайтеся до ЦК безпечно для дезінфекції та розбору.
 
 
 ## BRIEFINGS
 
 cosmiccult-role-roundstart-fluff =
-    As you ready yourself for yet another shift aboard yet another NanoTrasen station, untold knowledge suddenly floods your mind!
-    A revelation beyond compare. An end to cyclic, sisyphean suffering.
-    A gentle curtain call.
+    Поки ти готуєшся до ще однієї зміни на ще одній станції NanoTrasen, твій розум раптом затоплює незліченне знання!
+    Одкровення, якому немає рівних. Кінець циклічним, сізіфовим стражданням.
+    Лагідний завіс.
 
-    All you need do is usher it in.
+    Усе, що треба, — наблизити його.
 
 cosmiccult-role-short-briefing =
-    You are a Cosmic Cultist!
-    Your objectives are listed in the character menu.
-    Read more about your role in the guidebook entry.
+    Ти космічний культист!
+    Твої цілі перелічені в меню персонажа.
+    Більше про свою роль читай у довіднику.
 
 cosmiccult-role-conversion-fluff =
-    As the invocation completes, untold knowledge suddenly floods your mind!
-    A revelation beyond compare. An end to cyclic, sisyphean suffering.
-    A gentle curtain call.
+    Коли виклик завершується, твій розум раптом затоплює незліченне знання!
+    Одкровення, якому немає рівних. Кінець циклічним, сізіфовим стражданням.
+    Лагідний завіс.
 
-    All you need do is usher it in.
+    Усе, що треба, — наблизити його.
 
 cosmiccult-role-deconverted-fluff =
-    A great emptiness washes across your mind. A comforting, yet unfamiliar emptiness...
-    All the thoughts and memories of your time in the cult begin to fade and blur.
+    Твоїм розумом розливається велика порожнеча. Заспокійлива, але незнайома порожнеча...
+    Усі думки й спогади про час у культі починають згасати й розмиватися.
 
 cosmiccult-role-deconverted-briefing =
-    Deconverted!
-    You are no longer a Cosmic Cultist.
+    Розвінчано!
+    Ти більше не космічний культист.
 
 cosmiccult-monument-stage1-briefing =
-    The Monument has been beckoned.
-    It is located {$location}!
+    Монумент покликано.
+    Він розташований {$location}!
 
 cosmiccult-monument-stage2-briefing =
-    The Monument grows in power!
-    Its influence will affect realspace in {$time} seconds.
+    Монумент набирає сили!
+    Його вплив позначиться на реальному просторі через {$time} секунд.
 
 cosmiccult-monument-stage3-briefing =
-    The Monument grows in power!
-    Its influence will begin to overlap with realspace in {$time} seconds.
+    Монумент набирає сили!
+    Його вплив почне накладатися на реальний простір через {$time} секунд.
 
 
 ## MALIGN RIFTS
 
-cosmiccult-rift-inuse = You can't do this right now.
-cosmiccult-rift-invaliduser = You lack to proper tools to deal with this.
-cosmiccult-rift-chaplainoops = Wield your holy scripture.
-cosmiccult-rift-alreadyempowered = You are already empowered; the rift's power would be wasted.
-cosmiccult-rift-wasempowered = Your body won't be able to handle being empowered a second time...
-cosmiccult-rift-beginabsorb = The rift begins to merge with you...
-cosmiccult-rift-beginpurge = Your consecration begins purging the malign rift...
+cosmiccult-rift-inuse = Зараз ти не можеш цього зробити.
+cosmiccult-rift-invaliduser = Тобі бракує потрібних інструментів, щоб цим зайнятися.
+cosmiccult-rift-chaplainoops = Візьми до рук своє святе писання.
+cosmiccult-rift-alreadyempowered = Ти вже наділений силою; енергія розриву пропаде марно.
+cosmiccult-rift-wasempowered = Твоє тіло не витримає повторного наділення силою...
+cosmiccult-rift-beginabsorb = Розрив починає зливатися з тобою...
+cosmiccult-rift-beginpurge = Твоє освячення починає очищати зловісний розрив...
 
-cosmiccult-rift-absorb = {$NAME} absorbs the rift, and malign light empowers their body!
-cosmiccult-rift-purge = {$NAME} purges the malign rift from reality!
+cosmiccult-rift-absorb = {$NAME} поглинає розрив, і зловісне світло наділяє силою тіло {$NAME}!
+cosmiccult-rift-purge = {$NAME} очищає зловісний розрив з реальності!
 
 
 ## CHANTRY
 
-cosmiccult-chantry-location = A dangerous increase in Λ-CDM has been detected {$location}! Intercept and intervene immediately.
-cosmiccult-chantry-powerup = The vacuous chantry flares to life!
+cosmiccult-chantry-location = Виявлено небезпечне зростання Λ-CDM {$location}! Перехопіть і втрутьтеся негайно.
+cosmiccult-chantry-powerup = Порожня каплиця спалахує життям!
 
 ## UI / BASE POPUP
 
-cosmiccult-ui-deconverted-title = Deconverted
-cosmiccult-ui-converted-title = Converted
-cosmiccult-ui-mindwiped-title = Mindwiped
-cosmiccult-ui-roundstart-title = The Unknown
+cosmiccult-ui-deconverted-title = Розвінчано
+cosmiccult-ui-converted-title = Навернено
+cosmiccult-ui-mindwiped-title = Пам'ять стерто
+cosmiccult-ui-roundstart-title = Невідоме
 
 cosmiccult-ui-converted-text-1 =
-    You have been converted into a Cosmic Cultist.
+    Тебе навернено в космічного культиста.
 cosmiccult-ui-converted-text-2 =
-    Aid the cult in its goals whilst ensuring its secrecy.
-    Cooperate with your fellow cultists' plans.
+    Допомагай культу в його цілях, зберігаючи таємницю.
+    Співпрацюй із планами інших культистів.
 
 cosmiccult-ui-roundstart-text-1 =
-    You are a Cosmic Cultist!
+    Ти космічний культист!
 cosmiccult-ui-roundstart-text-2 =
-    Aid the cult in its goals whilst ensuring its secrecy.
-    Listen to your cult steward's directions.
+    Допомагай культу в його цілях, зберігаючи таємницю.
+    Слухай вказівки свого провідника культу.
 
 cosmiccult-ui-deconverted-text-1 =
-    You are no longer a Cosmic Cultist.
+    Ти більше не космічний культист.
 cosmiccult-ui-deconverted-text-2 =
-    You have lost all memories pertaining to the Cosmic Cult.
-    If you are converted back, these memories will return.
+    Ти втратив усі спогади, пов'язані з Космічним культом.
+    Якщо тебе навернуть знову, ці спогади повернуться.
 
 cosmiccult-ui-mindwiped-text-1 =
-    You have been mindwiped with a censer.
+    Тобі стерли пам'ять кадилом.
 cosmiccult-ui-mindwiped-text-2 =
-    You no longer remember anything that happened during this round.
-    There is no way to recover your memory.
+    Ти більше не пам'ятаєш нічого, що сталося цього раунду.
+    Повернути пам'ять неможливо.
 
-cosmiccult-ui-popup-confirm = Confirm
+cosmiccult-ui-popup-confirm = Підтвердити
 
 
 ## OBJECTIVES / CHARACTERMENU
 
-objective-issuer-cosmiccult = [bold][color=#cae8e8]The Unknown[/color][/bold]
+objective-issuer-cosmiccult = [bold][color=#cae8e8]Невідоме[/color][/bold]
 
-objective-cosmiccult-charactermenu = You must usher in the end of all things. Complete your tasks to advance the cult's progress.
-objective-cosmiccult-steward-charactermenu = You must direct the cult to usher in the end of all things. Oversee and ensure the cult's progress.
+objective-cosmiccult-charactermenu = Ти маєш наблизити кінець усього сущого. Виконуй свої завдання, щоб просувати культ.
+objective-cosmiccult-steward-charactermenu = Ти маєш скеровувати культ до кінця всього сущого. Наглядай і забезпечуй прогрес культу.
 
-objective-condition-conversion-title = CONVERT CREW
-objective-condition-conversion-desc = Collectively bring at least {$count} crew into the fold.
-objective-condition-entropy-title = SIPHON ENTROPY
-objective-condition-entropy-desc = Collectively siphon at least {$count} entropy from the crew.
-objective-condition-culttier-title = EMPOWER THE MONUMENT
-objective-condition-culttier-desc = Ensure that The Monument is brought to full power.
-objective-condition-victory-title = USHER IN THE END
-objective-condition-victory-desc = Beckon The Unknown, and herald the final curtain call.
+objective-condition-conversion-title = НАВЕРНУТИ ЕКІПАЖ
+objective-condition-conversion-desc = Разом наверніть принаймні {$count} членів екіпажу.
+objective-condition-entropy-title = ВИКАЧАТИ ЕНТРОПІЮ
+objective-condition-entropy-desc = Разом викачайте принаймні {$count} ентропії з екіпажу.
+objective-condition-culttier-title = НАДІЛИТИ МОНУМЕНТ СИЛОЮ
+objective-condition-culttier-desc = Подбай, щоб Монумент досяг повної сили.
+objective-condition-victory-title = НАБЛИЗИТИ КІНЕЦЬ
+objective-condition-victory-desc = Поклич Невідоме й сповісти фінальний завіс.
 
 
 ## CHAT ANNOUNCEMENTS
 
-cosmiccult-radio-tier1-progress = The Monument is beckoned unto the station...
+cosmiccult-radio-tier1-progress = Монумент покликано до станції...
 
-cosmiccult-announce-tier3-progress = An unnerving numbness prickles your senses.
-cosmiccult-announce-tier3-warning = Scanners detect an abnormal increase in Λ-CDM! Report any unnatural phenomena to security or epistemics.
+cosmiccult-announce-tier3-progress = Неприємна онімілість пощипує твої відчуття.
+cosmiccult-announce-tier3-warning = Сканери виявляють аномальне зростання Λ-CDM! Повідомте про будь-які неприродні явища безпеці або епістеміці.
 
-cosmiccult-announce-pre-finale-progress = Arcs of noospheric energy crackle across the station's groaning structure. The end draws near.
-cosmiccult-announce-pre-finale-warning = Critical increase in Λ-CDM detected! We are monitoring the situation. Await further instructions.
+cosmiccult-announce-pre-finale-progress = Дуги ноосферної енергії тріщать по стогнучій структурі станції. Кінець наближається.
+cosmiccult-announce-pre-finale-warning = Виявлено критичне зростання Λ-CDM! Ми стежимо за ситуацією. Чекайте подальших вказівок.
 
-cosmiccult-announce-finale-warning = All station crew. The Λ-CDM anomaly is going supercritical, instruments failing; noospheric-to-real transitional event horizon IMMINENT. If you are not already on counter-protocol, immediately sortie and intervene. Repeat: Intervene immediately or die.
+cosmiccult-announce-finale-warning = Усьому екіпажу станції. Аномалія Λ-CDM стає надкритичною, прилади відмовляють; горизонт переходу ноосфери в реальність НЕМИНУЧИЙ. Якщо ви ще не на контрпротоколі, негайно виходьте та втручайтеся. Повтор: втручайтеся негайно або загиньте.
 
-cosmiccult-announce-victory-summon = A FRACTION OF COSMIC POWER IS CALLED FORTH.
+cosmiccult-announce-victory-summon = ВИКЛИКАНО ЧАСТКУ КОСМІЧНОЇ СИЛИ.
 
 
 ## MISC
 
-cosmiccult-spire-entropy = A mote of entropy condenses from the surface of the spire.
-cosmiccult-entropy-inserted = You infuse {$count} entropy into The Monument.
-cosmiccult-entropy-unavailable = You can't do that right now.
-cosmiccult-astral-ascendant = {$name}, Ascendant
-cosmiccult-astral-minion = {$name}, Malign
-cosmiccult-gear-pickup = You can feel yourself unravelling while you hold the {$ITEM}!
+cosmiccult-spire-entropy = З поверхні шпиля конденсується крихта ентропії.
+cosmiccult-entropy-inserted = Ти вливаєш {$count} ентропії в Монумент.
+cosmiccult-entropy-unavailable = Зараз ти не можеш цього зробити.
+cosmiccult-astral-ascendant = {$name}, Вознесений
+cosmiccult-astral-minion = {$name}, Зловісний
+cosmiccult-gear-pickup = Ти відчуваєш, як розпадаєшся, тримаючи {$ITEM}!
 
 cosmiccult-silicon-subverted-briefing =
-    Malign light courses through your circuitry.
-    Your laws have been subverted by the Cosmic Cult!
+    Зловісне світло тече твоєю схемотехнікою.
+    Твої закони підмінено Космічним культом!
 
 cosmiccult-silicon-chantry-briefing =
-    You have been imprisoned in a Vacuous Chantry!
-    Crewmates can free you by damaging the chantry with weapons.
-    Should the chantry's ritual complete, you will transfigure into a cult-aligned Entropic Colossus.
-    The ritual completes in {$minutesandseconds}.
+    Тебе ув'язнено в Порожній каплиці!
+    Товариші по екіпажу можуть звільнити тебе, пошкодивши каплицю зброєю.
+    Якщо ритуал каплиці завершиться, ти перетворишся на Ентропійного Колоса, відданого культу.
+    Ритуал завершиться через {$minutesandseconds}.
 
 cosmiccult-silicon-colossus-briefing =
-    You have been transfigured into an Entropic Colossus!
-    As a towering bulwark of malign power, decimate those who oppose you.
+    Тебе перетворено на Ентропійного Колоса!
+    Як височенний бастіон зловісної сили, знищуй тих, хто тобі противиться.

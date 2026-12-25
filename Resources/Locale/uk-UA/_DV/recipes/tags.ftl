@@ -1,48 +1,48 @@
 # Augments
-construction-graph-tag-augment-casing = casing
-construction-graph-tag-cell-recharger-board = cell recharger machine board
-construction-graph-tag-cyborg-recharger-board = cyborg recharging station machine board
-construction-graph-tag-botany-tools-panel = botany tools panel electronics
-construction-graph-tag-paperwork-tools-panel = paperwork tools panel electronics
-construction-graph-tag-utility-tools-panel = utility tools panel electronics
-construction-graph-tag-surgery-tools-panel = surgery tools panel electronics
+construction-graph-tag-augment-casing = корпус
+construction-graph-tag-cell-recharger-board = плата заряджача ячеек
+construction-graph-tag-cyborg-recharger-board = плата станції заряджання кіборгів
+construction-graph-tag-botany-tools-panel = електроніка панелі ботанічних інструментів
+construction-graph-tag-paperwork-tools-panel = електроніка панелі канцелярських інструментів
+construction-graph-tag-utility-tools-panel = електроніка панелі господарських інструментів
+construction-graph-tag-surgery-tools-panel = електроніка панелі хірургічних інструментів
 
 # Chef
-construction-graph-tag-cake-base = plain cake
+construction-graph-tag-cake-base = простий торт
 
 # Clothing
-construction-graph-tag-secglasses = security glasses
-construction-graph-tag-corpsman-glasses = corpsman glasses
-construction-graph-tag-glasses = glasses
-construction-graph-tag-medhud = medical hud
-construction-graph-tag-sechud = security hud
-construction-graph-tag-diaghud = diagnostic hud
-construction-graph-tag-magboots = magboots
+construction-graph-tag-secglasses = окуляри служби безпеки
+construction-graph-tag-corpsman-glasses = окуляри санітара
+construction-graph-tag-glasses = окуляри
+construction-graph-tag-medhud = медичний HUD
+construction-graph-tag-sechud = HUD служби безпеки
+construction-graph-tag-diaghud = діагностичний HUD
+construction-graph-tag-magboots = магнітні чоботи
 
 # Nuke
-construction-graph-tag-plutonium-core = a plutonium core
+construction-graph-tag-plutonium-core = плутонієве ядро
 
 # Borg modules
-construction-graph-tag-explosive-payload = explosive payload
+construction-graph-tag-explosive-payload = вибуховий заряд
 
 # Musket
-construction-graph-tag-modular-breech = modular breech
-construction-graph-tag-modular-trigger = modular trigger
-construction-graph-tag-bayonet = Bayonet
-construction-graph-tag-half-pipe = half pipe
+construction-graph-tag-modular-breech = модульний затвор
+construction-graph-tag-modular-trigger = модульний спуск
+construction-graph-tag-bayonet = багнет
+construction-graph-tag-half-pipe = півтруба
 
 # Fish labeler
-construction-graph-tag-hand-labeler = hand labeler
-construction-graph-tag-carp-plushie = carp plushie
+construction-graph-tag-hand-labeler = ручний етикетер
+construction-graph-tag-carp-plushie = плюшевий короп
 
 # Moth plushie
-construction-graph-tag-mothroach-hide = mothroach hide
+construction-graph-tag-mothroach-hide = шкура молі-таргана
 
 # Hoodies
-construction-graph-tag-hoodie = hoodie
+construction-graph-tag-hoodie = худі
 
 # Ancient books
-construction-graph-tag-ancientbook = Damaged Ancient Book
+construction-graph-tag-ancientbook = пошкоджена стародавня книга
 
 # Weapons
-construction-graph-tag-silversword = silver sword
+construction-graph-tag-silversword = срібний меч

@@ -1,5 +1,5 @@
-reagent-physical-desc-dark = dark
-reagent-physical-desc-menacing = menacing
-reagent-physical-desc-synthetic = synthetic
-reagent-physical-desc-diluted = diluted
-reagent-physical-desc-bittersweet = bittersweet
+reagent-physical-desc-dark = темний
+reagent-physical-desc-menacing = загрозливий
+reagent-physical-desc-synthetic = синтетичний
+reagent-physical-desc-diluted = розведений
+reagent-physical-desc-bittersweet = гірко-солодкий

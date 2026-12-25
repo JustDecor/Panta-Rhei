@@ -128,7 +128,7 @@ reagent-name-dark-and-stormy = Темний і штормовий
 reagent-desc-dark-and-stormy = Ви майже чуєте грім.
 
 reagent-name-demons-blood = кров демонів
-reagent-desc-demons-blood = AАААА!!!!
+reagent-desc-demons-blood = ААААА!!!!
 
 reagent-name-devils-kiss = поцілунок диявола
 reagent-desc-devils-kiss = Моторошний час!

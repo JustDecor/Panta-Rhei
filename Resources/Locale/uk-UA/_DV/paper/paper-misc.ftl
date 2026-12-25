@@ -1,68 +1,68 @@
-book-text-lunchbox-generic = Hello Honey!
-      I've packed your lunch for this shift, I hope you enjoy it!!
-      Love you so so much,
-       - Mum.
-book-text-lunchbox-healthy = Hello Honey!
-      I've packed you something healthy for this shift! I hope you enjoy it!!
-      Love you so so much,
-       - Mum.
-book-text-lunchbox-unhealthy = Hello Honey!
-      I've packed you something fun for this shift! I hope you enjoy it!!
-      Love you so so much,
-       - Mum.
-book-text-gorlex-girlfriends-subscription-notice = [head=2]Greetings loyal subscriber,[/head]
+book-text-lunchbox-generic = Привіт, люба!
+      Я спакувала тобі обід на цю зміну, сподіваюся, тобі сподобається!!
+      Люблю тебе дуже-дуже,
+       - Мама.
+book-text-lunchbox-healthy = Привіт, люба!
+      Я спакувала тобі щось корисне на цю зміну! Сподіваюся, тобі сподобається!!
+      Люблю тебе дуже-дуже,
+       - Мама.
+book-text-lunchbox-unhealthy = Привіт, люба!
+      Я спакувала тобі щось смачненьке на цю зміну! Сподіваюся, тобі сподобається!!
+      Люблю тебе дуже-дуже,
+       - Мама.
+book-text-gorlex-girlfriends-subscription-notice = [head=2]Вітаємо, вірний передплатнику,[/head]
 
-      We hope you enjoy this month's edition of Gorlex Girlfriends™ sponsored by the Syndicate.
+      Сподіваємося, вам сподобається цьогомісячний випуск Gorlex Girlfriends™ за підтримки Синдикату.
 
-      With this months issue we will be heading behind the scenes with some of our famous actors working on the amazing "[color=#780606]Nukies[/color]" TV show and maybe show some teasers for next season. Read up on the personal interview with beloved Operative November as she explains the troubles of fake blood getting in her hair!
+      У цьому випуску ми зазирнемо за лаштунки до наших відомих акторів, які працюють над чудовим телешоу «[color=#780606]Нукі[/color]», і, можливо, покажемо трохи тизерів наступного сезону. Читайте особисте інтерв'ю з улюбленою оперативницею Новембер, де вона розповідає про те, як штучна кров заплутується в її волоссі!
 
-      All that and more waiting for you inside!
+      Усе це та багато іншого чекає на вас усередині!
 
-      Signing off,
+      З повагою,
 
-book-text-centcomm-chads-subscription-notice = [head=2]Greetings loyal subscriber,[/head]
+book-text-centcomm-chads-subscription-notice = [head=2]Вітаємо, вірний передплатнику,[/head]
 
-      We hope you enjoy this month's edition of CentComm Chads™ sponsored by Nanotrasen!
+      Сподіваємося, вам сподобається цьогомісячний випуск CentComm Chads™ за підтримки Nanotrasen!
 
-      With this months issue we will be investigating the sheer success of our famous CC Officials and their tips and strategies to climb the career ladder. Read up on the podcast with renowned Commander Chad as he explains how waking up at 3am is a lifehack for productivity!
+      У цьому випуску ми дослідимо грандіозний успіх наших відомих посадовців ЦК та їхні поради й стратегії кар'єрних сходів. Читайте подкаст із відомим командиром Чадом, де він пояснює, що прокидатися о 3 ранку — це лайфхак для продуктивності!
 
-      All that and more waiting for you inside!
+      Усе це та багато іншого чекає на вас усередині!
 
-      Signing off,
+      З повагою,
 
-paper-salvage-gun-safe-notice = SALVAGE SPECIALIST SELF DEFENSE ARMAMENT NOTICE
+paper-salvage-gun-safe-notice = ПОВІДОМЛЕННЯ ПРО ЗБРОЮ ДЛЯ САМОЗАХИСТУ СПЕЦІАЛІСТІВ З УТИЛІЗАЦІЇ
 
-      Greetings, salvage specialist!
+      Вітаємо, спеціалісте з утилізації!
 
-      With the growing concern for the safety of our brave salvage workers, we have deployed a standard-issue gun safe.
+      Зважаючи на зростання занепокоєння безпекою наших сміливих працівників утилізації, ми встановили стандартний сейф для зброї.
 
-      Responsible handing of these firearms is expected. Any use that does not fall under work-related self-defense is strictly prohibited and may result in the removal of firearm privileges and/or termination from the salvage specialist team.
+      Очікується відповідальне поводження з цією вогнепальною зброєю. Будь-яке використання, що не підпадає під самозахист на роботі, суворо заборонено і може призвести до позбавлення права на зброю та/або звільнення з команди утилізації.
 
-      Misuse of firearms resulting in endangerment of the station and/or threat or harm to another employee will be prosecuted by the station's justice department.
+      Неправильне використання зброї, що створює небезпеку для станції та/або загрозу чи шкоду іншому працівникові, переслідуватиметься відділом юстиції станції.
 
-      Remember, safety and responsible firearm use in your hands!
+      Пам'ятайте: безпека та відповідальне використання зброї — у ваших руках!
 
-      Nanotrasen Corporate Salvage Division
+      Відділ утилізації корпорації Nanotrasen
 
-paper-viral-care-package-manual = [color=#134975]░░██░░ [head=2]Viral Care Package Manual[/head]
-      ██████ [head=3][color=#5b97bc]For when the cough is more than[/color][/head]
-      ░░██░░ [head=3][color=#5b97bc]just a harmless cough.[/color][/head]
+paper-viral-care-package-manual = [color=#134975]░░██░░ [head=2]Інструкція до набору вірусної допомоги[/head]
+      ██████ [head=3][color=#5b97bc]На випадок, коли кашель — це більше,[/color][/head]
+      ░░██░░ [head=3][color=#5b97bc]ніж просто нешкідливий кашель.[/color][/head]
       ──────────────────────────────────────────[/color]
-      Thank you for purchasing our viral care package!
-      Due to a recent employee-satisfaction survey organized by our [color=darkblue][bold]Sophont Resources Department[/bold][/color], [color=darkblue][bold]Nanotrasen™[/bold][/color] offers you a quick and easy way to relieve the station from an ongoing [color=purple][bold]viral outbreak[/bold][/color], if the station's [color=#5b97bc][bold]medical facilities[/bold][/color] are failing.
+      Дякуємо за покупку нашого набору вірусної допомоги!
+      Через нещодавнє опитування задоволеності працівників, організоване нашим [color=darkblue][bold]Відділом розумних ресурсів[/bold][/color], [color=darkblue][bold]Nanotrasen™[/bold][/color] пропонує вам швидкий і простий спосіб позбавити станцію від поточного [color=purple][bold]вірусного спалаху[/bold][/color], якщо [color=#5b97bc][bold]медичні заклади[/bold][/color] станції не справляються.
 
-      ​[head=2][color=#134975]How to mix Ambuzol:[/color][/head]
-      ​[bullet] Pour [bold]15u Hydrogen[/bold] and [bold]5u Nitrogen[/bold] into a bottle to mix [color=#77b58e][bold]Ammonia[/bold][/color].
-      ​[bullet] Pour [bold]5u Silicon[/bold], [bold]5u Potassium[/bold] and [bold]5u Nitrogen[/bold] into a different bottle to mix [color=#3a1d8a][bold]Dylovene[/bold][/color].
-      ​[bullet] Mix [bold][color=#77b58e]5u Ammonia[/color][/bold] and [bold][color=#3a1d8a]5u Dylovene[/color][/bold] with [bold][color=#2b0700]10u Zombie Blood[/color][/bold] to synthesize [bold][color=#86caf7]40u Ambuzol[/color][/bold].
+      ​[head=2][color=#134975]Як змішати амбузол:[/color][/head]
+      ​[bullet] Налийте [bold]15u водню[/bold] і [bold]5u азоту[/bold] у пляшку, щоб змішати [color=#77b58e][bold]аміак[/bold][/color].
+      ​[bullet] Налийте [bold]5u кремнію[/bold], [bold]5u калію[/bold] і [bold]5u азоту[/bold] в іншу пляшку, щоб змішати [color=#3a1d8a][bold]диловен[/bold][/color].
+      ​[bullet] Змішайте [bold][color=#77b58e]5u аміаку[/color][/bold] і [bold][color=#3a1d8a]5u диловену[/color][/bold] з [bold][color=#2b0700]10u крові зомбі[/color][/bold], щоб синтезувати [bold][color=#86caf7]40u амбузолу[/color][/bold].
 
-      ​[head=2][color=#134975]How to use Ambuzol:[/color][/head]
-      It is [bold]imperative[/bold] to [bold]not drink[/bold] it! Neither use Hyposprays!
-      The care package contains sterile syringes, use them.
-      Fill a syringe up with [bold][color=#86caf7]10u Ambuzol[/color][/bold] and administer the whole dosage to the infected patient.
-      The supplied [bold][color=green]BioSuits[/color][/bold] will help prevent catching the infection when dealing with the patients.
+      ​[head=2][color=#134975]Як використовувати амбузол:[/color][/head]
+      ​[bold]Обов'язково[/bold] [bold]не пийте[/bold] його! І не використовуйте гіпоспреї!
+      У наборі є стерильні шприци, скористайтеся ними.
+      Наберіть у шприц [bold][color=#86caf7]10u амбузолу[/color][/bold] і введіть усю дозу інфікованому пацієнтові.
+      Додані [bold][color=green]біокостюми[/color][/bold] допоможуть уникнути зараження під час роботи з пацієнтами.
       ​[color=#134975]──────────────────────────────────────────[/color]
-      ​[color=gray][italic]Due to a recent lawsuit for insufficent healthcare precautions for work-hazards, this qualifies as the bare minimum to comply with current Employee Rights for a safe work-environment.
-      ​[color=darkblue][bolditalic]Nanotrasen™[/bolditalic][/color] is unable to supply stations with [bolditalic][color=#86caf7]Ambuzol[/color][/bolditalic], as every viral infection requires the specific virus strain to synthesize the cure.
-      ​[color=darkblue][bolditalic]Nanotrasen™[/bolditalic][/color] is not liable to any damages caused by improper usage or administration of chemicals.
-      This instructions pamphlet will be used as "Exhibit A" if you sue [color=darkblue][bolditalic]Nanotrasen™[/bolditalic][/color].
+      ​[color=gray][italic]Через нещодавній позов про недостатні заходи безпеки щодо виробничих ризиків цей набір вважається мінімально достатнім для дотримання чинних прав працівників на безпечне робоче середовище.
+      ​[color=darkblue][bolditalic]Nanotrasen™[/bolditalic][/color] не може постачати станціям [bolditalic][color=#86caf7]амбузол[/color][/bolditalic], бо кожна вірусна інфекція потребує конкретного штаму вірусу для синтезу ліків.
+      ​[color=darkblue][bolditalic]Nanotrasen™[/bolditalic][/color] не несе відповідальності за жодну шкоду, спричинену неправильним використанням або введенням хімікатів.
+      Ця інструкція буде використана як «Доказ А», якщо ви подасте до суду на [color=darkblue][bolditalic]Nanotrasen™[/bolditalic][/color].[/italic][/color]

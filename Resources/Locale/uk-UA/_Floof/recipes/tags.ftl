@@ -1,37 +1,37 @@
 #shoes
-construction-graph-tag-combat-boots = a pair of combat boots
-construction-graph-tag-high-heel-boots = a pair of high heel boots
+construction-graph-tag-combat-boots = пара бойових черевиків
+construction-graph-tag-high-heel-boots = пара черевиків на підборах
 
 #tools
-construction-graph-tag-plantclippers = plant clippers
-construction-graph-tag-experimental-welder = experimental welding tool
+construction-graph-tag-plantclippers = садові ножиці
+construction-graph-tag-experimental-welder = експериментальний зварювальний апарат
 
 #carpets
-construction-graph-tag-carpet-simple-black = carpet simple black
-construction-graph-tag-carpet-simple-blue = carpet simple blue
-construction-graph-tag-carpet-simple-cyan = carpet simple cyan
-construction-graph-tag-carpet-simple-green = carpet simple green
-construction-graph-tag-carpet-simple-orange = carpet simple orange
-construction-graph-tag-carpet-simple-pink = carpet simple pink
-construction-graph-tag-carpet-simple-purple = carpet simple purple
-construction-graph-tag-carpet-simple-red = carpet simple red
-construction-graph-tag-carpet-simple-skyblue = carpet simple skyblue
-construction-graph-tag-carpet-simple-white = carpet simple white
+construction-graph-tag-carpet-simple-black = простий чорний килим
+construction-graph-tag-carpet-simple-blue = простий синій килим
+construction-graph-tag-carpet-simple-cyan = простий блакитний килим
+construction-graph-tag-carpet-simple-green = простий зелений килим
+construction-graph-tag-carpet-simple-orange = простий оранжевий килим
+construction-graph-tag-carpet-simple-pink = простий рожевий килим
+construction-graph-tag-carpet-simple-purple = простий фіолетовий килим
+construction-graph-tag-carpet-simple-red = простий червоний килим
+construction-graph-tag-carpet-simple-skyblue = простий небесно-блакитний килим
+construction-graph-tag-carpet-simple-white = простий білий килим
 
 #masks
-construction-graph-tag-welding-mask = welding mask
+construction-graph-tag-welding-mask = зварювальна маска
 
 #hats
-construction-graph-tag-bluespaceanomcore = anomaly core
-construction-graph-tag-floralanaomlycore = anomaly core
-construction-graph-tag-firealanaomlycore = anomaly core
-construction-graph-tag-fleshalanaomlycore = anomaly core
-construction-graph-tag-frostalanaomlycore = anomaly core
-construction-graph-tag-gravalanaomlycore = anomaly core
-construction-graph-tag-rockalanaomlycore = anomaly core
-construction-graph-tag-shadowalanaomlycore = anomaly core
-construction-graph-tag-shockalanaomlycore = anomaly core
-construction-graph-tag-techalanaomlycore = anomaly core
+construction-graph-tag-bluespaceanomcore = ядро аномалії
+construction-graph-tag-floralanaomlycore = ядро аномалії
+construction-graph-tag-firealanaomlycore = ядро аномалії
+construction-graph-tag-fleshalanaomlycore = ядро аномалії
+construction-graph-tag-frostalanaomlycore = ядро аномалії
+construction-graph-tag-gravalanaomlycore = ядро аномалії
+construction-graph-tag-rockalanaomlycore = ядро аномалії
+construction-graph-tag-shadowalanaomlycore = ядро аномалії
+construction-graph-tag-shockalanaomlycore = ядро аномалії
+construction-graph-tag-techalanaomlycore = ядро аномалії
 
 #ammo
-construction-graph-tag-coconut-pellet = coconut
+construction-graph-tag-coconut-pellet = кокос

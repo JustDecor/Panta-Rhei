@@ -1,5 +1,5 @@
-comms-console-announcement-title-unauthorized = Unauthorized
-comms-console-menu-call-exfiltration = Call exfiltration shuttle
-comms-console-menu-exfiltration-shuttle-button-tooltip = Calls or recalls the exfiltration shuttle.
-comms-console-menu-exfiltration-time-remaining = ETA of exfiltration shuttle: {$time}
-comms-console-menu-recall-exfiltration = Recall exfiltration shuttle
+comms-console-announcement-title-unauthorized = Несанкціоновано
+comms-console-menu-call-exfiltration = Викликати шатл евакуації
+comms-console-menu-exfiltration-shuttle-button-tooltip = Викликає або відкликає шатл евакуації.
+comms-console-menu-exfiltration-time-remaining = Час прибуття шатла евакуації: {$time}
+comms-console-menu-recall-exfiltration = Відкликати шатл евакуації

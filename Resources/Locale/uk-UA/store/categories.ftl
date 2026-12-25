@@ -18,11 +18,11 @@ store-discounted-items = Знижки
 store-category-abilities = Здібності
 
 # Wizard
-store-category-spellbook-offensive = Бойові заклинання
-store-category-spellbook-defensive = Захисні заклинання
-store-category-spellbook-utility = Допоміжні заклинання
-store-category-spellbook-equipment = Спорядження чарівника
-store-category-spellbook-events = Особливі заклинання
+store-caregory-spellbook-offensive = Бойові заклинання
+store-caregory-spellbook-defensive = Захисні заклинання
+store-caregory-spellbook-utility = Допоміжні заклинання
+store-caregory-spellbook-equipment = Спорядження чарівника
+store-caregory-spellbook-events = Особливі заклинання
 
 # Nukie Delivery
 store-category-nukie-delivery = Пропозиції

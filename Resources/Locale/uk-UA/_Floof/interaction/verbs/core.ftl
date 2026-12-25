@@ -1,10 +1,10 @@
-interaction-verb-invalid = Some requirements for this verb are not met. You cannot use it right now.
-interaction-verb-cooldown = This verb is on cooldown. Wait {TOSTRING($seconds, "F1")} seconds.
-interaction-verb-too-strong = You are too strong to use this verb.
-interaction-verb-too-weak = You are too weak to use this verb.
-interaction-verb-invalid-target = You cannot use this verb on that target.
-interaction-verb-no-hands = You have no usable hands.
-interaction-verb-cannot-reach = You cannot reach there.
+interaction-verb-invalid = Деякі умови для цієї дії не виконано. Зараз її не можна використати.
+interaction-verb-cooldown = Ця дія на перезарядці. Зачекайте {TOSTRING($seconds, "F1")} секунд.
+interaction-verb-too-strong = Ви занадто сильні, щоб використати цю дію.
+interaction-verb-too-weak = Ви занадто слабкі, щоб використати цю дію.
+interaction-verb-invalid-target = Цю дію не можна використати на цій цілі.
+interaction-verb-no-hands = У вас немає придатних рук.
+interaction-verb-cannot-reach = Ви туди не дістанетеся.
 
 # Floofstation
-interaction-verb-unconscious = You cannot use this verb while unconscious.
+interaction-verb-unconscious = Ви не можете використати цю дію без свідомості.

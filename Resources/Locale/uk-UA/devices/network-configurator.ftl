@@ -21,7 +21,7 @@ network-configurator-start-link = Почати зв'язування
 network-configurator-link = Зв'язати
 
 # ui
-network-configurator-title-saved-devices = Збереженi пристрої
+network-configurator-title-saved-devices = Збережені пристрої
 network-configurator-title-device-configuration = Налаштування пристрою 
 network-configurator-ui-clear-button = Очистити
 network-configurator-ui-count-label = {$count} Пристроїв

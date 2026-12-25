@@ -1,4 +1,4 @@
-surgery-popup-step-SurgeryStepInsertAugmentPowerCellSlot = {$user} is inserting a power cell slot into {$target}'s {$part}.
-surgery-popup-step-SurgeryStepInsertAugmentPowerCellCharger = {$user} is inserting a power cell recharger into {$target}'s {$part}.
-surgery-popup-step-SurgeryStepInsertAugmentArm = {$user} is inserting an augment into {$target}'s {$part}.
-surgery-popup-step-SurgeryStepInsertPump = {$user} is inserting a micro pump into {$target}'s {$part}.
+surgery-popup-step-SurgeryStepInsertAugmentPowerCellSlot = {$user} вставляє слот для енергоячейки в {$part} {$target}.
+surgery-popup-step-SurgeryStepInsertAugmentPowerCellCharger = {$user} вставляє заряджач енергоячейки в {$part} {$target}.
+surgery-popup-step-SurgeryStepInsertAugmentArm = {$user} вставляє аугментацію в {$part} {$target}.
+surgery-popup-step-SurgeryStepInsertPump = {$user} вставляє мікропомпу в {$part} {$target}.

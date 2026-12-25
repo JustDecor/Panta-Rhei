@@ -23,7 +23,7 @@ names-ai-dataset-16 = Альфа 9
 names-ai-dataset-17 = АмігоБот
 names-ai-dataset-18 = Андроїд
 names-ai-dataset-19 = Аніель
-names-ai-dataset-20 = АOL
+names-ai-dataset-20 = AOL
 names-ai-dataset-21 = Азімов
 
 # The most influential modem ever, created by the bell system. It still lives on today in certain applications
@@ -48,7 +48,7 @@ names-ai-dataset-33 = Комп'ютерний сервіс
 names-ai-dataset-34 = Комп'ютер
 names-ai-dataset-35 = Милашка
 names-ai-dataset-36 = Дедал
-names-ai-dataset-37 = DеcTalk
+names-ai-dataset-37 = DecTalk
 names-ai-dataset-38 = Модель Dee
 names-ai-dataset-39 = Набрати номер
 names-ai-dataset-40 = Дорфл
@@ -73,7 +73,7 @@ names-ai-dataset-55 = Ройовий Овермайнд
 names-ai-dataset-56 = Huey
 
 # A play on the fad apple spawned of putting "i" infront of your tech products name
-names-ai-dataset-57 = іAI
+names-ai-dataset-57 = iCore
 
 # Hell on earth (web browser)
 names-ai-dataset-58 = I.E. 6
@@ -99,13 +99,13 @@ names-ai-dataset-70 = Максимум 404
 names-ai-dataset-71 = Металголова
 names-ai-dataset-72 = М.І.М.І
 names-ai-dataset-73 = МК ULTRA
-names-ai-dataset-74 = MoМMI
-names-ai-dataset-75 = Мugsy3000
+names-ai-dataset-74 = Монарх
+names-ai-dataset-75 = Mugsy3000
 names-ai-dataset-76 = Мультивак
-names-ai-dataset-77 = NСH
+names-ai-dataset-77 = NCH
 
 # A play on both NT as in NanoTrasen and NT as in windows NT, of which version 6.0 is windows vista
-names-ai-dataset-78 = NТ v6.0
+names-ai-dataset-78 = NT v6.0
 
 names-ai-dataset-79 = Паккард Белл
 names-ai-dataset-80 = КАРДАННИЙ ВАЛ
@@ -120,18 +120,18 @@ names-ai-dataset-88 = Самаритянин
 names-ai-dataset-89 = Шрайк
 names-ai-dataset-90 = Соло
 names-ai-dataset-91 = Програма Контролю Станції
-names-ai-dataset-92 = АINU
+names-ai-dataset-92 = AINU (AI не Unix)
 names-ai-dataset-93 = Супер 35
 names-ai-dataset-94 = Хірург Генерал
-names-ai-dataset-95 = TWА
+names-ai-dataset-95 = TWA
 names-ai-dataset-96 = Термінус
-names-ai-dataset-97 = TРM 3.0
+names-ai-dataset-97 = TPM 3.0
 names-ai-dataset-98 = Повний Тюрінг
 names-ai-dataset-99 = Чистий
 names-ai-dataset-100 = Улісс
 names-ai-dataset-101 = W1k1
 names-ai-dataset-102 = X-5
-names-ai-dataset-103 = X.А.Н.А
+names-ai-dataset-103 = X.A.N.A.
 names-ai-dataset-104 = ХЕРКСІ
 names-ai-dataset-105 = Z-1
 names-ai-dataset-106 = Z-2

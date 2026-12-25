@@ -1,12 +1,12 @@
-﻿penlight-off = The pen light is off.
-pen-light-exam-title = Pen Light
-pen-light-window-entity-eyes-text = {$entityName}'s conditions:
-pen-light-window-no-patient-data-text = No patient data.
-pen-light-window-entity-unknown-text = unknown
+penlight-off = Ліхтарик вимкнено.
+pen-light-exam-title = Ліхтарик
+pen-light-window-entity-eyes-text = Стан {$entityName}:
+pen-light-window-no-patient-data-text = Немає даних про пацієнта.
+pen-light-window-entity-unknown-text = невідомо
 
-pen-light-exam-blind-text = The patient's eyes are glassy and unfocused. They can't follow the light at all.
-pen-light-exam-drunk-text = The patient's eyes are slow to follow the light, droopy.
-pen-light-exam-eyedamage-text = The patient's eyes are partially focused, though they struggle to look at the light for too long.
-pen-light-exam-hallucinating-text = The patient's eyes are wandering around, with dilated pupils. They don't focus on the light.
-pen-light-exam-healthy-text = The patient follows the light perfectly with no stuttering.
-penlight-cannot-examine-self = You can't examine your own eyes.
+pen-light-exam-blind-text = Очі пацієнта скляні й неуважні. Вони зовсім не стежать за світлом.
+pen-light-exam-drunk-text = Очі пацієнта повільно стежать за світлом, повіки опущені.
+pen-light-exam-eyedamage-text = Очі пацієнта частково сфокусовані, але їм важко довго дивитися на світло.
+pen-light-exam-hallucinating-text = Очі пацієнта блукають, зіниці розширені. Вони не фокусуються на світлі.
+pen-light-exam-healthy-text = Пацієнт бездоганно стежить за світлом, без запинок.
+penlight-cannot-examine-self = Ви не можете оглянути власні очі.

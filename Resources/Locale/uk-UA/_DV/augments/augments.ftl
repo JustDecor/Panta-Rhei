@@ -1,5 +1,5 @@
-augments-no-power-cell-slot = You don't have a power cell slot installed
-augment-tool-panel-hand-full = There's something in your hand
-augment-tool-panel-cannot-pick-up = Your hand isn't capable of holding that
-augment-tool-panel-examine = Their arm seems augmented.
-augment-tool-panel-examine-multiple = Their arms seem augmented.
+augments-no-power-cell-slot = У вас не встановлено слот для енергоячейки
+augment-tool-panel-hand-full = У вашій руці щось є
+augment-tool-panel-cannot-pick-up = Ваша рука не здатна це тримати
+augment-tool-panel-examine = Їхня рука, здається, аугментована.
+augment-tool-panel-examine-multiple = Їхні руки, здається, аугментовані.

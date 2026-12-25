@@ -1,37 +1,37 @@
-mining-voucher-select-first = Select a kit to redeem first!
-mining-voucher-unpowered = {CAPITALIZE(THE($vendor))} is unpowered!
-mining-voucher-selected = Selected {$kit}!
+mining-voucher-select-first = Спершу оберіть набір для обміну!
+mining-voucher-unpowered = {CAPITALIZE(THE($vendor))} без живлення!
+mining-voucher-selected = Обрано {$kit}!
 
-mining-voucher-crusher-name = Crusher Kit
+mining-voucher-crusher-name = Набір із дробаркою
 mining-voucher-crusher-description =
-    Contains a kinetic crusher and a pocket fire extinguisher.
-    The crusher is a versatile melee mining tool capable both of mining and fighting local fauna.
-    However, it is difficult to use effectively for anyone but most skilled and/or suicidal miners.
+    Містить кінетичну дробарку та кишеньковий вогнегасник.
+    Дробарка — універсальний інструмент ближнього бою для видобутку й боротьби з місцевою фауною.
+    Однак нею важко ефективно користуватися всім, крім найвправніших і/або самогубних шахтарів.
 
-mining-voucher-extraction-name = Extraction and Rescue Kit
+mining-voucher-extraction-name = Набір для евакуації й порятунку
 mining-voucher-extraction-description =
-    Contains a fulton beacon and 20 fultons, which allows you to send minerals,
-    items and dead bodies back home without having to use the mining shuttle.
+    Містить фултон-маяк і 20 фултонів, які дозволяють відправляти мінерали,
+    предмети й трупи додому без використання шахтарського шатла.
 #And as a bonus, you get 30 marker beacons to help you better mark your path.
 
-mining-voucher-resonator-name = Resonator Kit
+mining-voucher-resonator-name = Набір із резонатором
 mining-voucher-resonator-description =
-    Contains a resonator and a pocket fire extinguisher.
-    The resonator is a handheld device that creates small fields
-    of energy that resonate until they detonate, crushing rock.
-    It does increased damage in low pressure.
+    Містить резонатор і кишеньковий вогнегасник.
+    Резонатор — ручний пристрій, що створює малі поля
+    енергії, які резонують до детонації й трощать породу.
+    Він завдає більшої шкоди за низького тиску.
 
-mining-voucher-survival-name = Survival Capsule, Explorer's Webbing, and Medical Tracking Implanter
+mining-voucher-survival-name = Капсула виживання, спорядження дослідника та імплантер медичного відстеження
 mining-voucher-survival-description =
-    Contains an explorer's webbing, which allows you to carry even more mining equipment,
-    a spare shelter capsule, and a medical tracking implanter to go with it.
+    Містить спорядження дослідника, яке дозволяє нести ще більше шахтарського спорядження,
+    запасну капсулу притулку та імплантер медичного відстеження до неї.
 
-mining-voucher-minebot-name = Minebot Kit
+mining-voucher-minebot-name = Набір із шахтоботом
 mining-voucher-minebot-description =
-    Contains a little minebot companion that helps you in storing ore and hunting wildlife.
-    Also comes with an upgraded industrial welding tool, a welding mask and a KA modkit that allows shots to pass through the minebot.
+    Містить маленького шахтобота-помічника, який допомагає зберігати руду й полювати на дику природу.
+    Також іде покращений промисловий зварювальний апарат, зварювальна маска та набір модифікації КА, що дозволяє пострілам проходити крізь шахтобота.
 
-mining-voucher-conscription-name = Mining Conscription Kit
+mining-voucher-conscription-name = Набір мобілізації шахтарів
 mining-voucher-conscription-description =
-    Contains a whole new mining starter kit for one crewmember, including
-    a proto-kinetic accelerator, mineral scanner and other useful gear.
+    Містить цілий новий стартовий набір шахтаря для одного члена екіпажу, зокрема
+    протокінетичний прискорювач, сканер мінералів та інше корисне спорядження.

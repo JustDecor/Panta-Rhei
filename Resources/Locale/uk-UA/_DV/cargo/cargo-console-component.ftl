@@ -1,4 +1,4 @@
-cargo-funding-alloc-console-label-help-non-adjustible-dv = Logistics receives {$percent}% of profits from non-lockbox sales. The rest is split as specified below:
-cargo-funding-alloc-console-label-help-adjustible-dv = Remaining funds from non-lockbox sources are distributed as specified below:
-cargo-funding-alloc-console-label-primary-cut-dv = Logistics's cut of funds from non-lockbox sources (%):
-cargo-funding-alloc-console-label-lockbox-cut-dv = Logistics's cut of funds from lockbox sales (%):
+cargo-funding-alloc-console-label-help-non-adjustible-dv = Логістика отримує {$percent}% прибутку від продажів без сейфів. Решту розподіляють так, як вказано нижче:
+cargo-funding-alloc-console-label-help-adjustible-dv = Решту коштів з джерел без сейфів розподіляють так, як вказано нижче:
+cargo-funding-alloc-console-label-primary-cut-dv = Частка логістики з джерел без сейфів (%):
+cargo-funding-alloc-console-label-lockbox-cut-dv = Частка логістики з продажів сейфів (%):

@@ -1,4 +1,4 @@
-interaction-LewdToggleAccessBypass-name = Toggle clothing bypass
-interaction-LewdToggleAccessBypass-description = Toggle whether others can interact with your lewd organs while bypassing clothes.
-interaction-LewdToggleAccessBypass-success-self-popup = Lewd access toggled.
-interaction-LewdToggleAccessBypass-fail-self-popup = Failed to toggle, your entity may be lacking the relevant organs.
+interaction-LewdToggleAccessBypass-name = Перемкнути обхід одягу
+interaction-LewdToggleAccessBypass-description = Перемкнути, чи можуть інші взаємодіяти з твоїми інтимними органами крізь одяг.
+interaction-LewdToggleAccessBypass-success-self-popup = Доступ до інтимних дій перемкнено.
+interaction-LewdToggleAccessBypass-fail-self-popup = Не вдалося перемкнути, можливо, у тебе немає відповідних органів.

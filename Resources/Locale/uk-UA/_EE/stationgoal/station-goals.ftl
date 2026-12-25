@@ -1,11 +1,11 @@
-station-goal-fax-paper-name = Station Goal
+station-goal-fax-paper-name = Ціль станції
 
 station-goal-fax-paper-header =
     ███╗░░██╗████████╗
-    ████╗░██║╚══██╔══╝ Form NT-No.{$station}-CC
-    ██╔██╗██║░░░██║░░░ Target Order
-    ██║╚████║░░░██║░░░ Date: {$date}
-    ██║░╚███║░░░██║░░░ Signed: CCO-{$name}
+    ████╗░██║╚══██╔══╝ Форма NT-No.{$station}-CC
+    ██╔██╗██║░░░██║░░░ Цільовий наказ
+    ██║╚████║░░░██║░░░ Дата: {$date}
+    ██║░╚███║░░░██║░░░ Підпис: CCO-{$name}
     ╚═╝░░╚══╝░░░╚═╝░░░
     ════════════════════════════════════════
     {$content}
@@ -13,226 +13,226 @@ station-goal-fax-paper-header =
 
 
 station-goal-xeno=
-    Dear Station Command, the purpose of your shift is to build a Xenobiology Lab and then study exotic life forms.
-    Two containment chambers must be constructed according to the following requirements:
-    1. Must be well reinforced;
-    2. At least one of the chambers must be equipped with a gas supply system;
-    3. The entrance should be a cycling airlock system to prevent contamination.
+    Шановне командування станції, мета вашої зміни — збудувати лабораторію ксенобіології, а потім вивчити екзотичні форми життя.
+    Необхідно збудувати дві камери утримання за такими вимогами:
+    1. Вони мають бути добре укріплені;
+    2. Принаймні одна з камер має бути обладнана системою подачі газу;
+    3. Вхід має бути шлюзовою системою, щоб запобігти забрудненню.
 
-    Get the Salvage Team to capture at least 2 representatives of life forms (e.g. space carp) and transport them to the above-described chambers.
+    Доручіть команді утилізації зловити принаймні 2 представники форм життя (наприклад, космічного коропа) і перевезти їх до описаних камер.
 
-    Capture requirements:
-    1. Exotic fauna should not have critical injuries at the time of placement in the research department;
-    2. When captured fauna dies, you are required to catch another, cloning is strictly prohibited.
+    Вимоги до відлову:
+    1. Екзотична фауна не повинна мати критичних поранень на момент розміщення в дослідницькому відділі;
+    2. Якщо зловлена фауна гине, ви зобов'язані зловити іншу; клонування суворо заборонено.
 
-    Once you collect the required fauna, you must study them and write a report on their properties.
-    The report must be stamped by the head of the department and faxed to Central Command.
+    Коли ви зберіть потрібну фауну, ви маєте її вивчити і написати звіт про її властивості.
+    Звіт має бути завірений печаткою голови відділу й надісланий факсом у Центральне Командування.
 
-    Experience Requirements:
-    1. Experience should be documented in detail;
-    2. Test activities may include: working with gases, smoke, foam, or injecting experimental reagents (e.g. Cognizine) into captured fauna.
+    Вимоги до експериментів:
+    1. Експерименти мають бути детально задокументовані;
+    2. Дослідницькі дії можуть включати: роботу з газами, димом, піною або введення експериментальних реагентів (наприклад, когнізину) зловленій фауні.
 
 station-goal-museum=
-    Dear Command of the station, the purpose of your shift is to build a museum, the exhibits for which will be unique objects collected from the station.
+    Шановне командування станції, мета вашої зміни — збудувати музей, експонатами для якого стануть унікальні об'єкти, зібрані на станції.
 
-    Below are the requirements for the design of the museum:
-    1. The museum must be structurally connected to the station by a space-protected corridor, or be located within it;
-    2. The premises must be of a size that allows them to easily receive a large number of visitors;
-    3. The premises must be provided with a standard atmosphere, ventilation and stable power supply;
-    4. Room decoration should be visually pleasing;
-    5. Exhibits must be reinforced accordingly to what is contained in them.
+    Нижче вимоги до оформлення музею:
+    1. Музей має бути структурно з'єднаний зі станцією захищеним від космосу коридором або розташований усередині станції;
+    2. Приміщення має бути достатньо великим, щоб легко приймати багато відвідувачів;
+    3. Приміщення має бути забезпечене стандартною атмосферою, вентиляцією та стабільним живленням;
+    4. Оздоблення приміщення має бути приємним на вигляд;
+    5. Експонати мають бути відповідно укріплені залежно від того, що в них міститься.
 
-    Exhibit requirements:
-    1. Exhibits must be unique in their kind;
-    2. Each department must provide at least 2 exhibits for the museum fund;
-    3. The total number of exhibits must be at least 20.
+    Вимоги до експонатів:
+    1. Експонати мають бути унікальними;
+    2. Кожен відділ має надати принаймні 2 експонати до фонду музею;
+    3. Загальна кількість експонатів має бути не менше 20.
 
-    Exhibits may include:
-    1. Exotic drinks and dishes that require an extraordinary method of production and/or non-standard ingredients;
-    2. Exotic matter/substance;
-    3. Works of art (e.g. statues, paintings);
-    4. Fully studied and documented artifacts (optionally provide a copy of the document);
-    5. High-tech devices or tools;
-    6. High-tech or high-power weapons;
-    7. Robotic entities (e.g. Mechs, Cyborgs, Drones);
-    8. Mutated biological organisms;
-    9. Domesticated wild animals or intelligent non-humanoid life forms;
-    10. Found treasures or items not available on the market.
+    Експонатами можуть бути:
+    1. Екзотичні напої та страви, що потребують незвичайного способу виготовлення та/або нестандартних інгредієнтів;
+    2. Екзотична матерія/речовина;
+    3. Твори мистецтва (наприклад, статуї, картини);
+    4. Повністю вивчені й задокументовані артефакти (за бажанням надайте копію документа);
+    5. Високотехнологічні пристрої або інструменти;
+    6. Високотехнологічна або потужна зброя;
+    7. Роботизовані істоти (наприклад, мехи, кіборги, дрони);
+    8. Мутовані біологічні організми;
+    9. Приручені дикі тварини або розумні негуманоїдні форми життя;
+    10. Знайдені скарби або предмети, яких немає на ринку.
 
-    Upon completion of the museum, it is required to provide the crew with at least 20 minutes of free time from work so that they can visit the museum.
+    Після завершення музею необхідно дати екіпажу принаймні 20 хвилин вільного часу від роботи, щоб вони могли відвідати музей.
 
 station-goal-area=
-    Dear Station Command, the goal of your shift is to increase the effective use of space at the station.
+    Шановне командування станції, мета вашої зміни — підвищити ефективність використання простору на станції.
 
-    It is required to bring the abandoned premises into proper form and find a use for them.
-    Each department must equip and effectively use the area of adjacent maintenance tunnels.
-    Sufficiently spacious maintenance tunnels need to be converted into residential areas.
-    The remaining tunnels should be provided with floor coverings and adequate lighting.
-    In addition, it is necessary to provide a public, well-lit corridor connecting all the restored compartments and new bedrooms.
+    Необхідно привести занедбані приміщення до належного вигляду й знайти для них застосування.
+    Кожен відділ має облаштувати й ефективно використовувати площу прилеглих технічних тунелів.
+    Достатньо просторі технічні тунелі треба перетворити на житлові зони.
+    Решту тунелів треба забезпечити підлоговим покриттям і достатнім освітленням.
+    Крім того, потрібно зробити публічний, добре освітлений коридор, що з'єднує всі відновлені відсіки та нові спальні.
 
 station-goal-bureaucraticerror =
-    ACCESS TO THIS DOCUMENT IS PROHIBITED FOR PERSONS WHO DO NOT HAVE LEGAL IMMUNITY
+    ДОСТУП ДО ЦЬОГО ДОКУМЕНТА ЗАБОРОНЕНО ОСОБАМ БЕЗ ПРАВОВОГО ІМУНІТЕТУ
 
-    Dear Station Command, we inform you that the purpose of your shift was lost as a result of a bureaucratic error.
-    With this news, Central Command gives you the opportunity to independently assign a new goal for the station.
+    Шановне командування станції, повідомляємо, що мета вашої зміни втрачена через бюрократичну помилку.
+    З цією новиною Центральне Командування дає вам можливість самостійно призначити нову мету для станції.
 
-    New goal requirements:
-    1. Relevance: The goal must be relevant and relevant to the current situation;
-    2. Engagement: The goal should require the cooperation of as many departments as possible in the plans;
-    3. Scope: The goal should involve sufficient, but not excessive, amounts of work to ensure the effective completion of the task.
+    Вимоги до нової мети:
+    1. Актуальність: мета має бути доречною для поточної ситуації;
+    2. Залучення: мета має вимагати співпраці якомога більшої кількості відділів;
+    3. Обсяг: мета має передбачати достатній, але не надмірний обсяг роботи для ефективного виконання завдання.
 
-    Please note that distribution of the contents of this document to persons who do not have legal immunity is strictly prohibited due to the possibility of discrediting the management of the Corporation.
-    Therefore, in order to present a new goal to the crew, the command staff must contact Central Command for approval of your ideas.
+    Зауважте, що розповсюдження вмісту цього документа особам без правового імунітету суворо заборонено через можливість дискредитації керівництва Корпорації.
+    Тому, щоб представити екіпажу нову мету, командний склад має звернутися до Центрального Командування для затвердження ваших ідей.
 
 station-goal-anomalies=
-    Dear Station Command, the purpose of your shift is to provide new information about anomalies to NanoTrasen.
+    Шановне командування станції, мета вашої зміни — надати NanoTrasen нову інформацію про аномалії.
 
-    It is necessary to conduct experimental studies aimed at testing the consequences of the collapse of at least 4 unique anomalies.
-    During or after the experiments, it is necessary to isolate and document the aforementioned anomalies.
+    Необхідно провести експериментальні дослідження, щоб перевірити наслідки колапсу принаймні 4 унікальних аномалій.
+    Під час або після експериментів необхідно ізолювати й задокументувати згадані аномалії.
 
-    Document requirements:
-    1. The official name of the anomaly;
-    2. Physical description;
-    3. Passive properties;
-    4. Reaction of the anomaly to different particles;
-    5. Consequences of the collapse;
-    6. Location of the anomaly.
+    Вимоги до документа:
+    1. Офіційна назва аномалії;
+    2. Фізичний опис;
+    3. Пасивні властивості;
+    4. Реакція аномалії на різні частинки;
+    5. Наслідки колапсу;
+    6. Розташування аномалії.
 
-    The document must be certified by the stamp of the supervisor and faxed to Central Command.
+    Документ має бути завірений печаткою керівника й надісланий факсом у Центральне Командування.
 
 station-goal-combat=
-    Dear station Command, due to the increase in attacks of pirate ships in this sector, the purpose of your shift is to raise the overall combat readiness of the station.
+    Шановне командування станції, через зростання атак піратських кораблів у цьому секторі мета вашої зміни — підвищити загальну боєготовність станції.
 
-    Required:
-    1. Organize an inspection of every sentient being and cargo arriving at or leaving the station.
-    2. Build or modify an existing security checkpoint at arrivals and departures. The checkpoint must be able to completely block the ports from the main part of the station.
-        Each of the above checkpoints must have at least one cell for the temporary detention of detainees.
-    3. Organize a spare weapons storage in the opposite part of the station from the brig.
-        The vault arsenal should have enough weapons and equipment to fully equip all security personnel.
-    4. Organize the recruitment of a new combat subdepartment of security.
-        Squad members must be recruited from the station's crew.
-        Recruitment should be carried out on a voluntary-compulsory basis.
-        Composition of the squad:
-            1 Field Medic;
-            1 Field Engineer;
-            3 Combat Operatives.
-        All members of the squad must be trained in all the necessary skills to conduct combat and fulfill their role.
-    5. Open a public shooting range.
-        The shooting range should present all available types of weapons or their training counterparts.
-        Avoid providing lethal weaponry to unauthorized personnel.
-    6. Encourage the use of the station boxing ring.
-        If there is no boxing ring, you must create one.
+    Необхідно:
+    1. Організувати огляд кожної розумної істоти та вантажу, що прибуває на станцію або залишає її.
+    2. Збудувати або переобладнати наявний контрольно-пропускний пункт у зонах прибуття та відправлення. Пункт має повністю блокувати порти від основної частини станції.
+        Кожен такий пункт має мати принаймні одну камеру для тимчасового утримання затриманих.
+    3. Організувати запасне сховище зброї в протилежній від бригу частині станції.
+        Арсенал має мати достатньо зброї та спорядження, щоб повністю укомплектувати весь персонал безпеки.
+    4. Організувати набір нового бойового підрозділу безпеки.
+        Бійців треба набирати з екіпажу станції.
+        Набір має проводитися на добровільно-примусовій основі.
+        Склад загону:
+            1 польовий медик;
+            1 польовий інженер;
+            3 бойові оперативники.
+        Усі члени загону мають пройти навчання всіх необхідних навичок для бою та виконання своєї ролі.
+    5. Відкрити публічне стрільбище.
+        На стрільбищі мають бути представлені всі доступні види зброї або їхні навчальні аналоги.
+        Не давайте смертельну зброю особам без дозволу.
+    6. Заохочуйте використання боксерського рингу станції.
+        Якщо боксерського рингу немає, ви маєте його створити.
 
 station-goal-shuttle=
-    Dear Station Command, the purpose of your shift is to build a space shuttle capable of being piloted.
+    Шановне командування станції, мета вашої зміни — збудувати пілотований космічний шаттл.
 
-    Shuttle requirements:
-    1. The shuttle must have a locked bridge;
-        a medical room with the necessary medical supplies and chemical equipment;
-        a supply store surrounded by reinforced material;
-        a crew room with at least 12 seats.
-    2. There must be an intermediate room between the docking airlock and the main rooms to prevent possible depressurization.
-    3. The shuttle must have a standard atmosphere, and also have several air gas containers to maintain it.
-    4. The shuttle must be able to move in all directions (forward, backward, sideways) and turn reasonably well.
+    Вимоги до шаттла:
+    1. Шаттл має мати закритий місток;
+        медичну кімнату з необхідними ліками та хімічним обладнанням;
+        склад запасів, оточений укріпленим матеріалом;
+        кімнату для екіпажу щонайменше з 12 місцями.
+    2. Між стикувальним шлюзом і основними приміщеннями має бути проміжна кімната, щоб запобігти можливій розгерметизації.
+    3. Шаттл має мати стандартну атмосферу та кілька балонів з газом для її підтримки.
+    4. Шаттл має рухатися в усіх напрямках (вперед, назад, убік) і досить добре повертати.
 
-    Upon completion, the shuttle crew must be recruited from the station personnel.
-    The shuttle crew must include:
-        1 pilot;
-        2 engineers;
-        1 medic/chemist;
-        1 security officer.
+    Після завершення екіпаж шаттла треба набрати з персоналу станції.
+    Екіпаж шаттла має включати:
+        1 пілота;
+        2 інженери;
+        1 медика/хіміка;
+        1 офіцера безпеки.
 
-    The shuttle should take on board all the station Command representatives as passengers and, in parallel with the evacuation shuttle, go to the Central Command station.
+    Шаттл має взяти на борт усіх представників командування станції як пасажирів і разом з евакуаційним шаттлом вирушити до станції Центрального Командування.
 
 station-goal-singularity=
-    Dear station Command, the goal of your shift is to build a generator based on the gravitational singularity.
+    Шановне командування станції, мета вашої зміни — збудувати генератор на основі гравітаційної сингулярності.
 
-    The design requirements are:
-    1. The structure must be located at a significant distance from the station.
-    2. The structure must be protected from meteorites and space debris.
-    3. The containment field must be able to prevent the loss of a class 3 singularity.
+    Вимоги до конструкції:
+    1. Конструкція має бути розташована на значній відстані від станції.
+    2. Конструкція має бути захищена від метеоритів і космічного сміття.
+    3. Поле утримання має запобігати втраті сингулярності 3 класу.
 
 station-goal-solarpanels=
-    Dear station Command, the purpose of your shift is to organize a backup power system.
+    Шановне командування станції, мета вашої зміни — організувати резервну систему живлення.
 
-    The following work is required:
-    1. Build two new branches of solar panels.
-    2. Allocate an area for a compartment with spare batteries.
-        This compartment should accommodate at least 3 fully charged SMES', which should not be connected to the main power system of the station unless needed.
+    Необхідно виконати такі роботи:
+    1. Збудувати дві нові гілки сонячних панелей.
+    2. Виділити площу для відсіку із запасними батареями.
+        Цей відсік має вміщати принаймні 3 повністю заряджені SMES, які не повинні бути підключені до основної системи живлення станції, поки це не потрібно.
 
 station-goal-artifacts=
-    Dear station Command, the purpose of your shift is to provide new information about alien artifacts to NanoTrasen.
+    Шановне командування станції, мета вашої зміни — надати NanoTrasen нову інформацію про чужорідні артефакти.
 
-    It is required to organize the work of salvagers to search for and deliver artifacts from the wreckage around the station or expeditions.
-    After the delivery of the artifacts, they must be transferred to a special container to the research department.
-    It is necessary to deliver at least 2 fully studied and documented artifacts on the evacuation shuttle in special containment units.
+    Необхідно організувати роботу утилізаторів для пошуку й доставки артефактів з уламків навколо станції або з експедицій.
+    Після доставки артефакти треба передати в спеціальний контейнер дослідницькому відділу.
+    Необхідно доставити принаймні 2 повністю вивчені й задокументовані артефакти на евакуаційному шаттлі в спеціальних контейнерах.
 
-    Recommended information for the document:
-    1. Name of the artifact.
-    2. Physical description.
-    3. Properties of the object.
-    4. Location of where the artifact was found.
-    5. Additional notes.
+    Рекомендована інформація для документа:
+    1. Назва артефакту.
+    2. Фізичний опис.
+    3. Властивості об'єкта.
+    4. Місце, де знайдено артефакт.
+    5. Додаткові примітки.
 
-    The document must be certified by the stamp of the supervisor.
+    Документ має бути завірений печаткою керівника.
 
 station-goal-storage=
-    Dear station Command, the purpose of your shift is to build an orbital storage facility with supplies and technology.
+    Шановне командування станції, мета вашої зміни — збудувати орбітальне сховище із запасами та технологіями.
 
-    The storage should be placed in space separately from the main station, make sure its design is strong, a random meteorite should not damage it.
+    Сховище треба розмістити в космосі окремо від основної станції; подбайте про міцність конструкції, щоб випадковий метеорит її не пошкодив.
 
-    4 boxes must be placed in the storage containing the following respectively:
-    - Advanced medicines;
-    - Stocks of the best seeds;
-    - Refrigerator box of food with a high nutritional value;
-    - Valuable, but not unique boards.
+    У сховищі треба розмістити 4 ящики з такими речами відповідно:
+    - Просунуті ліки;
+    - Запаси найкращого насіння;
+    - Холодильний ящик з їжею високої поживності;
+    - Цінні, але не унікальні плати.
 
-    Monitor the safety of the contents in the storage until the end of the shift, a cleanup crew will come retrieve the contents as they prepare the station.
+    Стежте за безпекою вмісту сховища до кінця зміни; команда прибирання забере вміст, готуючи станцію.
 
 station-goal-zoo=
-    Dear station Command, the purpose of your shift is to improve the recreational value of the personnel at the station.
+    Шановне командування станції, мета вашої зміни — підвищити якість відпочинку персоналу станції.
 
-    It is necessary to build a zoo with at least 5 enclosures containing different types of animals ordered from the supply department.
-    Provide animals with food, at least one cleaning robot in each enclosure, and everything necessary for life, depending on the type of animal.
-    It is also necessary to build a bathhouse for the animals, water vapor must be supplied by Atmospheric Technicians.
+    Необхідно збудувати зоопарк із принаймні 5 вольєрами з різними видами тварин, замовлених у відділі постачання.
+    Забезпечте тварин їжею, принаймні одним роботом-прибиральником у кожному вольєрі та всім необхідним для життя залежно від виду тварини.
+    Також необхідно збудувати лазню для тварин; водяну пару мають подавати атмосферні техніки.
 
-    Upon completion of the zoo, it is required to provide the crew with at least 20 minutes of free time from work so that they can visit the new zoo.
+    Після завершення зоопарку необхідно дати екіпажу принаймні 20 хвилин вільного часу від роботи, щоб вони могли відвідати новий зоопарк.
 
 station-goal-labor=
-    Dear station Command, the purpose of your shift is to increase the motivation of the personnel for the growth of labor productivity.
+    Шановне командування станції, мета вашої зміни — підвищити мотивацію персоналу для зростання продуктивності праці.
 
-    This requires that each of the heads during the shift closely monitors the performance of the duties of their employees and evaluates them.
-    After the time set by Command for evaluation, in each of the departments, the best, in the opinion of the head, employee should be selected, who will be invited to a dinner, where the Command staff will be obliged to award them a medal and a prize.
-    The heads must provide a report indicating the employee's position and merits for the shift.
-    Drinks and meals should be prepared for the dinner, as well as, if possible, several entertainment events that allow the presence of actors and musicians.
-    For the duration of the celebration, the dining room or other place chosen for the event must be inaccessible to the rest of the crew.
+    Для цього кожен із голів відділів протягом зміни має уважно стежити за виконанням обов'язків своїх працівників та оцінювати їх.
+    Після встановленого командуванням часу оцінювання в кожному відділі треба обрати найкращого, на думку голови, працівника, якого запросять на вечерю, де командний склад зобов'язаний вручити йому медаль і приз.
+    Голови мають надати звіт із посадою працівника та його заслугами за зміну.
+    До вечері треба підготувати напої та страви, а також, за можливості, кілька розважальних заходів із залученням акторів і музикантів.
+    На час святкування їдальня або інше вибране місце має бути недоступним для решти екіпажу.
 
-    The duration of the shift for a more accurate assessment of the work of the personnel should be set by the Command staff.
-    After the dinner someone must announce the end of the shift and call the evacuation shuttle.
+    Тривалість зміни для точнішого оцінювання роботи персоналу має встановити командний склад.
+    Після вечері хтось має оголосити кінець зміни й викликати евакуаційний шаттл.
 
 station-goal-lectures=
-    Dear station Command, the purpose of your shift is to carry out a number of events within the framework of the Corporation's plan to increase the knowledge of its employees.
+    Шановне командування станції, мета вашої зміни — провести низку заходів у межах плану Корпорації з підвищення знань своїх працівників.
 
-    The Command staff are instructed to organize a platform for public lectures, if none exists, create one nearby the bridge entry.
-    The venue should be equipped with a large enough stage for speakers in the middle, a podium for the presenter to one side of it, plenty of seating for guests, and a special counter/table for brochures at the entrance.
-    A host/organizer of the event must also be selected.
-    Each department is required to present a group of employees consisting of at least 2 people.
-    Selected employees, under the supervision of the head of the department, should prepare a short lecture/presentation on a specific topic within their specialization (e.g. the harm of drugs and their reason for their criminalization, the effect of smoking on the body, acting, product pricing, cooking etc.), preferably with demonstration materials, and at least 10 brochures, on which the abstracts of the lecture should be indicated.
-    At the time indicated by the Command staff, the crew must be assembled on the site for the event, where lectures will be read.
-    There may be breaks between lectures to allow guests to read brochures and catch their breath.
+    Командний склад має організувати майданчик для публічних лекцій; якщо його немає, створити біля входу на місток.
+    Місце має бути обладнане достатньо великою сценою для спікерів посередині, трибуною для ведучого з одного боку, багатьма місцями для гостей і спеціальною стійкою/столом для брошур біля входу.
+    Також треба обрати ведучого/організатора заходу.
+    Кожен відділ має представити групу працівників щонайменше з 2 осіб.
+    Обрані працівники під наглядом голови відділу мають підготувати коротку лекцію/презентацію на конкретну тему в межах своєї спеціалізації (наприклад, шкода наркотиків і причина їх криміналізації, вплив куріння на організм, акторська майстерність, ціноутворення товарів, кулінарія тощо), бажано з демонстраційними матеріалами, і щонайменше 10 брошур, у яких мають бути вказані тези лекції.
+    У вказаний командуванням час екіпаж має зібратися на місці заходу, де читатимуть лекції.
+    Між лекціями можуть бути перерви, щоб гості прочитали брошури й перепочили.
 
-    After the end of the event someone must announce the end of the shift and call the evacuation shuttle.
+    Після завершення заходу хтось має оголосити кінець зміни й викликати евакуаційний шаттл.
 
 station-goal-fishing=
-    Dear Station Command, the primary objective for this shift is to maximize the utilization of the station's fishing capabilities. We require a high volume of fishing activity to facilitate the study of local aquatic wildlife.
+    Шановне командування станції, головна мета цієї зміни — максимально використати рибальські можливості станції. Нам потрібен великий обсяг риболовлі, щоб вивчити місцеву водну фауну.
 
-    Your primary goal is to document all forms of aquatic life present on the station. To support this initiative, we encourage you to construct a dock or pier to provide easy access to fishing spots, space permitting.
-    Furthermore, take constructive liberty to develop this area into a welcoming recreational space, offering the crew a pleasant environment to relax during their downtime.
+    Ваша головна мета — задокументувати всі форми водного життя на станції. Щоб підтримати цю ініціативу, радимо збудувати док або причал для легкого доступу до місць риболовлі, якщо дозволяє простір.
+    Також маєте творчу свободу перетворити цю зону на приємний місце для відпочинку, де екіпаж зможе гарно відпочити у вільний час.
 
 station-goal-stripclub=
-    Dear Station Command, the primary objective for this shift is to utilize extra space in our stations maintenance to construct a strip club.
+    Шановне командування станції, головна мета цієї зміни — використати зайвий простір у технічних тунелях наших станцій, щоб збудувати стрип-клуб.
 
-    Your primary goal is to construct a strip club in our stations unsued space such as a room in the maintenance tunnels.
-    We are giving full creative liberty to construct how you best see it fit for the station population.
-    The one requirement being that you properly label the area as such using a spray painter.
-    We recommend utilizing some of hte extra service staff or passengers to run the club and any other functions you wish to add to it such as a bar or kitchen.
+    Ваша головна мета — збудувати стрип-клуб у невикористаному просторі станції, наприклад у кімнаті технічних тунелів.
+    Ми даємо повну творчу свободу будувати так, як ви вважаєте найкращим для населення станції.
+    Єдина вимога — належно позначити цю зону фарбопультом.
+    Радимо залучити частину зайвого сервісного персоналу або пасажирів, щоб керувати клубом та іншими функціями, які ви захочете додати, наприклад баром чи кухнею.

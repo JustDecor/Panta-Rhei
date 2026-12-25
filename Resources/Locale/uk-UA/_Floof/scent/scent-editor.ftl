@@ -1,14 +1,14 @@
-scent-editor-title = Scent Editor V1.0F
-scent-editor-current-header = Current scents (up to 3)
-scent-editor-presets = Presets
-scent-editor-save-preset-header = Save current as preset
-scent-editor-dropdown-title = Add scent
-scent-editor-hint-invalid-name = Name must be 3..20 characters long.
+scent-editor-title = Редактор запахів V1.0F
+scent-editor-current-header = Поточні запахи (до 3)
+scent-editor-presets = Набори
+scent-editor-save-preset-header = Зберегти поточний як набір
+scent-editor-dropdown-title = Додати запах
+scent-editor-hint-invalid-name = Назва має бути від 3 до 20 символів.
 
 # Scent prototype formats. With trailing spaces.
-scent-editor-prefix-lewd = (lewd){" "}
-scent-editor-prefix-stinky = (stinky){" "}
+scent-editor-prefix-lewd = (інтимний){" "}
+scent-editor-prefix-stinky = (смердючий){" "}
 
-scent-editor-verb = Edit scents...
+scent-editor-verb = Редагувати запахи...
 
-prototype-dropdown-search-hint = Type to search...
+prototype-dropdown-search-hint = Почніть вводити для пошуку...

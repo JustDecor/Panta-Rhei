@@ -43,7 +43,7 @@ station-ai-customization-hologram = Голографічні аватари
 # Customizations
 station-ai-icon-ai = Привид у машині
 station-ai-icon-angel = Ангел-охоронець
-station-ai-icon-bliss = Простішi часи
+station-ai-icon-bliss = Простіші часи
 station-ai-icon-clown = Жарти-клоуни
 station-ai-icon-dorf = Пригода чекає
 station-ai-icon-heartline = Рятівна лінія
