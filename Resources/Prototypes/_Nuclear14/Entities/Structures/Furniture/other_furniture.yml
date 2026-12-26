@@ -32,7 +32,7 @@
   id: N14TelevisionCabinetOpen
   components:
   - type: Sprite
-    state: cabinet_tv
+    state: wood_tv
 
 - type: entity
   parent: N14Television
@@ -40,7 +40,7 @@
   description: A Radking brand television.
   components:
   - type: Sprite
-    state: radking_tv
+    state: wood_tv
 
 - type: entity
   parent: N14Television
@@ -48,7 +48,7 @@
   description: A television in a redwood cabinet.
   components:
   - type: Sprite
-    state: redwood_tv
+    state: wood_tv
 
 - type: entity
   parent: N14Television
@@ -56,7 +56,7 @@
   description: An old pre-war tube television.
   components:
   - type: Sprite
-    state: tube_tv
+    state: wood_tv
 
 - type: entity
   parent: N14Television

@@ -260,7 +260,7 @@
   id: songHoyda
   name: Unknown - Гаї Шумлять
   path:
-    path: /Audio/_ERP/Jukebox/Gai_shumlyat'.ogg
+    path: /Audio/_ERP/Jukebox/Gai_shumlyat_.ogg
 
 - type: jukebox
   id: songKillGods
