@@ -14,7 +14,7 @@
           !type:NanotrasenNameGenerator
           prefixCreator: 'TG'
       - type: StationEmergencyShuttle
-        emergencyShuttlePath: /Maps/Shuttles/emergency_meta.yml
+        emergencyShuttlePath: /Maps/Floof/Shuttles/Evac/emergency_meta.yml
       - type: StationJobs
         availableJobs:
           #service
