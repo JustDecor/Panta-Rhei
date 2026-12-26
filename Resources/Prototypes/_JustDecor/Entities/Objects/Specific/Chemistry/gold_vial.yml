@@ -1,0 +1,14 @@
+- type: entity
+  id: GoldChemistryVial
+  parent: ChemistryEmptyVial
+  suffix: gold
+  components:
+  - type: Label
+    currentLabel: reagent-name-gold
+  - type: SolutionContainerManager
+    solutions:
+      beaker:
+        maxVol: 30
+        reagents:
+          - ReagentId: Gold
+            Quantity: 30
