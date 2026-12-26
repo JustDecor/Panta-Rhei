@@ -681,8 +681,6 @@
   - type: Clothing
     sprite: Clothing/Head/Hats/ushanka.rsi
   - type: Appearance
-#  - type: AddAccentClothing # DeltaV - remove clothing-forced accents
-#    accent: RussianAccent
   - type: Foldable
     canFoldInsideContainer: true
   - type: FoldableClothing

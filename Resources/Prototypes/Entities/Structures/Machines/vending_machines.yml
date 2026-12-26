@@ -1258,7 +1258,6 @@
     radius: 1.5
     energy: 3.0
     color: "#389690"
-  - type: RussianAccent
 
 - type: entity
   parent: VendingMachine
