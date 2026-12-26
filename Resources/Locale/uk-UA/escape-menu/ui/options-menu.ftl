@@ -17,7 +17,7 @@ ui-options-value-percent = { TOSTRING($value, "P0") }
 
 # Misc/General menu
 
-ui-options-discordrich = Увімкніть Discord Повну Присутність
+ui-options-discordrich = Увімкнути Discord Rich Presence
 ui-options-general-ui-style = UI Стиль
 ui-options-general-discord = Discord
 ui-options-general-cursor = Курсор
@@ -326,13 +326,13 @@ ui-options-function-text-complete-prev = Попереднє доповнення
 ui-options-net-predict = Припущення на стороні клієнта
 
 ui-options-net-interp-ratio = Мережеве згладжування
-ui-options-net-interp-ratio-tooltip = Збільшення цього параметра, як правило, зробить гру більш стійкою 
+ui-options-net-interp-ratio-tooltip = Збільшення цього параметра, як правило, зробить гру стійкішою 
                                       до втрати пакетів сервер->клієнт, проте при цьому це так само 
                                       додає трохи більшу затримку та вимагає від клієнта передбачати 
                                       більше майбутніх тактів.
 
 ui-options-net-predict-tick-bias = Похибка тиків вгадування
-ui-options-net-predict-tick-bias-tooltip = Збільшення цього параметра, як правило, зробить гру більш стійкою 
+ui-options-net-predict-tick-bias-tooltip = Збільшення цього параметра, як правило, зробить гру стійкішою 
                                            до втрати пакетів клієнт->сервер, проте при цьому трохи зростає 
                                            затримка і клієнту потрібно передбачати більше майбутніх тактів.
 

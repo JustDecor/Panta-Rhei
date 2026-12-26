@@ -1,35 +1,35 @@
-influence-type-active = Active
-influence-type-passive = Passive
+influence-type-active = Активний
+influence-type-passive = Пасивний
 
 ## ACTIVE INFLUENCES
-influence-name-lapse = Aberrant Lapse
-influence-description-lapse = Lapse an individual's form, rendering them temporarily unable to move or act. Lapsed units are invulnerable tile obstructions.
+influence-name-lapse = Аберантне Забуття
+influence-description-lapse = Розчиніть форму істоти, позбавивши її на час здатності рухатися чи діяти. Розчинені істоти невразливі й перекривають плитку.
 
-influence-name-glare = Null Glare
-influence-description-glare = Emit a horrific pulse of cosmic light, slowing and disorienting everyone around you. Its effects are amplified against silicon-based entities.
+influence-name-glare = Порожній Погляд
+influence-description-glare = Випромінюйте моторошний імпульс космічного світла, що сповільнює й дезорієнтує всіх навколо. На силіконових істот дія посилюється.
 
-influence-name-shunt = Shunt Subjectivity
-influence-description-shunt = Shunt your target's mind out of their body and unto the cosmic dark, temporarily rendering their body mindless.
+influence-name-shunt = Виштовхування Суб'єктивності
+influence-description-shunt = Виштовхніть розум цілі з тіла в космічну темряву, тимчасово залишивши тіло без розуму.
 
-influence-name-ingress = Force ingress
-influence-description-ingress = Use a concentrated effort of power to wrench an airlock - secure door - open.
+influence-name-ingress = Примусове Вторгнення
+influence-description-ingress = Зосередженим зусиллям сили відчиніть шлюз — захищені двері.
 
-influence-name-nova = Astral Nova
-influence-description-nova = Hurl a large and disruptive blast of astral energy that damages, paralyzes, and draws in everything in its path.
+influence-name-nova = Астральна Нова
+influence-description-nova = Жбурніть великий руйнівний вибух астральної енергії, що шкодить, паралізує й притягує все на своєму шляху.
 
-influence-name-imposition = Vacuous Imposition
-influence-description-imposition = For a short time, your corporeal form becomes a conduit of cosmic power - negating any incoming damage.
+influence-name-imposition = Порожня Накладеність
+influence-description-imposition = На короткий час ваша тілесна форма стає провідником космічної сили — скасовуючи будь-яку вхідну шкоду.
 
 
 ## PASSIVE INFLUENCES
-influence-name-eschew = Eschew Metabolism
-influence-description-eschew = Your corporeal needs of hunger and thirst are sundered - you no longer need to eat or drink.
+influence-name-eschew = Відмова від Метаболізму
+influence-description-eschew = Ваші тілесні потреби в їжі та воді відсічено — вам більше не треба їсти чи пити.
 
-influence-name-step = Unbound Step
-influence-description-step = You move relative only to the starless black - your movement is no longer affected by gravity.
+influence-name-step = Незв'язаний Крок
+influence-description-step = Ви рухаєтеся лише відносно беззоряної чорноти — на ваш рух більше не впливає гравітація.
 
-influence-name-stride = Astral Stride
-influence-description-stride = Astral energy invigorates your every move, subtly hastening your speed.
+influence-name-stride = Астральний Крок
+influence-description-stride = Астральна енергія бадьорить кожен ваш рух, непомітно прискорюючи вас.
 
-influence-name-vitality = Vacuous Vitality
-influence-description-vitality = The starless emptiness of The Monument overwhelms your mind and body. Your corporeal form slowly regenerates while in its presence.
+influence-name-vitality = Порожня Життєвість
+influence-description-vitality = Беззоряна порожнеча Пам'ятника переповнює ваш розум і тіло. У його присутності ваша тілесна форма повільно відновлюється.

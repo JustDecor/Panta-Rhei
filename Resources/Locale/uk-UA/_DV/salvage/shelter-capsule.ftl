@@ -1,3 +1,3 @@
-shelter-capsule-warning = {THE($capsule)} begins to shake. Stand back!
-shelter-capsule-error-space = {THE($capsule)} needs ground to deploy on!
-shelter-capsule-error-obstructed = {THE($capsule)} is obstructed, clear the area first!
+shelter-capsule-warning = {THE($capsule)} починає тремтіти. Відійдіть!
+shelter-capsule-error-space = {THE($capsule)} потребує землі для розгортання!
+shelter-capsule-error-obstructed = {THE($capsule)} заблоковано, спершу звільніть місце!

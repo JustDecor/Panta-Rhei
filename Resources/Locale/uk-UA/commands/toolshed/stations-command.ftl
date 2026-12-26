@@ -1,20 +1,20 @@
 command-description-stations-list =
-    Returns a list of all stations.
+    Повертає список усіх станцій.
 command-description-stations-get =
-    Gets the active station, if and only if there is only one.
+    Повертає активну станцію, але лише якщо вона одна.
 command-description-stations-getowningstation =
-    Gets the station that a given entity is "owned by" (within)
+    Повертає станцію, якій «належить» задана сутність (у межах якої вона є)
 command-description-stations-grids =
-    Returns all grids associated with the input station.
+    Повертає всі сітки, пов'язані зі вхідною станцією.
 command-description-stations-config =
-    Returns the config associated with the input station, if any.
+    Повертає конфігурацію, пов'язану зі вхідною станцією, якщо вона є.
 command-description-stations-addgrid =
-    Adds a grid to the given station.
+    Додає сітку до заданої станції.
 command-description-stations-rmgrid =
-    Removes a grid from the given station.
+    Прибирає сітку із заданої станції.
 command-description-stations-rename =
-    Renames the given station.
+    Перейменовує задану станцію.
 command-description-stations-largestgrid =
-    Returns the largest grid the given station has, if any.
+    Повертає найбільшу сітку заданої станції, якщо вона є.
 command-description-stations-rerollBounties =
-    Clears all the current bounties for the station and gets a new selection.
+    Очищає всі поточні винагороди станції та вибирає нові.

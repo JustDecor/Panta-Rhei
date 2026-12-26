@@ -1,1 +1,1 @@
-objective-roboneuroticist-kill-title = Condemn {$targetName}, {CAPITALIZE($job)} to metal
+objective-roboneuroticist-kill-title = Приречіть {$targetName}, {CAPITALIZE($job)} на метал

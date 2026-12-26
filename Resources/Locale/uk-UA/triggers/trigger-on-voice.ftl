@@ -1,14 +1,14 @@
-trigger-on-voice-examine = The display reads: "{$keyphrase}"
-trigger-on-voice-uninitialized = The display reads: Uninitialized...
+trigger-on-voice-examine = На дисплеї: «{$keyphrase}»
+trigger-on-voice-uninitialized = На дисплеї: Не налаштовано...
 
-trigger-on-voice-record = Record
-trigger-on-voice-stop = Stop
-trigger-on-voice-clear = Clear recording
-trigger-on-voice-default = Reset to default
+trigger-on-voice-record = Записати
+trigger-on-voice-stop = Стоп
+trigger-on-voice-clear = Очистити запис
+trigger-on-voice-default = Скинути до типового
 
-trigger-on-voice-start-recording = Started recording.
-trigger-on-voice-stop-recording = Stopped recording.
-trigger-on-voice-record-failed-too-long = Message too long, try again.
-trigger-on-voice-record-failed-too-short = Message too short, try again.
-trigger-on-voice-recorded = Recorded successfully!
-trigger-on-voice-set-default = Set to default keyphrase: "{$keyphrase}"
+trigger-on-voice-start-recording = Запис почато.
+trigger-on-voice-stop-recording = Запис зупинено.
+trigger-on-voice-record-failed-too-long = Повідомлення задовге, спробуйте ще.
+trigger-on-voice-record-failed-too-short = Повідомлення закоротке, спробуйте ще.
+trigger-on-voice-recorded = Успішно записано!
+trigger-on-voice-set-default = Встановлено типову фразу: «{$keyphrase}»

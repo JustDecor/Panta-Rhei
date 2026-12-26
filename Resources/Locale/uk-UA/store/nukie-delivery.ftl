@@ -1,3 +1,3 @@
-nukie-delivery-medicine-bundle-name = Corpsman Medicine Bundle
-nukie-delivery-medicine-bundle-desc = Contains jugs of basic medicine that are essential for any Nuclear Operation:
-  Bicaridine, Puncturase, Dermaline, Dylovene, Hyronalin, Saline, Dexalin Plus and Tranexamic Acid.
+nukie-delivery-medicine-bundle-name = Набір медикаментів санітара
+nukie-delivery-medicine-bundle-desc = Містить флакони базових ліків, потрібних для будь-якої ядерної операції:
+  Бікаридин, Пунктураза, Дермалін, Диловен, Гіроналін, Фізрозчин, Дексалін Плюс і Транексамова кислота.

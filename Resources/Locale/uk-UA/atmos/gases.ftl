@@ -8,3 +8,13 @@ gas-plasma-abbreviation = P
 gas-tritium-abbreviation = T
 gas-water-vapor-abbreviation = H₂O
 gas-unknown-abbreviation = X
+
+gas-oxygen = Кисень
+gas-nitrogen = Азот
+gas-carbon-dioxide = Вуглекислий газ
+gas-plasma = Плазма
+gas-tritium = Тритій
+gas-water-vapor = Водяна пара
+gas-ammonia = Аміак
+gas-nitrous-oxide = Закис азоту
+gas-frezon = Фрезон

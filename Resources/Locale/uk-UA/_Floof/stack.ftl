@@ -1,13 +1,13 @@
 # What a waste of processing power
-stack-prize-ticket = prize ticket
-stack-carpet-simple-black-tile = carpet simple black tile
-stack-carpet-simple-blue-tile = carpet simple blue tile
-stack-carpet-simple-cyan-tile = carpet simple cyan tile
-stack-carpet-simple-green-tile = carpet simple green tile
-stack-carpet-simple-orange-tile = carpet simple orange tile
-stack-carpet-simple-pink-tile = carpet simple pink tile
-stack-carpet-simple-purple-tile = carpet simple purple tile
-stack-carpet-simple-red-tile = carpet simple red tile
-stack-carpet-simple-skyblue-tile = carpet simple skyblue tile
-stack-carpet-simple-white-tile = carpet simple white tile
-stack-casino-chip = casino chip
+stack-prize-ticket = квиток на приз
+stack-carpet-simple-black-tile = проста чорна килимова плитка
+stack-carpet-simple-blue-tile = проста синя килимова плитка
+stack-carpet-simple-cyan-tile = проста блакитна килимова плитка
+stack-carpet-simple-green-tile = проста зелена килимова плитка
+stack-carpet-simple-orange-tile = проста оранжева килимова плитка
+stack-carpet-simple-pink-tile = проста рожева килимова плитка
+stack-carpet-simple-purple-tile = проста фіолетова килимова плитка
+stack-carpet-simple-red-tile = проста червона килимова плитка
+stack-carpet-simple-skyblue-tile = проста небесно-синя килимова плитка
+stack-carpet-simple-white-tile = проста біла килимова плитка
+stack-casino-chip = казино-фішка

@@ -136,9 +136,6 @@ reagent-desc-opporozidone= Важко синтезувати кріогенни�
 reagent-name-arcryox = arcryox
 reagent-desc-arcryox = A sickeningly blue cryogenics chemical that is able to heal extreme wounds even on the dead. It has trouble stabilizing patients however.
 
-reagent-name-necrosol = некрозол
-reagent-desc-necrosol = A necrotic substance that seems to be able to heal frozen corpses. It can treat and rejuvenate plants when applied in small doses.
-
 reagent-name-aloxadone = алоксадон  
 reagent-desc-aloxadone = Хімічна речовина для кріогенних процедур. Використовується для лікування тяжких опіків і обморожень шляхом регенерації ураженої тканини. Працює незалежно від того, живий пацієнт чи ні.
 

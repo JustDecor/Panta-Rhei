@@ -1,1 +1,1 @@
-﻿loadout-group-gladiator-pdas = Gladiator pda
+loadout-group-gladiator-pdas = КПК гладіатора

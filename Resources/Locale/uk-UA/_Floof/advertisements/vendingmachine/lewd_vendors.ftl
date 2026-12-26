@@ -1,5 +1,5 @@
-﻿advertisement-lewd-1 = Some say these toys are better than sex its self!
-advertisement-lewd-2 = You don't have to be lonely, we got just the friend for you!
+advertisement-lewd-1 = Кажуть, ці іграшки кращі за сам секс!
+advertisement-lewd-2 = Тобі не обов'язково бути самотнім, у нас є саме той друг для тебе!
 
-advertisement-lewdclothing-1 = Dress to impress!
-advertisement-lewdclothing-2 = All cloths are brand new!
+advertisement-lewdclothing-1 = Вдягнись, щоб вразити!
+advertisement-lewdclothing-2 = Увесь одяг зовсім новий!

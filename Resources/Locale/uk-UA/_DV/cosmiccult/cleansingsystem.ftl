@@ -1,8 +1,8 @@
-cleanse-deconvert-attempt-begin = {CAPITALIZE(THE($target))} holds a rosary out towards you!
-cleanse-deconvert-attempt-begin-user = You attempt to cleanse {CAPITALIZE(THE($target))} of otherworldly influences!
-cleanse-deconvert-attempt-success = You cleanse {CAPITALIZE(THE($target))} in a cascade of holy light!
-cleanse-deconvert-attempt-success-empowered = You cleanse {CAPITALIZE(THE($target))}, but a pulse of malign energy bursts forth!
-cleanse-deconvert-attempt-notcorrupted = {CAPITALIZE(THE($target))} wasn't under the influence of anything.
-cleanse-deconvert-attempt-rebound = Noospheric energies lash out!
+cleanse-deconvert-attempt-begin = {CAPITALIZE(THE($target))} простягає до вас вервицю!
+cleanse-deconvert-attempt-begin-user = Ви намагаєтеся очистити {CAPITALIZE(THE($target))} від потойбічних впливів!
+cleanse-deconvert-attempt-success = Ви очищаєте {CAPITALIZE(THE($target))} каскадом святого світла!
+cleanse-deconvert-attempt-success-empowered = Ви очищаєте {CAPITALIZE(THE($target))}, але виривається імпульс лихої енергії!
+cleanse-deconvert-attempt-notcorrupted = {CAPITALIZE(THE($target))} не був під жодним впливом.
+cleanse-deconvert-attempt-rebound = Ноосферні енергії вириваються!
 
-cleanse-item-sizzle = {CAPITALIZE(THE($target))} sizzles in your hands!
+cleanse-item-sizzle = {CAPITALIZE(THE($target))} шипить у ваших руках!

@@ -19,7 +19,7 @@ SPDX-License-Identifier: MIT
             <Button
                 Name="SaveConsentSettings"
                 Access="Public"
-                Text="Save"
+                Text="{Loc consent-window-save-button}"
                 Disabled="True" />
         </BoxContainer>
         <Label Text="{Loc consent-window-freetext-label}" />

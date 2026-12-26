@@ -52,3 +52,10 @@ station-beacon-chiefjustice = Головний суддя
 station-beacon-prosecutor = Прокурор
 station-beacon-clerk = Клерк
 station-beacon-attorney = Адвокат
+
+station-beacon-armorer = Зброяр
+station-beacon-marshal = Маршал
+station-beacon-justice-armory = Збройова юстиції
+station-beacon-evidence-room = Кімната доказів
+station-beacon-holding-cells = Камери утримання
+station-beacon-genpop = Загальна популяція

@@ -114,3 +114,10 @@ loadout-group-prisoner-pda = КПК в'язня
 loadout-group-lawyer-pda = КПК адвоката
 loadout-group-prosecutor-pda = КПК прокурора
 loadout-group-clerk-pda = КПК секретаря
+
+job-alt-title-engineering-emotional-support-TA = Технічний асистент емоційної підтримки
+job-alt-title-engineering-emotional-support-Engi = Інженер станції емоційної підтримки
+job-alt-title-engineering-emotional-support-Atmos = Атмос-технік емоційної підтримки
+job-alt-title-engineering-emotional-support-Senior-Engi = Старший інженер емоційної підтримки
+job-alt-title-epistemics-emotional-support-ra = Асистент досліджень емоційної підтримки
+job-alt-title-sapper = Сапер безпеки

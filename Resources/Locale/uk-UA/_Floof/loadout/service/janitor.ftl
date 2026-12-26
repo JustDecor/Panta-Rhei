@@ -1,1 +1,1 @@
-﻿loadout-group-service-janitor-shoes = Janitor shoes
+loadout-group-service-janitor-shoes = Взуття прибиральника

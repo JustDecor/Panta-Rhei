@@ -1,16 +1,22 @@
-alerts-vow-silence-desc-delta = You have taken a vow forbidding verbal communication as part of initiation into the Mystiko Tagma Mimon. Click to break your vow.
+alerts-vow-silence-desc-delta = Ви дали обітницю мовчання під час посвяти в Містико Тагма Мімон. Натисніть, щоб порушити обітницю.
 
-alerts-vow-broken-desc-delta = You've broken your vows to Mimes everywhere. You can speak, but you've lost your powers for at least 5 entire minutes!!! Click to try and retake your vow.
+alerts-vow-broken-desc-delta = Ви порушили обітницю перед усіма мімами. Ви можете говорити, але втратили здібності щонайменше на 5 повних хвилин!!! Натисніть, щоб спробувати знову скласти обітницю.
 
-alerts-grappled-name = [color=yellow]Grappled[/color]
-alerts-grappled-desc = You're [color=yellow]grappled[/color] and cannot move, your hands may be bound.
+alerts-grappled-name = [color=yellow]Захоплено[/color]
+alerts-grappled-desc = Вас [color=yellow]захоплено[/color], ви не можете рухатися, ваші руки можуть бути зв'язані.
 
-alerts-light-level-dark-name = Darkness
-alerts-light-level-dark-desc = You are in an area with very low light.
-alerts-light-level-neutral-name = Dim Light
-alerts-light-level-neutral-desc = You are in an area with dim light.
-alerts-light-level-bright-name = Bright Light
-alerts-light-level-bright-desc = You are in an area with bright light.
+alerts-light-level-dark-name = Темрява
+alerts-light-level-dark-desc = Ви в зоні з дуже слабким освітленням.
+alerts-light-level-neutral-name = Слабке світло
+alerts-light-level-neutral-desc = Ви в зоні зі слабким освітленням.
+alerts-light-level-bright-name = Яскраве світло
+alerts-light-level-bright-desc = Ви в зоні з яскравим освітленням.
 
-alerts-resurrecting-name = Resurrecting
-alerts-resurrecting-desc = You are currently dead, but will resurrect soon.
+alerts-resurrecting-name = Воскресіння
+alerts-resurrecting-desc = Ви зараз мертві, але скоро воскреснете.
+
+alert-heavy-clothing-name = На вас [color=yellow]важке[/color] спорядження
+alert-heavy-clothing-desc = Важке спорядження тягне вас вниз, тож ви [color=yellow]не піддаєтеся[/color] космічному вітру та слизьких поверхнях!
+
+alerts-sunk-claws-name = Пазурі застрягли
+alerts-sunk-claws-desc = Ви вчепилися пазурами в землю. Ви не ковзаєте, але рухатися важко.

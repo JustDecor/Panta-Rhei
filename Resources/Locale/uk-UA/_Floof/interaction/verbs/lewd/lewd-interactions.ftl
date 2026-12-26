@@ -6,28 +6,28 @@
 
 # ==================================================================================================================== #
 # LewdFillContainerBreast
-interaction-LewdFillContainerBreast-name = Lactate (into container)
+interaction-LewdFillContainerBreast-name = Здоїти (в ємність)
 # User == Target
-interaction-LewdFillContainerBreast-delayed-self-popup = You are trying to milk yourself...
-interaction-LewdFillContainerBreast-success-self-popup = You squeeze out a bit of milk into {THE($used)}.
+interaction-LewdFillContainerBreast-delayed-self-popup = Ти намагаєшся здоїти себе...
+interaction-LewdFillContainerBreast-success-self-popup = Ти видавлюєш трохи молока в {THE($used)}.
 # Others.
-interaction-LewdFillContainerBreast-delayed-others-popup = Seems to be messing around with {THE($used)}...
-interaction-LewdFillContainerBreast-success-others-popup = {THE($user)} fills {THE($used)} with some fluid from their body.
+interaction-LewdFillContainerBreast-delayed-others-popup = Схоже, порається з {THE($used)}...
+interaction-LewdFillContainerBreast-success-others-popup = {THE($user)} наповнює {THE($used)} рідиною зі свого тіла.
 
 
-interaction-LewdFillContainerPenis-name = Cum (into container)
+interaction-LewdFillContainerPenis-name = Кінчити (в ємність)
 # User == Target
-interaction-LewdFillContainerPenis-delayed-self-popup = You are trying to cum into {THE($used)}...
-interaction-LewdFillContainerPenis-success-self-popup = You finish inside {THE($used)}, filling it with cum.
+interaction-LewdFillContainerPenis-delayed-self-popup = Ти намагаєшся кінчити в {THE($used)}...
+interaction-LewdFillContainerPenis-success-self-popup = Ти закінчуєш у {THE($used)}, наповнюючи її спермою.
 # Others.
 interaction-LewdFillContainerPenis-delayed-others-popup = {interaction-LewdFillContainerBreast-delayed-others-popup}
 interaction-LewdFillContainerPenis-success-others-popup = {interaction-LewdFillContainerBreast-success-others-popup}
 
 # Frankly idfk what you call this, I'm only adding this because there are recipes that need natural lubricant.
-interaction-LewdFillContainerVagina-name = Squirt (into container)
+interaction-LewdFillContainerVagina-name = Сквіртнути (в ємність)
 # User == Target
-interaction-LewdFillContainerVagina-delayed-self-popup = You are trying to squirt...
-interaction-LewdFillContainerVagina-success-self-popup = You squirt some liquid into {THE($used)}.
+interaction-LewdFillContainerVagina-delayed-self-popup = Ти намагаєшся сквіртнути...
+interaction-LewdFillContainerVagina-success-self-popup = Ти бризкаєш рідиною в {THE($used)}.
 # Others.
 interaction-LewdFillContainerVagina-delayed-others-popup = {interaction-LewdFillContainerBreast-delayed-others-popup}
 interaction-LewdFillContainerVagina-success-others-popup = {interaction-LewdFillContainerBreast-success-others-popup}
@@ -35,19 +35,19 @@ interaction-LewdFillContainerVagina-success-others-popup = {interaction-LewdFill
 
 
 # ==================================================================================================================== #
-interaction-LewdFillContainerBreastOther-name = Milk (into container)
+interaction-LewdFillContainerBreastOther-name = Подоїти (в ємність)
 # User == Target
-interaction-LewdFillContainerBreastOther-delayed-self-popup = You are trying to milk {THE($target)}...
-interaction-LewdFillContainerBreastOther-success-self-popup = You squeeze out a bit of milk from {THE($target)}'s breast into {THE($used)}.
+interaction-LewdFillContainerBreastOther-delayed-self-popup = Ти намагаєшся подоїти {THE($target)}...
+interaction-LewdFillContainerBreastOther-success-self-popup = Ти видавлюєш трохи молока з грудей {THE($target)} у {THE($used)}.
 # Others.
-interaction-LewdFillContainerBreastOther-delayed-others-popup = Seems to be trying to milk {THE($target)}...
-interaction-LewdFillContainerBreastOther-success-others-popup = {THE($user)} fills {THE($used)} with some fluid from {THE($target)}'s body.
+interaction-LewdFillContainerBreastOther-delayed-others-popup = Схоже, намагається подоїти {THE($target)}...
+interaction-LewdFillContainerBreastOther-success-others-popup = {THE($user)} наповнює {THE($used)} рідиною з тіла {THE($target)}.
 
 
-interaction-LewdFillContainerPenisOther-name = Make cum (into container)
+interaction-LewdFillContainerPenisOther-name = Дозволити кінчити (в ємність)
 # User == Target
-interaction-LewdFillContainerPenisOther-delayed-self-popup = You are trying to help {THE($target)} cum into {THE($used)}...
-interaction-LewdFillContainerPenisOther-success-self-popup = You make {THE($target)} finish inside {THE($used)}, filling it with cum.
+interaction-LewdFillContainerPenisOther-delayed-self-popup = Ти намагаєшся допомогти {THE($target)} кінчити в {THE($used)}...
+interaction-LewdFillContainerPenisOther-success-self-popup = Ти змушуєш {THE($target)} закінчити в {THE($used)}, наповнюючи її спермою.
 # Others.
 interaction-LewdFillContainerPenisOther-delayed-others-popup = {interaction-LewdFillContainerBreastOther-delayed-others-popup}
 interaction-LewdFillContainerPenisOther-success-others-popup = {interaction-LewdFillContainerBreastOther-success-others-popup}
@@ -55,51 +55,51 @@ interaction-LewdFillContainerPenisOther-success-others-popup = {interaction-Lewd
 
 
 # ==================================================================================================================== #
-interaction-LewdSuckBreastOther-name = Suck breast
+interaction-LewdSuckBreastOther-name = Ссати груди
 # Target
-interaction-LewdSuckBreastOther-delayed-target-popup = You feel {THE($user)} suck on your nipples.
-interaction-LewdSuckBreastOther-success-target-popup = {THE($user)} sucks some milk out of your breast.
+interaction-LewdSuckBreastOther-delayed-target-popup = Ти відчуваєш, як {THE($user)} ссе твої соски.
+interaction-LewdSuckBreastOther-success-target-popup = {THE($user)} висмоктує трохи молока з твоїх грудей.
 # User
-interaction-LewdSuckBreastOther-delayed-self-popup = You are trying to suck {THE($target)}'s breast.
-interaction-LewdSuckBreastOther-success-self-popup = You feel some milk flow out of {THE($target)}'s breast and into your mouth.
+interaction-LewdSuckBreastOther-delayed-self-popup = Ти намагаєшся ссати груди {THE($target)}.
+interaction-LewdSuckBreastOther-success-self-popup = Ти відчуваєш, як молоко тече з грудей {THE($target)} тобі в рот.
 # Others. I couldn't come up with anything better.
-interaction-LewdSuckBreastOther-delayed-others-popup = {THE($user)} seems to be sucking {THE($target)}'s breast...
+interaction-LewdSuckBreastOther-delayed-others-popup = {THE($user)}, схоже, ссе груди {THE($target)}...
 interaction-LewdSuckBreastOther-success-others-popup = {interaction-LewdSuckPenisOther-delayed-others-popup}
 
 
-interaction-LewdSuckPenisOther-name = Suck penis
+interaction-LewdSuckPenisOther-name = Ссати пеніс
 # Target
-interaction-LewdSuckPenisOther-delayed-target-popup = {THE($user)} is trying to suck your penis...
-interaction-LewdSuckPenisOther-success-target-popup = {THE($user)} makes you cum and fill {POSS-ADJ($user)} mouth!
+interaction-LewdSuckPenisOther-delayed-target-popup = {THE($user)} намагається ссати твій пеніс...
+interaction-LewdSuckPenisOther-success-target-popup = {THE($user)} змушує тебе кінчити {POSS-ADJ($user)} в рот!
 # User
-interaction-LewdSuckPenisOther-delayed-self-popup = You are trying to suck {THE($target)}'s penis.
-interaction-LewdSuckPenisOther-success-self-popup = You feel {THE($target)}'s cum fill your mouth as they finish inside.
+interaction-LewdSuckPenisOther-delayed-self-popup = Ти намагаєшся ссати пеніс {THE($target)}.
+interaction-LewdSuckPenisOther-success-self-popup = Ти відчуваєш, як сперма {THE($target)} наповнює твій рот, коли він закінчує.
 # Others
-interaction-LewdSuckPenisOther-delayed-others-popup = {THE($user)} seems to be sucking {THE($target)} off...
-interaction-LewdSuckPenisOther-success-others-popup = {THE($target)} seems to cum inside {THE($user)} mouth.
+interaction-LewdSuckPenisOther-delayed-others-popup = {THE($user)}, схоже, ссе {THE($target)}...
+interaction-LewdSuckPenisOther-success-others-popup = {THE($target)}, схоже, кінчає в рот {THE($user)}.
 
 
 
 # ==================================================================================================================== #
-interaction-LewdFillPV-name = Cum in pussy
+interaction-LewdFillPV-name = Кінчити в піхву
 # Target
-interaction-LewdFillPV-delayed-target-popup = {THE($user)} starts pounding your pussy...
-interaction-LewdFillPV-success-target-popup = {THE($user)} cums inside you, coating your pussy white!
+interaction-LewdFillPV-delayed-target-popup = {THE($user)} починає товкти твою піхву...
+interaction-LewdFillPV-success-target-popup = {THE($user)} кінчає в тебе, заливаючи твою піхву білим!
 # User
-interaction-LewdFillPV-delayed-self-popup = You start pounding {THE($target)}'s pussy...
-interaction-LewdFillPV-success-self-popup = You cum inside {THE($target)}, coating {POSS-ADJ($target)} pussy white!
+interaction-LewdFillPV-delayed-self-popup = Ти починаєш товкти піхву {THE($target)}...
+interaction-LewdFillPV-success-self-popup = Ти кінчаєш у {THE($target)}, заливаючи {POSS-ADJ($target)} піхву білим!
 # Others
-interaction-LewdFillPV-delayed-others-popup = {THE($user)} seems to be pounding {THE($target)}...
-interaction-LewdFillPV-success-others-popup = {THE($user)} seems to finish inside {THE($target)}.
+interaction-LewdFillPV-delayed-others-popup = {THE($user)}, схоже, товче {THE($target)}...
+interaction-LewdFillPV-success-others-popup = {THE($user)}, схоже, закінчує в {THE($target)}.
 
 
-interaction-LewdFillPR-name = Cum in ass
+interaction-LewdFillPR-name = Кінчити в зад
 # Target
-interaction-LewdFillPR-delayed-target-popup = {THE($user)} starts pounding your ass...
-interaction-LewdFillPR-success-target-popup = {THE($user)} cums inside you, coating your ass white!
+interaction-LewdFillPR-delayed-target-popup = {THE($user)} починає товкти твій зад...
+interaction-LewdFillPR-success-target-popup = {THE($user)} кінчає в тебе, заливаючи твій зад білим!
 # User
-interaction-LewdFillPR-delayed-self-popup = You start pounding {THE($target)}'s ass...
-interaction-LewdFillPR-success-self-popup = You cum inside {THE($target)}, coating {POSS-ADJ($target)} ass white!
+interaction-LewdFillPR-delayed-self-popup = Ти починаєш товкти зад {THE($target)}...
+interaction-LewdFillPR-success-self-popup = Ти кінчаєш у {THE($target)}, заливаючи {POSS-ADJ($target)} зад білим!
 # Others - we're reusing shit
 interaction-LewdFillPR-delayed-others-popup = {interaction-LewdFillPV-delayed-target-popup}
 interaction-LewdFillPR-success-others-popup = {interaction-LewdFillPV-success-others-popup}
@@ -108,18 +108,25 @@ interaction-LewdFillPR-success-others-popup = {interaction-LewdFillPV-success-ot
 
 # ==================================================================================================================== #
 # LewdSpillVagina
-interaction-LewdSpillVagina-name = Climax (on the floor)
+interaction-LewdSpillVagina-name = Кульмінація (на підлогу)
 # User == Target
-interaction-LewdSpillVagina-delayed-self-popup = You are trying to reach climax...
-interaction-LewdSpillVagina-success-self-popup = You climax, spilling the contents of your pussy onto the floor!
+interaction-LewdSpillVagina-delayed-self-popup = Ти намагаєшся досягти кульмінації...
+interaction-LewdSpillVagina-success-self-popup = Ти досягаєш кульмінації, розливаючи вміст своєї піхви на підлогу!
 # Others
-interaction-LewdSpillVagina-delayed-others-popup = {THE($user)} looks like {SUBJECT($user)} {CONJUGATE-BE($target)} about to climax...
-interaction-LewdSpillVagina-success-others-popup = {THE($user)} climaxes, splashing something onto the floor!
+interaction-LewdSpillVagina-delayed-others-popup = {THE($user)}, схоже, {SUBJECT($user)} от-от досягне кульмінації, і {THE($target)} це бачить...
+interaction-LewdSpillVagina-success-others-popup = {THE($user)} досягає кульмінації, розбризкуючи щось на підлогу!
 
-interaction-LewdSpillPenis-name = Cum (on the floor)
+interaction-LewdSpillPenis-name = Кінчити (на підлогу)
 # User == Target
-interaction-LewdSpillPenis-delayed-self-popup = You are trying to cum...
-interaction-LewdSpillPenis-success-self-popup = You cum, spilling a white substance onto the floor!
+interaction-LewdSpillPenis-delayed-self-popup = Ти намагаєшся кінчити...
+interaction-LewdSpillPenis-success-self-popup = Ти кінчаєш, розливаючи білу речовину на підлогу!
 # Others
-interaction-LewdSpillPenis-delayed-others-popup = {THE($user)} looks like {SUBJECT($user)} {CONJUGATE-BE($target)} about to cum...
-interaction-LewdSpillPenis-success-others-popup = {THE($user)} cums, splashing something onto the floor!
+interaction-LewdSpillPenis-delayed-others-popup = {THE($user)}, схоже, {SUBJECT($user)} от-от кінчить, і {THE($target)} це бачить...
+interaction-LewdSpillPenis-success-others-popup = {THE($user)} кінчає, розбризкуючи щось на підлогу!
+
+interaction-LewdFillStructurePenis-name = Випустити (у структуру)
+
+interaction-LewdFillStructurePenis-delayed-self-popup = {interaction-LewdFillContainerPenis-delayed-self-popup}
+interaction-LewdFillStructurePenis-success-self-popup = {interaction-LewdFillContainerPenis-success-self-popup}
+interaction-LewdFillStructurePenis-delayed-others-popup = {interaction-LewdFillContainerBreast-delayed-others-popup}
+interaction-LewdFillStructurePenis-success-others-popup = {interaction-LewdFillContainerBreast-success-others-popup}

@@ -17,9 +17,9 @@ paperwork-service-botany-request =
     { paperwork-separator-service }
     {"["}italic]ПРИМІТКА: Будь ласка, поставте X з кількістю бажаних предметів. Якщо це особисте замовлення, напишіть "особисте" під відділом.
 
-    {"["}color=red]This document is not valid unless signed by at least one of the required personnel.[/color]
+    {"["}color=red]Цей документ недійсний, якщо не підписаний принаймні одним із необхідних осіб.[/color]
 
-    {"•"} Requester's Signature:
+    {"•"} Підпис заявника:
 
 
 paperwork-service-restricted-plant-permit = 
@@ -38,8 +38,8 @@ paperwork-service-restricted-plant-permit =
     { paperwork-separator-service }
     {"["}color=red]Цей документ дає [вставте ім'я] можливість безперешкодно вирощувати {"{зазначену рослину}"}.[/color]
 
-    {"["}color=gray]This Permit can be revoked at a moment's notice if the applicable party violates Space Law.[/color]
+    {"["}color=gray]Цей дозвіл може бути відкликаний у будь-який момент, якщо відповідна сторона порушує космічне право.[/color]
 
-    {"["}color=red]This document must be signed and stamped by Head of Personnels to be considered valid.[/color]
+    {"["}color=red]Цей документ має бути підписаний і проштампований головою персоналу, щоб вважатися дійсним.[/color]
 
-    {"["}bold]Head of Personnel's Stamp & Signature:[/bold]
+    {"["}bold]Штамп і підпис голови персоналу:[/bold]

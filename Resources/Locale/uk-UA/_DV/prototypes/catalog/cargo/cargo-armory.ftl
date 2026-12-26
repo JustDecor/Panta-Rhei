@@ -12,3 +12,6 @@ ent-ArmoryEnergyGun = { ent-CrateArmoryEnergyGun }
 
 ent-ArmoryEnergyGunMini = { ent-CrateArmoryEnergyGunMini }
     .desc = { ent-CrateArmoryEnergyGunMini.desc }
+
+cargo-armory-arming-swords-name = Ящик з мечами
+cargo-armory-arming-swords-desc = Містить два пласталеві мечі. Для відкриття потрібен доступ до збройової.

@@ -1,1 +1,1 @@
-﻿loadout-group-martial-artist-pdas = Martial Artist pda
+loadout-group-martial-artist-pdas = КПК майстра бойових мистецтв

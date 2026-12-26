@@ -19,13 +19,13 @@ paperwork-command-emergency-personal-recovery =
     Останнє відоме місцезнаходження:
     { paperwork-command-separator }
 
-    {"["}color=red]This document is not valid unless stamped by The Captain & least two of the required personnel.[/color]
+    {"["}color=red]Цей документ недійсний, якщо не проштампований капітаном і принаймні двома з необхідних осіб.[/color]
 
-    {"["}italic]Note: Please note, Central Command is not liable for any personal lost, as that is responsibility placed upon the applicable department head. Central Command will take this form into consideration, however they are allowed to deny it on the grounds the department must recover said personnel.[/italic]
+    {"["}italic]Примітка: Зверніть увагу, Центральне командування не несе відповідальності за будь-які особисті втрати, оскільки це відповідальність голови відповідного відділу. Центральне командування розгляне цю форму, однак може відмовити на підставі того, що відділ має відновити цей персонал.[/italic]
 
-    {"["}bold]CAPTAINS SIGNATURE:[/bold]
-    {"["}bold]COMMAND MEMBER'S SIGNATURE:[/bold]
-    {"["}bold]COMMAND MEMBER'S SIGNATURE:[/bold]
+    {"["}bold]ПІДПИС КАПІТАНА:[/bold]
+    {"["}bold]ПІДПИС ЧЛЕНА КОМАНДУВАННЯ:[/bold]
+    {"["}bold]ПІДПИС ЧЛЕНА КОМАНДУВАННЯ:[/bold]
 
 paperwork-command-station-request-for-assistance = 
     { paperwork-command-header }
@@ -44,21 +44,21 @@ paperwork-command-station-request-for-assistance =
         {"["}bold]ДИРЕКТОР ДОСЛІДЖЕНЬ:[/bold]
     { paperwork-command-separator }
 
-    Reason for Faxing Central Command:
-    Desired Reponse From Central Command:
-    Are You Really Sure?: {"{ }"}
-    Are You Really Really Sure?: {"{ }"}
+    Причина факсу до Центрального командування:
+    Бажана відповідь від Центрального командування:
+    Ви дійсно впевнені?: {"{ }"}
+    Ви дійсно дійсно впевнені?: {"{ }"}
 
     { paperwork-command-separator }
 
-    {"["}color=red]This document is not valid unless stamped by The Captain & least two of the required personnel.[/color]
+    {"["}color=red]Цей документ недійсний, якщо не проштампований капітаном і принаймні двома з необхідних осіб.[/color]
 
-    {"["}italic]Note: Please place an "X" in the two "really sure" boxes if you ready to fully commit to this course of action. These boxes will be taken into consideration by Central Command.[/italic]
+    {"["}italic]Примітка: Будь ласка, поставте "X" у двох полях "дійсно впевнені", якщо ви готові повністю зобов'язатися до цього курсу дій. Ці поля будуть враховані Центральним командуванням.[/italic]
 
-    {"["}bold]CAPTAIN SIGNATURE:[/bold]
-    {"["}bold]HEAD OF PERSONNEL SIGNATURE:[/bold]
-    {"["}bold]HEAD OF SECURITY SIGNATURE:[/bold]
-    {"["}bold]CHIEF ENGINEER SIGNATURE:[/bold]
-    {"["}bold]CHIEF MEDICAL OFFICER SIGNATURE:[/bold]
-    {"["}bold]QUARTERMASTER SIGNATURE:[/bold]
-    {"["}bold]RESEARCH DIRECTOR SIGNATURE:[/bold]
+    {"["}bold]ПІДПИС КАПІТАНА:[/bold]
+    {"["}bold]ПІДПИС ГОЛОВИ ПЕРСОНАЛУ:[/bold]
+    {"["}bold]ПІДПИС ГЛАВИ СЛУЖБИ БЕЗПЕКИ:[/bold]
+    {"["}bold]ПІДПИС ГОЛОВНОГО ІНЖЕНЕРА:[/bold]
+    {"["}bold]ПІДПИС ГОЛОВНОГО ЛІКАРЯ:[/bold]
+    {"["}bold]ПІДПИС КВАРТЕРМАСТЕРА:[/bold]
+    {"["}bold]ПІДПИС НАУКОВОГО КЕРІВНИКА:[/bold]

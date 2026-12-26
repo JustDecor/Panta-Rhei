@@ -1,1 +1,1 @@
-﻿loadout-group-salvage-specialist-belts = Salvage Specialist tool belts
+loadout-group-salvage-specialist-belts = Пояси з інструментами спеціаліста з утилізації

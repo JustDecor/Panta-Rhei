@@ -1,5 +1,5 @@
 # Msg
-command-description-msg-subtle = Sends a combination of a popup and a message to the input entities. Behaves same as the Subtle Message admin verb. Outputs entities that successfuly received a message.
-command-description-msg-chat = Sends a chat message to the sessions of the input entities. Outputs entities that successfuly received a message.
-command-description-msg-popup = Displays a popup above the input entiites. Can specify to only be visible to the target.
-command-description-msg-tippy = Sends a Tippy to the sessions of the input entities. All parameters must be specified. Outputs entities that successfuly received a tippy.
+command-description-msg-subtle = Надсилає вхідним сутностям попап і повідомлення. Працює як адмін-дієслово «Непомітне повідомлення». Виводить сутності, які успішно отримали повідомлення.
+command-description-msg-chat = Надсилає повідомлення в чат сесіям вхідних сутностей. Виводить сутності, які успішно отримали повідомлення.
+command-description-msg-popup = Показує попап над вхідними сутностями. Можна зробити його видимим лише для цілі.
+command-description-msg-tippy = Надсилає Tippy сесіям вхідних сутностей. Усі параметри треба вказати. Виводить сутності, які успішно отримали tippy.

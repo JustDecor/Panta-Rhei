@@ -1,1 +1,1 @@
-verb-categories-lewd-interaction = Lewd
+verb-categories-lewd-interaction = Інтимні

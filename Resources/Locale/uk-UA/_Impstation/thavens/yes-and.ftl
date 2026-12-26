@@ -97,68 +97,68 @@ thaven-mood-voxsymp-desc = Щоб показати підтримку Vox, ви 
 thaven-mood-item-good-name = Колекціонер
 thaven-mood-item-good-desc = {$item} надзвичайно вас цікавлять. Ви повинні зібрати якомога більше і змусити інших ставитися до них з повагою.
 
-thaven-mood-smoker-name = Smoker
-thaven-mood-smoker-desc = You are hopelessly addicted to cigarettes. If you're not actively smoking, you experience withdrawal symptoms.
+thaven-mood-smoker-name = Курець
+thaven-mood-smoker-desc = Ви безнадійно залежні від цигарок. Якщо ви не курите активно, у вас проявляються симптоми відміни.
 
-thaven-mood-eye-for-eye-name = Eye For An Eye
-thaven-mood-eye-for-eye-desc = You must treat every living being the way that it treats you.
+thaven-mood-eye-for-eye-name = Око за око
+thaven-mood-eye-for-eye-desc = Ви маєте ставитися до кожної живої істоти так, як вона ставиться до вас.
 
-thaven-mood-optimist-name = Optimist
-thaven-mood-optimist-desc = Nothing is ever as bad as it seems. You're able to see the positives in any situation.
+thaven-mood-optimist-name = Оптиміст
+thaven-mood-optimist-desc = Ніщо не буває таким поганим, як здається. Ви здатні бачити позитив у будь-якій ситуації.
 
-thaven-mood-hypochondriac-name = Hypochondriac
-thaven-mood-hypochondriac-desc = You've been sickly since you were a child. Everything negative you experience is the result of a potentially terminal illness, for which you need immediate medical treatment.
+thaven-mood-hypochondriac-name = Іпохондрик
+thaven-mood-hypochondriac-desc = Ви хворобливі з дитинства. Усе негативне, що ви відчуваєте, є результатом потенційно смертельної хвороби, яка потребує негайного медичного лікування.
 
-thaven-mood-imposter-syndrome-name = Imposter Syndrome
-thaven-mood-imposter-syndrome-desc = You feel your life experience drain from your mind. You are brand-new at your job, unsure of how anything works. You should probably find someone experienced to show you the ropes.
+thaven-mood-imposter-syndrome-name = Синдром самозванця
+thaven-mood-imposter-syndrome-desc = Ви відчуваєте, що життєвий досвід витікає з вашого розуму. Ви новачок у своїй роботі, не впевнені, як щось працює. Вам варто знайти когось досвідченого, хто покаже, як працювати.
 
-thaven-mood-centrist-name = Centrist
-thaven-mood-centrist-desc = You are ambivalent towards any and all decisions, and refuse to take sides.
+thaven-mood-centrist-name = Центрист
+thaven-mood-centrist-desc = Ви байдужі до будь-яких рішень і відмовляєтесь займати сторону.
 
-thaven-mood-public-sector-name = Public Sector
-thaven-mood-public-sector-desc = Your job should not be done in private if it can be helped. If at all possible, you should renovate the facilities to allow public access to a view of your workplace.
+thaven-mood-public-sector-name = Публічний сектор
+thaven-mood-public-sector-desc = Вашу роботу не слід виконувати наодинці, якщо це можливо. Якщо є можливість, ви маєте переобладнати приміщення, щоб забезпечити публічний доступ до огляду вашого робочого місця.
 
-thaven-mood-stinky-name = Everyone Stinks
-thaven-mood-stinky-desc = The smell of the crew revolts you. You must inform them of their stench.
+thaven-mood-stinky-name = Усі смердять
+thaven-mood-stinky-desc = Запах екіпажу вас огиджує. Ви маєте повідомляти їм про їхній сморід.
 
-thaven-mood-zen-arcade-name = Zen Arcade
-thaven-mood-zen-arcade-desc = You are the God of Gaming. Any time you walk past an arcade machine, you must play it.
+thaven-mood-zen-arcade-name = Дзен-аркада
+thaven-mood-zen-arcade-desc = Ви — Бог ігор. Коли ви проходите повз аркадний автомат, ви маєте в нього зіграти.
 
 thaven-mood-speech-restriction-name = {$speechType ->
-  *[FullNameAndTitle] Full Name And Title
-  [NamesAreRude] Names Are Rude
-  [Clarity] Clarity Is Vital
+  *[FullNameAndTitle] Повне ім'я та титул
+  [NamesAreRude] Імена — це грубо
+  [Clarity] Ясність життєво важлива
   [SwearingGood] !@$%#ing @$^%*#@!$
-  [StatementOnly] Asking Questions Is Rude
-  [Imitation] I Wanna Be Like You
-  [Unclarity] Nothing Is Certain
-  [SwearingBad] Thou Shalt Not Curse
-  [QuestionOnly] Nothing Is Certain?
-  [MustAnswer] Center Of The Universe
-  [OnlyWhisper] Inside Voice
-  [OnlyYell] Outside Voice
-  [Rhyme] Poet
-  [Alliterate] Always Alliterate At All Apportunities
-  [ThirdPerson] Third Person
-  [TitleCase] Title Case
-  [PirateSpeak] Piratespeak Is The Height Of Fashion
+  [StatementOnly] Ставити питання — грубо
+  [Imitation] Я хочу бути як ти
+  [Unclarity] Ніщо не певне
+  [SwearingBad] Не проклинай
+  [QuestionOnly] Ніщо не певне?
+  [MustAnswer] Центр Всесвіту
+  [OnlyWhisper] Тихий голос
+  [OnlyYell] Гучний голос
+  [Rhyme] Поет
+  [Alliterate] Завжди алітеруйте за будь-якої нагоди
+  [ThirdPerson] Третя особа
+  [TitleCase] З Великої Літери
+  [PirateSpeak] Піратська мова — вершина моди
 }
 thaven-mood-speech-restriction-desc = {$speechType ->
-  *[FullNameAndTitle] Thaven refuse to acknowledge anyone who fails to refer to them using their full name, and expect everyone else to do the same.
-  [NamesAreRude] Using one's name is terribly personal for everyday conversation. Proper etiquette is to only refer to others by description.
-  [Clarity] Misunderstandings are the primary cause of conflict. You should be excessively clear and honest in your speech, explaining every minute detail, to avoid miscommunication.
-  [SwearingGood] Swearing is the spice of any conversation, and should be used as much as reasonably possible.
-  [StatementOnly] It would be terribly impolite to go around flagrantly asking questions all over the place. You'd prefer to phrase everything as a concrete statement.
-  [Imitation] Imitation is the highest form of flattery. Attempting to emulate the mannerisms and accents of everyone you speak to will get you far in life.
-  [Unclarity] You should endeavor to be as indirect in your speech as possible, and never make a direct statement.
-  [SwearingBad] You find swearing extremely distasteful. Abstain from it, and encourage others to do the same.
-  [QuestionOnly] It's impolite to make concrete statements? You should phrase everything as a question, just to be safe?
-  [MustAnswer] All questions that you can hear are directed at you, and you alone.
-  [OnlyWhisper] You must whisper, as speaking too loudly is terribly rude.
-  [OnlyYell] [bold]YOU MUST YELL AT ALL TIMES TO DEMONSTRATE YOUR AUTHORITY!!!!![/bold]
-  [Rhyme] You must speak in rhymes at all tymes.
-  [Alliterate] Alliteration is virtuous. Endeavor to use it wherever possible.
-  [ThirdPerson] The third person point-of-view is the only respectful manner of speaking.
-  [TitleCase] You Are Miraculously Capable Of Pronouncing Capital Letters, And Believe It Is Important That You Do So.
-  [PirateSpeak] You should endeavor to speak like a pirate to the best of your ability.
+  *[FullNameAndTitle] Тавени відмовляються визнавати будь-кого, хто не звертається до них повним ім'ям, і очікують того самого від інших.
+  [NamesAreRude] Використання імені — надто особисте для повсякденної розмови. Правильний етикет — звертатися до інших лише за описом.
+  [Clarity] Непорозуміння — головна причина конфліктів. Ви маєте бути надмірно чіткими й чесними у мовленні, пояснюючи кожну дрібницю, щоб уникнути непорозумінь.
+  [SwearingGood] Лайка — це спеція будь-якої розмови, і її слід використовувати якомога частіше.
+  [StatementOnly] Було б украй грубо постійно ставити питання. Ви вважаєте за краще формулювати все як твердження.
+  [Imitation] Наслідування — найвища форма компліменту. Спроба наслідувати манери та акценти всіх, з ким ви говорите, далеко вас заведе.
+  [Unclarity] Ви маєте прагнути бути якомога непрямішими у мовленні і ніколи не робити прямих тверджень.
+  [SwearingBad] Ви вважаєте лайку надзвичайно огидною. Утримуйтесь від неї і заохочуйте інших робити те саме.
+  [QuestionOnly] Неввічливо робити конкретні твердження? Краще формулювати все як питання, для безпеки?
+  [MustAnswer] Усі питання, які ви чуєте, адресовані лише вам і нікому іншому.
+  [OnlyWhisper] Ви маєте шепотіти, бо говорити надто голосно — украй грубо.
+  [OnlyYell] [bold]ВИ МАЄТЕ КРИЧАТИ ВЕСЬ ЧАС, ЩОБ ДЕМОНСТРУВАТИ СВІЙ АВТОРИТЕТ!!!!![/bold]
+  [Rhyme] Ви маєте говорити віршами завжди і скрізь.
+  [Alliterate] Алітерація — чеснота. Прагніть використовувати її скрізь, де можливо.
+  [ThirdPerson] Третя особа — єдиний поважний спосіб мовлення.
+  [TitleCase] Ви Дивовижно Здатні Вимовляти Великі Літери І Вважаєте Важливим Це Робити.
+  [PirateSpeak] Ви маєте прагнути говорити як пірат якомога краще.
 }

@@ -1,3 +1,3 @@
-ghost-role-information-warden-nukeop-reinforcement-name = Hostage Warden
-ghost-role-information-warden-nukeop-reinforcement-description = The nuclear operatives need a hostage guard. You, a hostage specialist, will help them.
-ghost-role-information-warden-nukeop-reinforcement-rules = You are a [color=red][bold]Team Antagonist[/bold][/color] with the nuclear operatives who summoned you, your job is to keep the hostages in check, not to obtain them.
+ghost-role-information-warden-nukeop-reinforcement-name = Наглядач заручників
+ghost-role-information-warden-nukeop-reinforcement-description = Ядерним оперативникам потрібен охоронець заручників. Ви, фахівець із заручників, допоможете їм.
+ghost-role-information-warden-nukeop-reinforcement-rules = Ви [color=red][bold]командний антагоніст[/bold][/color] разом із ядерними оперативниками, що вас викликали. Ваша робота — тримати заручників під контролем, а не добувати їх.

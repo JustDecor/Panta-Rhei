@@ -1,1 +1,1 @@
-station-event-greytide-virus-start-announcement-deltav = Rogue subroutine detected in door servos, severity level {$severity}. Check all door bolts for malfunctions.
+station-event-greytide-virus-start-announcement-deltav = У сервоприводах дверей виявлено сторонню підпрограму, рівень небезпеки {$severity}. Перевірте всі болти дверей на несправності.

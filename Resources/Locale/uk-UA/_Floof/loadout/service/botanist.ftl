@@ -1,2 +1,2 @@
-﻿loadout-group-service-botanist-gloves = Botanist gloves
-loadout-group-service-botanist-shoes = Botanist shoes
+loadout-group-service-botanist-gloves = Рукавиці ботаніка
+loadout-group-service-botanist-shoes = Взуття ботаніка

@@ -1,1 +1,1 @@
-research-technology-storage = Efficient Storage
+research-technology-storage = Ефективне зберігання

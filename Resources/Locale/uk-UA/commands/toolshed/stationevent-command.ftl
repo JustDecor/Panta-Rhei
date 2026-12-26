@@ -1,8 +1,8 @@
 command-description-stationevent-simulate =
-    Given a BasicStationEventScheduler prototype, N Rounds, N Players, mean round end, and stddev of round end, Simulates N number of rounds in which events will occur and prints the occurrences of every event after.
+    Для прототипу BasicStationEventScheduler, N раундів, N гравців, середнього кінця раунду та стандартного відхилення симулює N раундів з подіями і потім друкує, скільки разів сталася кожна подія.
 command-description-stationevent-lsprob =
-    Given a BasicStationEventScheduler prototype, lists the probability of different station events occuring out of the entire pool with current conditions.
+    Для прототипу BasicStationEventScheduler показує ймовірність різних подій станції з усього пулу за поточних умов.
 command-description-stationevent-lsprobtheoretical =
-    Given a BasicStationEventScheduler prototype, player count, and round time, lists the probability of different station events occuring based on the specified number of players and round time.
+    Для прототипу BasicStationEventScheduler, кількості гравців і часу раунду показує ймовірність різних подій станції за вказаних умов.
 command-description-stationevent-prob =
-    Given a BasicStationEventScheduler prototype and an event prototype, returns the probability of a single station event occuring out of the entire pool with current conditions.
+    Для прототипу BasicStationEventScheduler і прототипу події повертає ймовірність однієї події станції з усього пулу за поточних умов.

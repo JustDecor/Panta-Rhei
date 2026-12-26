@@ -1,1253 +1,1079 @@
-﻿doc-text-printer-report-station =
+doc-text-printer-report-station =
    ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-   ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+   ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
    ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-   ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+   ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
    ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                                SITUATION REPORT
+    ЗВІТ ПРО СТАНОВИЩЕ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    Objective:
-    Objective completion status:
-    Threat level code:
-    Reason for establishing the code:
-    Active threats:
-    Crew casualties:
-    Current situation:
-
+    Мета:
+    Статус виконання мети:
+    Код рівня загрози:
+    Причина встановлення коду:
+    Активні загрози:
+    Втрати екіпажу:
+    Поточне становище:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-report-on-elimination-of-violations =
    ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-   ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+   ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
    ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-   ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+   ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
    ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                            VIOLATION CORRECTION REPORT
+    ЗВІТ ПРО ВИПРАВЛЕННЯ ПОРУШЕНЬ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of (full job title), report the correction of violations in the work identified by (full name), in the position of (full job title).
-    Identified violations:
-
-    Reason for violations:
-
-    Actions taken to correct the violations:
-
+    Я, (повне ім'я), на посаді (повна назва посади), доповідаю про виправлення порушень у роботі, які виявив (повне ім'я) на посаді (повна назва посади).
+    Виявлені порушення:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-report-department =
    ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-   ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+   ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
    ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-   ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+   ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
    ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                                DEPARTMENT PERFORMANCE REPORT
+    ЗВІТ ПРО РОБОТУ ВІДДІЛУ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    Number of employees in the department:
-    Number of interns:
-    Inactive employees in the department:
-    Full name, position, reason
-    Goal readiness level:
-    Overall condition of the department:
-
+    Кількість працівників у відділі:
+    Кількість стажерів:
+    Неактивні працівники відділу:
+    Повне ім'я, посада, причина
+    Рівень готовності до мети:
+    Загальний стан відділу:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-report-employee-performance =
    ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-   ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+   ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
    ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-   ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+   ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
    ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                        EMPLOYEE PERFORMANCE REPORT
+    ЗВІТ ПРО РОБОТУ ПРАЦІВНИКА
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of (full job title), have completed the required amount of work in the course of performing my duties. I request the approval of my work results by the Head of the department (department name).
-    Performed work:
-
+    Я, (повне ім'я), на посаді (повна назва посади), виконав потрібний обсяг роботи під час виконання своїх обов'язків. Прошу затвердити результати моєї роботи в керівника відділу (назва відділу).
+    Виконана робота:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-report-on-the-chapters-meeting =
    ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-   ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+   ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
    ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-   ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+   ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
    ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                                HEADS OF DEPARTMENTS MEETING REPORT
+    ЗВІТ ПРО ЗБОРИ КЕРІВНИКІВ ВІДДІЛІВ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    Reason for calling the Heads of Departments Meeting:
-    Formulation of the question posed to the Heads:
-    Number of votes for:
-    Voters for:
-
-    Number of votes against:
-    Voters against:
-
-    Number of abstentions:
-    Abstentions:
-
-    Decision of the Heads of Departments Meeting:
+    Причина скликання зборів керівників відділів:
+    Формулювання питання до керівників:
+    Кількість голосів «за»:
+    Хто голосував «за»:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-internal-affairs-agents-report =
    ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-   ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+   ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
    ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-   ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+   ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
    ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                INTERNAL INVESTIGATION REPORT
+    ЗВІТ ПРО ВНУТРІШНЄ РОЗСЛІДУВАННЯ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of Internal Affairs Agent, during the internal investigation requested by (full name), in the position of (full job title) for the reason (reason for investigation), identified the following violations:
-
-    I would also like to report the following:
-
+    Я, (повне ім'я), на посаді агента внутрішніх справ, під час внутрішнього розслідування, запитаного (повне ім'я) на посаді (повна назва посади) з причини (причина розслідування), виявив такі порушення:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-condition-report =
    ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-   ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+   ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
    ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-   ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+   ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
    ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                        TECHNICAL CONDITION REPORT
+    ЗВІТ ПРО ТЕХНІЧНИЙ СТАН
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    A check of (name of the system or object) was carried out, the results of the check were analyzed, and the causes of the unstable operation of the object were examined.
-    Cause of the object's malfunction:
-
-    Identified damages to the object:
-
-    Repairs carried out on the object:
-
+    Проведено перевірку (назва системи або об'єкта), проаналізовано результати перевірки та досліджено причини нестабільної роботи об'єкта.
+    Причина несправності об'єкта:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-report-study-object =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                        OBJECT STUDY REPORT
+    ЗВІТ ПРО ДОСЛІДЖЕННЯ ОБ'ЄКТА
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    For the expertise, (who or which department handed over the object) provided a device with unknown properties. During the expertise, the object was studied, its properties and species were determined.
-    External description of the object:
-
-    Identified properties of the object:
-
+    Для експертизи (хто або який відділ передав об'єкт) надав пристрій з невідомими властивостями. Під час експертизи об'єкт досліджено, визначено його властивості та вид.
+    Зовнішній опис об'єкта:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-experiment-report =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                        EXPERIMENT REPORT
+    ЗВІТ ПРО ЕКСПЕРИМЕНТ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    External description of the experiment object:
-
-    Experimenter(s):
-
-    Experiment №...
-    Description of the experiment:
-
-    Expected result:
-
-    Equipment used:
-
-    Actual result:
-
+    Зовнішній опис об'єкта експерименту:
+    Хто проводив експеримент:
+    Експеримент №...
+    Опис експерименту:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-disposal-report =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                            DISPOSAL REPORT
+    ЗВІТ ПРО УТИЛІЗАЦІЮ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    The Supply Department has conducted the disposal of objects using (disposal method). During the disposal, valuable items and things were discovered; the valuable items were handed over to the respective departments for their use.
-    List of discovered items:
-
+    Відділ постачання провів утилізацію об'єктів способом (спосіб утилізації). Під час утилізації знайдено цінні предмети та речі; цінності передано відповідним відділам для використання.
+    Перелік знайдених предметів:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-application-appointment-interim =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                    REQUEST FOR ACTING APPOINTMENT
+    ЗАЯВА ПРО ПРИЗНАЧЕННЯ ВИКОНУВАЧЕМ ОБОВ'ЯЗКІВ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of (full job title), request the approval of my appointment as Acting Head of (full department name)/Captain.
-    Upon assuming the position, I undertake to follow the Standard Operating Procedures and, until the arrival of the Head of (full department name)/Captain from Central Command, ensure order and management of the department, as well as the safekeeping of valuable items and equipment entrusted to me.
-
-    Upon the arrival of the Head of the department/Captain from Central Command, I undertake to return elevated access, valuable items, and equipment.
+    Я, (повне ім'я), на посаді (повна назва посади), прошу затвердити моє призначення виконувачем обов'язків керівника (повна назва відділу)/капітана.
+    Після вступу на посаду зобов'язуюсь дотримуватись Стандартних робочих процедур і до прибуття керівника (повна назва відділу)/капітана з Центрального командування забезпечувати порядок та управління відділом, а також збереження довірених мені цінностей та обладнання.
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-application-employment =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                        JOB APPLICATION
+    ЗАЯВА ПРО ПРАЦЕВЛАШТУВАННЯ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the current position of (full job title), request to be appointed as an employee of (department name) in the position of (full job title).
-    I undertake to follow the department's Standard Operating Procedures. I undertake to return the department's work equipment and gear upon transfer.
+    Я, (повне ім'я), на посаді (повна назва посади), прошу призначити мене працівником відділу (назва відділу) на посаду (повна назва посади).
+    Зобов'язуюсь дотримуватись Стандартних робочих процедур відділу. Зобов'язуюсь повернути робоче обладнання та спорядження відділу під час переведення.
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-letter-resignation =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                        RESIGNATION LETTER
+    ЗАЯВА ПРО ЗВІЛЬНЕННЯ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the current position of (full job title), want to resign from the department (department name) for the reason (reason).
-    I undertake to pay the fine stipulated by the terms of the termination of the fixed-term/permanent contract, at the Central Command station.
+    Я, (повне ім'я), на посаді (повна назва посади), хочу звільнитися з відділу (назва відділу) з причини (причина).
+    Зобов'язуюсь сплатити штраф, передбачений умовами розірвання строкового або безстрокового договору, на станції «Центральне командування».
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-application-access =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                    REQUEST FOR ACCESS
+    ЗАЯВА ПРО ДОСТУП
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of (full job title), request the following accesses:
-
-    Reason for obtaining elevated access:
-
+    Я, (повне ім'я), на посаді (повна назва посади), прошу надати такий доступ:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-application-equipment =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                    REQUEST FOR EQUIPMENT ACQUISITION
+    ЗАЯВА ПРО ОТРИМАННЯ ОБЛАДНАННЯ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of (full job title), request the issuance of the following department equipment (department name)/personal equipment:
-
-    Reason for obtaining equipment:
-
+    Я, (повне ім'я), на посаді (повна назва посади), прошу видати таке обладнання відділу (назва відділу)/особисте обладнання:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-appeal =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                            ADDRESS
+    ЗВЕРНЕННЯ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of (full job title), request the consideration of (full name), in the position of (full job title), for my address.
-    Content of the address:
-
-    Reasons for writing it:
-
+    Я, (повне ім'я), на посаді (повна назва посади), прошу розглянути звернення (повне ім'я) на посаді (повна назва посади) щодо мене.
+    Зміст звернення:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-evacuation-shuttle-request =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                    REQUEST FOR EVACUATION SHUTTLE
+    ЗАПИТ ПРО ЕВАКУАЦІЙНИЙ ШАТЛ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    Dear Central Command! I, (full name), in the position of (full job title), request the initiation of evacuation protocols and the dispatch of an evacuation shuttle, having decided to end the shift.
-    Reason for ending the shift:
-
+    Шановне Центральне командування! Я, (повне ім'я), на посаді (повна назва посади), прошу запустити протоколи евакуації та вислати евакуаційний шатл, бо вирішив завершити зміну.
+    Причина завершення зміни:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-shuttle-registration-request =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                        REQUEST FOR SHUTTLE REGISTRATION
+    ЗАПИТ ПРО РЕЄСТРАЦІЮ ШАТЛА
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of (full job title), request the registration of the shuttle in the NanoTrasen system for identification.
-    Shuttle dimensions:
-
-    Shuttle class:
-
-    Responsible for construction:
-
-    Requested name:
-
+    Я, (повне ім'я), на посаді (повна назва посади), прошу зареєструвати шатл у системі NanoTrasen для ідентифікації.
+    Розміри шатла:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-request-call-members-central-committee-dso =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                    REQUEST FOR CALLING MEMBERS OF THE CENTRAL COMMITTEE
+    ЗАПИТ ПРО ВИКЛИК ЧЛЕНІВ ЦЕНТРАЛЬНОГО КОМІТЕТУ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of (full job title), request the consideration for calling to the station:
-
-    Reason for the call:
-
+    Я, (повне ім'я), на посаді (повна назва посади), прошу розглянути виклик на станцію:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-request-to-establish-threat-level =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                    REQUEST FOR THREAT LEVEL ASSESSMENT
+    ЗАПИТ ПРО ВСТАНОВЛЕННЯ РІВНЯ ЗАГРОЗИ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of (full job title), request the consideration for the establishment of a threat level at the station:
-
-    Reason for code establishment:
-
+    Я, (повне ім'я), на посаді (повна назва посади), прошу розглянути встановлення на станції рівня загрози:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-request-change-salary =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-            REQUEST FOR SALARY CHANGE
+    ЗАПИТ ПРО ЗМІНУ ЗАРПЛАТИ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of (full job title), request the consideration for an increase/decrease in salary by (amount or percentage) for the employee (full name) in the position of (full job title)/department (department name)/current shift.
-    Reason for the increase/decrease in salary:
-
+    Я, (повне ім'я), на посаді (повна назва посади), прошу розглянути підвищення або зниження зарплати на (сума або відсоток) для працівника (повне ім'я) на посаді (повна назва посади)/відділу (назва відділу)/поточної зміни.
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-request-for-non-listed-employment =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-            REQUEST FOR NON-STANDARD EMPLOYMENT
+    ЗАПИТ ПРО НЕСТАНДАРТНЕ ПРАЦЕВЛАШТУВАННЯ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of (full job title), request the consideration for the employment of (full name) in the current shift for a non-standard position.
-    Full job title:
-
-    Responsible head or staff for the employee:
-
-    Duties to be performed in the position:
-
-    Accesses granted to the employee:
-
-    Reason for employment:
-
+    Я, (повне ім'я), на посаді (повна назва посади), прошу розглянути працевлаштування (повне ім'я) у поточній зміні на нестандартну посаду.
+    Повна назва посади:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-request-for-promotion =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                REQUEST FOR PROMOTION
+    ЗАПИТ ПРО ПІДВИЩЕННЯ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of (full job title), request the consideration for the promotion of (full name), in the position of (full job title), according to the command hierarchy. The employee has obtained the necessary qualifications for this job.
-    Requested position:
-
-    Responsible head or staff for the employee:
-
-    Reason for the promotion:
-
+    Я, (повне ім'я), на посаді (повна назва посади), прошу розглянути підвищення (повне ім'я) на посаді (повна назва посади) згідно з ієрархією командування. Працівник має потрібну кваліфікацію для цієї роботи.
+    Бажана посада:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-request-documents =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-            REQUEST FOR DOCUMENT PROVISION
+    ЗАПИТ ПРО НАДАННЯ ДОКУМЕНТІВ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of Internal Affairs Agent, request the provision of a copy/original of the documents for verification of compliance with Corporate Law:
-
+    Я, (повне ім'я), на посаді агента внутрішніх справ, прошу надати копію або оригінал документів для перевірки дотримання Корпоративного закону:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-request-euthanasia =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                    REQUEST FOR EUTHANASIA
+    ЗАПИТ ПРО ЕВТАНАЗІЮ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the capacity of (full job title), request the assistance of the medical department in euthanizing as a medical treatment for the reason of (specify reason for request). I am familiar with the consequences of this decision and the medical staff has determined that this decision is rational and humane. I have no complaints about the medical department in their adherence to euthanasia protocols.
-    At the end of the procedure, please dispose of the body by (method of disposal) if possible.
+    Я, (повне ім'я), на посаді (повна назва посади), прошу допомоги медичного відділу в евтаназії як медичному лікуванні з причини (вкажіть причину запиту). Я знаю про наслідки цього рішення, і медичний персонал визначив, що рішення розумне та гуманне. Я не маю претензій до медичного відділу щодо дотримання протоколів евтаназії.
+    Після завершення процедури прошу, за можливості, утилізувати тіло способом (спосіб утилізації).
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-request-construction-work =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-        REQUEST FOR CONSTRUCTION WORK
+    ЗАПИТ ПРО БУДІВЕЛЬНІ РОБОТИ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of (full job title), request the construction work in (department or object name) for the reason (reason for the request).
-    List of construction works:
-
+    Я, (повне ім'я), на посаді (повна назва посади), прошу виконати будівельні роботи в (назва відділу або об'єкта) з причини (причина запиту).
+    Перелік будівельних робіт:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-request-modernization =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                REQUEST FOR MODERNIZATION
+    ЗАПИТ ПРО МОДЕРНІЗАЦІЮ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of (full job title), request the modernization of the equipment in (department or object name) for the reason (reason for the request).
-    List of modernizations:
-
+    Я, (повне ім'я), на посаді (повна назва посади), прошу модернізувати обладнання в (назва відділу або об'єкта) з причини (причина запиту).
+    Перелік модернізацій:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-complaint-violation-labor-rules =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-            COMPLAINT ABOUT LABOR ORDER VIOLATION
+    СКАРГА ПРО ПОРУШЕННЯ ТРУДОВОГО ПОРЯДКУ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of (full job title), believe that during the work of the department (department name), the following violations were committed:
-
-    I request an internal investigation into these violations.
+    Я, (повне ім'я), на посаді (повна назва посади), вважаю, що під час роботи відділу (назва відділу) було вчинено такі порушення:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-complaint-offense =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                        COMPLAINT ABOUT VIOLATION OF LAW
+    СКАРГА ПРО ПОРУШЕННЯ ЗАКОНУ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of (full job title), believe that (full name), in the position of (full job title), violated the Corporate Law because (reason).
-    What happened from my point of view:
-
+    Я, (повне ім'я), на посаді (повна назва посади), вважаю, що (повне ім'я) на посаді (повна назва посади) порушив Корпоративний закон, бо (причина).
+    Що сталося з мого погляду:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-permission-equipment =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-        PERMISSION FOR USE OF EQUIPMENT
+    ДОЗВІЛ НА ВИКОРИСТАННЯ ОБЛАДНАННЯ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of head of the department (full name of the department), authorize (full name), in the position of (full job title), to use the following work equipment of the department:
-
+    Я, (повне ім'я), на посаді керівника відділу (повна назва відділу), дозволяю (повне ім'я) на посаді (повна назва посади) використовувати таке робоче обладнання відділу:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-permission-to-travel-in-case-of-threat=
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-            PERMISSION FOR MOVEMENT IN CASE OF THREAT
+    ДОЗВІЛ НА ПЕРЕСУВАННЯ ПІД ЧАС ЗАГРОЗИ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of (full job title), authorize the employee (full name), in the position of (full job title), to move around the station to perform their work duties.
-    Threat code levels for which this permission is given:
-
-    Authorized parts of the station for the employee's presence (you can specify the entire station):
-
+    Я, (повне ім'я), на посаді (повна назва посади), дозволяю працівнику (повне ім'я) на посаді (повна назва посади) пересуватися станцією для виконання робочих обов'язків.
+    Рівні коду загрози, для яких надано цей дозвіл:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-search-permission =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                        PERMISSION FOR SEARCH
+    ДОЗВІЛ НА ОБШУК
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of (full job title), authorize the search of (full name)/(full name of the department), in the position of (full job title).
-    Reason for the search:
-
+    Я, (повне ім'я), на посаді (повна назва посади), дозволяю обшук (повне ім'я)/(повна назва відділу) на посаді (повна назва посади).
+    Причина обшуку:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-permission-to-carry-weapons =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                    PERMISSION FOR WEAPON CARRYING
+    ДОЗВІЛ НА НОСІННЯ ЗБРОЇ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of (full job title), authorize (full name), in the position of (full job title), to carry a weapon as long as it is used for its intended purpose. In case of violation, the permission is revoked and the weapon is confiscated by the Security Service.
-    Weapon and type of ammunition:
-
-    Method of obtaining the weapon and ammunition:
-
-    Reason for issuing the permission:
-
+    Я, (повне ім'я), на посаді (повна назва посади), дозволяю (повне ім'я) на посаді (повна назва посади) носити зброю, якщо її використовують за призначенням. У разі порушення дозвіл відкликають, а зброю вилучає Служба безпеки.
+    Зброя та тип боєприпасів:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-prescription-drug-authorization =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                PERMISSION FOR PRESCRIPTION MEDICATION
+    ДОЗВІЛ НА РЕЦЕПТУРНІ ЛІКИ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of (full job title), authorize the storage and use of the prescription medication or narcotic "(full name of the substance)" for the patient (full name), in the position of (full job title).
-    Diagnosed condition:
-
-    Reason for prescribing the medication:
-
+    Я, (повне ім'я), на посаді (повна назва посади), дозволяю зберігання та використання рецептурних ліків або наркотику «(повна назва речовини)» для пацієнта (повне ім'я) на посаді (повна назва посади).
+    Діагноз:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-permission-dispose-body =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                    PERMISSION FOR BODY DISPOSAL
+    ДОЗВІЛ НА УТИЛІЗАЦІЮ ТІЛА
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of (full job title), authorize the disposal of the body of (full name), in the position of (full job title) due to the impossibility of its resuscitation and cloning.
-    Method of disposal:
-
+    Я, (повне ім'я), на посаді (повна назва посади), дозволяю утилізацію тіла (повне ім'я) на посаді (повна назва посади) через неможливість реанімації та клонування.
+    Спосіб утилізації:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-construction-permit =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                        PERMISSION FOR CONSTRUCTION
+    ДОЗВІЛ НА БУДІВНИЦТВО
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of (full job title), authorize (full name), in the position of (full job title), to carry out the reconfiguration of part of the station (indication of the reconfiguration location) for the reason (reason for reconfiguration).
-    Agreed scope of reconfiguration:
-
+    Я, (повне ім'я), на посаді (повна назва посади), дозволяю (повне ім'я) на посаді (повна назва посади) перебудувати частину станції (місце перебудови) з причини (причина перебудови).
+    Погоджений обсяг перебудови:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-permission-to-extend-marriage =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                PERMISSION FOR MARRIAGE EXTENSION
+    ДОЗВІЛ НА РОЗШИРЕННЯ ШЛЮБУ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of (full job title), give my permission for the extension of the marriage contracted between:
-    (Full name), in the position of (full job title)
+    Я, (повне ім'я), на посаді (повна назва посади), даю дозвіл на розширення шлюбу, укладеного між:
+    (Повне ім'я) на посаді (повна назва посади)
     ⠀...
-    (Full name), in the position of (full job title)
-    For the inclusion of new spouses in this marriage:
-    (Full name), in the position of (full job title)
+    (Повне ім'я) на посаді (повна назва посади)
+    Для включення до цього шлюбу нових подружжів:
+    (Повне ім'я) на посаді (повна назва посади)
     ⠀...
-    (Full name), in the position of (full job title)
+    (Повне ім'я) на посаді (повна назва посади)
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-order-dismissal =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                            ORDER FOR DISMISSAL
+    НАКАЗ ПРО ЗВІЛЬНЕННЯ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of (full job title), order the dismissal of the employee (full name) from the department (department name) in the position of (dismissed employee's full job title) for the reason:
-
+    Я, (повне ім'я), на посаді (повна назва посади), наказую звільнити працівника (повне ім'я) з відділу (назва відділу) з посади (повна назва посади звільненого) з причини:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-order-deprivation-access =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                        ORDER TO REVOKE ACCESS
+    НАКАЗ ПРО ПОЗБАВЛЕННЯ ДОСТУПУ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of (full job title), order to revoke the following access from the employee (full name) in the position of (full job title):
-
+    Я, (повне ім'я), на посаді (повна назва посади), наказую позбавити працівника (повне ім'я) на посаді (повна назва посади) такого доступу:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-order-encouragement =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                            ORDER FOR ENCOURAGEMENT
+    НАКАЗ ПРО ЗАОХОЧЕННЯ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of (full job title) award (full name), in the position of (awardee's full job title), with a medal/certificate/memento/prize in the amount of (prize amount) for the following merits:
-
+    Я, (повне ім'я), на посаді (повна назва посади) нагороджую (повне ім'я) на посаді (повна назва посади нагородженого) медаллю, грамотою, пам'ятним знаком або премією в розмірі (сума премії) за такі заслуги:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-order-parole-prisoner =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                    ORDER FOR PRISONER PAROLE
+    НАКАЗ ПРО ДОСТРОКОВЕ ЗВІЛЬНЕННЯ В'ЯЗНЯ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of (full job title), authorize the release of the prisoner (full name) to the brig/permanent brig. After the issuance of the parole, the prisoner will be assigned a civilian profession with mandatory work until the end of the shift.
-    Assigned profession:
+    Я, (повне ім'я), на посаді (повна назва посади), дозволяю звільнити в'язня (повне ім'я) до бригу або постійного бригу. Після дострокового звільнення в'язню призначать цивільну професію з обов'язковою роботою до кінця зміни.
+    Призначена професія:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-order-recognizing-sentience-creature =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-            ORDER OF RECOGNITION OF SENTIENCE OF A CREATURE
+    НАКАЗ ПРО ВИЗНАННЯ РОЗУМНОСТІ ІСТОТИ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    During the testing of the creature, signs of higher brain activity and intelligence of this creature were identified, its ability to think, learn, understand morality, and the presence of common sense in actions. Thus, I, (full name), in the position of (full job title), based on the principles of equality of rights of all sentient beings established by the OPRS, recognize this creature as sentient.
-    Appearance of the creature:
-
-    Assigned full name of the creature:
-
-    Creature accepted/not accepted as a passenger of the station until the end of the shift.
+    Під час перевірки істоти було виявлено ознаки вищої мозкової активності та розуму цієї істоти, її здатність мислити, вчитися, розуміти мораль і діяти розсудливо. Тому я, (повне ім'я), на посаді (повна назва посади), керуючись принципами рівності прав усіх розумних істот, встановленими ОПРС, визнаю цю істоту розумною.
+    Зовнішній вигляд істоти:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-order-medical-intervention =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-    ORDER FOR MEDICAL INTERVENTION
+    НАКАЗ ПРО МЕДИЧНЕ ВТРУЧАННЯ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of (full job title), order the medical intervention for the purpose of (description of the purpose of the medical intervention), in relation to (full name) in the position of (full job title).
-    Basis for the operation:
-
+    Я, (повне ім'я), на посаді (повна назва посади), наказую медичне втручання з метою (опис мети втручання) щодо (повне ім'я) на посаді (повна назва посади).
+    Підстава для операції:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-product-manufacturing-order =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                    ORDER FOR PRODUCT MANUFACTURING
+    ЗАМОВЛЕННЯ НА ВИГОТОВЛЕННЯ ПРОДУКЦІЇ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of (full job title), request the department (department name) to manufacture the product.
-    List of required products:
-
-    Reason for the order:
-
+    Я, (повне ім'я), на посаді (повна назва посади), прошу відділ (назва відділу) виготовити продукцію.
+    Перелік потрібної продукції:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-order-purchase-resources-equipment =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color] [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color] [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-            ORDER FOR THE PURCHASE OF RESOURCES AND EQUIPMENT
+    ЗАМОВЛЕННЯ НА ЗАКУПІВЛЮ РЕСУРСІВ І ОБЛАДНАННЯ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    List of items to order:
-
-    Delivery location:
-
-    Reason:
-
+    Перелік предметів для замовлення:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-ordering-special-equipment =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                    ORDER FOR SPECIAL EQUIPMENT
+    ЗАМОВЛЕННЯ СПЕЦІАЛЬНОГО ОБЛАДНАННЯ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of (full job title), request special equipment for the station from Central Command.
-    List of requested equipment:
-
-    Reason for request:
-
+    Я, (повне ім'я), на посаді (повна назва посади), прошу спеціальне обладнання для станції в Центрального командування.
+    Перелік запитаного обладнання:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-order-purchase-weapons =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                    ORDER FOR WEAPONS PURCHASE
+    ЗАМОВЛЕННЯ НА ЗАКУПІВЛЮ ЗБРОЇ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the capacity of (full job title), am ordering combat arms and/or combat equipment through the Supply Department.
-    Reason for order:
-
+    Я, (повне ім'я), на посаді (повна назва посади), замовляю бойову зброю та бойове спорядження через відділ постачання.
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-certificate =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                                        CERTIFICATE OF HONOR
+    ПОЧЕСНА ГРАМОТА
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    (Full name), in the position of (full job title), is awarded a certificate of honor for the following merits:
-
+    (Повне ім'я) на посаді (повна назва посади) нагороджується почесною грамотою за такі заслуги:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-certificate-advanced-training =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-    CERTIFICATE OF PROFESSIONAL DEVELOPMENT
+    СВІДОЦТВО ПРО ПІДВИЩЕННЯ КВАЛІФІКАЦІЇ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of head of the department (full name of the department), certify that the employee (full name), in the position of (employee's position), has successfully completed the educational course "(course name)" and has been certified.
+    Я, (повне ім'я), на посаді керівника відділу (повна назва відділу), засвідчую, що працівник (повне ім'я) на посаді (посада працівника) успішно завершив навчальний курс «(назва курсу)» і отримав сертифікат.
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-certificate-offense =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                CERTIFICATE OF OFFENSE
+    ПРОТОКОЛ ПРО ПРАВОПОРУШЕННЯ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of (full job title), testify to the offenses/I personally confess to committing the offenses provided for in the articles:
-    (list of articles)
-    Regarding this incident, I can explain the following.
-    Place of the crime:
-    Motives for committing the crime:
-    Against whom the crime was committed:
-    Nature and extent of the harm caused by the crime:
-    Accomplices in the crime:
-    Full chronology of events:
-
+    Я, (повне ім'я), на посаді (повна назва посади), засвідчую правопорушення або особисто зізнаюся у вчиненні правопорушень, передбачених статтями:
+    (перелік статей)
+    Щодо цього випадку можу пояснити таке.
+    Місце злочину:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-death-certificate =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                            DEATH CERTIFICATE
+    СВІДОЦТВО ПРО СМЕРТЬ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    Full name of the deceased:
-    Position of the deceased:
-    Race:
-    Gender:
-    Cause of death:
-    Possibility of resuscitation or cloning:
-
+    Повне ім'я померлого:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-marriage-certificate =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                MARRIAGE CERTIFICATE
+    СВІДОЦТВО ПРО ШЛЮБ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of (full job title), officiate the marriage between:
-    (Full name), in the position of (full job title)
+    Я, (повне ім'я), на посаді (повна назва посади), одружую:
+    (Повне ім'я) на посаді (повна назва посади)
     ⠀...
-    (Full name), in the position of (full job title)
-    After the marriage, the following full names were assigned to the newlyweds:
-
+    (Повне ім'я) на посаді (повна назва посади)
+    Після шлюбу молодятам присвоєно такі повні імена:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-divorce-certificate =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                DIVORCE CERTIFICATE
+    СВІДОЦТВО ПРО РОЗЛУЧЕННЯ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of (full job title), dissolve the marriage between:
-    (Full name), in the position of (full job title)
+    Я, (повне ім'я), на посаді (повна назва посади), розриваю шлюб між:
+    (Повне ім'я) на посаді (повна назва посади)
     ⠀...
-    (Full name), in the position of (full job title)
-    After the dissolution of marriage, the following full names were assigned to the former spouses:
-
-    The division of property was carried out as follows:
-
+    (Повне ім'я) на посаді (повна назва посади)
+    Після розлучення колишньому подружжю присвоєно такі повні імена:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-closing-indictment =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                        INDICTMENT
+    ОБВИНУВАЛЬНИЙ ВИСНОВОК
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of (full job title), authorize the arrest of (full name), in the position of (full job title) on suspicion of committing the following offenses:
-
-    During the preliminary investigation, evidence was found indicating the commission of the offense by this person.
-    Direct evidence:
-
-    Indirect evidence:
-
+    Я, (повне ім'я), на посаді (повна назва посади), дозволяю арешт (повне ім'я) на посаді (повна назва посади) за підозрою у вчиненні таких правопорушень:
+    Під час попереднього розслідування знайдено докази, що вказують на вчинення правопорушення цією особою.
+    Прямі докази:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-sentence =
         ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-        ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+        ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
         ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-        ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+        ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
         ⠀[color=#1b487e]░░░░██░░░████░███[/color]
-        =============================================
-                                        VERDICT
-        =============================================
-        Time from the start of the shift and date:
-        Document author:
-        Author's position:
+    =============================================
+    ВИРОК
+    =============================================
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-        I, (full name), in the position of (full job title), render a verdict according to the authority vested in me regarding (full name), in the position of (full job title).
-        This person has violated the following articles of Corporate Law:
-        (list of articles)
-        Taking into account all mitigating and aggravating circumstances, the legal punishment for this person is as follows:
-        (summary term, life imprisonment, or death sentence)
-        Administrative punishment:
-        (demotion, dismissal)
-        The period of detention begins from: (start time of detention)
-        =============================================
-                                    ⠀          [italic]Place for seals[/italic]
+    Я, (повне ім'я), на посаді (повна назва посади), виношу вирок згідно з наданими мені повноваженнями щодо (повне ім'я) на посаді (повна назва посади).
+    Ця особа порушила такі статті Корпоративного закону:
+    (перелік статей)
+    З огляду на всі пом'якшувальні та обтяжувальні обставини, законне покарання для цієї особи таке:
+    (строк ув'язнення, довічне ув'язнення або смертна кара)
+    Адміністративне покарання:
+    (зниження на посаді, звільнення)
+    Термін утримання починається з: (час початку утримання)
+    =============================================
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-judgment =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                    JUDICIAL DECISION
+    СУДОВЕ РІШЕННЯ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of (full job title), make a decision on the legal proceedings against (full name), in the position of (full job title).
-    Alleged violations:
-
-    Decision of the Security Service verdict:
-
-    Time spent in detention prior to legal proceedings:
-
-    This person violated the following articles of Corporate Law:
-    (list of articles)
-    Taking into account all mitigating and aggravating circumstances, the legal punishment for this person is presented as follows:
-    (summary term, life imprisonment, or death sentence)
-    Administrative punishment:
-    (demotion, dismissal)
-    The period of detention begins from:
-    (start time of detention)
-    My decision is justified by (the fact that):
-
+    Я, (повне ім'я), на посаді (повна назва посади), ухвалюю рішення щодо судового провадження проти (повне ім'я) на посаді (повна назва посади).
+    Передбачувані порушення:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-statement-health =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-                    HEALTH CONDITION CONCLUSION
+    ВИСНОВОК ПРО СТАН ЗДОРОВ'Я
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    The patient (full name), in the position of (full job title), was referred for a medical examination due to (reason for examination). A complete examination of the patient was carried out, and the necessary studies and tests were conducted.
-    Composition of the medical commission:
-    (Doctor's full name, full job title or specialization)
-    Patient's condition upon admission:
-
-    Diagnosis:
-
-    Patient's psychological condition:
-
-    Treatment provided during hospitalization:
-
+    Пацієнта (повне ім'я) на посаді (повна назва посади) направлено на медичний огляд з причини (причина огляду). Проведено повний огляд пацієнта, виконано потрібні дослідження та аналізи.
+    Склад медичної комісії:
+    (Повне ім'я лікаря, повна назва посади або спеціалізація)
+    Стан пацієнта під час прийняття:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-decision-to-start-trial =
     ⠀[color=#1b487e]███░███░░░░██░░░░[/color]
-    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Document template[/head]
+    ⠀[color=#1b487e]░██░████░░░██░░░░[/color]      [head=3]Шаблон документа[/head]
     ⠀[color=#1b487e]░░█░██░██░░██░█░░[/color]               [head=3]NanoTrasen[/head]
-    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Station XX-000 NT[/bold]
+    ⠀[color=#1b487e]░░░░██░░██░██░██░[/color]           [bold]Станція XX-000 NT[/bold]
     ⠀[color=#1b487e]░░░░██░░░████░███[/color]
     =============================================
-            DECISION ON THE START OF A LEGAL PROCEEDING
+    РІШЕННЯ ПРО ПОЧАТОК СУДОВОГО ПРОВАДЖЕННЯ
     =============================================
-    Time from the start of the shift and date:
-    Document author:
-    Author's position:
+    Час від початку зміни та дата:
+    Автор документа:
+    Посада автора:
 
-    I, (full name), in the position of (full job title), report the beginning of a legal proceeding for the case of (full name) due to the complexity and ambiguity of the case.
-    Alleged violations:
-
+    Я, (повне ім'я), на посаді (повна назва посади), повідомляю про початок судового провадження у справі (повне ім'я) через складність і неоднозначність справи.
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-error-loading-form-header =
     ⠀[color=#B50F1D] ███░██████░███[/color]
-    ⠀[color=#B50F1D] █░░░██░░░░░░░█[/color]    [head=3]Document template[/head]
+    ⠀[color=#B50F1D] █░░░██░░░░░░░█[/color]    [head=3]Шаблон документа[/head]
     ⠀[color=#B50F1D] █░░░░████░░░░█[/color]             [head=3]Syndicate[/head]
-    ⠀[color=#B50F1D] █░░░░░░░██░░░█[/color]       [bold]Station XX-000 SY[/bold]
+    ⠀[color=#B50F1D] █░░░░░░░██░░░█[/color]       [bold]Станція XX-000 SY[/bold]
     ⠀[color=#B50F1D] ███░██████░███[/color]
     =============================================
-                        DOCUMENT TITLE
+    НАЗВА ДОКУМЕНТА
     =============================================
-    Time from the start of the shift and date:
-    Agent callsign:
+    Час від початку зміни та дата:
+    Позивний агента:
 
-    Full content of the document with all necessary information and description
+    Повний зміст документа з усією потрібною інформацією та описом
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-notice-of-liquidation =
     ⠀[color=#B50F1D] ███░██████░███[/color]
-    ⠀[color=#B50F1D] █░░░██░░░░░░░█[/color]    [head=3]Document template[/head]
+    ⠀[color=#B50F1D] █░░░██░░░░░░░█[/color]    [head=3]Шаблон документа[/head]
     ⠀[color=#B50F1D] █░░░░████░░░░█[/color]             [head=3]Syndicate[/head]
-    ⠀[color=#B50F1D] █░░░░░░░██░░░█[/color]       [bold]Station XX-000 SY[/bold]
+    ⠀[color=#B50F1D] █░░░░░░░██░░░█[/color]       [bold]Станція XX-000 SY[/bold]
     ⠀[color=#B50F1D] ███░██████░███[/color]
     =============================================
-                        NOTICE OF LIQUIDATION
+    ПОВІДОМЛЕННЯ ПРО ЛІКВІДАЦІЮ
     =============================================
-    Time from the start of the shift and date:
-    Agent callsign:
+    Час від початку зміни та дата:
+    Позивний агента:
 
-    Dear (full name), in the position of (full job title)! The Syndicate leadership has decided on your immediate liquidation during this shift. Please prepare your will in advance and send it to the Medical Department of the station. The destruction of your body will be carried out by the Syndicate forces.
-    Reason for liquidation:
-
+    Шановний (повне ім'я) на посаді (повна назва посади)! Керівництво Синдикату вирішило негайно ліквідувати вас під час цієї зміни. Просимо заздалегідь підготувати заповіт і надіслати його до медичного відділу станції. Знищення вашого тіла виконають сили Синдикату.
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-business-deal =
     ⠀[color=#B50F1D] ███░██████░███[/color]
-    ⠀[color=#B50F1D] █░░░██░░░░░░░█[/color]    [head=3]Document template[/head]
+    ⠀[color=#B50F1D] █░░░██░░░░░░░█[/color]    [head=3]Шаблон документа[/head]
     ⠀[color=#B50F1D] █░░░░████░░░░█[/color]             [head=3]Syndicate[/head]
-    ⠀[color=#B50F1D] █░░░░░░░██░░░█[/color]       [bold]Station XX-000 SY[/bold]
+    ⠀[color=#B50F1D] █░░░░░░░██░░░█[/color]       [bold]Станція XX-000 SY[/bold]
     ⠀[color=#B50F1D] ███░██████░███[/color]
     =============================================
-                                BUSINESS DEAL
+    ДІЛОВА УГОДА
     =============================================
-    Time from the start of the shift and date:
-    Agent callsign:
+    Час від початку зміни та дата:
+    Позивний агента:
 
-    The Syndicate kindly proposes to conclude a deal between the station and the agent (agent callsign). On the part of the station, it is necessary:
-
-    Reason for fulfilling the terms of the deal:
-
+    Синдикат ласкаво пропонує укласти угоду між станцією та агентом (позивний агента). З боку станції потрібно:
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-note-beginning-military-actions =
     ⠀[color=#B50F1D] ███░██████░███[/color]
-    ⠀[color=#B50F1D] █░░░██░░░░░░░█[/color]    [head=3]Document template[/head]
+    ⠀[color=#B50F1D] █░░░██░░░░░░░█[/color]    [head=3]Шаблон документа[/head]
     ⠀[color=#B50F1D] █░░░░████░░░░█[/color]             [head=3]Syndicate[/head]
-    ⠀[color=#B50F1D] █░░░░░░░██░░░█[/color]       [bold]Station XX-000 SY[/bold]
+    ⠀[color=#B50F1D] █░░░░░░░██░░░█[/color]       [bold]Станція XX-000 SY[/bold]
     ⠀[color=#B50F1D] ███░██████░███[/color]
     =============================================
-                    NOTE ON THE START OF MILITARY ACTIONS
+    ЗАПИСКА ПРО ПОЧАТОК ВОЄННИХ ДІЙ
     =============================================
-    Time from the start of the shift and date:
-    Agent callsign:
+    Час від початку зміни та дата:
+    Позивний агента:
 
-    Disrespectful corporate rats of NanoTrasen! The Syndicate officially declares the start of military actions against you, as well as the beginning of an operation for your extermination.
-    Reason for the note:
-
+    Неповажні корпоративні щури NanoTrasen! Синдикат офіційно оголошує початок воєнних дій проти вас, а також початок операції з вашого знищення.
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]
 doc-text-printer-report-accomplishment-goals =
     ⠀[color=#B50F1D] ███░██████░███[/color]
-    ⠀[color=#B50F1D] █░░░██░░░░░░░█[/color]    [head=3]Document template[/head]
+    ⠀[color=#B50F1D] █░░░██░░░░░░░█[/color]    [head=3]Шаблон документа[/head]
     ⠀[color=#B50F1D] █░░░░████░░░░█[/color]             [head=3]Syndicate[/head]
-    ⠀[color=#B50F1D] █░░░░░░░██░░░█[/color]       [bold]Station XX-000 SY[/bold]
+    ⠀[color=#B50F1D] █░░░░░░░██░░░█[/color]       [bold]Станція XX-000 SY[/bold]
     ⠀[color=#B50F1D] ███░██████░███[/color]
     =============================================
-                        PERFORMANCE REPORT
+    ЗВІТ ПРО ВИКОНАННЯ ЦІЛЕЙ
     =============================================
-    Time from the start of the shift and date:
-    Agent callsign:
+    Час від початку зміни та дата:
+    Позивний агента:
 
-    I, (agent callsign), have successfully completed the objectives assigned to me by the Syndicate leadership. Please accept the performance report.
-    Report:
-
+    Я, (позивний агента), успішно виконав завдання, призначені мені керівництвом Синдикату. Прошу прийняти звіт про виконання.
     =============================================
-                                ⠀          [italic]Place for seals[/italic]
+    ⠀          [italic]Місце для печаток[/italic]

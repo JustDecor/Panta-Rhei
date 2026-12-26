@@ -1,8 +1,8 @@
-selectable-set-engineering-voidsuit-name = Engineering Voidsuit
-selectable-set-engineering-voidsuit-desc = A lightweight version of the standard engineering hardsuits. Allows for faster response time, at the cost of most of the protective plating.
+selectable-set-engineering-voidsuit-name = Інженерний войдсьют
+selectable-set-engineering-voidsuit-desc = Полегшена версія стандартних інженерних важких скафандрів. Дає швидшу реакцію ціною більшості захисних пластин.
 
-selectable-set-engineering-hardsuit-name = Engineering Hardsuit
-selectable-set-engineering-hardsuit-desc = A standard engineering hardsuit that protects against hazardous, low pressure environments. Has radiation shielding.
+selectable-set-engineering-hardsuit-name = Інженерний важкий скафандр
+selectable-set-engineering-hardsuit-desc = Стандартний інженерний важкий скафандр, що захищає від небезпечних середовищ низького тиску. Має радіаційний захист.
 
-selectable-set-voidsuit-title = Voidsuit Selector
-selectable-set-voidsuit-description = With how fragile stations are, spacing is a possibility. Choose wisely.
+selectable-set-voidsuit-title = Вибір войдсьюта
+selectable-set-voidsuit-description = Станції тендітні, тож розгерметизація цілком можлива. Вибирайте мудро.

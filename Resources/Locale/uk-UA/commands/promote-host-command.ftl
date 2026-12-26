@@ -1,2 +1,2 @@
-﻿cmd-promotehost-desc = Grants client temporary full host admin privileges. Use this to bootstrap admins.
-cmd-promotehost-help = Usage promotehost <player>
+cmd-promotehost-desc = Дає клієнту тимчасові повні права хоста. Використовуйте для початкового призначення адміністраторів.
+cmd-promotehost-help = Використання: promotehost <player>

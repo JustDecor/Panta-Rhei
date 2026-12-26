@@ -1,32 +1,36 @@
-roles-antag-paradox-anomaly-name = Paradox Anomaly
-roles-antag-paradox-anomaly-objective = Replace your double, or befriend them.
+roles-antag-paradox-anomaly-name = Парадоксальна аномалія
+roles-antag-paradox-anomaly-objective = Замініть свого двійника або подружіться з ним.
 
-roles-antag-listening-post-name = Listening Post Operative
-roles-antag-listening-post-objective = Spy on the station to gather crucial intel for Syndicate High Command.
+roles-antag-listening-post-name = Оператор посту прослуховування
+roles-antag-listening-post-objective = Шпигуйте за станцією, щоб зібрати важливу інформацію для командування Синдикату.
 
-roles-antag-fugitive-name = Fugitive
-roles-antag-fugitive-objective = Stay on the run for your crimes.
+roles-antag-fugitive-name = Втікач
+roles-antag-fugitive-objective = Залишайтеся в бігу за свої злочини.
 
-roles-antag-syndicate-synthesis-name = Synthesis Specialist
-roles-antag-syndicate-synthesis-objective = Sell your finest chemicals.
+roles-antag-syndicate-synthesis-name = Спеціаліст з синтезу
+roles-antag-syndicate-synthesis-objective = Продавайте свої найкращі хімікати.
 
-roles-antag-syndicate-recruiter-name = Syndicate Recruiter
-roles-antag-syndicate-recruiter-objective = Find and recruit the best agents for the Syndicate.
+roles-antag-syndicate-recruiter-name = Вербувальник Синдикату
+roles-antag-syndicate-recruiter-objective = Знайдіть і завербуйте найкращих агентів для Синдикату.
 
-roles-antag-roboneuroticist-name = Syndicate Robo-Neuroticist
-roles-antag-roboneuroticist-objective = Conspiracy to Convert
+roles-antag-roboneuroticist-name = Робо-невротик Syndicate
+roles-antag-roboneuroticist-objective = Змова з метою конвертації
 
-roles-antag-nuclear-operative-corpsman-name = Nuclear operative corpsman
-roles-antag-nuclear-operative-corpsman-objective = The team's combat medic tasked with keeping everyone alive and kicking.
+roles-antag-nuclear-operative-corpsman-name = Санітар ядерного оперативця
+roles-antag-nuclear-operative-corpsman-objective = Бойовий медик команди, що тримає всіх живими.
 
-roles-antag-menace-skeleton-name = Menace Skeleton
-roles-antag-menace-skeleton-objective = Rattle 'Em
+roles-antag-menace-skeleton-name = Скелет-загроза
+roles-antag-menace-skeleton-objective = Тріщіть ними
 
-roles-antag-skia-name = Skia
-roles-antag-skia-objective = Rend souls from the living.
+roles-antag-skia-name = Скія
+roles-antag-skia-objective = Виривайте душі з живих.
 
-roles-antag-syndicate-armsdealer-name = Arms Dealer
-roles-antag-syndicate-armsdealer-objective = Sell your firearms and stay away from the law.
+roles-antag-syndicate-armsdealer-name = Торговець зброєю Синдикату
+roles-antag-syndicate-armsdealer-objective = Продавайте вогнепальну зброю і тримайтеся подалі від закону.
 
-roles-antag-asakim-name = Asakim
-roles-antag-asakim-objective = Serve the ancient directives of your ship's AI.
+roles-antag-asakim-name = Асакім
+roles-antag-asakim-objective = Служіть стародавнім директивам ШІ вашого корабля.
+
+roles-antag-hitman-name = Найманий убивця
+roles-antag-hitman-objective = Убийте ціль так, як цього бажає клієнт.
+roles-antag-ntagent-name = Агент внутрішніх справ

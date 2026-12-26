@@ -1,20 +1,22 @@
 command-description-inventory-getflags =
-    Gets all entities in slots on the piped inventory entity matching a certain slot flag.
+    Повертає всі сутності в слотах конвеєрної сутності інвентаря, які відповідають заданому прапорцю слота.
 command-description-inventory-getnamed =
-    Gets all entities in slots on the piped inventory entity matching a certain slot name.
+    Повертає всі сутності в слотах конвеєрної сутності інвентаря, які відповідають заданій назві слота.
 command-description-inventory-forceput =
-    Puts a given entity on the first piped entity that has a slot matching the given flag, deleting any item previously in that slot.
+    Кладе задану сутність у першу конвеєрну сутність із слотом, що відповідає заданому прапорцю, і видаляє будь-який предмет, який був у тому слоті.
 command-description-inventory-forcespawn =
-    Spawns a given prototype on the first piped entity that has a slot matching the given flag, deleting any item previously in that slot.
+    Створює заданий прототип у першій конвеєрній сутності зі слотом, що відповідає заданому прапорцю, і видаляє будь-який предмет, який був у тому слоті.
 command-description-inventory-put =
-    Puts a given entity on the first piped entity that has a slot matching the given flag, unequiping any item previously in that slot.
+    Кладе задану сутність у першу конвеєрну сутність із слотом, що відповідає заданому прапорцю, і знімає будь-який предмет, який був у тому слоті.
 command-description-inventory-spawn =
-    Spawns a given prototype on the first piped entity that has a slot matching the given flag, unequiping any item previously in that slot.
+    Створює заданий прототип у першій конвеєрній сутності зі слотом, що відповідає заданому прапорцю, і знімає будь-який предмет, який був у тому слоті.
 command-description-inventory-tryput =
-    Tries to put a given entity on the first piped entity that has a slot matching the given flag, failing if any item is in currently in that slot.
+    Намагається покласти задану сутність у першу конвеєрну сутність із слотом, що відповідає заданому прапорцю; не вдається, якщо в тому слоті вже є предмет.
 command-description-inventory-tryspawn =
-    Tries to spawn a given prototype on the first piped entity that has a slot matching the given flag, failing if any item is in currently in that slot.
+    Намагається створити заданий прототип у першій конвеєрній сутності зі слотом, що відповідає заданому прапорцю; не вдається, якщо в тому слоті вже є предмет.
 command-description-inventory-ensure =
-    Puts a given entity on the first piped entity that has a slot matching the given flag if none exists, passing through the UID of whatever is in the slot by the end.
+    Кладе задану сутність у першу конвеєрну сутність із слотом, що відповідає заданому прапорцю, якщо там нічого немає; в кінці передає далі UID того, що є в слоті.
 command-description-inventory-ensurespawn =
-    Spawns a given prototype on the first piped entity that has a slot matching the given flag if none exists, passing through the UID of whatever is in the slot by the end.
+    Створює заданий прототип у першій конвеєрній сутності зі слотом, що відповідає заданому прапорцю, якщо там нічого немає; в кінці передає далі UID того, що є в слоті.
+command-description-inventory-query =
+    Повертає сутності в слотах інвентаря конвеєрних сутностей і передає їх далі.
