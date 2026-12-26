@@ -111,7 +111,6 @@ phrase-drug = наркотик
 phrase-wall = стіна
 phrase-floor = підлога
 phrase-word = слово
-phrase-materials = матеріали
 
 ## Частини тіла
 phrase-arm = рука

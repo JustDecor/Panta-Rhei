@@ -293,13 +293,279 @@ paperwork-security-visitation-request =
     {"["}bold]Підпис відвідувача, що робить запит:[/bold]
     {"["}bold]Підпис ув'язненого:[/bold]
 
-paperwork-security-search-warrant = 
-paperwork-security-departmental-search-warrant = 
-paperwork-security-implant-search-warrant = 
-paperwork-security-warden-appointment = 
-paperwork-security-do-not-resuscitate = 
-paperwork-security-interrogation-authorization = 
-security-paperwork-stasis-order = 
-paperwork-security-visitation-form = 
+paperwork-security-search-warrant =
+    { paperwork-header-security }
+        {"["}mono] █ █ █▄█ ▄█▄ [/mono][/color][head=2]ОРДЕР НА ОБШУК[/head]
+    { paperwork-separator-security }
+    { paperwork-duplication-notice }
+        {"["}head=3]Розділ A[/head]
+        {"["}color=gray][italic]Якщо під час видачі цього ордера немає глави служби безпеки, вкажіть найвищого за званням офіцера служби безпеки на момент видачі ордера.[/italic][/color]
+        
+        {"["}bold]СЕКТОР:[/bold] Esin-14
+        {"["}bold]СТАНЦІЯ:[/bold]
+        {"["}bold]ЧАС ЗМІНИ:[/bold]
+        {"["}bold]ГЛАВА СЛУЖБИ БЕЗПЕКИ:[/bold]
+        {"["}bold]ГОЛОВНИЙ СУДДЯ:[/bold]
+        
+    { paperwork-separator-security }
+        {"["}head=3]Розділ B[/head]
+        
+        {"["}bold]ІМ'Я ПІДОЗРЮВАНОГО ДЛЯ ОБШУКУ:[/bold]
+        
+        {"["}bold]ПРИЧИНА ОБШУКУ:[/bold]
+        
+        {"["}bold]ПІДТВЕРДЖУВАЛЬНІ ДОКАЗИ:[/bold]
+        
+    { paperwork-separator-security }
+        {"["}head=3]Розділ C[/head]
+        {"["}color=gray][italic]Щоб цей ордер був дійсним, його має затвердити прокурор, або секретар, або головний суддя. Якщо нікого з них немає або є виняткові обставини, замість них може затвердити наглядач або глава служби безпеки.[/color][/italic]
+        
+        {"["}bold]ПІДПИС І ПЕЧАТКА ПРОКУРОРА:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА СЕКРЕТАРЯ:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА ГОЛОВНОГО СУДДІ:[/bold]
+    
+        {"["}italic]ДОДАТКОВІ ПІДПИСИ, ЯКЩО СУДОВОЇ СЛУЖБИ НЕМАЄ:[/italic]
+    
+        {"["}bold]ПІДПИС І ПЕЧАТКА ГЛАВИ СЛУЖБИ БЕЗПЕКИ:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА НАГЛЯДАЧА:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА КАПІТАНА:[/bold]
+    
+paperwork-security-departmental-search-warrant =
+    { paperwork-header-security }
+        {"["}mono] █ █ █▄█ ▄█▄ [/mono][/color][head=2]ВІДОМЧИЙ ОРДЕР НА ОБШУК[/head]
+    { paperwork-separator-security }
+    { paperwork-duplication-notice }
+        {"["}head=3]Розділ A[/head]
+        {"["}color=gray][italic]Якщо під час видачі цього ордера немає глави служби безпеки, вкажіть найвищого за званням офіцера служби безпеки на момент видачі ордера.[/italic][/color]
+        
+        {"["}bold]СЕКТОР:[/bold] Esin-14
+        {"["}bold]СТАНЦІЯ:[/bold] 
+        {"["}bold]ЧАС ЗМІНИ:[/bold]
+        {"["}bold]КАПІТАН:[/bold]
+        {"["}bold]ГЛАВА СЛУЖБИ БЕЗПЕКИ:[/bold]
+        {"["}bold]ГОЛОВНИЙ СУДДЯ:[/bold]
+        
+    { paperwork-separator-security }
+        {"["}head=3]Розділ B[/head]
+        
+        {"["}bold]НАЗВА ВІДОМСТВА ДЛЯ ОБШУКУ:[/bold]
+        
+        {"["}bold]ПРИЧИНА ОБШУКУ:[/bold]
+        
+        {"["}bold]ПІДТВЕРДЖУВАЛЬНІ ДОКАЗИ:[/bold]
+        
+    { paperwork-separator-security }
+        {"["}head=3]Розділ C[/head]
+        {"["}color=gray][italic]Щоб цей ордер був дійсним, його має затвердити головний суддя. Якщо головного судді немає, може затвердити секретар; за відсутності судової служби або капітана відомчий ордер на обшук може затвердити глава служби безпеки.[/color][/italic]
+
+        {"["}bold]ПІДПИС І ПЕЧАТКА ГОЛОВНОГО СУДДІ:[/bold]
+    
+        {"["}italic]ДОДАТКОВІ ПІДПИСИ, ЯКЩО ГОЛОВНОГО СУДДІ НЕМАЄ:[/italic]
+    
+        {"["}bold]ПІДПИС І ПЕЧАТКА СЕКРЕТАРЯ:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА ГЛАВИ СЛУЖБИ БЕЗПЕКИ:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА КАПІТАНА:[/bold]
+        
+paperwork-security-implant-search-warrant =
+    { paperwork-header-security }
+        {"["}mono] █ █ █▄█ ▄█▄ [/mono][/color][head=2]ОРДЕР НА ОБШУК ІМПЛАНТІВ[/head]
+    { paperwork-separator-security }
+    { paperwork-duplication-notice }
+        {"["}head=3]Розділ A[/head]
+        {"["}color=gray][italic]Якщо під час видачі цього ордера на обшук немає глави служби безпеки, вкажіть найвищого за званням офіцера служби безпеки на момент видачі ордера.[/italic][/color]
+        
+        {"["}bold]СЕКТОР:[/bold] Esin-14
+        {"["}bold]СТАНЦІЯ:[/bold] 
+        {"["}bold]ЧАС ЗМІНИ:[/bold]
+        {"["}bold]ГЛАВА СЛУЖБИ БЕЗПЕКИ:[/bold]
+        {"["}bold]ГОЛОВНИЙ ЛІКАР:[/bold]
+        
+    { paperwork-separator-security }
+        {"["}head=3]Розділ B[/head]
+        
+        {"["}bold]ІМ'Я ПІДОЗРЮВАНОГО ДЛЯ ОБШУКУ:[/bold]
+        
+        {"["}bold]ПРИЧИНА ОБШУКУ:[/bold]
+        
+        {"["}bold]ПІДТВЕРДЖУВАЛЬНІ ДОКАЗИ:[/bold]
+        
+    { paperwork-separator-security }
+        {"["}head=3]Розділ C[/head]
+        {"["}color=gray][italic]Щоб цей ордер був дійсним, його мають затвердити головний лікар і глава служби безпеки. Якщо головного лікаря немає, замість нього може затвердити капітан; замість капітана або головного лікаря затвердити може будь-який медик. Якщо глава служби безпеки недоступний, замість нього може затвердити наглядач.[/color][/italic]
+        
+        {"["}bold][color=OrangeRed]Цей ордер на обшук завжди потребує двох підписів, щоб бути дійсним.[/color][/bold]
+        
+        {"["}bold]ПІДПИС І ПЕЧАТКА ГОЛОВНОГО ЛІКАРЯ:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА ГЛАВИ СЛУЖБИ БЕЗПЕКИ:[/bold]
+    
+        {"["}italic]ДОДАТКОВІ ПІДПИСИ У РАЗІ ВІДСУТНОСТІ:[/italic]
+    
+        {"["}bold]ПІДПИС І ПЕЧАТКА КАПІТАНА:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА НАГЛЯДАЧА СЛУЖБИ БЕЗПЕКИ:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА МЕДИКА:[/bold]
+    
+paperwork-security-warden-appointment =
+    { paperwork-header-security }
+        {"["}mono] █ █ █▄█ ▄█▄ [/mono][/color][head=2]ПРИЗНАЧЕННЯ В.О. НАГЛЯДАЧА[/head]
+    { paperwork-separator-security }
+        {"["}head=3]Розділ A[/head]
+        
+        {"["}bold]СЕКТОР:[/bold] Esin-14
+        {"["}bold]СТАНЦІЯ:[/bold] 
+        {"["}bold]КАПІТАН:[/bold]
+        {"["}bold]ГЛАВА СЛУЖБИ БЕЗПЕКИ:[/bold]
+        
+    { paperwork-separator-security }
+        {"["}head=3]Розділ B[/head]
+        
+        {"["}bold]ОФІЦЕР, ПІДВИЩЕНИЙ ДО В.О. НАГЛЯДАЧА:[/bold]
+        
+        {"["}bold]ЧЛЕН КОМАНДУВАННЯ, ЩО ПІДВИЩУЄ:[/bold]
+        
+    { paperwork-separator-security }
+        {"["}head=3]Розділ C[/head]
+        {"["}color=gray][italic]Щоб це призначення було дійсним, його має затвердити капітан або глава служби безпеки.[/color][/italic]
+        
+        {"["}bold]ПІДПИС І ПЕЧАТКА КАПІТАНА:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА ГЛАВИ СЛУЖБИ БЕЗПЕКИ:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА В.О. НАГЛЯДАЧА:[/bold]
+        
+paperwork-security-do-not-resuscitate =
+    { paperwork-header-security }
+        {"["}mono] █ █ █▄█ ▄█▄ [/mono][/color][head=2]НАКАЗ ПРО НЕРЕАНІМАЦІЮ (СЛУЖБА БЕЗПЕКИ)[/head]
+    { paperwork-separator-security }
+        {"["}head=3]Розділ A[/head]
+        
+        {"["}bold]СЕКТОР:[/bold] Esin-14
+        {"["}bold]СТАНЦІЯ:[/bold] 
+        {"["}bold]КАПІТАН:[/bold]
+        {"["}bold]ГЛАВА СЛУЖБИ БЕЗПЕКИ:[/bold]
+        {"["}bold]ГОЛОВНИЙ ЛІКАР:[/bold]
+        
+    { paperwork-separator-security }
+        {"["}head=3]Розділ B[/head]
+        
+        {"["}bold]ОСОБА, ЩО ПІДПАДАЄ ПІД НАКАЗ ПРО НЕРЕАНІМАЦІЮ:[/bold]
+        
+        {"["}bold]ЧЛЕН КОМАНДУВАННЯ, ЩО ВИДАЄ:[/bold]
+        
+        {"["}bold]ПРИЧИНА НАКАЗУ:[/bold]
+        
+        {"["}color=gray][italic]Накази про нереанімацію можуть видавати лише капітан або глава служби безпеки. Накази про нереанімацію має затвердити головний лікар. Екстрені накази про нереанімацію може видати наглядач (або, за його відсутності, санітар) під час надзвичайної ситуації; такі екстрені накази має переглянути глава служби безпеки або капітан за першої можливості.[/color][/italic]
+    { paperwork-separator-security }
+        {"["}head=3]Розділ C[/head]
+        {"["}color=gray][italic]Щоб цей дозвіл був дійсним, його має затвердити глава служби безпеки або наглядач.[/color][/italic]
+        
+        {"["}bold]ПІДПИС І ПЕЧАТКА КАПІТАНА:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА ГЛАВИ СЛУЖБИ БЕЗПЕКИ:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА ГОЛОВНОГО ЛІКАРЯ:[/bold]
+        
+        {"["}italic]ДОДАТКОВІ ПІДПИСИ ДЛЯ ЕКСТРЕНИХ НАКАЗІВ ПРО НЕРЕАНІМАЦІЮ:[/italic]
+        {"["}bold]ПІДПИС І ПЕЧАТКА НАГЛЯДАЧА:[/bold]
+        {"["}bold]ПІДПИС САНІТАРА:[/bold]
+        
+paperwork-security-interrogation-authorization =
+    { paperwork-header-security }
+        {"["}mono] █ █ █▄█ ▄█▄ [/mono][/color][head=2]ДОЗВІЛ НА ДОПИТ[/head]
+    { paperwork-separator-security }
+        {"["}head=3]Розділ A[/head]
+        
+        {"["}bold]СЕКТОР:[/bold] Esin-14
+        {"["}bold]СТАНЦІЯ:[/bold] 
+        {"["}bold]ГЛАВА СЛУЖБИ БЕЗПЕКИ:[/bold]
+        {"["}bold]НАГЛЯДАЧ:[/bold]
+        
+    { paperwork-separator-security }
+        {"["}head=3]Розділ B[/head]
+        
+        {"["}bold]ІМ'Я ЗАСУДЖЕНОГО:[/bold]
+        
+        {"["}bold]ОФІЦЕР(И), ЩО ПРОВОДЯТЬ ДОПИТ:[/bold]
+        
+        {"["}bold]ПРИСУТНІ ПРЕДСТАВНИКИ ЮСТИЦІЇ (НЕОБОВ'ЯЗКОВО):[/bold]
+        
+        {"["}color=gray][italic]Під час допиту можуть бути присутні не більше трьох офіцерів служби безпеки. Допит не має тривати понад двадцять хвилин.[/color][/italic]
+    { paperwork-separator-security }
+        {"["}head=3]Розділ C[/head]
+        {"["}color=gray][italic]Щоб цей дозвіл був дійсним, його має затвердити глава служби безпеки або наглядач. Усі офіцери, що проводять допит, мають підписати цю форму.[/color][/italic]
+        
+        {"["}bold]ПІДПИС І ПЕЧАТКА ГЛАВИ СЛУЖБИ БЕЗПЕКИ:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА НАГЛЯДАЧА:[/bold]
+        {"["}bold]ПІДПИСИ ОФІЦЕР(ІВ), ЩО ПРОВОДЯТЬ ДОПИТ:[/bold]
+
+security-paperwork-stasis-order =
+    { paperwork-header-security }
+        {"["}mono] █ █ █▄█ ▄█▄ [/mono][/color][head=2]НАКАЗ ПРО СТАЗИС[/head]
+    { paperwork-separator-security }
+        {"["}head=3]Розділ A[/head]
+        
+        {"["}bold]СЕКТОР:[/bold] Esin-14
+        {"["}bold]СТАНЦІЯ:[/bold]
+        {"["}bold]КАПІТАН:[/bold]
+        {"["}bold]ГЛАВА СЛУЖБИ БЕЗПЕКИ:[/bold] 
+        {"["}bold]ГОЛОВНИЙ СУДДЯ:[/bold]
+        
+    { paperwork-separator-security }
+        {"["}head=3]Розділ B[/head]
+        
+        {"["}bold]ОСОБА, ЩО ПІДПАДАЄ ПІД НАКАЗ ПРО СТАЗИС:[/bold]
+        
+        {"["}bold]ЧЛЕН КОМАНДУВАННЯ, ЩО ВИДАЄ:[/bold]
+        
+        {"["}bold]ПРИЧИНА НАКАЗУ:[/bold]
+        
+        {"["}bold]БАЖАНИЙ МЕТОД СТАЗИСУ:[/bold]
+        
+        \{"["} ] Смертельна ін'єкція
+        \{"["} ] Удар струмом
+        \{"["} ] Викид у космос
+        
+        {"["}bold]ЗАПИТ НА ЗАКИС АЗОТУ:[/bold]
+        
+        \{"["} ] Так
+        \{"["} ] Ні
+
+        {"["}bold]ЗАПИТ НА ЗАКИС АЗОТУ:[/bold]
+        
+        \{"["} ] Капелан
+        \{"["} ] Психолог
+        
+        {"["}color=gray][italic]Додаткові вимоги до стазису дивіться у стандартних операційних процедурах служби безпеки.[/color][/italic]
+    { paperwork-separator-security }
+        {"["}head=3]Розділ C[/head]
+        {"["}color=gray][italic]Щоб цей наказ був дійсним, його має затвердити капітан або головний суддя.[/color][/italic]
+        
+        {"["}bold]ПІДПИС І ПЕЧАТКА КАПІТАНА:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА ГЛАВИ СЛУЖБИ БЕЗПЕКИ:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА ГОЛОВНОГО СУДДІ:[/bold]
+        
+        {"["}italic]ДОДАТКОВІ ПІДПИСИ ДЛЯ ЕКСТРЕНОГО СТАЗИСУ:[/italic]
+        {"["}bold]ПІДПИС І ПЕЧАТКА НАГЛЯДАЧА:[/bold]
+        
+paperwork-security-visitation-form =
+    { paperwork-header-security }
+        {"["}mono] █ █ █▄█ ▄█▄ [/mono][/color][head=2]ФОРМА ЗАПИТУ НА ВІДВІДУВАННЯ УВ'ЯЗНЕНОГО[/head]
+    { paperwork-separator-security }
+        {"["}head=3]Розділ A[/head]
+        
+        {"["}bold]СЕКТОР:[/bold] Esin-14
+        {"["}bold]СТАНЦІЯ:[/bold]
+        {"["}bold]ГЛАВА СЛУЖБИ БЕЗПЕКИ:[/bold]
+        {"["}bold]НАГЛЯДАЧ:[/bold]
+        
+    { paperwork-separator-security }
+        {"["}head=3]Розділ B[/head]
+        
+        {"["}bold]ІМ'Я УВ'ЯЗНЕНОГО:[/bold]
+        
+        {"["}bold]ІМ'Я ВІДВІДУВАЧА:[/bold]
+        
+        {"["}color=gray][italic]Заповнюючи цю форму, ви розумієте, що відвідати ув'язненого можна лише за його згодою. Надзвичайні ситуації можуть скоротити відвідування. Перед відвідуванням вас обшукають; зброю й інструменти, що не є контрабандою, повернуть після завершення відвідування.[/color][/italic]
+    { paperwork-separator-security }
+        {"["}head=3]Розділ C[/head]
+        
+        {"["}bold]ПЕЧАТКА Й ПІДПИС НАГЛЯДАЧА:[/bold]
+        {"["}bold]ПІДПИС ВІДВІДУВАЧА:[/bold]
+        {"["}bold]ПІДПИС УВ'ЯЗНЕНОГО:[/bold]
 
 paperwork-duplication-notice = [color=OrangeRed][bold]ЦЮ ФОРМУ ТРЕБА ДУБЛЮВАТИ ПІСЛЯ ЗАПОВНЕННЯ[/color]
