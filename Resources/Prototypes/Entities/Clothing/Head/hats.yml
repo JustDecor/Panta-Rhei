@@ -676,7 +676,7 @@
   parent: [ClothingHeadBase, BaseFoldable]
   id: ClothingHeadHatUshanka
   name: ushanka
-  description: "Perfect for winter in Siberia, da?"
+  description: "Warm fur hat with ear flaps, made for long hard winters."
   components:
   - type: Clothing
     sprite: Clothing/Head/Hats/ushanka.rsi
