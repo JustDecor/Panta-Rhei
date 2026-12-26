@@ -24,6 +24,17 @@ public sealed class DVIonLawSystem : EntitySystem
         var culture = new CultureInfo(Culture);
         _localization.AddFunction(culture, "PICK", FormatPick);
         _localization.AddFunction(culture, "PICK-ENTITY", FormatPickEntity);
+
+        // Fluent functions are registered per culture. Other locales can translate the ion law
+        // templates too, and without these functions their PICK() calls fail at format time.
+        foreach (var other in _localization.GetFoundCultures())
+        {
+            if (other.Equals(culture) || !_localization.HasCulture(other))
+                continue;
+
+            _localization.AddFunction(other, "PICK", FormatPick);
+            _localization.AddFunction(other, "PICK-ENTITY", FormatPickEntity);
+        }
     }
 
     private ILocValue FormatPick(LocArgs args)
