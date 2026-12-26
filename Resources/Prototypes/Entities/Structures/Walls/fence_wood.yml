@@ -2,7 +2,7 @@
   parent: BaseStructure
   id: BaseFenceWood
   name: wooden fence
-  description: Wooden piece of fencing. I hope there is babushka's garden behind it.
+  description: Wooden piece of fencing. I hope there is a nice garden behind it.
   abstract: true
   components:
   - type: MeleeSound
