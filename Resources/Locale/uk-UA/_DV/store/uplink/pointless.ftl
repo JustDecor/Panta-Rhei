@@ -1,13 +1,12 @@
-uplink-paperwork-hater-name = "I Hate Paperwork" Stamp
-uplink-paperwork-hater-desc = For the seasoned paperwork hater. A stamp with an electric cigarette lighter embedded into it. Will Ignite any paper stamped with it.
+uplink-paperwork-hater-name = Печатка «Ненавиджу паперову роботу»
+uplink-paperwork-hater-desc = Для затятих ненависників паперової роботи. Печатка з вбудованою електричною запальничкою. Підпалює будь-який папір, на який її поставлять.
 
-uplink-chainsmoker-bundle-name = Chainsmoker Bundle.
-uplink-chainsmoker-bundle-desc = A Carton of 6 Packs of Interdyne Herbals, plus a weaponized flippo that turns welding fuel into incendiary shots.
+uplink-chainsmoker-bundle-name = Набір завзятого курця.
+uplink-chainsmoker-bundle-desc = Блок із 6 пачок Interdyne Herbals плюс озброєний фліппо, що перетворює зварювальне паливо на запальні постріли.
 
-uplink-mobcat-C4-name = SyndiCat C4 Bundle
-uplink-mobcat-C4-desc = Call in a loyal cat and strap a C4 to them! Bundle comes with a block of C-4, syndicat reinforcement radio , advanced remote signaller, and multitool. Watch out, this kitty bites hard!
+uplink-mobcat-C4-name = Набір SyndiCat із C4
+uplink-mobcat-C4-desc = Викличте відданого кота і прив'яжіть до нього C4! Набір містить блок C-4, радіо підкріплення syndicat, покращений дистанційний сигналізатор і мультитул. Стережіться, цей котик боляче кусає!
 
-uplink-mobcat-desc = Call in a loyal cat equipped without explosives! Scare security with your 'harmless' pet. Can bite painfully.
-
-uplink-blood-red-super-synth-name = Blood Red Super Synth
-uplink-blood-red-super-synth-desc = Play any kind of of songs while exploding anything in your path.
+uplink-mobcat-desc = Викличте відданого кота без вибухівки! Лякайте охорону своїм «безпечним» улюбленцем. Може боляче кусати.
+uplink-blood-red-super-synth-name = Криваво-червоний суперсинтезатор
+uplink-blood-red-super-synth-desc = Грайте будь-які пісні й підривайте все на своєму шляху.

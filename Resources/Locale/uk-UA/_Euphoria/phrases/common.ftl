@@ -44,7 +44,6 @@ phrase-sell = продати
 phrase-buy = купити
 phrase-speak = говорити
 phrase-sleep = спати
-phrase-teach = навчати
 phrase-learn = вчитися
 phrase-smell = пахнути
 phrase-round = круглий

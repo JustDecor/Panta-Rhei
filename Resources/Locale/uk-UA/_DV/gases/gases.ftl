@@ -1,1 +1,3 @@
-gases-miasma = Miasma
+gases-miasma = Міазма
+
+gas-miasma = Міазма

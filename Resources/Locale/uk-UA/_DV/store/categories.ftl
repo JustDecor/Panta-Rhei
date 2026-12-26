@@ -1,4 +1,4 @@
-store-category-objectives = Objectives
-store-category-recruiter-junk = Goodies
-store-category-recruiter-treasure = Premium
-store-category-recruiter-uniforms = Uniforms
+store-category-objectives = Цілі
+store-category-recruiter-junk = Дрібниці
+store-category-recruiter-treasure = Преміум
+store-category-recruiter-uniforms = Уніформа

@@ -1,10 +1,10 @@
 -damage-popup-component-type =
     { $setting ->
-        [combined] Combined
-        [total] Total
-        [delta] Delta
-        [hit] Hit
-       *[other] Unknown
+        [combined] Разом
+        [total] Усього
+        [delta] Різниця
+        [hit] Удар
+       *[other] Невідомо
     }
 
-damage-popup-component-switched = Target set to type: { -damage-popup-component-type(setting: $setting) }
+damage-popup-component-switched = Тип цілі встановлено: { -damage-popup-component-type(setting: $setting) }

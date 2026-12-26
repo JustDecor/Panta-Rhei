@@ -1,77 +1,77 @@
 ### Examine
 
-gas-turbine-examine-stator-null = It seems to be missing a stator.
-gas-turbine-examine-stator = It has a stator.
+gas-turbine-examine-stator-null = Схоже, бракує статора.
+gas-turbine-examine-stator = Має статор.
 
-gas-turbine-examine-blade-null = It seems to be missing a turbine blade.
-gas-turbine-examine-blade = It has a turbine blade.
+gas-turbine-examine-blade-null = Схоже, бракує лопаті турбіни.
+gas-turbine-examine-blade = Має лопать турбіни.
 
-turbine-spinning-0 = The blades are not spinning.
-turbine-spinning-1 = The blades are turning slowly.
-turbine-spinning-2 = The blades are spinning.
-turbine-spinning-3 = The blades are spinning quickly.
-turbine-spinning-4 = [color=red]The blades are spinning out of control![/color]
+turbine-spinning-0 = Лопаті не обертаються.
+turbine-spinning-1 = Лопаті повільно обертаються.
+turbine-spinning-2 = Лопаті обертаються.
+turbine-spinning-3 = Лопаті швидко обертаються.
+turbine-spinning-4 = [color=red]Лопаті обертаються неконтрольовано![/color]
 
-turbine-damaged-0 = It appears to be in good condition.[/color]
-turbine-damaged-1 = The turbine looks a bit scuffed.[/color]
-turbine-damaged-2 = [color=yellow]The turbine looks badly damaged.[/color]
-turbine-damaged-3 = [color=orange]It's critically damaged![/color]
+turbine-damaged-0 = Виглядає в доброму стані.[/color]
+turbine-damaged-1 = Турбіна виглядає трохи пошкодженою.[/color]
+turbine-damaged-2 = [color=yellow]Турбіна сильно пошкоджена.[/color]
+turbine-damaged-3 = [color=orange]Вона критично пошкоджена![/color]
 
-turbine-ruined = [color=red]It's completely broken![/color]
+turbine-ruined = [color=red]Вона повністю зламана![/color]
 
 ### Popups
 
 # Shown when an event occurs
-turbine-overheat = {$owner} triggers the emergency overheat dump valve!
-turbine-explode = The {$owner} tears itself apart!
+turbine-overheat = {$owner} відкриває аварійний клапан скидання перегріву!
+turbine-explode = {$owner} розриває себе на частини!
 
 # Shown when damage occurs
-turbine-spark = The {$owner} starts sparking!
-turbine-spark-stop = The {$owner} stops sparking.
-turbine-smoke = The {$owner} begins to smoke!
-turbine-smoke-stop = The {$owner} stops smoking.
+turbine-spark = {$owner} починає іскрити!
+turbine-spark-stop = {$owner} перестає іскрити.
+turbine-smoke = {$owner} починає диміти!
+turbine-smoke-stop = {$owner} перестає диміти.
 
 # Shown during repairs
-gas-turbine-repair-fail-blade = You need to replace the turbine blade before this can be repaired.
-gas-turbine-repair-fail-stator = You need to replace the stator before this can be repaired.
-turbine-repair-ruined = You repair the {$target}'s casing with the {$tool}.
-turbine-repair = You repair some of the damage to the {$target} using the {$tool}.
-turbine-no-damage = There is no damage to repair on the {$target} using the {$tool}.
+gas-turbine-repair-fail-blade = Спершу треба замінити лопать турбіни.
+gas-turbine-repair-fail-stator = Спершу треба замінити статор.
+turbine-repair-ruined = Ви ремонтуєте корпус {$target} за допомогою {$tool}.
+turbine-repair = Ви ремонтуєте частину пошкоджень {$target} за допомогою {$tool}.
+turbine-no-damage = У {$target} немає пошкоджень для ремонту за допомогою {$tool}.
 turbine-show-damage = BladeHealth {$health}, BladeHealthMax {$healthMax}.
 
 # Anchoring warnings
-turbine-unanchor-warning = You cannot unanchor the gas turbine while the turbine is spinning!
-turbine-anchor-warning = Invalid anchor position.
+turbine-unanchor-warning = Не можна відкріпити газову турбіну, поки вона обертається!
+turbine-anchor-warning = Неправильна позиція для кріплення.
 
-gas-turbine-eject-fail-speed = You cannot remove turbine parts while the turbine is spinning!
-gas-turbine-insert-fail-speed = You cannot insert turbine parts while the turbine is spinning!
+gas-turbine-eject-fail-speed = Не можна виймати частини турбіни, поки вона обертається!
+gas-turbine-insert-fail-speed = Не можна вставляти частини турбіни, поки вона обертається!
 
 ### UI
 
 # Shown when using the UI
-comp-turbine-ui-tab-main = Controls
-comp-turbine-ui-tab-parts = Parts
+comp-turbine-ui-tab-main = Керування
+comp-turbine-ui-tab-parts = Частини
 
-comp-turbine-ui-rpm = RPM
+comp-turbine-ui-rpm = Об/хв
 
-comp-turbine-ui-overspeed = OVERSPEED
-comp-turbine-ui-overtemp = OVERTEMP
-comp-turbine-ui-stalling = STALLING
-comp-turbine-ui-undertemp = UNDERTEMP
+comp-turbine-ui-overspeed = ПЕРЕВИЩЕННЯ ОБЕРТІВ
+comp-turbine-ui-overtemp = ПЕРЕГРІВ
+comp-turbine-ui-stalling = ЗУПИНКА
+comp-turbine-ui-undertemp = НЕДОГРІВ
 
-comp-turbine-ui-flow-rate = Flow Rate
-comp-turbine-ui-stator-load = Stator Load
+comp-turbine-ui-flow-rate = Швидкість потоку
+comp-turbine-ui-stator-load = Навантаження статора
 
-comp-turbine-ui-blade = Turbine Blade
-comp-turbine-ui-blade-integrity = Integrity
-comp-turbine-ui-blade-stress = Stress
+comp-turbine-ui-blade = Лопать турбіни
+comp-turbine-ui-blade-integrity = Цілісність
+comp-turbine-ui-blade-stress = Напруга
 
-comp-turbine-ui-stator = Turbine Stator
-comp-turbine-ui-stator-potential = Potential
-comp-turbine-ui-stator-supply = Supply
+comp-turbine-ui-stator = Статор турбіни
+comp-turbine-ui-stator-potential = Потенціал
+comp-turbine-ui-stator-supply = Подача
 
 comp-turbine-ui-power = { POWERWATTS($power) }
 
-comp-turbine-ui-locked-message = Controls locked.
-comp-turbine-ui-footer-left = Danger: fast-moving machinery.
+comp-turbine-ui-locked-message = Керування заблоковано.
+comp-turbine-ui-footer-left = Небезпека: машини, що швидко рухаються.
 comp-turbine-ui-footer-right = 2.0 REV 1

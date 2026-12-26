@@ -1,2 +1,2 @@
-ent-CrateMedicalPainkiller = Painkillers crate
-    .desc = Contains a number of painkiller options.
+ent-CrateMedicalPainkiller = ящик знеболювальних
+    .desc = Містить набір різних знеболювальних.

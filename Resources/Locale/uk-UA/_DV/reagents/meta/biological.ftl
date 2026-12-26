@@ -1,8 +1,8 @@
-reagent-name-sentient-grey-matter = sentient grey matter
-reagent-desc-sentient-grey-matter = Thought juice, the stuff that leaks out of your ears. It seems to be sparkling when you look at it in the right light. That's odd...
+reagent-name-sentient-grey-matter = розумна сіра речовина
+reagent-desc-sentient-grey-matter = Сік думок, те, що витікає з ваших вух. Якщо глянути під правильним кутом, воно ніби іскриться. Дивно...
 
-reagent-name-nectar = nectar
-reagent-desc-nectar = A drink from the gods of old, a rare delicacy amongst the spiritual. It temporarily shields the mind from external psionic influences and quenches the bodily thirst.
+reagent-name-nectar = нектар
+reagent-desc-nectar = Напій давніх богів, рідкісні ласощі серед духовних. Тимчасово захищає розум від зовнішніх псіонічних впливів і вгамовує спрагу тіла.
 
-reagent-name-ambrosia = ambrosia
-reagent-desc-ambrosia = A food from the gods of old, a rare delicacy amongst the spiritual. It temporarily strengthens the body, gifting speed and stamina, while quenching it's hunger.
+reagent-name-ambrosia = амброзія
+reagent-desc-ambrosia = Їжа давніх богів, рідкісні ласощі серед духовних. Тимчасово зміцнює тіло, даючи швидкість і витривалість, і вгамовує голод.

@@ -1,8 +1,8 @@
-pai-mass-scanner-name = Mass Scanner
-pai-mass-scanner-desc = Enables you to scan nearby masses to assist in navigation.
+pai-mass-scanner-name = Сканер мас
+pai-mass-scanner-desc = Дає вам змогу сканувати маси поблизу, щоб допомагати з навігацією.
 
-pai-midi-player-name = MIDI Player
-pai-midi-player-desc = Enables you to play music to entertain your owner.
+pai-midi-player-name = MIDI-програвач
+pai-midi-player-desc = Дає вам змогу грати музику, щоб розважати свого власника.
 
-pai-station-map-name = Station Map
-pai-station-map-desc = Enables you to view the station map to assist in navigation.
+pai-station-map-name = Мапа станції
+pai-station-map-desc = Дає вам змогу бачити мапу станції, щоб допомагати з навігацією.

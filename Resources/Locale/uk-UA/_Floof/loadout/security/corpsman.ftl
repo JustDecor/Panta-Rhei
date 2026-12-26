@@ -1,2 +1,2 @@
-﻿loadout-group-security-corpsman-gloves = Corpsman gloves
-loadout-group-security-corpsman-shoes = Corpsman shoes
+loadout-group-security-corpsman-gloves = Рукавиці санітара
+loadout-group-security-corpsman-shoes = Взуття санітара

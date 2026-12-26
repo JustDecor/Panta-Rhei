@@ -1,2 +1,2 @@
-﻿ent-PrinterDocFlatpack = document printer flatpack
-    .desc = A flatpack used for constructing a document printer.
+ent-PrinterDocFlatpack = розпакований принтер документів
+    .desc = Розпакований набір для будівництва принтера документів.

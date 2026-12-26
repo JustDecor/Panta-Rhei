@@ -156,3 +156,14 @@ tiles-ironsand-concrete-slab = бетонна плита із залізного
 tiles-ironsand-concrete-smooth = гладка бетонна підлога із залізного піску
 tiles-ironsand-packed = утрамбований залізний пісок
 tiles-ironsand-paved = вимощений залізний пісок
+
+tiles-rcd-plating = покриття RCD
+tiles-steel-floor-slats-continuous = суцільна стальна рейкова плитка
+tiles-steel-floor-vertical-slats-bordered = стальна плитка з вертикальними рейками й облямівкою
+tiles-steel-floor-horizontal-slats-bordered = стальна плитка з горизонтальними рейками й облямівкою
+tiles-white-floor-slats-continuous = суцільна біло-стальна рейкова плитка
+tiles-white-floor-vertical-slats-bordered = біло-стальна плитка з вертикальними рейками й облямівкою
+tiles-white-floor-horizontal-slats-bordered = біло-стальна плитка з горизонтальними рейками й облямівкою
+tiles-dark-floor-slats-continuous = суцільна темно-стальна рейкова плитка
+tiles-dark-floor-vertical-slats-bordered = темно-стальна плитка з вертикальними рейками й облямівкою
+tiles-dark-floor-horizontal-slats-bordered = темно-стальна плитка з горизонтальними рейками й облямівкою

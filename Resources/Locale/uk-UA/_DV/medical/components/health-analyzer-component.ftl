@@ -13,3 +13,7 @@ health-analyzer-window-triage-status-Immediate = Негайний
     .ToolTip = Постраждалому потрібне негайне втручання та транспортування. Медична допомога необхідна для виживання.
 health-analyzer-window-triage-status-Expectant = Безнадійний
     .ToolTip = Постраждалий навряд чи виживе або вже мертвий.
+
+health-analyzer-printout-damage-none = [italic]Немає[/italic]
+health-analyzer-printout-damage-group-text = [bold]{$damageGroup}: {$amount}[/bold]
+health-analyzer-printout-damage-type-text = [bullet/]{$damageType}: {$amount}

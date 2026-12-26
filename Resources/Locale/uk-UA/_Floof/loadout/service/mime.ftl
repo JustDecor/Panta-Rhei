@@ -1,1 +1,1 @@
-﻿loadout-group-service-mime-shoes = Mime shoes
+loadout-group-service-mime-shoes = Взуття міма

@@ -1,4 +1,4 @@
-﻿advertisement-petstore-1 = Have your pets been good? Get them a treat if so!
-advertisement-petstore-2 = Fact: station pets need care, much like crewmembers!
-advertisement-petstore-3 = Many years of experience in pet handling and care!
-advertisement-petstore-4 = Make sure to walk your station pets!
+advertisement-petstore-1 = Ваші улюбленці були слухняні? Тоді купіть їм смаколик!
+advertisement-petstore-2 = Факт: станційні улюбленці потребують догляду, як і члени екіпажу!
+advertisement-petstore-3 = Багаторічний досвід догляду за улюбленцями!
+advertisement-petstore-4 = Не забувайте вигулювати станційних улюбленців!

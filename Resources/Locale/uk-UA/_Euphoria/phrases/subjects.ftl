@@ -1,3 +1,7 @@
+## Додаткові види
+## Не вдалося змусити гру казати Shadowkin у файлі видів, тому тут
+phrase-shadowkin = Shadowkin
+
 ## Компанії
 phrase-hgi = HGI
 phrase-nanotrasen = НаноТрейзен
@@ -55,116 +59,138 @@ phrase-sister = сестра
 phrase-sibling = брат або сестра
 phrase-relative = родич
 phrase-offspring = нащадок
+phrase-family = родина
 
-## Misc
-phrase-understand = understand
-phrase-thing = thing
-phrase-art = art
-phrase-hurt = hurt
-phrase-pain = pain
-phrase-hole = hole
-phrase-sex = sex
-phrase-to = to
-phrase-language = language
-phrase-magic = magic
-phrase-pregnant = pregnant
-phrase-so = so
-phrase-and = and
-phrase-all-done = all done
-phrase-or = or
-phrase-but = but
-phrase-like = like
-phrase-is = is
-phrase-god = God
-phrase-materials = materials
-phrase-kink = kink
-phrase-bone = bone
-phrase-pornography = pornography
-phrase-meal = meal
-phrase-breakfast = breakfast
-phrase-lunch = lunch
-phrase-dinner = dinner
-phrase-snack = snack
-phrase-was = was
+## Різне
+phrase-understand = розуміти
+phrase-thing = річ
+phrase-art = мистецтво
+phrase-hurt = болить
+phrase-pain = біль
+phrase-hole = діра
+phrase-sex = секс
+phrase-to = до
+phrase-language = мова
+phrase-magic = магія
+phrase-pregnant = вагітна
+phrase-so = так
+phrase-and = і
+phrase-all-done = все зроблено
+phrase-or = або
+phrase-but = але
+phrase-like = подобається
+phrase-is = є
+phrase-god = Бог
+phrase-kink = кінк
+phrase-bone = кістка
+phrase-pornography = порнографія
+phrase-meal = їжа
+phrase-breakfast = сніданок
+phrase-lunch = обід
+phrase-dinner = вечеря
+phrase-snack = перекус
+phrase-was = був
+phrase-planet = планета
+phrase-system = система
+phrase-there = там
+phrase-station = станція
+phrase-condom = презерватив
+phrase-skill = навичка
+phrase-issue = проблема
+phrase-home = дім
+phrase-respect = повага
+phrase-honour = честь
+phrase-faith = віра
+phrase-religion = релігія
+phrase-aac = AAC
+phrase-would = б
+phrase-that = що
+phrase-button = кнопка
+phrase-can = може
+phrase-drug = наркотик
+phrase-wall = стіна
+phrase-floor = підлога
+phrase-word = слово
 
-## Body Parts
-phrase-arm = arm
-phrase-breast = breast
-phrase-chest = chest
-phrase-ear = ear
-phrase-eye = eye
-phrase-face = face
-phrase-foot = foot
-phrase-hand = hand
-phrase-head = head
-phrase-leg = leg
-phrase-mouth = mouth
-phrase-tongue = tongue
-phrase-nose = nose
-phrase-tail = tail
-phrase-wing = wing
-phrase-horn = horn
-phrase-skin = skin
-phrase-scale = scale
-phrase-fur = fur
-phrase-torso = torso
-phrase-penis = penis
-phrase-testicles = testicles
-phrase-vagina = vagina
-phrase-nipple = nipple
+## Частини тіла
+phrase-arm = рука
+phrase-breast = груди
+phrase-chest = грудна клітка
+phrase-ear = вухо
+phrase-eye = око
+phrase-face = обличчя
+phrase-foot = стопа
+phrase-hand = кисть
+phrase-head = голова
+phrase-leg = нога
+phrase-mouth = рот
+phrase-tongue = язик
+phrase-nose = ніс
+phrase-tail = хвіст
+phrase-wing = крило
+phrase-horn = ріг
+phrase-skin = шкіра
+phrase-scale = луска
+phrase-fur = хутро
+phrase-torso = торс
+phrase-penis = пеніс
+phrase-testicles = яєчка
+phrase-vagina = піхва
+phrase-nipple = сосок
+phrase-stomach = шлунок
 
-## Vulgarity
-phrase-cock = cock
-phrase-pussy = pussy
-phrase-ass = ass
-phrase-tit = tit
-phrase-balls = balls
-phrase-fuck = fuck
-phrase-shit = shit
-phrase-slut = slut
-phrase-tits = tits
-phrase-boobs = boobs
-phrase-dick = dick
+## Вульгаризми
+phrase-cock = хуй
+phrase-pussy = пизда
+phrase-ass = дупа
+phrase-tit = сиська
+phrase-balls = яйця
+phrase-fuck = їбати
+phrase-shit = лайно
+phrase-slut = шльондра
+phrase-tits = сиськи
+phrase-boobs = сиськи
+phrase-dick = хуй
 
-## Fluids
-phrase-squirt = squirt
-phrase-cum = cum
+## Рідини
+phrase-squirt = струмінь
+phrase-cum = сперма
 
-## Command
-phrase-command = command
-phrase-central-command = Central Command
+## Команда
+phrase-command = команда
+phrase-central-command = Центральне командування
 
-## Medical
-phrase-allergy = allergy
-phrase-narcolepsy = narcolepsy
-phrase-prescription = prescription
-phrase-insomnia = insomnia
-phrase-anxiety = anxiety
-phrase-depression = depression
-phrase-painmed = pain
-phrase-painkiller = painkiller
-phrase-surgery = surgery
-phrase-mass-cas = mass cas
-phrase-redshirt = redshirt
-phrase-unrevivable = unrevivable
-phrase-unclonable = unclonable
-phrase-rot = rot
-phrase-rotted = rotted
+## Медицина
+phrase-allergy = алергія
+phrase-narcolepsy = нарколепсія
+phrase-prescription = рецепт
+phrase-insomnia = безсоння
+phrase-anxiety = тривога
+phrase-depression = депресія
+phrase-painmed = знеболювальне
+phrase-painkiller = знеболювальне
+phrase-surgery = хірургія
+phrase-mass-cas = масові втрати
+phrase-redshirt = червона сорочка
+phrase-unrevivable = невідновлюваний
+phrase-unclonable = неклонований
+phrase-rot = гниття
+phrase-rotted = згнилий
 
-## Logistics
-phrase-money = money
-phrase-gambling = gambling
+## Логістика
+phrase-money = гроші
+phrase-gambling = азартні ігри
 
-## Security
-phrase-crime = crime
+## Безпека
+phrase-crime = злочин
 
-## Epistemics
-phrase-probe = probe
-phrase-drain = drain
+## Епістеміка
+phrase-probe = зонд
+phrase-drain = злив
 
-## Service
-phrase-spill = spill
-phrase-cleanade = cleanade
-phrase-cart = cart
-phrase-light-tube = light tube
-phrase-light-bulb = light bulb
+## Сервіс
+phrase-spill = розлив
+phrase-cleanade = очищувач
+phrase-cart = візок
+phrase-light-tube = лампа-трубка
+phrase-light-bulb = лампочка

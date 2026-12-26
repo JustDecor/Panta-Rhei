@@ -1,26 +1,26 @@
-cosmicability-generic-fail = Your influence fails to take hold..
+cosmicability-generic-fail = Ваш вплив не втримався..
 
-cosmicability-glare-confirm = Press again to activate Null Glare.
-cosmicability-hibernate-confirm = Press again to activate Slumber Shell.
+cosmicability-glare-confirm = Натисніть ще раз, щоб активувати Порожній Погляд.
+cosmicability-hibernate-confirm = Натисніть ще раз, щоб активувати Оболонку Сну.
 
-cosmicability-siphon-cultist-success = Your attempts to draw entropy chill {CAPITALIZE(THE($target))}
-cosmicability-siphon-success = You silently draw Entropy from {CAPITALIZE(THE($target))}.
-cosmicability-siphon-fail = You can't seem to siphon Entropy from {CAPITALIZE(THE($target))}.
-cosmicability-siphon-full = You can't hold any more Entropy!
-cosmicability-siphon-crit = {CAPITALIZE(THE($user))}'s eyes flash with energy, and {THE($target)} drops dead!
+cosmicability-siphon-cultist-success = Ваші спроби витягти ентропію холонять {CAPITALIZE(THE($target))}
+cosmicability-siphon-success = Ви беззвучно витягуєте ентропію з {CAPITALIZE(THE($target))}.
+cosmicability-siphon-fail = Вам не вдається витягти ентропію з {CAPITALIZE(THE($target))}.
+cosmicability-siphon-full = Ви не можете вмістити більше ентропії!
+cosmicability-siphon-crit = Очі {CAPITALIZE(THE($user))} спалахують енергією, і {THE($target)} падає мертвим!
 
-cosmicability-blank-begin = {CAPITALIZE(THE($target))} attempts to grab hold of you!
-cosmicability-blank-success = You shunt {CAPITALIZE(THE($target))}'s mind unto the cosmic dark.
-cosmicability-blank-transfer = A cosmic power shunts your mind out of your body!
-cosmicability-blank-return = Your mind is drawn back to your body.
+cosmicability-blank-begin = {CAPITALIZE(THE($target))} намагається схопити вас!
+cosmicability-blank-success = Ви виштовхуєте розум {CAPITALIZE(THE($target))} у космічну темряву.
+cosmicability-blank-transfer = Космічна сила виштовхує ваш розум із тіла!
+cosmicability-blank-return = Ваш розум повертається до тіла.
 
-cosmicability-lapse-success = You lapse {CAPITALIZE(THE($target))}'s corporeal form.
+cosmicability-lapse-success = Ви розчиняєте тілесну форму {CAPITALIZE(THE($target))}.
 
-cosmicability-monument-move-confirm = THIS ACTION CAN ONLY BE USED ONCE! Use it again to confirm.
-cosmicability-monument-spawn-confirm = THIS ACTION CAN ONLY BE USED ONCE! Use it again to confirm.
-cosmicability-monument-spawn-error-grid = Invalid location! The Monument must be beckoned upon a stable surface.
-cosmicability-monument-spawn-error-station = Invalid location! The Monument must be beckoned upon the station.
-cosmicability-monument-spawn-error-intersection = Too crowded! The Monument requires an empty 3x1 area to be beckoned.
-cosmicability-monument-spawn-error-space = Too close to space! The Monument must be be at least {$DISTANCE}m away.
+cosmicability-monument-move-confirm = ЦЮ ДІЮ МОЖНА ВИКОРИСТАТИ ЛИШЕ ОДИН РАЗ! Натисніть ще раз, щоб підтвердити.
+cosmicability-monument-spawn-confirm = ЦЮ ДІЮ МОЖНА ВИКОРИСТАТИ ЛИШЕ ОДИН РАЗ! Натисніть ще раз, щоб підтвердити.
+cosmicability-monument-spawn-error-grid = Недійсне місце! Пам'ятник треба прикликати на стійкій поверхні.
+cosmicability-monument-spawn-error-station = Недійсне місце! Пам'ятник треба прикликати на станції.
+cosmicability-monument-spawn-error-intersection = Занадто тісно! Для призову Пам'ятника потрібна вільна площа 3x1.
+cosmicability-monument-spawn-error-space = Занадто близько до космосу! Пам'ятник має бути щонайменше за {$DISTANCE} м.
 
-cosmicability-fragmentation-success = {CAPITALIZE(THE($user))} pours cosmic energies into {CAPITALIZE(THE($target))}!
+cosmicability-fragmentation-success = {CAPITALIZE(THE($user))} вливає космічні енергії в {CAPITALIZE(THE($target))}!

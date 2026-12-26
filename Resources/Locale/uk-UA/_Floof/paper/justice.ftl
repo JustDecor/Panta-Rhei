@@ -21,15 +21,15 @@ paperwork-justice-pardon-request =
 
 
     { paperwork-separator-justice }
-    {"["}bold]Warden's Notes:[/bold]
+    {"["}bold]Примітки наглядача:[/bold]
 
 
     { paperwork-separator-justice }
-    I, (full name), in the position of (full name of the position), authorize the release of inmate (full name) from Permanent Confinement. After the pardon is issued, the parolee will be given a civilian job with mandatory work until the end of the shift.
+    Я, (повне ім'я), на посаді (повна назва посади), уповноважую звільнити ув'язненого (повне ім'я) з постійного ув'язнення. Після видачі помилування засудженому буде надано цивільну роботу з обов'язковою працею до кінця зміни.
     { paperwork-separator-justice }
 
-    {"["}bold]Pardon Issuer's Signature:[/bold]
-    {"["}bold]Approver's Signature:[/bold]
+    {"["}bold]Підпис видавця помилування:[/bold]
+    {"["}bold]Підпис затверджувача:[/bold]
 
 
 paperwork-justice-restraining-order = 
@@ -68,24 +68,24 @@ paperwork-justice-trial-docket-civil =
     { paperwork-separator-justice }
     PLAINTIFF'S ATTORNEY:
     DEFENDANT'S ATTORNEY:
-    CLASSIFICATION: Civil
+    КЛАСИФІКАЦІЯ: Цивільна
 
-    {"["}color=gray]This form serves as official notification from the filer to the Legal Department that a Civil Trial has been requested.[/color]
+    {"["}color=gray]Ця форма служить офіційним повідомленням від подавця до юридичного відділу про запит на цивільний судовий процес.[/color]
     { paperwork-separator-justice }
-    {"["}bold]Claim of Damages:[/bold]
+    {"["}bold]Вимога про відшкодування:[/bold]
 
 
-    {"["}bold]Plaintiff's Requested Award for Damages:[/bold]
+    {"["}bold]Вимога позивача про відшкодування:[/bold]
 
 
     { paperwork-separator-justice }
-    {"["}color=red]This document is not valid unless stamped by the presiding judge or the Clerk of Court.[/color]
+    {"["}color=red]Цей документ недійсний, якщо не проштампований головуючим суддею або секретарем суду.[/color]
 
-    {"["}color=#aaaaaa]Failure to appear in court will result in the absent party being charged with Contempt of Court.[/color]
-    {"["}color=gray]Evidence not provided to the Clerk of Court for certification prior to the court proceedings, if available, will not be accepted into the record. All evidence collected should be shared with representatives from both parties.[/color]
+    {"["}color=#aaaaaa]Нез'явлення до суду призведе до обвинувачення відсутньої сторони в неповазі до суду.[/color]
+    {"["}color=gray]Докази, не надані секретарю суду для засвідчення до судового процесу, якщо доступні, не будуть прийняті до матеріалів справи. Усі зібрані докази мають бути передані представникам обох сторін.[/color]
     { paperwork-separator-justice }
-    {"["}bold]Filer's Signature:[/bold]
-    {"["}bold]Presiding Judge's Signature:[/bold]
+    {"["}bold]Підпис автора скарги:[/bold]
+    {"["}bold]Підпис головуючого судді:[/bold]
 
 
 paperwork-justice-trial-docket-criminal = 
@@ -103,78 +103,78 @@ paperwork-justice-trial-docket-criminal =
     АДВОКАТ:
     КЛАСИФІКАЦІЯ: Кримінальна
 
-    {"["}color=gray]This form serves as official notification from the filer to the Legal Department that a Criminal Trial has been requested.[/color]
+    {"["}color=gray]Ця форма служить офіційним повідомленням від подавця до юридичного відділу про запит на кримінальний судовий процес.[/color]
     { paperwork-separator-justice }
-    {"["}head=3]Charges:[/head]
-    1XX Misdemeanor Crimes:
-    \[  ] Code:SL1-01 (Fearmongering)
-    \[  ] Code:SL1-03 (Animal Cruelty)
-    \[  ] Code:SL1-04 (Theft)
-    \[  ] Code:SL1-06 (Vandalism)
-    \[  ] Code:SL1-09 (Brandishing)
-    \[  ] Code:SL1-11 (Possession)
-    \[  ] Code:SL1-12 (Trespass)
-    \[  ] Code:SL1-15 (Hooliganism)
-    \[  ] Code:SL1-17 (Failure To Comply)
+    {"["}head=3]Звинувачення:[/head]
+    1XX Проступки:
+    \[  ] Код:SL1-01 (Залякування)
+    \[  ] Код:SL1-03 (Жорстоке поводження з тваринами)
+    \[  ] Код:SL1-04 (Крадіжка)
+    \[  ] Код:SL1-06 (Вандалізм)
+    \[  ] Код:SL1-09 (Погроза зброєю)
+    \[  ] Код:SL1-11 (Володіння)
+    \[  ] Код:SL1-12 (Проникнення)
+    \[  ] Код:SL1-15 (Хуліганство)
+    \[  ] Код:SL1-17 (Невиконання вимог)
 
     { paperwork-separator-justice }
-    2XX Felony Crimes:
-    \[  ] Code:SL2-01 (Perjury or False Report)
-    \[  ] Code:SL2-03 (Manslaughter)
-    \[  ] Code:SL2-04 (Grand Theft)
-    \[  ] Code:SL2-05 (Black Marketeering)
-    \[  ] Code:SL2-06 (Sabotage)
-    \[  ] Code:SL2-07 (Mindbreaking)
-    \[  ] Code:SL2-08 (Kidnapping)
-    \[  ] Code:SL2-09 (Assault)
-    \[  ] Code:SL2-10 (Abuse of Power)
-    \[  ] Code:SL2-11 (Felony Possession)
-    \[  ] Code:SL2-12 (Secure Trespass)
-    \[  ] Code:SL2-13 (Endangerment)
-    \[  ] Code:SL2-14 (Harassment)
-    \[  ] Code:SL2-15 (Rioting)
-    \[  ] Code:SL2-16 (Contempt of Court)
-    \[  ] Code:SL2-17 (Obstruction of Justice)
+    2XX Тяжкі злочини:
+    \[  ] Код:SL2-01 (Лжесвідчення або неправдиве повідомлення)
+    \[  ] Код:SL2-03 (Вбивство з необережності)
+    \[  ] Код:SL2-04 (Велика крадіжка)
+    \[  ] Код:SL2-05 (Чорний ринок)
+    \[  ] Код:SL2-06 (Саботаж)
+    \[  ] Код:SL2-07 (Ламання розуму)
+    \[  ] Код:SL2-08 (Викрадення)
+    \[  ] Код:SL2-09 (Напад)
+    \[  ] Код:SL2-10 (Зловживання владою)
+    \[  ] Код:SL2-11 (Володіння тяжке)
+    \[  ] Код:SL2-12 (Проникнення до захищеної зони)
+    \[  ] Код:SL2-13 (Створення небезпеки)
+    \[  ] Код:SL2-14 (Домагання)
+    \[  ] Код:SL2-15 (Заворушення)
+    \[  ] Код:SL2-16 (Неповага до суду)
+    \[  ] Код:SL2-17 (Перешкоджання правосуддю)
 
     { paperwork-separator-justice }
-    3XX Capital Crimes:
-    \[  ] Code:SL3-01 (Terrorism)
-    \[  ] Code:SL3-03 (Murder)
-    \[  ] Code:SL3-06 (Grand Sabotage)
-    \[  ] Code:SL3-07 (Decorporealization)
-    \[  ] Code:SL3-08 (Hostage Taking)
-    \[  ] Code:SL3-13 (Grand Endangerment)
-    \[  ] Code:SL3-15 (Sedition)
+    3XX Особливо тяжкі злочини:
+    \[  ] Код:SL3-01 (Тероризм)
+    \[  ] Код:SL3-03 (Умисне вбивство)
+    \[  ] Код:SL3-06 (Великий саботаж)
+    \[  ] Код:SL3-07 (Декорпореалізація)
+    \[  ] Код:SL3-08 (Захоплення заручників)
+    \[  ] Код:SL3-13 (Велика небезпека)
+    \[  ] Код:SL3-15 (Заколот)
 
     { paperwork-separator-justice }
-    Crime Modifiers:
-    {"["}color=gray]Time matches crimes commited or attempted.[/color]
-    \[  ] Solicitation
-    \[  ] Accessory
-    \[  ] Attempt
-    \[  ] Conspiracy
-    {"["}color=gray]150% max additional modifier of original sentence.[/color]
-    \[  ] Deadly Weapon
-    \[  ] Aggravation
-    \[  ] Discriminatory Intent
-    {"["}color=gray]200% max additional modifier of original sentence.[/color]
-    \[  ] Recidivism
-    {"["}color=gray]Sentence reduction or pardon.[/color]
-    \[  ] Cooperation - 50% reduction of original sentence.
-    \[  ] Dire Emergency - Sentence reduction or full pardon.
-    \[  ] Self-Defence - Sentence reduction or full pardon.
+    Модифікатори злочину:
+    {"["}color=gray]Час відповідає скоєним або замахнутим злочинам.[/color]
+    \[  ] Підбурювання
+    \[  ] Співучасть
+    \[  ] Замах
+    \[  ] Змова
+    {"["}color=gray]150% макс додатковий модифікатор оригінального терміну.[/color]
+    \[  ] Смертельна зброя
+    \[  ] Обтяжуючі обставини
+    \[  ] Дискримінаційний намір
+    {"["}color=gray]200% макс додатковий модифікатор оригінального терміну.[/color]
+    \[  ] Рецидивізм
+    {"["}color=gray]Зменшення терміну або помилування.[/color]
+    \[  ] Співпраця - 50% зменшення оригінального терміну.
+    \[  ] Надзвичайна ситуація - Зменшення терміну або повне помилування.
+    \[  ] Самооборона - Зменшення терміну або повне помилування.
     { paperwork-separator-justice }
 
-    {"["}bold]TOTAL TIME SENTENCED:[/bold]
-    {"["}bold]REQUESTING PERMENANT CONFINEMENT?:[/bold]
-    {"["}color=red]This document is not valid unless stamped by the presiding judge or the Clerk of Court.[/color]
+    {"["}bold]ЗАГАЛЬНИЙ ТЕРМІН:[/bold]
+    {"["}bold]ЗАПИТ НА ПОСТІЙНЕ УВ'ЯЗНЕННЯ?:[/bold]
+    {"["}color=red]Цей документ недійсний, якщо не проштампований головуючим суддею або секретарем суду.[/color]
 
-    {"["}color=#aaaaaa]For charges totaling 25 minutes or greater, the trial must be held within one hour following the filing of those charges.[/color]
-    {"["}color=gray]Evidence not provided to the Clerk of Court for certification prior to the court proceedings, if available, will not be accepted into the record. All evidence collected should be shared with representatives from both parties.[/color]
+    {"["}color=#aaaaaa]Для звинувачень із загальним терміном 25 хвилин і більше суд має відбутися протягом однієї години після подання цих звинувачень.[/color]
+    {"["}color=gray]Докази, не надані секретарю суду для засвідчення до судового процесу, якщо доступні, не будуть прийняті до матеріалів справи. Усі зібрані докази мають бути передані представникам обох сторін.[/color]
     { paperwork-separator-justice }
-    {"["}bold]Attorney's Signature:[/bold]
-    {"["}bold]Prosecution/Head of Security's Signature:[/bold]
-    {"["}bold]Presiding Judge's Signature:[/bold]
+    {"["}bold]Підпис адвоката:[/bold]
+    {"["}bold]Підпис прокурора/глави служби безпеки:[/bold]
+    {"["}bold]Підпис головуючого судді:[/bold]
 
 paperwork-justice-written-testimony = 
     { paperwork-header-justice }
@@ -188,11 +188,11 @@ paperwork-justice-written-testimony =
     Свідчення xxx:
 
     { paperwork-separator-justice }
-    {"["}color=red]This document is not valid unless stamped by at least one of the required personnel.[/color]
+    {"["}color=red]Цей документ недійсний, якщо не проштампований принаймні одним із необхідних осіб.[/color]
 
-    {"["}color=gray]Evidence not provided to the Clerk of Court for certification prior to the court proceedings, if available, will not be accepted into the record. All evidence collected should be shared with representatives from both parties.[/color]
+    {"["}color=gray]Докази, не надані секретарю суду для засвідчення до судового процесу, якщо доступні, не будуть прийняті до матеріалів справи. Усі зібрані докази мають бути передані представникам обох сторін.[/color]
 
-    {"["}color=gray]Failure to appear to a Court Summons is a violation of Space Law & will be considered Contempt of Court.[/color]
+    {"["}color=gray]Нез'явлення на судову повістку є порушенням космічного права та вважатиметься неповагою до суду.[/color]
 
     { paperwork-separator-justice }
-    {"["}bold]Witness' Signature:[/bold]
+    {"["}bold]Підпис свідка:[/bold]

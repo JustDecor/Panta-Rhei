@@ -1,2 +1,2 @@
-glimmer-tech-steal = The total technology count display ticks down by {$count}!
-glimmer-tech-steal-message = Glimmer corruption detected on the server. Removing corrupted files.
+glimmer-tech-steal = Загальний показник технологій зменшується на {$count}!
+glimmer-tech-steal-message = На сервері виявлено пошкодження Мерехтінням. Пошкоджені файли видаляються.

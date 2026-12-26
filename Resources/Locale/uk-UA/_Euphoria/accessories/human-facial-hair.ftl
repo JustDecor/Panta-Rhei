@@ -1,4 +1,4 @@
-marking-HumanFacialHairBristle = Борода (щетинна)
+marking-HumanFacialHairBristle = Борода (щетиниста)
 
 marking-HumanFacialHairChin2 = Борода (підборідна)
 
@@ -6,14 +6,14 @@ marking-HumanFacialHairHandlebar = Вуса (кермо)
 
 marking-HumanFacialHairHandlebar2 = Вуса (коротке кермо)
 
-marking-HumanFacialHairMoustacheWithStubble = Вуса (щетина)
+marking-HumanFacialHairMoustachewithstubble = Вуса (щетина)
 
-marking-HumanFacialHairShort = Борода (коротка)
+marking-HumanFacialHairFacialHairShort = Борода (коротка)
 
-marking-HumanFacialHairSuperLong = Борода (дуже довга)
+marking-HumanFacialHairSuperlong = Борода (дуже довга)
 
 marking-HumanFacialHairThick = Борода (густа)
 
-marking-HumanFacialHairThickBristle = Борода (густа щетинна)
+marking-HumanFacialHairThickBristle = Борода (густа щетиниста)
 
 marking-HumanFacialHairViking = Борода (вікінг)

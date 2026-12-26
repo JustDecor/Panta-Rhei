@@ -31,3 +31,10 @@ custom-examine-cant-change-data-consent = Користувач не дав на 
 # Це найкращий варіант, який я зміг придумати. Я думав над "щось змінилося", але це звучить моторошно і може заплутати нових гравців.
 custom-examine-data-changed-visibly = Власний огляд було змінено.
 custom-examine-do-after-started-target = {THE($user)} намагається змінити дані вашого власного огляду.
+
+custom-exam-preset-header = Пресети
+custom-exam-preset-save-header = Зберегти поточне
+custom-exam-preset-name-placeholder = Введіть назву...
+custom-exam-load-tooltip = Завантажити й перезаписати поточне
+custom-exam-append-tooltip = Завантажити й додати до поточного
+custom-exam-delete-tooltip = Видалити

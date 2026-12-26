@@ -1,21 +1,21 @@
-ent-CrateBaseLockBox = lock box
-    .desc = A secure lock box. Funds from its sale will be distributed back to the department. Just remember: Logistics always takes a cut.
+ent-CrateBaseLockBox = закритий бокс
+    .desc = Захищений закритий бокс. Кошти від його продажу повертаються відділу. Лише пам'ятайте: логістика завжди бере свою частку.
 
-ent-CrateLockBoxScience = epistemics lock box
+ent-CrateLockBoxScience = закритий бокс епістеміки
 
-ent-CargoRequestScienceComputerCircuitboard = epistemics request computer board
-    .desc = A computer printed circuit board for a epistemics request computer.
+ent-CargoRequestScienceComputerCircuitboard = плата комп'ютера замовлень епістеміки
+    .desc = Друкована плата комп'ютера замовлень епістеміки.
 
-ent-ComputerCargoOrdersScience = epistemics request computer
-    .desc = Used by the epistemics department to order supplies.
+ent-ComputerCargoOrdersScience = комп'ютер замовлень епістеміки
+    .desc = Використовується відділом епістеміки для замовлення постачання.
 
 ent-PaperAcquisitionSlip =
-    .desc = A slip with order details on it. It can be given to Logistics to complete the order.
+    .desc = Бланк з деталями замовлення. Його можна передати логістиці, щоб виконати замовлення.
 
 ent-PaperAcquisitionSlipScience =
-    .desc = A slip with order details on it. It can be given to Logistics to complete the order.
-    .suffix = Epistemics
+    .desc = Бланк з деталями замовлення. Його можна передати логістиці, щоб виконати замовлення.
+    .suffix = Епістеміка
 
 ent-PaperAcquisitionSlipCargo =
-    .desc = A slip with order details on it. It can be given to Logistics to complete the order.
-    .suffix = Logistics
+    .desc = Бланк з деталями замовлення. Його можна передати логістиці, щоб виконати замовлення.
+    .suffix = Логістика

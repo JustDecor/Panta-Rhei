@@ -1,4 +1,4 @@
-ghost-role-information-syndicate-refugee-rules = You're a regular crewmember from a Syndicate station that ended up in a NT sector. You are a [color=green][bold]Non-antagonist[/bold][/color].
-                                                    You're allowed to commit crimes, but don't be a threat to the
-                                                    station. Don't assist Syndicate agents. The metashield rules still apply.
-                                                    All normal rules apply unless an administrator tells you otherwise.
+ghost-role-information-syndicate-refugee-rules = Ви звичайний член екіпажу зі станції Syndicate, що опинився в секторі NT. Ви [color=green][bold]не антагоніст[/bold][/color].
+                                                    Вам дозволено вчиняти злочини, але не будьте загрозою для
+                                                    станції. Не допомагайте агентам Syndicate. Правила метащита все ще діють.
+                                                    Усі звичайні правила діють, якщо адміністратор не скаже інакше.

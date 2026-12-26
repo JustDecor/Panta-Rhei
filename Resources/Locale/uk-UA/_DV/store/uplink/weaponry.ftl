@@ -1,16 +1,21 @@
-deltav-uplink-revolver-python-desc = A brutally simple, effective, and loud Syndicate revolver. Comes loaded with regular rounds, but can also shoot armor-piercing ones. Uses .45 magnum.
+deltav-uplink-revolver-python-desc = Жорстко простий, ефективний і гучний револьвер Syndicate. Постачається зі звичайними набоями, але може стріляти і бронебійними. Використовує .45 magnum.
 
-uplink-home-run-bat-name = Home Run Bat
-uplink-home-run-bat-desc = Rigged bat pre-coated in blood for Syndicate tee-ball practice. Launch your foes!
+uplink-home-run-bat-name = Бита «Хоум-ран»
+uplink-home-run-bat-desc = Змінена бита, заздалегідь вкрита кров'ю для тренувань Syndicate. Відправляйте ворогів у політ!
 
-uplink-foam-sabre-name = Sharp Foam Sabre
-uplink-foam-sabre-desc = A blade disguised as a toy foam sabre. Perfect for assassins that pretend playing around.
+uplink-foam-sabre-name = Гостра пінова шабля
+uplink-foam-sabre-desc = Клинок, замаскований під іграшкову пінову шаблю. Ідеальна для вбивць, що вдають гру.
 
-uplink-rigged-laser-tag-gun-name = Rigged Laser Tag Gun
-uplink-rigged-laser-tag-gun-desc = This laser tag gun has been tampered with to fire a much more harmful laser and can switch modes to be more covert and look like a regular laser tag gun.
+uplink-rigged-laser-tag-gun-name = Змінена лазертаг-рушниця
+uplink-rigged-laser-tag-gun-desc = У цю лазертаг-рушницю внесено зміни, щоб вона стріляла значно шкідливішим лазером; можна перемкнути режим, щоб вона виглядала як звичайна іграшка.
 
-uplink-desword-name = Double-Bladed Energy Sword
-uplink-desword-desc = Now with twice as much energy per sword! Not the most practical design, but at least you can swing it faster now, albeit at a cost of lower damage per hit. Good luck blocking any bullets with it.
+uplink-desword-name = Двобічний енергетичний меч
+uplink-desword-desc = Тепер удвічі більше енергії на меч! Не найпрактичніша конструкція, але замахуватися ним можна швидше — ціною меншої шкоди за удар. Удачі в блокуванні куль.
 
-uplink-harbinger-name = Harbinger Bundle
-uplink-harbinger-desc = A bundle with a full set of Harbinger armor and an Accursed scythe. Strike fear into the hearts of your enemies with this ancient design.
+uplink-harbinger-name = Набір «Вісник»
+uplink-harbinger-desc = Набір з повним комплектом броні «Вісник» і проклятою косою. Вселяйте страх у серця ворогів цим давнім дизайном.
+
+uplink-dualswords-name = Подвійні мечі
+uplink-dualswords-desc = Набір подвійних мечів для тих, хто надає перевагу чомусь трохи швидшому. Вони поступаються в індивідуальній силі, але перевершують у швидкості та мобільності.
+uplink-leveraction-name = Набір SKL93 AP
+uplink-leveraction-desc = Набір, що містить важільну снайперську гвинтівку SKL93 з бронебійними набоями. Поставляється з запасною коробкою стандартних магнумів.

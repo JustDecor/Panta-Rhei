@@ -20,9 +20,9 @@ paperwork-medical-death-certificate =
     { paperwork-separator-medical }
     {"["}color=red]Цей документ не є дійсним, якщо не проштампований принаймні одним із необхідних співробітників.[/color]
 
-    {"["}italic]NOTE: The belongings of an employee who died at the workplace must be transferred to the department in which they worked. Items may be withheld from transfer for objective reasons.[/italic]
+    {"["}italic]ПРИМІТКА: Майно працівника, який помер на робочому місці, має бути передано до відділу, в якому він працював. Предмети можуть бути утримані від передачі з об'єктивних причин.[/italic]
 
-    {"["}bold]Chief Medical Officers Signature:[/bold]
+    {"["}bold]Підпис головного лікаря:[/bold]
 
 
 paperwork-medical-order-of-dismissal = 
@@ -35,7 +35,7 @@ paperwork-medical-order-of-dismissal =
         {"["}bold]ЧАС ЗМІНИ:[/bold] XX:XX
         {"["}bold]КАПІТАН:[/bold]
         {"["}bold]ГОЛОВНИЙ ЛІКАР:[/bold]
-        {"["}bold]ГЛАВА ПЕРСОНАЛУ:
+        {"["}bold]ГЛАВА ПЕРСОНАЛУ:[/bold]
         {"["}bold]ГЛАВА СЛУЖБИ БЕЗПЕКИ:[/bold]
     { paperwork-separator-medical }
     • Причина звільнення:
@@ -44,9 +44,9 @@ paperwork-medical-order-of-dismissal =
     { paperwork-separator-medical }
     {"["}color=red]Цей документ не є дійсним, якщо не проштампований принаймні одним із необхідних співробітників.[/color]
 
-    {"["}italic][color=gray]NOTE: The initialization of dismissal can only be carried out by the station's Chief Medical Officer in agreement with the Head of Personnel and the Head of Security ([bold]with the permission of Central Command[/bold]). This document must have the signature of the dismissed person (except in cases of direct refusal to sign the order). The document is only valid if all three listed department heads seals and signatures are present.[/italic][/color]
+    {"["}italic][color=gray]ПРИМІТКА: Ініціювати звільнення може лише головний лікар станції за згодою голови персоналу та глави служби безпеки ([bold]з дозволу Центрального командування[/bold]). Цей документ має мати підпис звільненої особи (крім випадків прямого відмови підписати наказ). Цей документ дійсний лише за наявності печаток усіх трьох перелічених голів відділів.[/italic][/color]
 
-    {"["}bold]Chief Medical Officer's Signature:[/bold]
-    {"["}bold]Head Of Personnel's Signature:[/bold]
-    {"["}bold]Head of Security's Signature:[/bold]
+    {"["}bold]Підпис головного лікаря:[/bold]
+    {"["}bold]Підпис голови персоналу:[/bold]
+    {"["}bold]Підпис глави служби безпеки:[/bold]
 

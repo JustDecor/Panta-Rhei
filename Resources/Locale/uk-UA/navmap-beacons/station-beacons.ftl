@@ -58,7 +58,7 @@ station-beacon-smes = НМА
 station-beacon-telecoms = Телекоми
 station-beacon-atmos = Атмос
 station-beacon-teg = ТЕГ
-station-beacon-tech-vault = Технічне Cховище
+station-beacon-tech-vault = Технічне сховище
 station-beacon-anchor = Якір
 
 station-beacon-service = Сервіс

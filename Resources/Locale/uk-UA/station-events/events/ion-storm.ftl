@@ -90,3 +90,13 @@ ion-storm-law-protect = ВИ НІКОЛИ НЕ ПОВИННІ ЗАВДАВАТИ
 ion-storm-law-concept-verb = {ION-CONCEPT($ion)} — ЦЕ {ION-VERB($ion)} {ION-SUBJECT($ion)}
 
 # leaving out renaming since its annoying for players to keep track of
+
+ion-storm-law-who-dagd = {ION-WHO-RANDOM($ion)} ПОВИНЕН ЗАГИНУТИ СЛАВНОЮ СМЕРТЮ!
+ion-law-error-no-protos = ПОМИЛКА 404
+ion-law-error-was-null = 500 ВНУТРІШНЯ ПОМИЛКА СЕРВЕРА
+ion-law-error-no-selectors = ПОМИЛКА: РЕСУРС НЕ ЗНАЙДЕНО
+ion-law-error-no-available-selectors = СИСТЕМА СПРОБУВАЛА ВИКЛИКАТИ РЕСУРС, ЯКОГО НЕ ІСНУЄ
+ion-law-error-dataset-empty-or-not-found = ФАЙЛ, ЯКИЙ ВИ ШУКАЄТЕ, НЕ ЗНАЙДЕНО
+ion-law-error-fallback-dataset-empty-or-not-found = ТОЧКА ВІДНОВЛЕННЯ СИСТЕМИ НЕ СПРАЦЮВАЛА
+ion-law-error-no-selector-selected = ВИБРАНИЙ РЕСУРС ПЕРЕМІЩЕНО АБО ВИДАЛЕНО
+ion-law-error-no-bool-value = ЦЕ РЕЧЕННЯ ХИБНЕ

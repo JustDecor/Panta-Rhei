@@ -23,3 +23,10 @@ reagent-desc-peanut-butter = Кремова та трохи липка паст�
 
 reagent-name-peanut-butter-whiskey = віскі з арахісовою пастою
 reagent-desc-peanut-butter-whiskey = М'яка та кремова суміш віскі з арахісовою пастою.
+
+reagent-name-strawberryjuice = полуничний сік
+reagent-desc-strawberryjuice = Солодкий і освіжаючий екстракт із полуниці.
+reagent-name-strawberrymilk = полуничне молоко
+reagent-desc-strawberrymilk = Це полуничний сік і молоко — чого ви ще очікували?
+reagent-name-strawberrypilk = полуничне пілк
+reagent-desc-strawberrypilk = Бридка суміш полуничного молока і коли. Das boot!

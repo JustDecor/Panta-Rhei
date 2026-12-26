@@ -1,1 +1,1 @@
-loadout-group-passenger-jumpsuits = Passenger jumpsuits
+loadout-group-passenger-jumpsuits = Комбінезони пасажира

@@ -201,3 +201,8 @@ reagent-desc-gin-and-pussy = Сапфічний варіант класично�
 
 reagent-name-pussytonic = пісковий тонік
 reagent-desc-pussytonic = Натуральний лубрикант з тонік, для любителів пісок.
+
+reagent-name-millermargarita = Маргарита Міллера
+reagent-desc-millermargarita = Саморобний варіант класики від популярного бармена, акцент на "саморобний".
+reagent-name-harpysnowfall = Снігопад гарпії
+reagent-desc-harpysnowfall = Охолоджений напій з краплею алкоголю, улюблений гарпіями у спекотний день.

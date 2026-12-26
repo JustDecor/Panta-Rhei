@@ -1,77 +1,83 @@
 # Command
-holopad-command-lo = Command - LO
-holopad-command-mysta = Command - Mysta
-holopad-command-cj = Command - CJ
-holopad-command-evac = Command - Evac
-holopad-command-lobby = Command - Lobby
-holopad-command-bar = Command - Bar
+holopad-command-lo = Командування - ОЛ
+holopad-command-mysta = Командування - Міста
+holopad-command-cj = Командування - ГЮ
+holopad-command-evac = Командування - Евакуація
+holopad-command-lobby = Командування - Хол
+holopad-command-bar = Командування - Бар
 
 # Epistemics
-holopad-epistemics-anomaly = Epistemics - Anomaly
-holopad-epistemics-artifact = Epistemics - Artifact
-holopad-epistemics-robotics = Epistemics - Robotics
-holopad-epistemics-rnd = Epistemics - R&D
-holopad-epistemics-front = Epistemics - Front
-holopad-epistemics-breakroom = Epistemics - Breakroom
-holopad-epistemics-mantis = Epistemics - Mantis
-holopad-epistemics-oracle = Epistemics - Oracle
-holopad-epistemics-lobby = Epistemics - Lobby
+holopad-epistemics-anomaly = Епістеміка - Аномалія
+holopad-epistemics-artifact = Епістеміка - Артефакт
+holopad-epistemics-robotics = Епістеміка - Робототехніка
+holopad-epistemics-rnd = Епістеміка - ДіР
+holopad-epistemics-front = Епістеміка - Приймальня
+holopad-epistemics-breakroom = Епістеміка - Кімната відпочинку
+holopad-epistemics-mantis = Епістеміка - Богомол
+holopad-epistemics-oracle = Епістеміка - Оракул
+holopad-epistemics-lobby = Епістеміка - Хол
 
 # Logistics
-holopad-logistics-front = Logistics - Front
-holopad-logistics-cargo-bay = Logistics - Cargo Bay
-holodpad-logistics-mailroom = Logistics - Mailroom
-holodpad-logistics-mailfront = Logistics - Mail Front
-holopad-logistics-salvage-bay = Logistics - Salvage Bay
-holopad-logistics-breakroom  = Logistics - Breakroom
-holopad-logistics-ats = Logistics - ATS
-holopad-logistics-shuttle = Logistics - Shuttle
-holopad-logistics-lobby = Logistics - Lobby
+holopad-logistics-front = Логістика - Приймальня
+holopad-logistics-cargo-bay = Логістика - Вантажний відсік
+holodpad-logistics-mailroom = Логістика - Пошта
+holodpad-logistics-mailfront = Логістика - Поштова приймальня
+holopad-logistics-salvage-bay = Логістика - Відсік утилізації
+holopad-logistics-breakroom  = Логістика - Кімната відпочинку
+holopad-logistics-ats = Логістика - АТС
+holopad-logistics-shuttle = Логістика - Шаттл
+holopad-logistics-lobby = Логістика - Хол
 
 # Justice
-holopad-justice-prosecutor = Justice - Prosecutor
-holopad-justice-attorney = Justice - Attorney
-holopad-justice-clerk = Justice - Clerk
-holopad-justice-lobby = Justice - Lobby
+holopad-justice-prosecutor = Юстиція - Прокурор
+holopad-justice-attorney = Юстиція - Адвокат
+holopad-justice-clerk = Юстиція - Клерк
+holopad-justice-lobby = Юстиція - Хол
 
 # Security
-holopad-security-corpsman = Security - Corpsman
-holopad-security-evidence = Security - Evidence
-holopad-security-lobby = Security - Lobby
+holopad-security-corpsman = Безпека - Санітар
+holopad-security-evidence = Безпека - Докази
+holopad-security-lobby = Безпека - Хол
 
 # General
-holopad-general-park = General - Park
-holopad-general-nitrogen-lounge = General - Nitrogen Lounge
-holopad-general-shipyard-dock = General - Shipyard Dock
+holopad-general-park = Загальні - Парк
+holopad-general-nitrogen-lounge = Загальні - Азотна вітальня
+holopad-general-shipyard-dock = Загальні - Док верфі
 
 # Medical
-holopad-medical-psychologist = Medical - Psychologist
-holopad-medical-outpost = Medical - Outpost
-holopad-medical-lobby = Medical - Lobby
+holopad-medical-psychologist = Медицина - Психолог
+holopad-medical-outpost = Медицина - Форпост
+holopad-medical-lobby = Медицина - Хол
 
 # Engineering
-holopad-engineering-pa-control = Engineering - PA Control
-holopad-engineering-lobby = Engineering - Lobby
+holopad-engineering-pa-control = Інженерія - Керування ПА
+holopad-engineering-lobby = Інженерія - Хол
 
 # Service
-holopad-service-toolroom = Service - Toolroom
-holopad-service-barber-shop = Service - Barber Shop
+holopad-service-toolroom = Сервіс - Інструментальна
+holopad-service-barber-shop = Сервіс - Перукарня
 
 # Station Specific
-holopad-security-perma-kitchen = Security - Perma Kitchen
-holopad-security-perma-botany = Security - Perma Botany
-holopad-security-perma-yard-one = Security - Perma Yard One
-holopad-security-perma-yard-two = Security - Perma Yard Two
-holopad-security-perma-workshop = Security - Perma Workshop
-holopad-security-perma-guard-complex = Security - Perma Guard Complex
-holopad-security-perma-mineshaft = Security - Perma Mineshaft
-holopad-security-perma-arena = Security - Arena
-holopad-security-perma-gladiator-lounge = Security - Gladiator Lounge
-holopad-general-spesscar-track = General - Spesscar Track
-holopad-general-laundromat = General - Laundromat
-holopad-general-pool = General - Pool
-holopad-general-shooting-range = General - Shooting Range
-holopad-security-hallway = Security - Hallway
-holopad-security-bomb-training = Security - Bomb Training
-holopad-security-solitary = Security - Solitary Confinement
-holopad-general-zoo = General - Zoo
+holopad-security-perma-kitchen = Безпека - Кухня перми
+holopad-security-perma-botany = Безпека - Ботаніка перми
+holopad-security-perma-yard-one = Безпека - Двір перми один
+holopad-security-perma-yard-two = Безпека - Двір перми два
+holopad-security-perma-workshop = Безпека - Майстерня перми
+holopad-security-perma-guard-complex = Безпека - Комплекс охорони перми
+holopad-security-perma-mineshaft = Безпека - Шахта перми
+holopad-security-perma-arena = Безпека - Арена
+holopad-security-perma-gladiator-lounge = Безпека - Вітальня гладіаторів
+holopad-general-spesscar-track = Загальні - Трек спескарів
+holopad-general-laundromat = Загальні - Пральня
+holopad-general-pool = Загальні - Басейн
+holopad-general-shooting-range = Загальні - Стрільбище
+holopad-security-hallway = Безпека - Коридор
+holopad-security-bomb-training = Безпека - Навчання з бомб
+holopad-security-solitary = Безпека - Одиночне ув'язнення
+holopad-general-zoo = Загальні - Зоопарк
+
+holopad-justice-detective = Юстиція — Детектив
+holopad-justice-warden = Юстиція — Наглядач
+holopad-justice-marshal = Юстиція — Маршал
+holopad-justice-justice-armory = Юстиція — Збройова
+holopad-security-armorer = Безпека — Зброяр

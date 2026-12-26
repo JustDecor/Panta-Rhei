@@ -1,4 +1,4 @@
-robotics-console-window-title = Консоль управлiння силiконами
+robotics-console-window-title = Консоль управління силіконами
 robotics-console-no-cyborgs = Ніяких кіборгів!
 
 robotics-console-select-cyborg = Виберіть кіборга вище.
@@ -6,7 +6,7 @@ robotics-console-model = [color=gray]Модель:[/color] {$name}
 # name is not formatted to prevent players trolling
 robotics-console-designation = [color=gray]Позначення:[/color]
 robotics-console-battery = [color=gray]Заряд акумулятора:[/color] [color={$color}]{$charge}[/color]%
-robotics-console-hp = [color=gray]Integrity:[/color] [color={$color}]{$hp}[/color]%
+robotics-console-hp = [color=gray]Цілісність:[/color] [color={$color}]{$hp}[/color]%
 robotics-console-modules = [color=gray]Встановлено модулів:[/color] {$count}
 robotics-console-brain = [color=gray]Мозок встановлено:[/color] [color={$brain ->
     [true] green]Так

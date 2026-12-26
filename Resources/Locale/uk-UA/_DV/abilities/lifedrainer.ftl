@@ -1,5 +1,5 @@
-verb-life-drain = Life drain
-life-drain-second-start = {CAPITALIZE(THE($drainer))} starts draining your life force!
-life-drain-third-start = {CAPITALIZE(THE($drainer))} starts draining {THE($target)}'s life force!
-life-drain-second-end = Your being is annihilated.
-life-drain-third-end = {CAPITALIZE(THE($drainer))} drains {THE($target)}'s life force!
+verb-life-drain = Витягування життя
+life-drain-second-start = {CAPITALIZE(THE($drainer))} починає витягувати вашу життєву силу!
+life-drain-third-start = {CAPITALIZE(THE($drainer))} починає витягувати життєву силу {THE($target)}!
+life-drain-second-end = Ваше єство знищено.
+life-drain-third-end = {CAPITALIZE(THE($drainer))} витягує життєву силу {THE($target)}!

@@ -1,8 +1,8 @@
-uplink-explosive-foam-grenade-name = Shrapnel Foam Grenade
-uplink-explosive-foam-grenade-desc = A shrapnel grenade disguised as a regular foam toy grenade.
+uplink-explosive-foam-grenade-name = Осколкова піногранета
+uplink-explosive-foam-grenade-desc = Осколкова граната, замаскована під звичайну іграшкову піногранету.
 
-uplink-supermatter-grenade-name = Supermatter Grenade
-uplink-supermatter-grenade-desc = Grenade that simulates delamination of a suppermatter engine, generates powerful gravity well. Explosion comparable to a Mini Bomb.
+uplink-supermatter-grenade-name = Граната надматерії
+uplink-supermatter-grenade-desc = Граната, що імітує розшарування двигуна надматерії та створює потужну гравітаційну яму. Вибух порівнянний з мінібомбою.
 
-uplink-mothroach-grenade-name = Mothroach Grenade
-uplink-mothroach-grenade-desc = A grenade that releases a swarm of highly aggressive mothroaches to attack everyone nearby.
+uplink-mothroach-grenade-name = Граната тарганів-молі
+uplink-mothroach-grenade-desc = Граната, що випускає рій дуже агресивних тарганів-молі, які атакують усіх поруч.

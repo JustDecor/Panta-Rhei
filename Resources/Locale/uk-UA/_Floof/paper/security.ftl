@@ -9,7 +9,7 @@ paperwork-security-arrest-report =
         {"["}bold]СЕКТОР:[/bold] Станція Флуф
         {"["}bold]СТАНЦІЯ:[/bold] {$stationName}
         {"["}bold]ЧАС ЗМІНИ:[/bold] XX:XX
-        {"["}bold]ГЛАВА СЛУЖБИ БЕЗПЕКИ:[/bold]
+        {"["}bold]ГОЛОВА СЛУЖБИ БЕЗПЕКИ:[/bold]
         {"["}bold]ОФІЦЕР, ЩО ПРОВОДИВ АРЕШТ:[/bold]
         {"["}bold]ЗААРЕШТОВАНА ОСОБА:[/bold]
         {"["}bold]РОБОТА:[/bold]
@@ -74,27 +74,27 @@ paperwork-security-arrest-report =
     \[  ] Надзвичайна ситуація - Зменшення терміну або повне помилування.
     \[  ] Самооборона - Зменшення терміну або повне помилування.
 
-    {"["}color=red]This document is not valid unless stamped by at least one of the required personnel.[/color]
-    {"["}color=gray]This form follows NT space law.[/color]
-    {"["}color=gray]Those who abuse granted permission can be fined up to 5000 Spesos.[/color]
-    {"["}bold]Warden or Head of Securiy's Signature:[/bold]
-    {"["}bold]Attorney's Signature:[/bold]
-    {"["}bold]Prosecutor's Signature:[/bold]
+    {"["}color=red]Цей документ недійсний, якщо не проштампований принаймні одним із необхідних осіб.[/color]
+    {"["}color=gray]Ця форма відповідає космічному праву NT.[/color]
+    {"["}color=gray]Ті, хто зловживає наданим дозволом, можуть бути оштрафовані до 5000 спесо.[/color]
+    {"["}bold]Підпис наглядача або голови служби безпеки:[/bold]
+    {"["}bold]Підпис адвоката:[/bold]
+    {"["}bold]Підпис прокурора:[/bold]
 
 
 
 paperwork-security-arrest-warrant =
     { paperwork-header-security }
-        {"["}mono] █ █ █▄█ ▄█▄ [/mono][/color][head=2]ОРДЕР НА АРЕШТ[/head]
+        {"["}mono] █ █ █▄█ ▄█▄ [/mono][head=2]ОРДЕР НА АРЕШТ[/head]
     { paperwork-separator-security }
     { paperwork-duplication-notice }
         {"["}head=3]Розділ A[/head]
-        {"["}color=gray][italic]Якщо під час видачі цього ордера глава служби безпеки відсутній, вкажіть найстаршого за званням офіцера служби безпеки на момент видачі.[/italic][/color]
+        {"["}color=gray][italic]Якщо під час видачі цього ордера голова служби безпеки відсутній, вкажіть найвищого за званням офіцера служби безпеки на момент видачі ордера.[/italic][/color]
 
-        {"["}bold]СЕКТОР:[/bold] Есін-14
+        {"["}bold]СЕКТОР:[/bold] Esin-14
         {"["}bold]СТАНЦІЯ:[/bold]
         {"["}bold]ЧАС ЗМІНИ:[/bold]
-        {"["}bold]ГЛАВА СЛУЖБИ БЕЗПЕКИ:[/bold]
+        {"["}bold]ГОЛОВА СЛУЖБИ БЕЗПЕКИ:[/bold]
         {"["}bold]ГОЛОВНИЙ СУДДЯ:[/bold]
 
     { paperwork-separator-security }
@@ -108,17 +108,17 @@ paperwork-security-arrest-warrant =
 
     { paperwork-separator-security }
         {"["}head=3]Розділ C[/head]
-        {"["}color=gray][italic]Щоб ордер був дійсним, його має підписати прокурор, секретар суду або головний суддя. Якщо жоден із них недоступний або є пом'якшувальні обставини, ордер може підписати наглядач чи глава служби безпеки.[/color][/italic]
+        {"["}color=gray][italic]Щоб ордер був дійсним, його має підписати прокурор, секретар суду або головний суддя. Якщо жоден із них недоступний або є пом'якшувальні обставини, ордер може підписати наглядач чи голова служби безпеки.[/color][/italic]
 
-        {"["}bold]ПІДПИС І ШТАМП ПРОКУРОРА:[/bold]
-        {"["}bold]ПІДПИС І ШТАМП СЕКРЕТАРЯ СУДУ:[/bold]
-        {"["}bold]ПІДПИС І ШТАМП ГОЛОВНОГО СУДДІ:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА ПРОКУРОРА:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА СЕКРЕТАРЯ СУДУ:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА ГОЛОВНОГО СУДДІ:[/bold]
 
         {"["}italic]ДОДАТКОВІ ПІДПИСИ, ЯКЩО СУДОВИЙ ВІДДІЛ НЕДОСТУПНИЙ:[/italic]
 
-        {"["}bold]ПІДПИС І ШТАМП ГЛАВИ СЛУЖБИ БЕЗПЕКИ:[/bold]
-        {"["}bold]ПІДПИС І ШТАМП НАГЛЯДАЧА:[/bold]
-        {"["}bold]ПІДПИС І ШТАМП КАПІТАНА:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА ГОЛОВИ СЛУЖБИ БЕЗПЕКИ:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА НАГЛЯДАЧА:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА КАПІТАНА:[/bold]
 
 paperwork-security-department-search-warrant = 
     { paperwork-header-security }
@@ -129,23 +129,23 @@ paperwork-security-department-search-warrant =
         {"["}bold]СТАНЦІЯ:[/bold] {$stationName}
         {"["}bold]ЧАС ЗМІНИ:[/bold] XX:XX
         {"["}bold]ПРОКУРОР:[/bold]
-        {"["}bold]ГЛАВА СЛУЖБИ БЕЗПЕКИ:[/bold]
+        {"["}bold]ГОЛОВА СЛУЖБИ БЕЗПЕКИ:[/bold]
         {"["}bold]ЦІЛЬ ОРДЕРА: [/bold]
     { paperwork-separator-security }
     • Офіцер, що робить запит:
 
-    • Reason for the search:
+    • Причина обшуку:
     { paperwork-separator-security }
-    If illegal items are found in the searched department they will be confiscated and the owner of these items may be detained at the officer's discretion. Search Warrants should include an area, a brief description of the probable cause, and a list of individuals if applicable.
+    Якщо у обшукуваному відділі виявлено незаконні предмети, їх буде конфісковано, а власника цих предметів може бути затримано на розсуд офіцера. Ордер на обшук має містити ділянку, короткий опис ймовірної причини та список осіб, якщо застосовно.
 
-    {"["}bold]Warrants are only valid when issued by either the Chief Justice or the Clerk of Court, or in their absence, the Commanding Officer, the Head of Security, or the Warden.[/bold]
-    {"["}color=#cb0000]This document is not valid unless stamped by at least one of the required personnel.[/color]
+    {"["}bold]Ордери дійсні лише якщо видані головним суддею або секретарем суду, або за їхньої відсутності — командиром, головою служби безпеки чи наглядачем.[/bold]
+    {"["}color=#cb0000]Цей документ недійсний, якщо не проштампований принаймні одним із необхідних осіб.[/color]
 
-    {"["}color=gray]This form follows NT space law.[/color]
-    {"["}color=gray]Those who abuse granted permission can be fined up to 5000 Spesos.[/color]
+    {"["}color=gray]Ця форма відповідає космічному праву NT.[/color]
+    {"["}color=gray]Ті, хто зловживає наданим дозволом, можуть бути оштрафовані до 5000 спесо.[/color]
 
     { paperwork-separator-security }
-    {"["}bold]Issuer's Signature:[/bold]
+    {"["}bold]Підпис видавця:[/bold]
 
 paperwork-security-detective-report = 
     { paperwork-header-security }
@@ -157,18 +157,18 @@ paperwork-security-detective-report =
     { paperwork-separator-security }
     Деталі справи:
 
-    Evidence Collected:
+    Зібрані докази:
 
     { paperwork-separator-security }
-    {"["}color=red]This document is not valid unless stamped by at least one of the required personnel.[/color]
+    {"["}color=red]Цей документ недійсний, якщо не проштампований принаймні одним із необхідних осіб.[/color]
 
-    {"["}color=gray]Evidence not provided to the Clerk of Court for certification prior to the court proceedings, if available, will not be accepted into the record. All evidence collected should be shared with the Defendant's Attorney.[/color]
+    {"["}color=gray]Докази, не надані секретарю суду для засвідчення до судового процесу, якщо доступні, не будуть прийняті до матеріалів справи. Усі зібрані докази мають бути передані адвокату відповідача.[/color]
 
-    {"["}color=gray]Failure to appear to a Court Summons is a violation of Space Law and will be considered Contempt of Court.[/color]
+    {"["}color=gray]Нез'явлення на судову повістку є порушенням космічного права та вважатиметься неповагою до суду.[/color]
 
     { paperwork-separator-security }
-    {"["}bold]Prosecutor's Signature:[/bold]
-    {"["}bold]Detective's Signature:[/bold]
+    {"["}bold]Підпис прокурора:[/bold]
+    {"["}bold]Підпис детектива:[/bold]
 
 paperwork-security-furlough-request = 
     { paperwork-header-security }
@@ -176,35 +176,35 @@ paperwork-security-furlough-request =
         {"["}head=2]ЗАПИТ НА ВІДПУСТКУ[/head]
     { paperwork-separator-security }
     Цей документ, якщо схвалений, дозволяє ув'язненому покинути свою камеру під прямим наглядом охоронного персоналу не більше ніж на 20 хвилин. Ув'язнений погоджується на повний обшук після закінчення відпустки, щоб переконатися, що немає контрабанди.
-    {"["}color=red][bold]Цей документ повинен бути затверджений і проштампований наглядачем або главою служби безпеки, і підписаний ув'язненим, щоб бути дійсним![/bold][/color]
+    {"["}color=red][bold]Цей документ повинен бути затверджений і проштампований наглядачем або головою служби безпеки, і підписаний ув'язненим, щоб бути дійсним![/bold][/color]
 
-    Inmate:  [color=#002AAF]Name Here[/color]
+    Ув'язнений:  [color=#002AAF]Ім'я тут[/color]
                 ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
-    Warden: [color=#002AAF]Name Here[/color]
+    Наглядач: [color=#002AAF]Ім'я тут[/color]
                  ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
-    Head of Security:   [color=#002AAF]Name Here[/color]
+    Глава служби безпеки:   [color=#002AAF]Ім'я тут[/color]
                                ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
-    If contraband is discovered or given to the inmate, sentences may be applied or extended.
-    Furlough may end early at the Warden's discretion, for the safety of employees and inmates. Public displays of affection must be limited to single kiss, or hug.
+    Якщо виявлено контрабанду або її передано ув'язненому, терміни можуть бути застосовані або продовжені.
+    Відпустка може закінчитися раніше на розсуд наглядача, заради безпеки працівників та ув'язнених. Публічні прояви прихильності мають обмежуватися одним поцілунком або обіймами.
     { paperwork-separator-security }
-    {"["}bold]Inmate's reason for furlough:[/bold]
+    {"["}bold]Причина відпустки ув'язненого:[/bold]
 
 
-    {"["}color=red][bold]DO NOT SIGN UNTIL WARDEN/HoS REVIEWS!!![/color][/bold]
+    {"["}color=red][bold]НЕ ПІДПИСУВАТИ, ПОКИ НАГЛЯДАЧ/ГЛАВА СБ НЕ ПЕРЕВІРЯТЬ!!![/color][/bold]
     { paperwork-separator-security }
-    {"["}bold]Reason for denial (if denied):[/bold]
+    {"["}bold]Причина відмови (якщо відмовлено):[/bold]
 
 
-
-    { paperwork-separator-security }
-    {"["}color=#aaaaaa]This document is not valid unless stamped by at least one of the listed required personnel.
-    This form follows NT Space Law.
-    Those who abuse granted permission can be fined up to 5000 spesos pursuant NT Handbook §16-8.7c[/color]
 
     { paperwork-separator-security }
-    {"["}color=red][italic]By signing here, the Inmate agrees to adheare to the conditions listed within this form.[/color][/italic]
-    {"["}bold]Approver's Signature:[/bold]
-    {"["}bold]Inmate's Signature:[/bold]
+    {"["}color=#aaaaaa]Цей документ недійсний, якщо не проштампований принаймні одним із перелічених необхідних осіб.
+    Ця форма відповідає космічному праву NT.
+    Ті, хто зловживає наданим дозволом, можуть бути оштрафовані до 5000 спесо згідно з довідником NT §16-8.7c[/color]
+
+    { paperwork-separator-security }
+    {"["}color=red][italic]Підписуючи тут, ув'язнений погоджується дотримуватися умов, викладених у цій формі.[/color][/italic]
+    {"["}bold]Підпис затверджувача:[/bold]
+    {"["}bold]Підпис ув'язненого:[/bold]
 
 
 paperwork-security-individual-search-warrant = 
@@ -216,24 +216,24 @@ paperwork-security-individual-search-warrant =
         {"["}bold]СТАНЦІЯ:[/bold] {$stationName}
         {"["}bold]ЧАС ЗМІНИ:[/bold] XX:XX
         {"["}bold]ПРОКУРОР:[/bold]
-        {"["}bold]ГЛАВА СЛУЖБИ БЕЗПЕКИ:[/bold]
+        {"["}bold]ГОЛОВА СЛУЖБИ БЕЗПЕКИ:[/bold]
         {"["}bold]ЦІЛЬ ОРДЕРА:[/bold]
         {"["}bold]РОБОТА:[/bold]
     { paperwork-separator-security }
     • Офіцер, що робить запит:
 
-    • Reason for the search:
+    • Причина обшуку:
     { paperwork-separator-security }
-    If illegal items are found in the posession of the searched individual they will be confiscated and the owner of these items may be detained at the officer's discretion.
+    Якщо у обшукуваної особи виявлено незаконні предмети, їх буде конфісковано, а власника цих предметів може бути затримано на розсуд офіцера.
 
-    {"["}bold]Warrants are only valid when issued by either the Chief Justice or the Clerk of Court, or in their absence, the Commanding Officer, the Head of Security, or the Warden.[/bold]
-    {"["}color=#cb0000]This document is not valid unless stamped by at least one of the required personnel.[/color]
+    {"["}bold]Ордери дійсні лише якщо видані головним суддею або секретарем суду, або за їхньої відсутності — командиром, головою служби безпеки чи наглядачем.[/bold]
+    {"["}color=#cb0000]Цей документ недійсний, якщо не проштампований принаймні одним із необхідних осіб.[/color]
 
-    {"["}color=gray]This form follows NT space law.[/color]
-    {"["}color=gray]Those who abuse granted permission can be fined up to 5000 Spesos.[/color]
+    {"["}color=gray]Ця форма відповідає космічному праву NT.[/color]
+    {"["}color=gray]Ті, хто зловживає наданим дозволом, можуть бути оштрафовані до 5000 спесо.[/color]
 
     { paperwork-separator-security }
-    {"["}bold]Issuer's Signature:[/bold]
+    {"["}bold]Підпис видавця:[/bold]
 
 
 paperwork-security-inmate-request = 
@@ -251,14 +251,14 @@ paperwork-security-inmate-request =
 
 
 
-    {"["}italic]NOTE: Please place an X with the number of items desired.[/italic]
+    {"["}italic]ПРИМІТКА: Будь ласка, поставте X у кількості бажаних предметів.[/italic]
     { paperwork-separator-security }
-    {"["}color=red]This document is not valid unless stamped by either the Warden or Head of Security.[/color]
+    {"["}color=red]Цей документ недійсний, якщо не проштампований наглядачем або головою служби безпеки.[/color]
 
-    {"["}color=gray]Your request will be considered and approved within reason.[/color]
+    {"["}color=gray]Ваш запит буде розглянуто і схвалено у межах розумного.[/color]
     { paperwork-separator-security }
-    {"["}bold]Inmate's Signature:[/bold]
-    {"["}bold]Approver's Signature:[/bold]
+    {"["}bold]Підпис ув'язненого:[/bold]
+    {"["}bold]Підпис затверджувача:[/bold]
 
 paperwork-security-visitation-request = 
     { paperwork-header-security }
@@ -268,27 +268,304 @@ paperwork-security-visitation-request =
     Цей документ, якщо схвалений, дозволяє одноразове відвідування між ув'язненим і працівником станцій НаноТрейзен. Відвідувач погоджується на обшук перед входом до зони відвідувань. Ув'язнений також погоджується на повний обшук після закінчення відвідування.
     {"["}color=red][bold]Цей документ повинен бути затверджений і проштампований наглядачем, і підписаний як відвідувачем, так і ув'язненим, щоб бути дійсним![/bold][/color]
 
-    Inmate: [color=#002AAF]Name Here[/color]
+    Ув'язнений: [color=#002AAF]Ім'я тут[/color]
                   ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
-    Warden: [color=#002AAF]Name Here[/color]
+    Наглядач: [color=#002AAF]Ім'я тут[/color]
                    ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
-    Visitor: [color=#002AAF]Name Here[/color]
+    Відвідувач: [color=#002AAF]Ім'я тут[/color]
                 ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
-    {"["}bold]General visitation will not exceed 10 minutes. If contraband is discovered on the vistior or inmate, sentences may be applied or extended.[/bold]
+    {"["}bold]Загальне відвідування не перевищуватиме 10 хвилин. Якщо у відвідувача або ув'язненого виявлять контрабанду, терміни можуть бути застосовані або продовжені.[/bold]
 
     { paperwork-separator-security }
-    {"["}bold]Guest's reason for visitation:[/bold]
+    {"["}bold]Причина відвідування гостя:[/bold]
 
-    /[ ]Conjugal - [color=red]STRICTLY 1HR MAX[/color]
-    {"["}color=red][bold]DO NOT SIGN UNTIL INMATE SIGNS!!![/color][/bold]
+    /[ ]Подружній - [color=red]СУВОРО 1 ГОД МАКС[/color]
+    {"["}color=red][bold]НЕ ПІДПИСУВАТИ, ПОКИ УВ'ЯЗНЕНИЙ НЕ ПІДПИШЕ!!![/color][/bold]
     { paperwork-separator-security }
-    {"["}bold]Inmate's reason for denial (if denied):[/bold]
+    {"["}bold]Причина відмови (якщо відмовлено):[/bold]
 
     { paperwork-separator-security }
-    {"["}color=#aaaaaa]This document is not valid unless stamped by at least one of the listed required personnel.
-    This form follows NT Space Law.
-    Those who abuse granted permission can be fined up to 5000 spesos pursuant NT Handbook §16-8.7c[/color]
+    {"["}color=#aaaaaa]Цей документ недійсний, якщо не проштампований принаймні одним із перелічених необхідних осіб.
+    Ця форма відповідає космічному праву NT.
+    Ті, хто зловживає наданим дозволом, можуть бути оштрафовані до 5000 спесо згідно з довідником NT §16-8.7c[/color]
     { paperwork-separator-security }
-    {"["}color=red][italic]By signing here, the visitor and Inmate agree to adheare to the conditions listed within this form.[/color][/italic]
-    {"["}bold]Requesting Visitor's Signature:[/bold]
-    {"["}bold]Inmate's Signature:[/bold]
+    {"["}color=red][italic]Підписуючи тут, відвідувач і ув'язнений погоджуються дотримуватися умов, викладених у цій формі.[/color][/italic]
+    {"["}bold]Підпис відвідувача, що робить запит:[/bold]
+    {"["}bold]Підпис ув'язненого:[/bold]
+
+paperwork-security-search-warrant =
+    { paperwork-header-security }
+        {"["}mono] █ █ █▄█ ▄█▄ [/mono][/color][head=2]ОРДЕР НА ОБШУК[/head]
+    { paperwork-separator-security }
+    { paperwork-duplication-notice }
+        {"["}head=3]Розділ A[/head]
+        {"["}color=gray][italic]Якщо під час видачі цього ордера голова служби безпеки відсутній, вкажіть найвищого за званням офіцера служби безпеки на момент видачі ордера.[/italic][/color]
+        
+        {"["}bold]СЕКТОР:[/bold] Esin-14
+        {"["}bold]СТАНЦІЯ:[/bold]
+        {"["}bold]ЧАС ЗМІНИ:[/bold]
+        {"["}bold]ГОЛОВА СЛУЖБИ БЕЗПЕКИ:[/bold]
+        {"["}bold]ГОЛОВНИЙ СУДДЯ:[/bold]
+        
+    { paperwork-separator-security }
+        {"["}head=3]Розділ B[/head]
+        
+        {"["}bold]ІМ'Я ПІДОЗРЮВАНОГО ДЛЯ ОБШУКУ:[/bold]
+        
+        {"["}bold]ПРИЧИНА ОБШУКУ:[/bold]
+        
+        {"["}bold]ПІДТВЕРДЖУВАЛЬНІ ДОКАЗИ:[/bold]
+        
+    { paperwork-separator-security }
+        {"["}head=3]Розділ C[/head]
+        {"["}color=gray][italic]Щоб цей ордер був дійсним, його має затвердити прокурор, секретар суду або головний суддя. Якщо нікого з них немає або є пом'якшувальні обставини, замість них може затвердити наглядач або голова служби безпеки.[/color][/italic]
+        
+        {"["}bold]ПІДПИС І ПЕЧАТКА ПРОКУРОРА:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА СЕКРЕТАРЯ СУДУ:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА ГОЛОВНОГО СУДДІ:[/bold]
+    
+        {"["}italic]ДОДАТКОВІ ПІДПИСИ, ЯКЩО СУДОВОГО ВІДДІЛУ НЕМАЄ:[/italic]
+    
+        {"["}bold]ПІДПИС І ПЕЧАТКА ГОЛОВИ СЛУЖБИ БЕЗПЕКИ:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА НАГЛЯДАЧА:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА КАПІТАНА:[/bold]
+    
+paperwork-security-departmental-search-warrant =
+    { paperwork-header-security }
+        {"["}mono] █ █ █▄█ ▄█▄ [/mono][/color][head=2]ОРДЕР НА ОБШУК ВІДДІЛУ[/head]
+    { paperwork-separator-security }
+    { paperwork-duplication-notice }
+        {"["}head=3]Розділ A[/head]
+        {"["}color=gray][italic]Якщо під час видачі цього ордера голова служби безпеки відсутній, вкажіть найвищого за званням офіцера служби безпеки на момент видачі ордера.[/italic][/color]
+        
+        {"["}bold]СЕКТОР:[/bold] Esin-14
+        {"["}bold]СТАНЦІЯ:[/bold] 
+        {"["}bold]ЧАС ЗМІНИ:[/bold]
+        {"["}bold]КАПІТАН:[/bold]
+        {"["}bold]ГОЛОВА СЛУЖБИ БЕЗПЕКИ:[/bold]
+        {"["}bold]ГОЛОВНИЙ СУДДЯ:[/bold]
+        
+    { paperwork-separator-security }
+        {"["}head=3]Розділ B[/head]
+        
+        {"["}bold]НАЗВА ВІДОМСТВА ДЛЯ ОБШУКУ:[/bold]
+        
+        {"["}bold]ПРИЧИНА ОБШУКУ:[/bold]
+        
+        {"["}bold]ПІДТВЕРДЖУВАЛЬНІ ДОКАЗИ:[/bold]
+        
+    { paperwork-separator-security }
+        {"["}head=3]Розділ C[/head]
+        {"["}color=gray][italic]Щоб цей ордер був дійсним, його має затвердити головний суддя. Якщо головного судді немає, може затвердити секретар суду; за відсутності судового відділу або капітана ордер на обшук відділу може затвердити голова служби безпеки.[/color][/italic]
+
+        {"["}bold]ПІДПИС І ПЕЧАТКА ГОЛОВНОГО СУДДІ:[/bold]
+    
+        {"["}italic]ДОДАТКОВІ ПІДПИСИ, ЯКЩО ГОЛОВНОГО СУДДІ НЕМАЄ:[/italic]
+    
+        {"["}bold]ПІДПИС І ПЕЧАТКА СЕКРЕТАРЯ СУДУ:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА ГОЛОВИ СЛУЖБИ БЕЗПЕКИ:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА КАПІТАНА:[/bold]
+        
+paperwork-security-implant-search-warrant =
+    { paperwork-header-security }
+        {"["}mono] █ █ █▄█ ▄█▄ [/mono][/color][head=2]ОРДЕР НА ОБШУК ІМПЛАНТІВ[/head]
+    { paperwork-separator-security }
+    { paperwork-duplication-notice }
+        {"["}head=3]Розділ A[/head]
+        {"["}color=gray][italic]Якщо під час видачі цього ордера на обшук голова служби безпеки відсутній, вкажіть найвищого за званням офіцера служби безпеки на момент видачі ордера.[/italic][/color]
+        
+        {"["}bold]СЕКТОР:[/bold] Esin-14
+        {"["}bold]СТАНЦІЯ:[/bold] 
+        {"["}bold]ЧАС ЗМІНИ:[/bold]
+        {"["}bold]ГОЛОВА СЛУЖБИ БЕЗПЕКИ:[/bold]
+        {"["}bold]ГОЛОВНИЙ ЛІКАР:[/bold]
+        
+    { paperwork-separator-security }
+        {"["}head=3]Розділ B[/head]
+        
+        {"["}bold]ІМ'Я ПІДОЗРЮВАНОГО ДЛЯ ОБШУКУ:[/bold]
+        
+        {"["}bold]ПРИЧИНА ОБШУКУ:[/bold]
+        
+        {"["}bold]ПІДТВЕРДЖУВАЛЬНІ ДОКАЗИ:[/bold]
+        
+    { paperwork-separator-security }
+        {"["}head=3]Розділ C[/head]
+        {"["}color=gray][italic]Щоб цей ордер був дійсним, його мають затвердити головний лікар і голова служби безпеки. Якщо головного лікаря немає, замість нього може затвердити капітан; замість капітана або головного лікаря затвердити може будь-який медик. Якщо голова служби безпеки недоступний, замість нього може затвердити наглядач.[/color][/italic]
+        
+        {"["}bold][color=OrangeRed]Цей ордер на обшук завжди потребує двох підписів, щоб бути дійсним.[/color][/bold]
+        
+        {"["}bold]ПІДПИС І ПЕЧАТКА ГОЛОВНОГО ЛІКАРЯ:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА ГОЛОВИ СЛУЖБИ БЕЗПЕКИ:[/bold]
+    
+        {"["}italic]ДОДАТКОВІ ПІДПИСИ У РАЗІ ВІДСУТНОСТІ:[/italic]
+    
+        {"["}bold]ПІДПИС І ПЕЧАТКА КАПІТАНА:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА НАГЛЯДАЧА:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА МЕДИКА:[/bold]
+    
+paperwork-security-warden-appointment =
+    { paperwork-header-security }
+        {"["}mono] █ █ █▄█ ▄█▄ [/mono][/color][head=2]ПРИЗНАЧЕННЯ В.О. НАГЛЯДАЧА[/head]
+    { paperwork-separator-security }
+        {"["}head=3]Розділ A[/head]
+        
+        {"["}bold]СЕКТОР:[/bold] Esin-14
+        {"["}bold]СТАНЦІЯ:[/bold] 
+        {"["}bold]КАПІТАН:[/bold]
+        {"["}bold]ГОЛОВА СЛУЖБИ БЕЗПЕКИ:[/bold]
+        
+    { paperwork-separator-security }
+        {"["}head=3]Розділ B[/head]
+        
+        {"["}bold]ОФІЦЕР, ПРИЗНАЧЕНИЙ В.О. НАГЛЯДАЧА:[/bold]
+        
+        {"["}bold]ЧЛЕН КОМАНДУВАННЯ, ЯКИЙ ПРИЗНАЧАЄ:[/bold]
+        
+    { paperwork-separator-security }
+        {"["}head=3]Розділ C[/head]
+        {"["}color=gray][italic]Щоб це призначення було дійсним, його має затвердити капітан або голова служби безпеки.[/color][/italic]
+        
+        {"["}bold]ПІДПИС І ПЕЧАТКА КАПІТАНА:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА ГОЛОВИ СЛУЖБИ БЕЗПЕКИ:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА В.О. НАГЛЯДАЧА:[/bold]
+        
+paperwork-security-do-not-resuscitate =
+    { paperwork-header-security }
+        {"["}mono] █ █ █▄█ ▄█▄ [/mono][/color][head=2]НАКАЗ ПРО НЕРЕАНІМАЦІЮ (СЛУЖБА БЕЗПЕКИ)[/head]
+    { paperwork-separator-security }
+        {"["}head=3]Розділ A[/head]
+        
+        {"["}bold]СЕКТОР:[/bold] Esin-14
+        {"["}bold]СТАНЦІЯ:[/bold] 
+        {"["}bold]КАПІТАН:[/bold]
+        {"["}bold]ГОЛОВА СЛУЖБИ БЕЗПЕКИ:[/bold]
+        {"["}bold]ГОЛОВНИЙ ЛІКАР:[/bold]
+        
+    { paperwork-separator-security }
+        {"["}head=3]Розділ B[/head]
+        
+        {"["}bold]ОСОБА, НА ЯКУ ПОШИРЮЄТЬСЯ НАКАЗ ПРО НЕРЕАНІМАЦІЮ:[/bold]
+        
+        {"["}bold]ЧЛЕН КОМАНДУВАННЯ, ЯКИЙ ВИДАЄ:[/bold]
+        
+        {"["}bold]ПРИЧИНА НАКАЗУ:[/bold]
+        
+        {"["}color=gray][italic]Накази про нереанімацію можуть видавати лише капітан або голова служби безпеки. Накази про нереанімацію має затвердити головний лікар. Екстрені накази про нереанімацію може видати наглядач (або, за його відсутності, санітар) під час надзвичайної ситуації; такі екстрені накази має переглянути голова служби безпеки або капітан за першої можливості.[/color][/italic]
+    { paperwork-separator-security }
+        {"["}head=3]Розділ C[/head]
+        {"["}color=gray][italic]Щоб цей наказ був дійсним, його має затвердити голова служби безпеки або наглядач.[/color][/italic]
+        
+        {"["}bold]ПІДПИС І ПЕЧАТКА КАПІТАНА:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА ГОЛОВИ СЛУЖБИ БЕЗПЕКИ:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА ГОЛОВНОГО ЛІКАРЯ:[/bold]
+        
+        {"["}italic]ДОДАТКОВІ ПІДПИСИ ДЛЯ ЕКСТРЕНИХ НАКАЗІВ ПРО НЕРЕАНІМАЦІЮ:[/italic]
+        {"["}bold]ПІДПИС І ПЕЧАТКА НАГЛЯДАЧА:[/bold]
+        {"["}bold]ПІДПИС САНІТАРА:[/bold]
+        
+paperwork-security-interrogation-authorization =
+    { paperwork-header-security }
+        {"["}mono] █ █ █▄█ ▄█▄ [/mono][/color][head=2]ДОЗВІЛ НА ДОПИТ[/head]
+    { paperwork-separator-security }
+        {"["}head=3]Розділ A[/head]
+        
+        {"["}bold]СЕКТОР:[/bold] Esin-14
+        {"["}bold]СТАНЦІЯ:[/bold] 
+        {"["}bold]ГОЛОВА СЛУЖБИ БЕЗПЕКИ:[/bold]
+        {"["}bold]НАГЛЯДАЧ:[/bold]
+        
+    { paperwork-separator-security }
+        {"["}head=3]Розділ B[/head]
+        
+        {"["}bold]ІМ'Я ЗАСУДЖЕНОГО:[/bold]
+        
+        {"["}bold]ОФІЦЕРИ, ЩО ПРОВОДЯТЬ ДОПИТ:[/bold]
+        
+        {"["}bold]ПРИСУТНІ ПРЕДСТАВНИКИ ЮСТИЦІЇ (НЕОБОВ'ЯЗКОВО):[/bold]
+        
+        {"["}color=gray][italic]Під час допиту можуть бути присутні не більше трьох офіцерів служби безпеки. Допит не має тривати понад двадцять хвилин.[/color][/italic]
+    { paperwork-separator-security }
+        {"["}head=3]Розділ C[/head]
+        {"["}color=gray][italic]Щоб цей дозвіл був дійсним, його має затвердити голова служби безпеки або наглядач. Усі офіцери, що проводять допит, мають підписати цю форму.[/color][/italic]
+        
+        {"["}bold]ПІДПИС І ПЕЧАТКА ГОЛОВИ СЛУЖБИ БЕЗПЕКИ:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА НАГЛЯДАЧА:[/bold]
+        {"["}bold]ПІДПИСИ ОФІЦЕРІВ, ЩО ПРОВОДЯТЬ ДОПИТ:[/bold]
+
+security-paperwork-stasis-order =
+    { paperwork-header-security }
+        {"["}mono] █ █ █▄█ ▄█▄ [/mono][/color][head=2]НАКАЗ ПРО СТАЗИС[/head]
+    { paperwork-separator-security }
+        {"["}head=3]Розділ A[/head]
+        
+        {"["}bold]СЕКТОР:[/bold] Esin-14
+        {"["}bold]СТАНЦІЯ:[/bold]
+        {"["}bold]КАПІТАН:[/bold]
+        {"["}bold]ГОЛОВА СЛУЖБИ БЕЗПЕКИ:[/bold] 
+        {"["}bold]ГОЛОВНИЙ СУДДЯ:[/bold]
+        
+    { paperwork-separator-security }
+        {"["}head=3]Розділ B[/head]
+        
+        {"["}bold]ОСОБА, НА ЯКУ ПОШИРЮЄТЬСЯ НАКАЗ ПРО СТАЗИС:[/bold]
+        
+        {"["}bold]ЧЛЕН КОМАНДУВАННЯ, ЯКИЙ ВИДАЄ:[/bold]
+        
+        {"["}bold]ПРИЧИНА НАКАЗУ:[/bold]
+        
+        {"["}bold]БАЖАНИЙ МЕТОД СТАЗИСУ:[/bold]
+        
+        \{"["} ] Смертельна ін'єкція
+        \{"["} ] Удар струмом
+        \{"["} ] Викид у космос
+        
+        {"["}bold]ЗАПИТ НА ЗАКИС АЗОТУ:[/bold]
+        
+        \{"["} ] Так
+        \{"["} ] Ні
+
+        {"["}bold]ЗАПИТ НА КАПЕЛАНА АБО ПСИХОЛОГА:[/bold]
+        
+        \{"["} ] Капелан
+        \{"["} ] Психолог
+        
+        {"["}color=gray][italic]Додаткові вимоги до стазису дивіться у стандартних операційних процедурах служби безпеки.[/color][/italic]
+    { paperwork-separator-security }
+        {"["}head=3]Розділ C[/head]
+        {"["}color=gray][italic]Щоб цей наказ був дійсним, його має затвердити капітан або головний суддя.[/color][/italic]
+        
+        {"["}bold]ПІДПИС І ПЕЧАТКА КАПІТАНА:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА ГОЛОВИ СЛУЖБИ БЕЗПЕКИ:[/bold]
+        {"["}bold]ПІДПИС І ПЕЧАТКА ГОЛОВНОГО СУДДІ:[/bold]
+        
+        {"["}italic]ДОДАТКОВІ ПІДПИСИ ДЛЯ ЕКСТРЕНОГО СТАЗИСУ:[/italic]
+        {"["}bold]ПІДПИС І ПЕЧАТКА НАГЛЯДАЧА:[/bold]
+        
+paperwork-security-visitation-form =
+    { paperwork-header-security }
+        {"["}mono] █ █ █▄█ ▄█▄ [/mono][/color][head=2]ФОРМА ЗАПИТУ НА ВІДВІДУВАННЯ УВ'ЯЗНЕНОГО[/head]
+    { paperwork-separator-security }
+        {"["}head=3]Розділ A[/head]
+        
+        {"["}bold]СЕКТОР:[/bold] Esin-14
+        {"["}bold]СТАНЦІЯ:[/bold]
+        {"["}bold]ГОЛОВА СЛУЖБИ БЕЗПЕКИ:[/bold]
+        {"["}bold]НАГЛЯДАЧ:[/bold]
+        
+    { paperwork-separator-security }
+        {"["}head=3]Розділ B[/head]
+        
+        {"["}bold]ІМ'Я УВ'ЯЗНЕНОГО:[/bold]
+        
+        {"["}bold]ІМ'Я ВІДВІДУВАЧА:[/bold]
+        
+        {"["}color=gray][italic]Заповнюючи цю форму, ви розумієте, що відвідати ув'язненого можна лише за його згодою. Надзвичайні ситуації можуть скоротити відвідування. Перед відвідуванням вас обшукають; зброю й інструменти, що не є контрабандою, повернуть після завершення відвідування.[/color][/italic]
+    { paperwork-separator-security }
+        {"["}head=3]Розділ C[/head]
+        
+        {"["}bold]ПЕЧАТКА Й ПІДПИС НАГЛЯДАЧА:[/bold]
+        {"["}bold]ПІДПИС ВІДВІДУВАЧА:[/bold]
+        {"["}bold]ПІДПИС УВ'ЯЗНЕНОГО:[/bold]
+
+paperwork-duplication-notice = [color=OrangeRed][bold]ЦЮ ФОРМУ ТРЕБА ДУБЛЮВАТИ ПІСЛЯ ЗАПОВНЕННЯ[/color]

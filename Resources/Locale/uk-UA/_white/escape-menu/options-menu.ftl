@@ -1,1 +1,1 @@
-ui-options-function-auto-get-up = Automatically get up after falling
+ui-options-function-auto-get-up = Автоматично вставати після падіння

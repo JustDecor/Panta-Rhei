@@ -1,6 +1,6 @@
-ghost-role-information-menace-skeleton-name = Menace Skeleton
-ghost-role-information-menace-skeleton-description = Trapped in a closet for all eternity has left you remarkably light on calcium. Explore a new age, pilfer milk, and find your purpose.
-ghost-role-information-menace-skeleton-rules = You are a [color=yellow][bold]Free-Agent[/bold][/color].  You are free to act as either an antagonist or a non-antagonist.
-                                                    You should NOT seek violence and only use it as a last resort to resolve your encounters.
-skeleton-role-briefing = You are now a skeleton, an undying representation of your will. Why have you just now awakened, what is your purpose, and what will you do with this new un-life?
-menace-skeleton-round-end-name = Menace Skeleton
+ghost-role-information-menace-skeleton-name = Скелет-загроза
+ghost-role-information-menace-skeleton-description = Вічність у шафі залишила вас дуже легким на кальцій. Дослідіть нову епоху, крадіть молоко і знайдіть своє призначення.
+ghost-role-information-menace-skeleton-rules = Ви — [color=yellow][bold]вільний агент[/bold][/color]. Ви можете грати і як антагоніст, і як не-антагоніст.
+                                                    Не шукайте насильства і застосовуйте його лише як останній засіб у сутичці.
+skeleton-role-briefing = Тепер ви скелет, безсмертне втілення власної волі. Чому ви прокинулися саме зараз, яке ваше призначення і що ви зробите з цим новим не-життям?
+menace-skeleton-round-end-name = Скелет-загроза

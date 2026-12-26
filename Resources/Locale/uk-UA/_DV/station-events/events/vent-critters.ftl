@@ -1,1 +1,1 @@
-station-event-vent-creatures-start-announcement-deltav = Attention. A large influx of unknown life forms has been detected in ventilation systems near {$location}. All personnel must vacate the area immediately.
+station-event-vent-creatures-start-announcement-deltav = Увага. У вентиляційних системах поблизу {$location} виявлено великий приплив невідомих форм життя. Усім працівникам негайно покинути цю зону.

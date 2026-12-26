@@ -1,2 +1,2 @@
-trait-category-scents = Scents
-trait-category-scents-nsfw = Lewd Scents
+trait-category-scents = Запахи
+trait-category-scents-nsfw = Інтимні запахи

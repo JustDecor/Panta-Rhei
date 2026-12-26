@@ -1,8 +1,8 @@
-loadout-group-senior-engineer-jumpsuits = Senior Engineer jumpsuit
-loadout-group-senior-physician-jumpsuit = Senior Physician jumpsuit
-loadout-group-senior-researcher-jumpsuit = Senior Researcher jumpsuit
-loadout-group-senior-officer-jumpsuit =  Senior Officer jumpsuit
-loadout-group-engineering-gloves = Engineering gloves
-loadout-group-invspec-misc = Inventory Specialist misc
-loadout-group-medical-doctor-belts = Medical belts
-loadout-group-engineering-belts = Engineering Tool belts
+loadout-group-senior-engineer-jumpsuits = Комбінезон старшого інженера
+loadout-group-senior-physician-jumpsuit = Комбінезон старшого лікаря
+loadout-group-senior-researcher-jumpsuit = Комбінезон старшого дослідника
+loadout-group-senior-officer-jumpsuit =  Комбінезон старшого офіцера
+loadout-group-engineering-gloves = Інженерні рукавиці
+loadout-group-invspec-misc = Різне для спеціаліста з інвентарю
+loadout-group-medical-doctor-belts = Медичні пояси
+loadout-group-engineering-belts = Пояси з інженерними інструментами

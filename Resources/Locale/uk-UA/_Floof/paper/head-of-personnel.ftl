@@ -17,10 +17,10 @@ paperwork-hop-access-permit =
     {"•"} Інші примітки:
     {"["}color=red]Цей документ дає {"{"}вставте ім'я{"}"} можливість безперешкодного доступу до зазначених зон.
 
-    This document must be signed, and stamped by the Head of Personnel to be considered valid.[/color]
+    Цей документ має бути підписаний і проштампований головою персоналу, щоб вважатися дійсним.[/color]
 
-    {"["}bold]Applicant's Signature:[/bold]
-    {"["}bold]Head of Personnel's Signature:[/bold]
+    {"["}bold]Підпис заявника:[/bold]
+    {"["}bold]Підпис голови персоналу:[/bold]
 
 paperwork-hop-job-transfer-request = 
     { paperwork-header-hop }
@@ -39,10 +39,10 @@ paperwork-hop-job-transfer-request =
     { paperwork-separator-hop }
     {"["}color=red]Цей документ не є дійсним, якщо не проштампований принаймні одним із необхідних співробітників.[/color]
 
-    {"["}italic]NOTE: The document is valid if a seal of the Head of the department where the accountable person is employed, unless explicitly stated otherwise. The accountable person confirms that they have all the necessary skills to work in a new workplace.[/italic]
+    {"["}italic]ПРИМІТКА: Цей документ дійсний, якщо є печатка голови відділу, в якому працевлаштована підзвітна особа, якщо не зазначено інше. Підзвітна особа підтверджує, що має всі необхідні навички для роботи на новому робочому місці.[/italic]
 
-    {"["}bold]Applicants's Signature:[/bold]
-    {"["}bold]Head Of Personnel's Signature:[/bold]
+    {"["}bold]Підпис заявників:[/bold]
+    {"["}bold]Підпис голови персоналу:[/bold]
 
 
 paperwork-hop-crewmate-identification = 
@@ -66,10 +66,10 @@ paperwork-hop-crewmate-identification =
     { paperwork-separator-hop }
     {"["}color=red]Цей документ не є дійсним, якщо не проштампований принаймні одним із необхідних співробітників.[/color]
 
-    {"["}italic][color=gray]NOTE: The document is valid only if reliable information about the person is provided. The document is valid only if there is a stamp of the Head of the department. The accountable person confirms that this is a true documentation of the person's Identity. The accountable person confirms the transfer of the right to dispose of the life, health, inventory, soul, and assets of the accountable person to NanoTrasen Corporation. NanoTrasen Corporation is not responsible for loss of life/injury/loss of property/otherwise within the framework of Standard Operating Procedures, Space Law or other acts.[/color][/italic]
+    {"["}italic][color=gray]ПРИМІТКА: Цей документ дійсний лише за наявності достовірної інформації про особу. Підзвітна особа підтверджує, що це є достовірне документування особи. Підзвітна особа підтверджує передачу права розпоряджатися життям, здоров'ям, майном, душею та активами підзвітної особи корпорації NanoTrasen. Корпорація NanoTrasen не несе відповідальності за втрату життя/травми/втрату майна/інакше в межах стандартних операційних процедур, космічного права або інших актів.[/color][/italic]
 
-    {"["}bold] Head of Personnel Signature:[/bold]
-    {"["}bold] Head of Personnel Stamp:[/bold]
+    {"["}bold] Підпис голови персоналу:[/bold]
+    {"["}bold] Штамп голови персоналу:[/bold]
 
 paperwork-hop-formal-complaint = 
     { paperwork-header-hop }
@@ -92,33 +92,33 @@ paperwork-hop-formal-complaint =
     \[  ] Особа    \[  ] Відділ    \[  ] Інше
     {"["}italic]Якщо інше, будь ласка, перейдіть до Розділу В[/italic]
 
-    Department of the Subject of Complaint:
-    \[  ] Sci     \[  ] Engi  \[  ] Service         \[  ] Cargo        \[  ] Grey
-    \[  ] Med  \[  ] Sec   \[  ] Command   \[  ] CentCom  \[  ] Other
+    Відділ предмета скарги:
+    \[  ] Наука     \[  ] Інж  \[  ] Сервіс         \[  ] Вантаж        \[  ] Сірі
+    \[  ] Мед  \[  ] Безп   \[  ] Командування   \[  ] ЦентрКом  \[  ] Інше
 
-    {"["}italic]If you are complaining about a person, please answer the following.[/italic]
-    Name:    [color=#002AAF]Sample Person[/color]
+    {"["}italic]Якщо ви скаржитеся на особу, будь ласка, дайте відповідь на наступне.[/italic]
+    Ім'я:    [color=#002AAF]Зразок особи[/color]
                    ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
-    {"["}italic]Please choose category(s) of misconduct the person or department has committed.[/italic]
-    \[  ] Violation of Space Law      \[  ] Acting against NT interests
-    \[  ] Destruction of Property   \[  ] Causing a disturbance
-    \[  ] "Unspeakable Acts"          \[  ] Sabotage of equipment
-    \[  ] Theft of Property               \[  ] Overly Bureaucratic
-    \[  ] Overly Rude/Mean            \[  ] Not Bureaucratic Enough
-    \[  ] Being Really Annoying
-    \[  ] Other:    [color=#002AAF]Sample Problem[/color]
+    {"["}italic]Будь ласка, оберіть категорію(ї) проступку, який скоїла особа або відділ.[/italic]
+    \[  ] Порушення космічного права      \[  ] Дії проти інтересів NT
+    \[  ] Знищення майна   \[  ] Створення безладу
+    \[  ] "Невимовні діяння"          \[  ] Саботаж обладнання
+    \[  ] Крадіжка майна               \[  ] Надмірна бюрократія
+    \[  ] Занадто грубий/злий            \[  ] Недостатньо бюрократичний
+    \[  ] Справжнє дратування
+    \[  ] Інше:    [color=#002AAF]Зразок проблеми[/color]
                    ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
-    {"["}italic]Who Was Affected?[/italic]
-    \[  ] Just Me    \[  ] A few people    \[  ] A department worth
-    \[  ] Multiple Departments worth    \[  ] Whole Station
+    {"["}italic]Хто був зачеплений?[/italic]
+    \[  ] Лише я    \[  ] Кілька людей    \[  ] На рівні відділу
+    \[  ] На рівні кількох відділів    \[  ] Уся станція
     { paperwork-separator-hop }
-    {"["}head=3]Section C[/head]
-    {"["}bold]Please provide a detailed explanation of the missconduct below, providing all details relevant to the story.[/bold]
+    {"["}head=3]Розділ C[/head]
+    {"["}bold]Будь ласка, надайте детальне пояснення проступку нижче, з усіма деталями, що стосуються справи.[/bold]
 
     {"["}color=#1b67a5]‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾[/color]
-    {"["}color=red][italic]Please either submit it to the Head of Personnel; if unavaliable, submit form to the Commanding Officer or to CentCom via fax for review. Please refrain from involving multiple commanding officers unless it is absolutely nessecary.[/italic][/color]
+    {"["}color=red][italic]Будь ласка, надішліть це голові персоналу; якщо недоступний, надішліть командиру або до ЦентрКому факсом для розгляду. Будь ласка, уникайте залучення кількох командирів, якщо це не абсолютно необхідно.[/italic][/color]
 
-    {"["}bold]Signature of Complaintant:[/bold]
+    {"["}bold]Підпис скаржника:[/bold]
 
 paperwork-hop-order-of-dismissal = 
     { paperwork-header-hop }
@@ -136,11 +136,11 @@ paperwork-hop-order-of-dismissal =
     {"•"} Причина звільнення:
     { paperwork-separator-hop }
 
-    {"["}italic]NOTE: This form of document is valid only for employees who do not have the status of Head of Department. The document must be sealed with the stamp of the department in which the dismissed employee worked, unless explicitly stated otherwise. After dismissal, the employee is obliged to receive the passenger's uniform, the passenger's headset and the passenger's PDA, having handed over all the professional inventory of the previous position.[/italic]
+    {"["}italic]ПРИМІТКА: Ця форма документа дійсна лише для працівників, які не мають статусу голови відділу. Документ має бути завірений печаткою відділу, в якому працював звільнений працівник, якщо не зазначено інше. Після звільнення працівник зобов'язаний отримати форму одягу пасажира, гарнітуру пасажира та КПК пасажира, здавши все професійне майно попередньої посади.[/italic]
 
-    {"["}color=red]This document is not valid unless stamped by at least one of the required personnel.[/color]
+    {"["}color=red]Цей документ недійсний, якщо не проштампований принаймні одним із необхідних осіб.[/color]
 
-    {"["}bold]HEAD OF PERSONNELS STAMP:[/BOLD]
+    {"["}bold]ШТАМП ГОЛОВИ ПЕРСОНАЛУ:[/bold]
 
 paperwork-hop-dismissal-of-department-head = 
     { paperwork-header-hop }
@@ -160,14 +160,14 @@ paperwork-hop-dismissal-of-department-head =
     {"•"} Додаткові коментарі [italic](надані іншими главами відділів)[/italic]:
     { paperwork-separator-hop }
 
-    {"["}color=red]This document is not valid unless stamped by at least one of the required personnel.[/color]
+    {"["}color=red]Цей документ недійсний, якщо не проштампований принаймні одним із необхідних осіб.[/color]
 
-    {"["}italic]NOTE: The initialization of dismissal can only be carried out by the Commanding Officer or the Head of Personnel (with the permission of the Commanding Officer or Central Command). This document must have the signature of the dismissed person (except in cases of direct refusal to sign the order). This document is only valid if there is a stamp of the Commanding Officer, or the stamp of Central Command.[/italic]
+    {"["}italic]ПРИМІТКА: Ініціювати звільнення може лише командир або голова персоналу (з дозволу командира або Центрального командування). Цей документ має мати підпис звільненої особи (крім випадків прямого відмови підписати наказ). Цей документ дійсний лише за наявності печатки командира або печатки Центрального командування.[/italic]
 
-    {"["}bold]Commanding Officer's Signature:
-    Head Of Personnel's Signature:[/bold]
+    {"["}bold]Підпис командира:[/bold]
+    Підпис голови персоналу:[/bold]
 
-    Signature of the dismissed:
+    Підпис звільненого:
 
 
 paperwork-hop-employment-application = 
@@ -189,11 +189,11 @@ paperwork-hop-employment-application =
 
     { paperwork-separator-hop }
 
-    {"["}color=red]This document is not valid unless stamped by at least one of the required personnel.[/color]
+    {"["}color=red]Цей документ недійсний, якщо не проштампований принаймні одним із необхідних осіб.[/color]
 
-    {"["}italic]NOTE: This document is valid only if reliable information about the person is provided. Providing false information is a reason for refusal of employment. This document is valid only if there is a stamp of the Head of the department where the accountable person is employed, unless explicitly stated otherwise. The accountable person confirms that they have all the necessary skills to work in the desired employment, is a healthy person. The accountable person confirms the transfer of the right to dispose of the life, health, inventory, soul and assets of the accountable person to NanoTrasen Corporation. NanoTrasen Corporation is not responsible for loss of life/injury/loss of property/otherwise within the framework of Standard Operating Procedures, Space Law or other acts.[/italic]
+    {"["}italic]ПРИМІТКА: Цей документ дійсний лише за наявності достовірної інформації про особу. Надання недостовірної інформації є підставою для відмови у працевлаштуванні. Цей документ дійсний лише за наявності печатки голови відділу, в якому працевлаштована підзвітна особа, якщо не зазначено інше. Підзвітна особа підтверджує, що має всі необхідні навички для бажаної роботи, є здоровою особою. Підзвітна особа підтверджує передачу права розпоряджатися життям, здоров'ям, майном, душею та активами підзвітної особи корпорації NanoTrasen. Корпорація NanoTrasen не несе відповідальності за втрату життя/травми/втрату майна/інакше в межах стандартних операційних процедур, космічного права або інших актів.[/italic]
 
-    {"["}bold] Head of Personnel Signature:[/bold]
+    {"["}bold] Підпис голови персоналу:[/bold]
 
 
 
@@ -214,12 +214,12 @@ paperwork-hop-restricted-equipment-permit =
     { paperwork-separator-hop }
     {"["}color=red]Цей документ дає [вставте ім'я] можливість безперешкодно носити {"{зазначене обладнання}"}.[/color]
 
-    {"["}color=gray]This Permit can be revoked as at a moment's notice if the applicable party violates Space Law in the use of said Equipment.[/color]
+    {"["}color=gray]Цей дозвіл може бути відкликаний у будь-який момент, якщо відповідна сторона порушує космічне право при використанні зазначеного обладнання.[/color]
 
-    {"["}color=red]This document must be signed and stamped by Head of Personnels & Head of Security to be considered valid.[/color]
+    {"["}color=red]Цей документ має бути підписаний і проштампований головою персоналу та главою служби безпеки, щоб вважатися дійсним.[/color]
 
-    {"["}bold]Head of Personnels' Stamp & Signature:[/bold]
-    {"["}bold]Head of Security Stamp & Signature:[/bold]
+    {"["}bold]Штамп і підпис голови персоналу:[/bold]
+    {"["}bold]Штамп і підпис глави служби безпеки:[/bold]
 
 
 paperwork-hop-restricted-weapons-permit = 
@@ -238,11 +238,11 @@ paperwork-hop-restricted-weapons-permit =
     {"•"} Інші примітки:
     { paperwork-separator-hop }
 
-    {"["}color=red]This document gives [insert name] the ability to carry L3 class armaments.[/color]
+    {"["}color=red]Цей документ надає [вставте ім'я] право носити зброю класу L3.[/color]
 
-    {"["}color=gray]Class three armaments include but are not limited to: automatic weapons, combat explosives, and energy based melee weaponry.[/color]
+    {"["}color=gray]Зброя третього класу включає, але не обмежується: автоматичну зброю, бойові вибухівку та енергетичну холодну зброю.[/color]
 
-    {"["}color=red]This document must be signed and stamped by Head of Personnels & Head of Security to be considered valid.[/color]
+    {"["}color=red]Цей документ має бути підписаний і проштампований головою персоналу та главою служби безпеки, щоб вважатися дійсним.[/color]
 
-    {"["}bold]Head of Personnels' Stamp & Signature:[/bold]
-    {"["}bold]Head of Security Stamp & Signature:[/bold]
+    {"["}bold]Штамп і підпис голови персоналу:[/bold]
+    {"["}bold]Штамп і підпис глави служби безпеки:[/bold]

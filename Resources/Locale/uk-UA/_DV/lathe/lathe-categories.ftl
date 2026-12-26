@@ -1,2 +1,2 @@
-lathe-category-hardsuits = Hardsuits
-lathe-category-softsuits = Softsuits
+lathe-category-hardsuits = Важкі скафандри
+lathe-category-softsuits = Легкі скафандри

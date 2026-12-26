@@ -1,2 +1,2 @@
-ent-BedsheetQM = LO's bedsheet
-    .desc = A high quality bedsheet with an emblem resembling an open crate, perfect for getting cozy after a long day of profit.
+ent-BedsheetQM = Простирадло офіцера логістики
+    .desc = Якісне простирадло з емблемою у вигляді відкритого ящика. Ідеальне, щоб затишно відпочити після довгого дня прибутків.

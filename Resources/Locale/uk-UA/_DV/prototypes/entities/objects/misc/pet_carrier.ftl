@@ -1,2 +1,2 @@
-ent-PetCarrier = big pet carrier
-    .desc = Allows large animals to be carried comfortably.
+ent-PetCarrier = великий переносний бокс для тварин
+    .desc = Дозволяє зручно переносити великих тварин.

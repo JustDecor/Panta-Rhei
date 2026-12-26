@@ -1,12 +1,12 @@
-﻿book-text-ghostbar-paper = [head=2]Welcome to the Ghost Bar![/head]
+﻿book-text-ghostbar-paper = [head=2]Вітаємо в барі привидів![/head]
        ———————————————————————————
 
-    You died to some unfortunate event or chose to hangout here! HGI welcomes you to the ghost bar.
+    Ви загинули від якоїсь прикрої події або просто вирішили тут побути! HGI вітає вас у барі привидів.
 
-    Either way, you chose to move on to the afterlife.
+    Так чи інакше, ви вирішили піти в потойбіччя.
 
-    Please treat this role, and station, as you would just being a regular Ghost. You may talk about all current round events without the need for LOOC, and you remember everything from your previous life.
+    Ставтеся до цієї ролі та станції так само, як до звичайного привида. Ви можете говорити про всі поточні події раунду без LOOC, і ви пам'ятаєте все зі свого минулого життя.
 
-    DO NOT attack others, start fights, or attempt to break the station. If you see anyone doing this, please Ahelp so admins can handle it.
+    НЕ нападайте на інших, не починайте бійок і не намагайтеся зламати станцію. Якщо ви бачите, що хтось це робить, напишіть Ahelp, щоб адміністратори втрутилися.
 
-    Also, if you decide to leave the bar, you DO NOT remember anything from being here, or your life before it.
+    Також, якщо ви вирішите піти з бару, ви НЕ пам'ятаєте нічого з перебування тут і нічого зі свого життя до нього.

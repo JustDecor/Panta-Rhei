@@ -1,3 +1,3 @@
-zombie-bioterrorist-role-greeting = You are a syndicate sponsored bioterrorist sent to overtake the station by use of the Romerol virus. Coordinate with your team, get supplies and prepare for your eventual transformation. Death to nanotrasen!
-zombie-bioterrorist-romerol-active = The romerol in your blood is now active, you are ready to transform!
-zombie-patientzero-role-greeting = You are an initial infected. Get supplies and prepare for your eventual transformation. You may sabotage the station and kill crew before turning. Your goal is to overtake the station while infecting as many people as possible.
+zombie-bioterrorist-role-greeting = Ви біотерорист, спонсорований Синдикатом, і вас послали захопити станцію вірусом Ромерол. Координуйтеся з командою, збирайте припаси та готуйтеся до неминучого перетворення. Смерть Nanotrasen!
+zombie-bioterrorist-romerol-active = Ромерол у вашій крові вже активний, ви готові до перетворення!
+zombie-patientzero-role-greeting = Ви первинно інфікований. Збирайте припаси та готуйтеся до неминучого перетворення. Ви можете саботувати станцію й вбивати екіпаж до перетворення. Ваша мета — захопити станцію, інфікуючи якомога більше людей.

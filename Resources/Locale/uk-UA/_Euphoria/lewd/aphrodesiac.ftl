@@ -1,2 +1,2 @@
-reagent-name-aphro-venom = Aphrodesiac Venom
-reagent-desc-aphro-venom = A very powerful aphrodesiac.
+reagent-name-aphro-venom = Афродизіакова отрута
+reagent-desc-aphro-venom = Дуже сильний афродизіак.

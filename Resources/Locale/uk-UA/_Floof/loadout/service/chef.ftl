@@ -1,2 +1,2 @@
-﻿loadout-group-service-chef-gloves = Chef gloves
-loadout-group-service-chef-shoes = Chef shoes
+loadout-group-service-chef-gloves = Рукавиці шефа
+loadout-group-service-chef-shoes = Взуття шефа

@@ -1,13 +1,13 @@
-﻿hugbot-start-hug-1 = LEVEL 5 HUG DEFICIENCY DETECTED!
+hugbot-start-hug-1 = LEVEL 5 HUG DEFICIENCY DETECTED!
 hugbot-start-hug-2 = You look like you need a hug!
 hugbot-start-hug-3 = Aww, somebody needs a hug!
 hugbot-start-hug-4 = Target acquired; Initiating hug routine.
-hugbot-start-hug-5 = Hold still, please.
+hugbot-start-hug-5 = Не рухайтесь, будь ласка.
 hugbot-start-hug-6 = Hugs!
 hugbot-start-hug-7 = Deploying HUG.
 hugbot-start-hug-8 = I am designed to hug, and you WILL be hugged.
 
-hugbot-finish-hug-1 = All done.
+hugbot-finish-hug-1 = Готово.
 hugbot-finish-hug-2 = Hug routine terminated.
 hugbot-finish-hug-3 = Feel better?
 hugbot-finish-hug-4 = Feel better soon!

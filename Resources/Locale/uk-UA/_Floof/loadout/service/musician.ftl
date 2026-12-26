@@ -1,2 +1,2 @@
-﻿loadout-group-service-musician-gloves = Musician gloves
-loadout-group-service-musician-shoes = Musician shoes
+loadout-group-service-musician-gloves = Рукавиці музиканта
+loadout-group-service-musician-shoes = Взуття музиканта

@@ -1,2 +1,2 @@
-battery-drinker-verb-drink = Drain
-battery-drinker-empty = {CAPITALIZE(THE($target))} is already empty!
+battery-drinker-verb-drink = Висмоктати
+battery-drinker-empty = {CAPITALIZE(THE($target))} вже порожній!

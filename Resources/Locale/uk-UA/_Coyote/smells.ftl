@@ -1,550 +1,544 @@
-# She smells like butt
-scent-examine-one      = [color=DarkGray]{CAPITALIZE(SUBJECT($scenter))} {CONJUGATE-BASIC($scenter, "smell", "smells")} like {$scent}.[/color]
-# She smells like butt and cheese
-scent-examine-two      = [color=DarkGray]{CAPITALIZE(SUBJECT($scenter))} {CONJUGATE-BASIC($scenter, "smell", "smells")} like {$scent1} and {$scent2}.[/color]
-# She smells like butt, cheese, bingus, coffee, cheetos and chicken
-scent-examine-multiple = [color=DarkGray]{CAPITALIZE(SUBJECT($scenter))} {CONJUGATE-BASIC($scenter, "smell", "smells")} like {$scents}, with a hint of {$lastscent}.[/color]
-# Euphoria - Less distracting.
-
-# Dan Kelly sniffs you.
-scent-sniffed-popup    = {CAPITALIZE($sniffer)} sniffs you.
-
-# Default scent messages
-# please dont show up ingame
-# She smells like something.
-scent-default-examine      = something.
-# Dan Kelly has a distinct smell.
-scent-default-direct       = {CAPITALIZE($src)} has a distinct smell.
-# You can smell something.
-scent-default-close        = You can smell something.
-# You catch a faint scent of something.
-scent-default-far          = You catch a faint scent of something.
-
-scent-default-lewd-direct  = {CAPITALIZE($src)} has a distinctly arousing scent.
-scent-default-lewd-close   = You can smell an arousing scent.
-scent-default-lewd-far     = You catch a faint arousing scent.
-
-scent-default-cool-direct  = {CAPITALIZE($src)} smells cool and refreshing.
-
-## Actual scents
-# linen
-scent-linen-examine        = fresh linen
-scent-linen-direct         = {CAPITALIZE($src)} smells like fresh linen.
-scent-linen-close          = You smell a trace of fresh linen.
-scent-linen-far            = You catch a faint whiff of fresh linen.
-
-# citrus
-scent-citrus-examine       = citrus
-scent-citrus-direct        = {CAPITALIZE($src)} smells like citrus.
-scent-citrus-close         = You smell a trace of citrus.
-scent-citrus-far           = You catch a faint whiff of citrus.
-
-# vanilla
-scent-vanilla-examine      = vanilla
-scent-vanilla-direct       = {CAPITALIZE($src)} smells like smooth vanilla.
-scent-vanilla-close        = You smell a trace of vanilla.
-scent-vanilla-far          = You catch a faint whiff of vanilla.
-
-# sandalwood
-scent-sandalwood-examine      = sandalwood
-scent-sandalwood-direct       = {CAPITALIZE($src)} smells like sandalwood.
-scent-sandalwood-close        = You smell a trace of sandalwood.
-scent-sandalwood-far          = You catch a faint whiff of sandalwood.
-
-# lavender
-scent-lavender-examine      = lavender
-scent-lavender-direct       = {CAPITALIZE($src)} smells like lavender.
-scent-lavender-close        = You smell a trace of lavender.
-scent-lavender-far          = You catch a faint whiff of lavender.
-
-# green tea
-scent-greentea-examine      = green tea
-scent-greentea-direct       = {CAPITALIZE($src)} smells like green tea.
-scent-greentea-close        = You smell a trace of green tea.
-scent-greentea-far          = You catch a faint whiff of green tea.
-
-# bergamot
-scent-bergamot-examine      = bergamot
-scent-bergamot-direct       = {CAPITALIZE($src)} smells like bergamot.
-scent-bergamot-close        = You smell a trace of bergamot.
-scent-bergamot-far          = You catch a faint whiff of bergamot.
-
-# eucalyptus
-scent-eucalyptus-examine      = eucalyptus
-scent-eucalyptus-direct       = {CAPITALIZE($src)} smells like eucalyptus.
-scent-eucalyptus-close        = You smell a trace of eucalyptus.
-scent-eucalyptus-far          = You catch a faint whiff of eucalyptus.
-
-# cedarwood
-scent-cedarwood-examine      = cedarwood
-scent-cedarwood-direct       = {CAPITALIZE($src)} smells like cedarwood.
-scent-cedarwood-close        = You smell a trace of cedarwood.
-scent-cedarwood-far          = You catch a faint whiff of cedarwood.
-
-# mint
-scent-mint-examine      = mint
-scent-mint-direct       = {CAPITALIZE($src)} smells like mint.
-scent-mint-close        = You smell a trace of mint.
-scent-mint-far          = You catch a faint whiff of mint.
-
-# rosewater
-scent-rosewater-examine      = rosewater
-scent-rosewater-direct       = {CAPITALIZE($src)} smells like rosewater.
-scent-rosewater-close        = You smell a trace of rosewater.
-scent-rosewater-far          = You catch a faint whiff of rosewater.
-
-# jasmine
-scent-jasmine-examine      = jasmine
-scent-jasmine-direct       = {CAPITALIZE($src)} smells like jasmine.
-scent-jasmine-close        = You smell a trace of jasmine.
-scent-jasmine-far          = You catch a faint whiff of jasmine.
-
-# lemon zest
-scent-lemonzest-examine      = lemon zest
-scent-lemonzest-direct       = {CAPITALIZE($src)} smells like lemon zest.
-scent-lemonzest-close        = You smell a trace of lemon zest.
-scent-lemonzest-far          = You catch a faint whiff of lemon zest.
-
-# pine
-scent-pine-examine      = pine
-scent-pine-direct       = {CAPITALIZE($src)} smells like pine.
-scent-pine-close        = You smell a trace of pine.
-scent-pine-far          = You catch a faint whiff of pine.
-
-# warm honey
-scent-warmhoney-examine      = warm honey
-scent-warmhoney-direct       = {CAPITALIZE($src)} smells like warm honey.
-scent-warmhoney-close        = You smell a trace of warm honey.
-scent-warmhoney-far          = You catch a faint whiff of warm honey.
-
-# rain
-scent-rain-examine      = rain
-scent-rain-direct       = {CAPITALIZE($src)} smells like rain.
-scent-rain-close        = You smell a trace of rain.
-scent-rain-far          = You catch a faint whiff of rain.
-
-# apples
-scent-apples-examine      = apples
-scent-apples-direct       = {CAPITALIZE($src)} smells like apples.
-scent-apples-close        = You smell a trace of apples.
-scent-apples-far          = You catch a faint whiff of apples.
-
-# cloves
-scent-cloves-examine      = cloves
-scent-cloves-direct       = {CAPITALIZE($src)} smells like cloves.
-scent-cloves-close        = You smell a trace of cloves.
-scent-cloves-far          = You catch a faint whiff of cloves.
-
-# dark chocolate
-scent-darkchocolate-examine      = dark chocolate
-scent-darkchocolate-direct       = {CAPITALIZE($src)} smells like dark chocolate.
-scent-darkchocolate-close        = You smell a trace of dark chocolate.
-scent-darkchocolate-far          = You catch a faint whiff of dark chocolate.
-
-# orange blossoms
-scent-orangeblossoms-examine      = orange blossoms
-scent-orangeblossoms-direct       = {CAPITALIZE($src)} smells like orange blossoms.
-scent-orangeblossoms-close        = You smell a trace of orange blossoms.
-scent-orangeblossoms-far          = You catch a faint whiff of orange blossoms.
-
-# leather
-scent-leather-examine      = leather
-scent-leather-direct       = {CAPITALIZE($src)} smells like leather.
-scent-leather-close        = You smell a trace of leather.
-scent-leather-far          = You catch a faint whiff of leather.
-
-# aloe
-scent-aloe-examine      = aloe
-scent-aloe-direct       = {CAPITALIZE($src)} smells like aloe.
-scent-aloe-close        = You smell a trace of aloe.
-scent-aloe-far          = You catch a faint whiff of aloe.
-
-# cardamom
-scent-cardamom-examine      = cardamom
-scent-cardamom-direct       = {CAPITALIZE($src)} smells like cardamom.
-scent-cardamom-close        = You smell a trace of cardamom.
-scent-cardamom-far          = You catch a faint whiff of cardamom.
-
-# peaches
-scent-peaches-examine      = peaches
-scent-peaches-direct       = {CAPITALIZE($src)} smells like peaches.
-scent-peaches-close        = You smell a trace of peaches.
-scent-peaches-far          = You catch a faint whiff of peaches.
-
-# basil
-scent-basil-examine      = basil
-scent-basil-direct       = {CAPITALIZE($src)} smells like basil.
-scent-basil-close        = You smell a trace of basil.
-scent-basil-far          = You catch a faint whiff of basil.
-
-# smoked wood
-scent-smokedwood-examine      = smoked wood
-scent-smokedwood-direct       = {CAPITALIZE($src)} smells like smoked wood.
-scent-smokedwood-close        = You smell a trace of smoked wood.
-scent-smokedwood-far          = You catch a faint whiff of smoked wood.
-
-# milk and sugar
-scent-milkandsugar-examine      = milk and sugar
-scent-milkandsugar-direct       = {CAPITALIZE($src)} smells like milk and sugar.
-scent-milkandsugar-close        = You smell a trace of milk and sugar.
-scent-milkandsugar-far          = You catch a faint whiff of milk and sugar.
-
-# iris
-scent-iris-examine      = iris
-scent-iris-direct       = {CAPITALIZE($src)} smells like iris.
-scent-iris-close        = You smell a trace of iris.
-scent-iris-far          = You catch a faint whiff of iris.
-
-# grapefruit
-scent-grapefruit-examine      = grapefruit
-scent-grapefruit-direct       = {CAPITALIZE($src)} smells like grapefruit.
-scent-grapefruit-close        = You smell a trace of grapefruit.
-scent-grapefruit-far          = You catch a faint whiff of grapefruit.
-
-# frankincense
-scent-frankincense-examine      = frankincense
-scent-frankincense-direct       = {CAPITALIZE($src)} smells like frankincense.
-scent-frankincense-close        = You smell a trace of frankincense.
-scent-frankincense-far          = You catch a faint whiff of frankincense.
-
-# pears
-scent-pears-examine      = pears
-scent-pears-direct       = {CAPITALIZE($src)} smells like pears.
-scent-pears-close        = You smell a trace of pears.
-scent-pears-far          = You catch a faint whiff of pears.
-
-# tobacco
-scent-tobacco-examine      = tobacco
-scent-tobacco-direct       = {CAPITALIZE($src)} smells like tobacco.
-scent-tobacco-close        = You smell a trace of tobacco.
-scent-tobacco-far          = You catch a faint whiff of tobacco.
-
-# soap
-scent-soap-examine      = soap
-scent-soap-direct       = {CAPITALIZE($src)} smells like soap.
-scent-soap-close        = You smell a trace of soap.
-scent-soap-far          = You catch a faint whiff of soap.
-
-# chamomile
-scent-chamomile-examine      = chamomile
-scent-chamomile-direct       = {CAPITALIZE($src)} smells like chamomile.
-scent-chamomile-close        = You smell a trace of chamomile.
-scent-chamomile-far          = You catch a faint whiff of chamomile.
-
-# fig
-scent-fig-examine      = fig
-scent-fig-direct       = {CAPITALIZE($src)} smells like fig.
-scent-fig-close        = You smell a trace of fig.
-scent-fig-far          = You catch a faint whiff of fig.
-
-# ozone
-scent-ozone-examine      = ozone
-scent-ozone-direct       = {CAPITALIZE($src)} smells like ozone.
-scent-ozone-close        = You smell a trace of ozone.
-scent-ozone-far          = You catch a faint whiff of ozone.
-
-# sweat
-scent-sweat-examine      = sweat
-scent-sweat-direct       = {CAPITALIZE($src)} smells like sweat.
-scent-sweat-close        = You smell a trace of sweat.
-scent-sweat-far          = You catch a faint whiff of sweat.
-
-# oil
-scent-oil-examine      = oil
-scent-oil-direct       = {CAPITALIZE($src)} smells like oil.
-scent-oil-close        = You smell a trace of oil.
-scent-oil-far          = You catch a faint whiff of oil.
-
-# motor oil
-scent-motoroil-examine      = motor oil
-scent-motoroil-direct       = {CAPITALIZE($src)} smells like motor oil.
-scent-motoroil-close        = You smell a trace of motor oil.
-scent-motoroil-far          = You catch a faint whiff of motor oil.
-
-# soil
-scent-soil-examine      = soil
-scent-soil-direct       = {CAPITALIZE($src)} smells like soil.
-scent-soil-close        = You smell a trace of soil.
-scent-soil-far          = You catch a faint whiff of soil.
-
-# almond
-scent-almond-examine      = almond
-scent-almond-direct       = {CAPITALIZE($src)} smells like almond.
-scent-almond-close        = You smell a trace of almond.
-scent-almond-far          = You catch a faint whiff of almond.
-
-# patchouli
-scent-patchouli-examine      = patchouli
-scent-patchouli-direct       = {CAPITALIZE($src)} smells like patchouli.
-scent-patchouli-close        = You smell a trace of patchouli.
-scent-patchouli-far          = You catch a faint whiff of patchouli.
-
-# blueberry
-scent-blueberry-examine      = blueberry
-scent-blueberry-direct       = {CAPITALIZE($src)} smells like blueberry.
-scent-blueberry-close        = You smell a trace of blueberry.
-scent-blueberry-far          = You catch a faint whiff of blueberry.
-
-# cinnamon
-scent-cinnamon-examine      = cinnamon
-scent-cinnamon-direct       = {CAPITALIZE($src)} smells like cinnamon.
-scent-cinnamon-close        = You smell a trace of cinnamon.
-scent-cinnamon-far          = You catch a faint whiff of cinnamon.
-
-# sea salt
-scent-seasalt-examine      = sea salt
-scent-seasalt-direct       = {CAPITALIZE($src)} smells like sea salt.
-scent-seasalt-close        = You smell a trace of sea salt.
-scent-seasalt-far          = You catch a faint whiff of sea salt.
-
-# wildflowers
-scent-wildflowers-examine      = wildflowers
-scent-wildflowers-direct       = {CAPITALIZE($src)} smells like wildflowers.
-scent-wildflowers-close        = You smell a trace of wildflowers.
-scent-wildflowers-far          = You catch a faint whiff of wildflowers.
-
-
-# Lewd scents
-# musk
-scent-musk-examine         = musk
-scent-musk-direct          = {CAPITALIZE($src)} has a very musky scent.
-scent-musk-close           = You smell something musky.
-scent-musk-far             = You catch a faint musky scent.
-
-# heat
-scent-heat-examine      = heat
-scent-heat-direct       = {CAPITALIZE($src)} smells like they're in heat.
-scent-heat-close        = You smell a trace of someone being heat.
-scent-heat-far          = You catch a faint whiff of someone being in heat.
-
-# latex
-scent-latex-examine      = latex
-scent-latex-direct       = {CAPITALIZE($src)} smells like latex.
-scent-latex-close        = You smell a trace of latex.
-scent-latex-far          = You catch a faint whiff of latex.
-
-# boystink
-scent-boystink-examine      = boystink
-scent-boystink-direct       = {CAPITALIZE($src)} smells like boystink.
-scent-boystink-close        = You smell a trace of boystink.
-scent-boystink-far          = You catch a faint whiff of boystink.
-
-# boysmell
-scent-boysmell-examine      = boysmell
-scent-boysmell-direct       = {CAPITALIZE($src)} smells like boysmell.
-scent-boysmell-close        = You smell a trace of boysmell.
-scent-boysmell-far          = You catch a faint whiff of boysmell.
-
-# skunk
-scent-skunk-examine      = skunk
-scent-skunk-direct       = {CAPITALIZE($src)} smells like skunk.
-scent-skunk-close        = You smell a trace of skunk.
-scent-skunk-far          = You catch a faint whiff of skunk.
-
-# girlstink
-scent-girlstink-examine      = girlstink
-scent-girlstink-direct       = {CAPITALIZE($src)} smells like girlstink.
-scent-girlstink-close        = You smell a trace of girlstink.
-scent-girlstink-far          = You catch a faint whiff of girlstink.
-
-# girlsmell
-scent-girlsmell-examine      = girlsmell
-scent-girlsmell-direct       = {CAPITALIZE($src)} smells like girlsmell.
-scent-girlsmell-close        = You smell a trace of girlsmell.
-scent-girlsmell-far          = You catch a faint whiff of girlsmell.
-
-# spaceweed
-scent-spaceweed-examine      = spaceweed
-scent-spaceweed-direct       = {CAPITALIZE($src)} smells like spaceweed.
-scent-spaceweed-close        = You smell a trace of spaceweed.
-scent-spaceweed-far          = You catch a faint whiff of spaceweed.
-
-# Euphoria - Community-Requested Scents
-
-# gunmetal
-scent-gunmetal-examine      = gunmetal
-scent-gunmetal-direct       = {CAPITALIZE($src)} smells like a well-loved pistol.
-scent-gunmetal-close        = You smell a trace of gunmetal.
-scent-gunmetal-far          = You catch a faint whiff of gunmetal.
-
-# disinfectant
-scent-disinfectant-examine      = disinfectant
-scent-disinfectant-direct       = {CAPITALIZE($src)} smells like a hospital.
-scent-disinfectant-close        = You smell a trace of disinfectant.
-scent-disinfectant-far          = You catch a faint whiff of disinfectant.
-
-# ink
-scent-ink-examine      = ink
-scent-ink-direct       = {CAPITALIZE($src)} smells like pen ink.
-scent-ink-close        = You smell a trace of ink.
-scent-ink-far          = You catch a faint whiff of ink.
-
-# dust
-scent-dust-examine      = dust
-scent-dust-direct       = {CAPITALIZE($src)} smells like fine soot.
-scent-dust-close        = You smell a trace of dust.
-scent-dust-far          = You catch a faint whiff of dust.
-
-# metal
-scent-metal-examine      = metal
-scent-metal-direct       = {CAPITALIZE($src)} smells like metal.
-scent-metal-close        = You smell a trace of metal.
-scent-metal-far          = You catch a faint whiff of metal.
-
-# omnizine
-scent-omni-examine      = omnizine
-scent-omni-direct       = {CAPITALIZE($src)} smells like omnizine.
-scent-omni-close        = You smell a trace of omnizine.
-scent-omni-far          = You catch a faint whiff of omnizine.
-
-# gunpowder
-scent-gunpowder-examine      = gunpowder
-scent-gunpowder-direct       = {CAPITALIZE($src)} smells like gunpowder.
-scent-gunpowder-close        = You smell a trace of gunpowder.
-scent-gunpowder-far          = You catch a faint whiff of gunpowder.
-
-# moss
-scent-moss-examine      = moss
-scent-moss-direct       = {CAPITALIZE($src)} smells really earthy.
-scent-moss-close        = You smell a trace of moss.
-scent-moss-far          = You catch a faint whiff of moss.
-
-# welding fuel
-scent-weldfuel-examine      = welding fuel
-scent-weldfuel-direct       = {CAPITALIZE($src)} smells oily.
-scent-weldfuel-close        = You smell a trace of welding fuel.
-scent-weldfuel-far          = You catch a faint whiff of welding fuel.
-
-# jolly
-scent-jolly-examine      = jolly
-scent-jolly-direct       = {CAPITALIZE($src)} smells like eggnog and pine.
-scent-jolly-close        = You smell a trace of jolliness.
-scent-jolly-far          = You catch a faint whiff of jolliness.
-
-# gingerbread
-scent-gingerbread-examine      = gingerbread
-scent-gingerbread-direct       = {CAPITALIZE($src)} smells like sweet gingerbread.
-scent-gingerbread-close        = You smell a trace of gingerbread.
-scent-gingerbread-far          = You catch a faint whiff of gingerbread.
-
-# hellstone
-scent-hellstone-examine      = hellstone
-scent-hellstone-direct       = {CAPITALIZE($src)} smells like brimstone and hellfire.
-scent-hellstone-close        = You smell a trace of hellstone.
-scent-hellstone-far          = You catch a faint whiff of hellstone.
-
-# rust
-scent-rust-examine      = rust
-scent-rust-direct       = {CAPITALIZE($src)} smells like corrosion.
-scent-rust-close        = You smell a trace of rust.
-scent-rust-far          = You catch a faint whiff of rust.
-
-# flowers
-scent-flowers-examine      = flowers
-scent-flowers-direct       = {CAPITALIZE($src)} smells like a flower shop.
-scent-flowers-close        = You smell a trace of flowers.
-scent-flowers-far          = You catch a faint whiff of flowers.
-
-# stillwater
-scent-stillwater-examine      = still water
-scent-stillwater-direct       = {CAPITALIZE($src)} smells musty.
-scent-stillwater-close        = You smell a trace of still water.
-scent-stillwater-far          = You catch a faint whiff of still water.
-
-# uranium
-scent-uranium-examine      = enriched uranium
-scent-uranium-direct       = {CAPITALIZE($src)} smells sulfurous.
-scent-uranium-close        = You smell a trace of enriched uranium.
-scent-uranium-far          = You catch a faint whiff of enriched uranium.
-
-# blacktea
-scent-blacktea-examine      = black tea
-scent-blacktea-direct       = {CAPITALIZE($src)} smells like freshly brewed black tea.
-scent-blacktea-close        = You smell a trace of black tea.
-scent-blacktea-far          = You catch a faint whiff of black tea.
-
-# seafood
-scent-seafood-examine      = seafood
-scent-seafood-direct       = {CAPITALIZE($src)} smells like fish and salt water.
-scent-seafood-close        = You smell a trace of seafood.
-scent-seafood-far          = You catch a faint whiff of seafood.
-
-# wetdog
-scent-wetdog-examine      = a wet dog
-scent-wetdog-direct       = {CAPITALIZE($src)} smells like a wet dog.
-scent-wetdog-close        = You smell a trace of a wet dog.
-scent-wetdog-far          = You catch a faint whiff of a wet dog.
-
-# phoron
-scent-phoron-examine      = phoron
-scent-phoron-direct       = {CAPITALIZE($src)} smells like an industrial refinery.
-scent-phoron-close        = You smell a trace of phoron.
-scent-phoron-far          = You catch a faint whiff of phoron.
-
-# grass
-scent-grass-examine      = grass
-scent-grass-direct       = {CAPITALIZE($src)} smells like freshly cut grass.
-scent-grass-close        = You smell a trace of grass.
-scent-grass-far          = You catch a faint whiff of grass.
-
-# bday
-scent-bday-examine      = birthday candles
-scent-bday-direct       = {CAPITALIZE($src)} smells like birthday candles.
-scent-bday-close        = You smell a trace of birthday candles.
-scent-bday-far          = You catch a faint whiff of birthday candles.
-
-# unwashedfox
-scent-unwashedfox-examine      = an unwashed fox
-scent-unwashedfox-direct       = {CAPITALIZE($src)} smells like an unwashed fox.
-scent-unwashedfox-close        = You smell a trace of an unwashed fox.
-scent-unwashedfox-far          = You catch a faint whiff of an unwashed fox.
-
-# iron
-scent-iron-examine      = iron
-scent-iron-direct       = {CAPITALIZE($src)} smells ferous.
-scent-iron-close        = You smell a trace of iron.
-scent-iron-far          = You catch a faint whiff of iron.
-
-# frezon
-scent-frezon-examine      = frezon
-scent-frezon-direct       = {CAPITALIZE($src)} smells frozen, the scent burns in your nose.
-scent-frezon-close        = You smell a trace of frezon.
-scent-frezon-far          = You catch a faint whiff of frezon.
-
-# fish
-scent-fish-examine      = fish
-scent-fish-direct       = {CAPITALIZE($src)} smells like awfully fishy.
-scent-fish-close        = You smell a trace of fish.
-scent-fish-far          = You catch a faint whiff of fish.
-
-# cheapcologne
-scent-cheapcologne-examine      = cheap cologne
-scent-cheapcologne-direct       = {CAPITALIZE($src)} smells like overly-strong, corner store cologne.
-scent-cheapcologne-close        = You smell a trace of cheap cologne.
-scent-cheapcologne-far          = You catch a faint whiff of cheap cologne.
-
-# expensivecologne
-scent-expensivecologne-examine      = expensive cologne
-scent-expensivecologne-direct       = {CAPITALIZE($src)} smells like refined cologne, it's scent balanced by a team of fragrance experts payed more than what it costs to run the station for a year.
-scent-expensivecologne-close        = You smell a trace of expensive cologne.
-scent-expensivecologne-far          = You catch a faint whiff of expensive cologne.
-
-# alcohol
-scent-alcohol-examine      = alcohol
-scent-alcohol-direct       = {CAPITALIZE($src)} smells like alcohol.
-scent-alcohol-close        = You smell a trace of alcohol.
-scent-alcohol-far          = You catch a faint whiff of alcohol.
-
-# lewd
-
-# pomegranates
-scent-pomegranate-examine      = pomegranate
-scent-pomegranate-direct       = {CAPITALIZE($src)} smells like pomegranates.
-scent-pomegranate-close        = You smell a trace of pomegranate.
-scent-pomegranate-far          = You catch a faint whiff of pomegranate.
-
-# piss
-scent-piss-examine      = piss
-scent-piss-direct       = {CAPITALIZE($src)} smells like piss.
-scent-piss-close        = You smell a trace of piss.
-scent-piss-far          = You catch a faint whiff of piss.
+# Вона пахне дупою
+scent-examine-one      = [color=DarkGray]{CAPITALIZE(SUBJECT($scenter))} {CONJUGATE-BASIC($scenter, "пахне", "пахне")} {$scent}.[/color]
+# Вона пахне дупою і сиром
+scent-examine-two      = [color=DarkGray]{CAPITALIZE(SUBJECT($scenter))} {CONJUGATE-BASIC($scenter, "пахне", "пахне")} {$scent1} та {$scent2}.[/color]
+# Вона пахне дупою, сиром, бінгусом, кавою, чітосом і куркою
+scent-examine-multiple = [color=DarkGray]{CAPITALIZE(SUBJECT($scenter))} {CONJUGATE-BASIC($scenter, "пахне", "пахне")} {$scents}, а ще {$lastscent}.[/color]
+
+# Ден Келлі принюхується до вас.
+scent-sniffed-popup    = {CAPITALIZE($sniffer)} принюхується до вас.
+
+# Типові повідомлення про запах
+# не показуйте це в грі
+# Вона пахне чимось.
+scent-default-examine      = чимось.
+# Від Дена Келлі відчутно тямить.
+scent-default-direct       = {CAPITALIZE($src)} має виразний запах.
+# Ви відчуваєте якийсь запах.
+scent-default-close        = Ви відчуваєте якийсь запах.
+# Ви ледве вловлюєте якийсь запах.
+scent-default-far          = Ви ледве вловлюєте якийсь запах.
+
+scent-default-lewd-direct  = {CAPITALIZE($src)} має виразно збудливий запах.
+scent-default-lewd-close   = Ви відчуваєте збудливий запах.
+scent-default-lewd-far     = Ви ледве вловлюєте збудливий запах.
+
+scent-default-cool-direct  = {CAPITALIZE($src)} пахне прохолодно та бадьоро.
+
+## Справжні запахи
+# свіжою білизною
+scent-linen-examine      = свіжою білизною
+scent-linen-direct       = {CAPITALIZE($src)} пахне свіжою білизною.
+scent-linen-close        = Поруч пахне свіжою білизною.
+scent-linen-far          = Здалеку ледь пахне свіжою білизною.
+
+# цитрусом
+scent-citrus-examine      = цитрусом
+scent-citrus-direct       = {CAPITALIZE($src)} пахне цитрусом.
+scent-citrus-close        = Поруч пахне цитрусом.
+scent-citrus-far          = Здалеку ледь пахне цитрусом.
+
+# ваніллю
+scent-vanilla-examine      = ваніллю
+scent-vanilla-direct       = {CAPITALIZE($src)} пахне ваніллю.
+scent-vanilla-close        = Поруч пахне ваніллю.
+scent-vanilla-far          = Здалеку ледь пахне ваніллю.
+
+# сандаловим деревом
+scent-sandalwood-examine      = сандаловим деревом
+scent-sandalwood-direct       = {CAPITALIZE($src)} пахне сандаловим деревом.
+scent-sandalwood-close        = Поруч пахне сандаловим деревом.
+scent-sandalwood-far          = Здалеку ледь пахне сандаловим деревом.
+
+# лавандою
+scent-lavender-examine      = лавандою
+scent-lavender-direct       = {CAPITALIZE($src)} пахне лавандою.
+scent-lavender-close        = Поруч пахне лавандою.
+scent-lavender-far          = Здалеку ледь пахне лавандою.
+
+# зеленим чаєм
+scent-greentea-examine      = зеленим чаєм
+scent-greentea-direct       = {CAPITALIZE($src)} пахне зеленим чаєм.
+scent-greentea-close        = Поруч пахне зеленим чаєм.
+scent-greentea-far          = Здалеку ледь пахне зеленим чаєм.
+
+# бергамотом
+scent-bergamot-examine      = бергамотом
+scent-bergamot-direct       = {CAPITALIZE($src)} пахне бергамотом.
+scent-bergamot-close        = Поруч пахне бергамотом.
+scent-bergamot-far          = Здалеку ледь пахне бергамотом.
+
+# евкаліптом
+scent-eucalyptus-examine      = евкаліптом
+scent-eucalyptus-direct       = {CAPITALIZE($src)} пахне евкаліптом.
+scent-eucalyptus-close        = Поруч пахне евкаліптом.
+scent-eucalyptus-far          = Здалеку ледь пахне евкаліптом.
+
+# кедром
+scent-cedarwood-examine      = кедром
+scent-cedarwood-direct       = {CAPITALIZE($src)} пахне кедром.
+scent-cedarwood-close        = Поруч пахне кедром.
+scent-cedarwood-far          = Здалеку ледь пахне кедром.
+
+# м'ятою
+scent-mint-examine      = м'ятою
+scent-mint-direct       = {CAPITALIZE($src)} пахне м'ятою.
+scent-mint-close        = Поруч пахне м'ятою.
+scent-mint-far          = Здалеку ледь пахне м'ятою.
+
+# рожевою водою
+scent-rosewater-examine      = рожевою водою
+scent-rosewater-direct       = {CAPITALIZE($src)} пахне рожевою водою.
+scent-rosewater-close        = Поруч пахне рожевою водою.
+scent-rosewater-far          = Здалеку ледь пахне рожевою водою.
+
+# жасмином
+scent-jasmine-examine      = жасмином
+scent-jasmine-direct       = {CAPITALIZE($src)} пахне жасмином.
+scent-jasmine-close        = Поруч пахне жасмином.
+scent-jasmine-far          = Здалеку ледь пахне жасмином.
+
+# цедрою лимона
+scent-lemonzest-examine      = цедрою лимона
+scent-lemonzest-direct       = {CAPITALIZE($src)} пахне цедрою лимона.
+scent-lemonzest-close        = Поруч пахне цедрою лимона.
+scent-lemonzest-far          = Здалеку ледь пахне цедрою лимона.
+
+# сосною
+scent-pine-examine      = сосною
+scent-pine-direct       = {CAPITALIZE($src)} пахне сосною.
+scent-pine-close        = Поруч пахне сосною.
+scent-pine-far          = Здалеку ледь пахне сосною.
+
+# теплим медом
+scent-warmhoney-examine      = теплим медом
+scent-warmhoney-direct       = {CAPITALIZE($src)} пахне теплим медом.
+scent-warmhoney-close        = Поруч пахне теплим медом.
+scent-warmhoney-far          = Здалеку ледь пахне теплим медом.
+
+# дощем
+scent-rain-examine      = дощем
+scent-rain-direct       = {CAPITALIZE($src)} пахне дощем.
+scent-rain-close        = Поруч пахне дощем.
+scent-rain-far          = Здалеку ледь пахне дощем.
+
+# яблуками
+scent-apples-examine      = яблуками
+scent-apples-direct       = {CAPITALIZE($src)} пахне яблуками.
+scent-apples-close        = Поруч пахне яблуками.
+scent-apples-far          = Здалеку ледь пахне яблуками.
+
+# гвоздикою
+scent-cloves-examine      = гвоздикою
+scent-cloves-direct       = {CAPITALIZE($src)} пахне гвоздикою.
+scent-cloves-close        = Поруч пахне гвоздикою.
+scent-cloves-far          = Здалеку ледь пахне гвоздикою.
+
+# темним шоколадом
+scent-darkchocolate-examine      = темним шоколадом
+scent-darkchocolate-direct       = {CAPITALIZE($src)} пахне темним шоколадом.
+scent-darkchocolate-close        = Поруч пахне темним шоколадом.
+scent-darkchocolate-far          = Здалеку ледь пахне темним шоколадом.
+
+# квітами апельсина
+scent-orangeblossoms-examine      = квітами апельсина
+scent-orangeblossoms-direct       = {CAPITALIZE($src)} пахне квітами апельсина.
+scent-orangeblossoms-close        = Поруч пахне квітами апельсина.
+scent-orangeblossoms-far          = Здалеку ледь пахне квітами апельсина.
+
+# шкірою
+scent-leather-examine      = шкірою
+scent-leather-direct       = {CAPITALIZE($src)} пахне шкірою.
+scent-leather-close        = Поруч пахне шкірою.
+scent-leather-far          = Здалеку ледь пахне шкірою.
+
+# алое
+scent-aloe-examine      = алое
+scent-aloe-direct       = {CAPITALIZE($src)} пахне алое.
+scent-aloe-close        = Поруч пахне алое.
+scent-aloe-far          = Здалеку ледь пахне алое.
+
+# кардамоном
+scent-cardamom-examine      = кардамоном
+scent-cardamom-direct       = {CAPITALIZE($src)} пахне кардамоном.
+scent-cardamom-close        = Поруч пахне кардамоном.
+scent-cardamom-far          = Здалеку ледь пахне кардамоном.
+
+# персиками
+scent-peaches-examine      = персиками
+scent-peaches-direct       = {CAPITALIZE($src)} пахне персиками.
+scent-peaches-close        = Поруч пахне персиками.
+scent-peaches-far          = Здалеку ледь пахне персиками.
+
+# базиліком
+scent-basil-examine      = базиліком
+scent-basil-direct       = {CAPITALIZE($src)} пахне базиліком.
+scent-basil-close        = Поруч пахне базиліком.
+scent-basil-far          = Здалеку ледь пахне базиліком.
+
+# копченим деревом
+scent-smokedwood-examine      = копченим деревом
+scent-smokedwood-direct       = {CAPITALIZE($src)} пахне копченим деревом.
+scent-smokedwood-close        = Поруч пахне копченим деревом.
+scent-smokedwood-far          = Здалеку ледь пахне копченим деревом.
+
+# молоком із цукром
+scent-milkandsugar-examine      = молоком із цукром
+scent-milkandsugar-direct       = {CAPITALIZE($src)} пахне молоком із цукром.
+scent-milkandsugar-close        = Поруч пахне молоком із цукром.
+scent-milkandsugar-far          = Здалеку ледь пахне молоком із цукром.
+
+# ірисом
+scent-iris-examine      = ірисом
+scent-iris-direct       = {CAPITALIZE($src)} пахне ірисом.
+scent-iris-close        = Поруч пахне ірисом.
+scent-iris-far          = Здалеку ледь пахне ірисом.
+
+# грейпфрутом
+scent-grapefruit-examine      = грейпфрутом
+scent-grapefruit-direct       = {CAPITALIZE($src)} пахне грейпфрутом.
+scent-grapefruit-close        = Поруч пахне грейпфрутом.
+scent-grapefruit-far          = Здалеку ледь пахне грейпфрутом.
+
+# ладаном
+scent-frankincense-examine      = ладаном
+scent-frankincense-direct       = {CAPITALIZE($src)} пахне ладаном.
+scent-frankincense-close        = Поруч пахне ладаном.
+scent-frankincense-far          = Здалеку ледь пахне ладаном.
+
+# грушами
+scent-pears-examine      = грушами
+scent-pears-direct       = {CAPITALIZE($src)} пахне грушами.
+scent-pears-close        = Поруч пахне грушами.
+scent-pears-far          = Здалеку ледь пахне грушами.
+
+# тютюном
+scent-tobacco-examine      = тютюном
+scent-tobacco-direct       = {CAPITALIZE($src)} пахне тютюном.
+scent-tobacco-close        = Поруч пахне тютюном.
+scent-tobacco-far          = Здалеку ледь пахне тютюном.
+
+# милом
+scent-soap-examine      = милом
+scent-soap-direct       = {CAPITALIZE($src)} пахне милом.
+scent-soap-close        = Поруч пахне милом.
+scent-soap-far          = Здалеку ледь пахне милом.
+
+# ромашкою
+scent-chamomile-examine      = ромашкою
+scent-chamomile-direct       = {CAPITALIZE($src)} пахне ромашкою.
+scent-chamomile-close        = Поруч пахне ромашкою.
+scent-chamomile-far          = Здалеку ледь пахне ромашкою.
+
+# інжиром
+scent-fig-examine      = інжиром
+scent-fig-direct       = {CAPITALIZE($src)} пахне інжиром.
+scent-fig-close        = Поруч пахне інжиром.
+scent-fig-far          = Здалеку ледь пахне інжиром.
+
+# озоном
+scent-ozone-examine      = озоном
+scent-ozone-direct       = {CAPITALIZE($src)} пахне озоном.
+scent-ozone-close        = Поруч пахне озоном.
+scent-ozone-far          = Здалеку ледь пахне озоном.
+
+# потом
+scent-sweat-examine      = потом
+scent-sweat-direct       = {CAPITALIZE($src)} пахне потом.
+scent-sweat-close        = Поруч пахне потом.
+scent-sweat-far          = Здалеку ледь пахне потом.
+
+# олією
+scent-oil-examine      = олією
+scent-oil-direct       = {CAPITALIZE($src)} пахне олією.
+scent-oil-close        = Поруч пахне олією.
+scent-oil-far          = Здалеку ледь пахне олією.
+
+# моторною олією
+scent-motoroil-examine      = моторною олією
+scent-motoroil-direct       = {CAPITALIZE($src)} пахне моторною олією.
+scent-motoroil-close        = Поруч пахне моторною олією.
+scent-motoroil-far          = Здалеку ледь пахне моторною олією.
+
+# ґрунтом
+scent-soil-examine      = ґрунтом
+scent-soil-direct       = {CAPITALIZE($src)} пахне ґрунтом.
+scent-soil-close        = Поруч пахне ґрунтом.
+scent-soil-far          = Здалеку ледь пахне ґрунтом.
+
+# мигдалем
+scent-almond-examine      = мигдалем
+scent-almond-direct       = {CAPITALIZE($src)} пахне мигдалем.
+scent-almond-close        = Поруч пахне мигдалем.
+scent-almond-far          = Здалеку ледь пахне мигдалем.
+
+# пачулями
+scent-patchouli-examine      = пачулями
+scent-patchouli-direct       = {CAPITALIZE($src)} пахне пачулями.
+scent-patchouli-close        = Поруч пахне пачулями.
+scent-patchouli-far          = Здалеку ледь пахне пачулями.
+
+# чорницею
+scent-blueberry-examine      = чорницею
+scent-blueberry-direct       = {CAPITALIZE($src)} пахне чорницею.
+scent-blueberry-close        = Поруч пахне чорницею.
+scent-blueberry-far          = Здалеку ледь пахне чорницею.
+
+# корицею
+scent-cinnamon-examine      = корицею
+scent-cinnamon-direct       = {CAPITALIZE($src)} пахне корицею.
+scent-cinnamon-close        = Поруч пахне корицею.
+scent-cinnamon-far          = Здалеку ледь пахне корицею.
+
+# морською сіллю
+scent-seasalt-examine      = морською сіллю
+scent-seasalt-direct       = {CAPITALIZE($src)} пахне морською сіллю.
+scent-seasalt-close        = Поруч пахне морською сіллю.
+scent-seasalt-far          = Здалеку ледь пахне морською сіллю.
+
+# польовими квітами
+scent-wildflowers-examine      = польовими квітами
+scent-wildflowers-direct       = {CAPITALIZE($src)} пахне польовими квітами.
+scent-wildflowers-close        = Поруч пахне польовими квітами.
+scent-wildflowers-far          = Здалеку ледь пахне польовими квітами.
+
+# мускусом
+scent-musk-examine      = мускусом
+scent-musk-direct       = {CAPITALIZE($src)} має дуже виразний мускусний запах.
+scent-musk-close        = Ви відчуваєте мускусний запах.
+scent-musk-far          = Ви ледве вловлюєте мускусний запах.
+
+# тічкою
+scent-heat-examine      = тічкою
+scent-heat-direct       = {CAPITALIZE($src)} пахне так, ніби вона в тічці.
+scent-heat-close        = Ви відчуваєте запах тічки.
+scent-heat-far          = Ви ледве вловлюєте запах тічки.
+
+# латексом
+scent-latex-examine      = латексом
+scent-latex-direct       = {CAPITALIZE($src)} пахне латексом.
+scent-latex-close        = Поруч пахне латексом.
+scent-latex-far          = Здалеку ледь пахне латексом.
+
+# чоловічим духом
+scent-boystink-examine      = чоловічим духом
+scent-boystink-direct       = {CAPITALIZE($src)} пахне чоловічим духом.
+scent-boystink-close        = Поруч пахне чоловічим духом.
+scent-boystink-far          = Здалеку ледь пахне чоловічим духом.
+
+# чоловічим запахом
+scent-boysmell-examine      = чоловічим запахом
+scent-boysmell-direct       = {CAPITALIZE($src)} пахне чоловічим запахом.
+scent-boysmell-close        = Поруч пахне чоловічим запахом.
+scent-boysmell-far          = Здалеку ледь пахне чоловічим запахом.
+
+# скунсом
+scent-skunk-examine      = скунсом
+scent-skunk-direct       = {CAPITALIZE($src)} пахне скунсом.
+scent-skunk-close        = Поруч пахне скунсом.
+scent-skunk-far          = Здалеку ледь пахне скунсом.
+
+# жіночим духом
+scent-girlstink-examine      = жіночим духом
+scent-girlstink-direct       = {CAPITALIZE($src)} пахне жіночим духом.
+scent-girlstink-close        = Поруч пахне жіночим духом.
+scent-girlstink-far          = Здалеку ледь пахне жіночим духом.
+
+# жіночим запахом
+scent-girlsmell-examine      = жіночим запахом
+scent-girlsmell-direct       = {CAPITALIZE($src)} пахне жіночим запахом.
+scent-girlsmell-close        = Поруч пахне жіночим запахом.
+scent-girlsmell-far          = Здалеку ледь пахне жіночим запахом.
+
+# космічною травою
+scent-spaceweed-examine      = космічною травою
+scent-spaceweed-direct       = {CAPITALIZE($src)} пахне космічною травою.
+scent-spaceweed-close        = Поруч пахне космічною травою.
+scent-spaceweed-far          = Здалеку ледь пахне космічною травою.
+
+# збройовою сталлю
+scent-gunmetal-examine      = збройовою сталлю
+scent-gunmetal-direct       = {CAPITALIZE($src)} пахне доглянутим пістолетом.
+scent-gunmetal-close        = Ви відчуваєте запах збройової сталі.
+scent-gunmetal-far          = Ви ледве вловлюєте запах збройової сталі.
+
+# дезінфекцією
+scent-disinfectant-examine      = дезінфекцією
+scent-disinfectant-direct       = {CAPITALIZE($src)} пахне лікарнею.
+scent-disinfectant-close        = Ви відчуваєте запах дезінфекції.
+scent-disinfectant-far          = Ви ледве вловлюєте запах дезінфекції.
+
+# чорнилом
+scent-ink-examine      = чорнилом
+scent-ink-direct       = {CAPITALIZE($src)} пахне чорнилом для ручки.
+scent-ink-close        = Ви відчуваєте запах чорнила.
+scent-ink-far          = Ви ледве вловлюєте запах чорнила.
+
+# пилом
+scent-dust-examine      = пилом
+scent-dust-direct       = {CAPITALIZE($src)} пахне дрібною сажею.
+scent-dust-close        = Ви відчуваєте запах пилу.
+scent-dust-far          = Ви ледве вловлюєте запах пилу.
+
+# металом
+scent-metal-examine      = металом
+scent-metal-direct       = {CAPITALIZE($src)} пахне металом.
+scent-metal-close        = Поруч пахне металом.
+scent-metal-far          = Здалеку ледь пахне металом.
+
+# омнізином
+scent-omni-examine      = омнізином
+scent-omni-direct       = {CAPITALIZE($src)} пахне омнізином.
+scent-omni-close        = Поруч пахне омнізином.
+scent-omni-far          = Здалеку ледь пахне омнізином.
+
+# порохом
+scent-gunpowder-examine      = порохом
+scent-gunpowder-direct       = {CAPITALIZE($src)} пахне порохом.
+scent-gunpowder-close        = Поруч пахне порохом.
+scent-gunpowder-far          = Здалеку ледь пахне порохом.
+
+# мохом
+scent-moss-examine      = мохом
+scent-moss-direct       = {CAPITALIZE($src)} пахне дуже земляно.
+scent-moss-close        = Ви відчуваєте запах моху.
+scent-moss-far          = Ви ледве вловлюєте запах моху.
+
+# зварювальним пальним
+scent-weldfuel-examine      = зварювальним пальним
+scent-weldfuel-direct       = {CAPITALIZE($src)} пахне оливою.
+scent-weldfuel-close        = Ви відчуваєте запах зварювального пального.
+scent-weldfuel-far          = Ви ледве вловлюєте запах зварювального пального.
+
+# святковим настроєм
+scent-jolly-examine      = святковим настроєм
+scent-jolly-direct       = {CAPITALIZE($src)} пахне гоголем-моголем і сосною.
+scent-jolly-close        = Ви відчуваєте запах свята.
+scent-jolly-far          = Ви ледве вловлюєте запах свята.
+
+# пряниками
+scent-gingerbread-examine      = пряниками
+scent-gingerbread-direct       = {CAPITALIZE($src)} пахне пряниками.
+scent-gingerbread-close        = Поруч пахне пряниками.
+scent-gingerbread-far          = Здалеку ледь пахне пряниками.
+
+# пекельним каменем
+scent-hellstone-examine      = пекельним каменем
+scent-hellstone-direct       = {CAPITALIZE($src)} пахне сіркою та пекельним вогнем.
+scent-hellstone-close        = Ви відчуваєте запах пекельного каменю.
+scent-hellstone-far          = Ви ледве вловлюєте запах пекельного каменю.
+
+# іржею
+scent-rust-examine      = іржею
+scent-rust-direct       = {CAPITALIZE($src)} пахне корозією.
+scent-rust-close        = Ви відчуваєте запах іржі.
+scent-rust-far          = Ви ледве вловлюєте запах іржі.
+
+# квітами
+scent-flowers-examine      = квітами
+scent-flowers-direct       = {CAPITALIZE($src)} пахне квітковою крамницею.
+scent-flowers-close        = Ви відчуваєте запах квітів.
+scent-flowers-far          = Ви ледве вловлюєте запах квітів.
+
+# стоялою водою
+scent-stillwater-examine      = стоялою водою
+scent-stillwater-direct       = {CAPITALIZE($src)} пахне затхлістю.
+scent-stillwater-close        = Ви відчуваєте запах стоялої води.
+scent-stillwater-far          = Ви ледве вловлюєте запах стоялої води.
+
+# збагаченим ураном
+scent-uranium-examine      = збагаченим ураном
+scent-uranium-direct       = {CAPITALIZE($src)} пахне сіркою.
+scent-uranium-close        = Ви відчуваєте запах збагаченого урану.
+scent-uranium-far          = Ви ледве вловлюєте запах збагаченого урану.
+
+# чорним чаєм
+scent-blacktea-examine      = чорним чаєм
+scent-blacktea-direct       = {CAPITALIZE($src)} пахне свіжозвареним чорним чаєм.
+scent-blacktea-close        = Ви відчуваєте запах чорного чаю.
+scent-blacktea-far          = Ви ледве вловлюєте запах чорного чаю.
+
+# морепродуктами
+scent-seafood-examine      = морепродуктами
+scent-seafood-direct       = {CAPITALIZE($src)} пахне рибою та солоною водою.
+scent-seafood-close        = Ви відчуваєте запах морепродуктів.
+scent-seafood-far          = Ви ледве вловлюєте запах морепродуктів.
+
+# мокрим псом
+scent-wetdog-examine      = мокрим псом
+scent-wetdog-direct       = {CAPITALIZE($src)} пахне мокрим псом.
+scent-wetdog-close        = Поруч пахне мокрим псом.
+scent-wetdog-far          = Здалеку ледь пахне мокрим псом.
+
+# фороном
+scent-phoron-examine      = фороном
+scent-phoron-direct       = {CAPITALIZE($src)} пахне промисловим нафтопереробним заводом.
+scent-phoron-close        = Ви відчуваєте запах форону.
+scent-phoron-far          = Ви ледве вловлюєте запах форону.
+
+# скошеною травою
+scent-grass-examine      = скошеною травою
+scent-grass-direct       = {CAPITALIZE($src)} пахне свіжоскошеною травою.
+scent-grass-close        = Ви відчуваєте запах скошеної трави.
+scent-grass-far          = Ви ледве вловлюєте запах скошеної трави.
+
+# свічками на торті
+scent-bday-examine      = свічками на торті
+scent-bday-direct       = {CAPITALIZE($src)} пахне свічками на торті.
+scent-bday-close        = Поруч пахне свічками на торті.
+scent-bday-far          = Здалеку ледь пахне свічками на торті.
+
+# немитим лисом
+scent-unwashedfox-examine      = немитим лисом
+scent-unwashedfox-direct       = {CAPITALIZE($src)} пахне немитим лисом.
+scent-unwashedfox-close        = Поруч пахне немитим лисом.
+scent-unwashedfox-far          = Здалеку ледь пахне немитим лисом.
+
+# залізом
+scent-iron-examine      = залізом
+scent-iron-direct       = {CAPITALIZE($src)} пахне залізом.
+scent-iron-close        = Ви відчуваєте запах заліза.
+scent-iron-far          = Ви ледве вловлюєте запах заліза.
+
+# фрезоном
+scent-frezon-examine      = фрезоном
+scent-frezon-direct       = {CAPITALIZE($src)} пахне морозом, запах пече в носі.
+scent-frezon-close        = Ви відчуваєте запах фрезону.
+scent-frezon-far          = Ви ледве вловлюєте запах фрезону.
+
+# рибою
+scent-fish-examine      = рибою
+scent-fish-direct       = {CAPITALIZE($src)} страшенно відгонить рибою.
+scent-fish-close        = Ви відчуваєте запах риби.
+scent-fish-far          = Ви ледве вловлюєте запах риби.
+
+# дешевим одеколоном
+scent-cheapcologne-examine      = дешевим одеколоном
+scent-cheapcologne-direct       = {CAPITALIZE($src)} пахне надто різким одеколоном із крамниці на розі.
+scent-cheapcologne-close        = Ви відчуваєте запах дешевого одеколону.
+scent-cheapcologne-far          = Ви ледве вловлюєте запах дешевого одеколону.
+
+# дорогим одеколоном
+scent-expensivecologne-examine      = дорогим одеколоном
+scent-expensivecologne-direct       = {CAPITALIZE($src)} пахне вишуканим одеколоном; його аромат збалансувала команда парфумерів, якій платять більше, ніж коштує рік утримання станції.
+scent-expensivecologne-close        = Ви відчуваєте запах дорогого одеколону.
+scent-expensivecologne-far          = Ви ледве вловлюєте запах дорогого одеколону.
+
+# алкоголем
+scent-alcohol-examine      = алкоголем
+scent-alcohol-direct       = {CAPITALIZE($src)} пахне алкоголем.
+scent-alcohol-close        = Поруч пахне алкоголем.
+scent-alcohol-far          = Здалеку ледь пахне алкоголем.
+
+# гранатом
+scent-pomegranate-examine      = гранатом
+scent-pomegranate-direct       = {CAPITALIZE($src)} пахне гранатом.
+scent-pomegranate-close        = Поруч пахне гранатом.
+scent-pomegranate-far          = Здалеку ледь пахне гранатом.
+
+# сечею
+scent-piss-examine      = сечею
+scent-piss-direct       = {CAPITALIZE($src)} пахне сечею.
+scent-piss-close        = Поруч пахне сечею.
+scent-piss-far          = Здалеку ледь пахне сечею.
+

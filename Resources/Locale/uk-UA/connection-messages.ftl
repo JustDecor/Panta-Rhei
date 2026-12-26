@@ -55,10 +55,10 @@ baby-jail-account-denied-reason = Це сервер для новачків, п�
 baby-jail-account-reason-account = Ваш акаунт Space Station 14 занадто старий. Він має бути молодшим за {$minutes} хв
 baby-jail-account-reason-overall = Ваш загальний ігровий час на сервері не повинен перевищувати {$minutes} хв
 
-generic-misconfigured = The server is misconfigured and is not accepting players. Please contact the server owner and try again later.
+generic-misconfigured = Сервер налаштовано неправильно, і він не приймає гравців. Зверніться до власника сервера та спробуйте пізніше.
 
-ipintel-server-ratelimited = This server uses an auditing system with external verification, but the server has reached its maximum verification limit with the external service. Please contact the administration team of the server to inform them and for further assistance, or try again later.
-ipintel-unknown = This server uses an auditing system with external verification, but an error was encountered while verifying your connection. Please contact the administration team of the server to inform them and for further assistance, or try again later.
-ipintel-suspicious = You seem to be attempting to connect using a datacenter, proxy, VPN or otherwise suspicious connection. For administrative reasons, we do not allow these connections to play. If you have a VPN or similar enabled, please turn it off and attempt to reconnect or contact the administration team of the server for assistance on how to continue if you believe this is false or require using these services to play.
+ipintel-server-ratelimited = Сервер використовує систему перевірки із зовнішнім підтвердженням, але досяг ліміту перевірок у зовнішньому сервісі. Повідомте про це адміністрацію сервера та спробуйте пізніше.
+ipintel-unknown = Сервер використовує систему перевірки із зовнішнім підтвердженням, але під час перевірки вашого з'єднання сталася помилка. Повідомте про це адміністрацію сервера та спробуйте пізніше.
+ipintel-suspicious = Схоже, ви підключаєтеся через дата-центр, проксі, VPN чи інше підозріле з'єднання. З адміністративних причин ми не дозволяємо так грати. Якщо у вас увімкнено VPN чи подібне, вимкніть його та підключіться знову. Якщо ви вважаєте, що це помилка, або вам потрібні ці сервіси для гри, зверніться до адміністрації сервера.
 
-hwid-required = Your client has refused to send a hardware id. Please contact the administration team for further assistance.
+hwid-required = Ваш клієнт відмовився надсилати ідентифікатор обладнання. Зверніться до адміністрації сервера.
