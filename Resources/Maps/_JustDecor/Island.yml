@@ -13533,40 +13533,6 @@ entities:
     - type: Transform
       pos: 33.502705,26.433342
       parent: 2
-- proto: ActionToggleLight
-  entities:
-  - uid: 7
-    components:
-    - type: Transform
-      parent: 6
-  - uid: 9
-    components:
-    - type: Transform
-      parent: 8
-  - uid: 11
-    components:
-    - type: Transform
-      parent: 10
-  - uid: 13
-    components:
-    - type: Transform
-      parent: 12
-  - uid: 15
-    components:
-    - type: Transform
-      parent: 14
-  - uid: 17
-    components:
-    - type: Transform
-      parent: 16
-  - uid: 19
-    components:
-    - type: Transform
-      parent: 18
-  - uid: 10210
-    components:
-    - type: Transform
-      parent: 10209
 - proto: Airlock
   entities:
   - uid: 20
@@ -52707,8 +52673,6 @@ entities:
     - type: Transform
       pos: 9.485094,-11.218426
       parent: 2
-    - type: HandheldLight
-      toggleActionEntity: 7
     - type: ContainerContainer
       containers:
         cell_slot: !type:ContainerSlot
@@ -52718,8 +52682,7 @@ entities:
         actions: !type:Container
           showEnts: False
           occludes: True
-          ents:
-          - 7
+          ents: []
     - type: Physics
       angularDamping: 0
       linearDamping: 0
@@ -52730,8 +52693,6 @@ entities:
     - type: Transform
       pos: 18.39082,-2.8424082
       parent: 2
-    - type: HandheldLight
-      toggleActionEntity: 9
     - type: ContainerContainer
       containers:
         cell_slot: !type:ContainerSlot
@@ -52741,8 +52702,7 @@ entities:
         actions: !type:Container
           showEnts: False
           occludes: True
-          ents:
-          - 9
+          ents: []
     - type: Physics
       angularDamping: 0
       linearDamping: 0
@@ -52753,8 +52713,6 @@ entities:
     - type: Transform
       pos: -3.4219804,27.352755
       parent: 2
-    - type: HandheldLight
-      toggleActionEntity: 11
     - type: ContainerContainer
       containers:
         cell_slot: !type:ContainerSlot
@@ -52764,8 +52722,7 @@ entities:
         actions: !type:Container
           showEnts: False
           occludes: True
-          ents:
-          - 11
+          ents: []
     - type: Physics
       angularDamping: 0
       linearDamping: 0
@@ -52776,8 +52733,6 @@ entities:
     - type: Transform
       pos: 33.529972,29.873327
       parent: 2
-    - type: HandheldLight
-      toggleActionEntity: 13
     - type: ContainerContainer
       containers:
         cell_slot: !type:ContainerSlot
@@ -52787,8 +52742,7 @@ entities:
         actions: !type:Container
           showEnts: False
           occludes: True
-          ents:
-          - 13
+          ents: []
     - type: Physics
       angularDamping: 0
       linearDamping: 0
@@ -52799,8 +52753,6 @@ entities:
     - type: Transform
       pos: 37.498722,27.873327
       parent: 2
-    - type: HandheldLight
-      toggleActionEntity: 15
     - type: ContainerContainer
       containers:
         cell_slot: !type:ContainerSlot
@@ -52810,8 +52762,7 @@ entities:
         actions: !type:Container
           showEnts: False
           occludes: True
-          ents:
-          - 15
+          ents: []
     - type: Physics
       angularDamping: 0
       linearDamping: 0
@@ -52822,8 +52773,6 @@ entities:
     - type: Transform
       pos: 31.49022,50.90908
       parent: 2
-    - type: HandheldLight
-      toggleActionEntity: 17
     - type: ContainerContainer
       containers:
         cell_slot: !type:ContainerSlot
@@ -52833,8 +52782,7 @@ entities:
         actions: !type:Container
           showEnts: False
           occludes: True
-          ents:
-          - 17
+          ents: []
     - type: Physics
       angularDamping: 0
       linearDamping: 0
@@ -52845,8 +52793,6 @@ entities:
     - type: Transform
       pos: 29.534742,46.9142
       parent: 2
-    - type: HandheldLight
-      toggleActionEntity: 19
     - type: ContainerContainer
       containers:
         cell_slot: !type:ContainerSlot
@@ -52856,8 +52802,7 @@ entities:
         actions: !type:Container
           showEnts: False
           occludes: True
-          ents:
-          - 19
+          ents: []
     - type: Physics
       canCollide: True
     - type: ActionsContainer
@@ -52871,8 +52816,6 @@ entities:
     - type: Transform
       pos: -14.581345,-2.827179
       parent: 10208
-    - type: HandheldLight
-      toggleActionEntity: 10210
     - type: ContainerContainer
       containers:
         cell_slot: !type:ContainerSlot
@@ -52882,8 +52825,7 @@ entities:
         actions: !type:Container
           showEnts: False
           occludes: True
-          ents:
-          - 10210
+          ents: []
     - type: Physics
       angularDamping: 0
       linearDamping: 0
