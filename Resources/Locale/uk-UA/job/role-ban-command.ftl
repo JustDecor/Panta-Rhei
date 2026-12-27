@@ -44,7 +44,7 @@ cmd-roleban-severity-parse = ${severity} не є дійсним ступенем
 cmd-roleban-arg-count = Невірна кількість аргументів.
 cmd-roleban-job-parse = Професія {$job} не існує.
 cmd-roleban-name-parse = Не вдалося знайти гравця з таким ім'ям.
-cmd-roleban-existing = {$target} already has a role ban for {$role}.
+cmd-roleban-existing = {$target} уже має бан на роль {$role}.
 cmd-roleban-success = Забанено гравця {$target} від ролі {$role} з причиною {$reason} {$length}.
 
 cmd-roleban-inf = назавжди

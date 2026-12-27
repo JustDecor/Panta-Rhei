@@ -1,7 +1,7 @@
-cmd-weather-desc = Sets the weather for the current map.
+cmd-weather-desc = Задає погоду для поточної мапи.
 cmd-weather-help = weather <mapId> <prototype / null>
-cmd-weather-hint = Weather prototype
-cmd-weather-null = Clears the weather
+cmd-weather-hint = Прототип погоди
+cmd-weather-null = Прибирає погоду
 
 cmd-weather-error-no-arguments = Недостатньо аргументів!
 cmd-weather-error-unknown-proto = Невідомий прототип погоди!

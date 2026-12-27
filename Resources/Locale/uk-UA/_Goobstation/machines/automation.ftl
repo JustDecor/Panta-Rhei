@@ -82,8 +82,8 @@ signal-port-description-automation-slot-tool = Слот автоматизаці
 
 # Autodoc
 
-signal-port-name-automation-slot-autodoc-hand = Item: Autodoc Hand
-signal-port-description-automation-slot-autodoc-hand = An automation slot for an autodoc's held organ/part/etc from STORE ITEM / GRAB ITEM instructions.
+signal-port-name-automation-slot-autodoc-hand = Предмет: рука автодока
+signal-port-description-automation-slot-autodoc-hand = Слот автоматики для органа або частини, яку тримає автодок, із вказівок STORE ITEM / GRAB ITEM.
 
 # Gas Canister
 
