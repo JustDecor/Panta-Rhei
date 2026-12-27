@@ -4,8 +4,8 @@ plant-analyzer-window-tab-basics = Основна інформація
 plant-analyzer-window-tab-tolerances = Стійкості
 plant-analyzer-window-tab-mutations = Мутації
 plant-analyzer-window-scanmode = Режим розширеного сканування:
-plant-analyzer-window-mode-on = Увімкнено
-plant-analyzer-window-mode-off = Вимкнено
+plant-analyzer-window-mode-on = Увімк.
+plant-analyzer-window-mode-off = Вимк.
 
 plant-analyzer-window-label-name-scanned-plant = Сканована рослина: {$seedName}
 plant-analyzer-window-label-name-scanned-seed = Скановане насіння: {$seedName}
