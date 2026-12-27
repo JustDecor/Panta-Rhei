@@ -29,9 +29,9 @@ chat-manager-entity-whisper-wrap-message = [font size=11][italic][BubbleHeader][
 chat-manager-entity-whisper-unknown-wrap-message = [font size=11][italic][BubbleHeader]Хтось[/BubbleHeader]{chat-manager-language-hint} шепоче, “[BubbleContent][color={$textColor}]{$message}[/color][/BubbleContent]”[/italic][/font]
 
 # THE() is not used here because the entity and its name can technically be disconnected if a nameOverride is passed...
-chat-manager-entity-me-wrap-message = [italic]{ ВЛАСТИВИЙ ($entity) ->
+chat-manager-entity-me-wrap-message = [italic]{ PROPER($entity) ->
     *[false] {$entityName} {$message}[/italic]
-     [true] {CAPITALIZE($entityName)} {$message}[/курсив]
+     [true] {CAPITALIZE($entityName)} {$message}[/italic]
     }
 
 chat-manager-entity-looc-wrap-message = ЛООС: [bold]{$entityName}:[/bold] {$message}

@@ -181,8 +181,8 @@ entity-effect-guidebook-knockdown = { $type ->
     }
 
 entity-effect-guidebook-set-solution-temperature-effect = { $chance ->
-        Набори [1]
-        Набір *[other]
+        [1] Встановлює
+        *[other] встановлювати
     } температуру розчину точно до {NATURALFIXED($temperature, 2)}k
 
 entity-effect-guidebook-adjust-solution-temperature-effect = { $chance ->
@@ -267,18 +267,18 @@ entity-effect-guidebook-clean-bloodstream = { $chance ->
 
 entity-effect-guidebook-cure-disease = { $chance ->
         [1] Лікує
-        *[other] лікування
-    Хвороби }
+        *[other] лікувати
+    } хвороби
 
 entity-effect-guidebook-eye-damage = { $chance ->
         [1] { $deltasign ->
-                Угоди [1]
+                [1] Завдає
                 *[-1] Лікує
             }
         *[other]
             { $deltasign ->
-                Угода [1]
-                *[-1] лікування
+                [1] завдавати
+                *[-1] лікувати
             }
     } пошкодження очей
 
@@ -323,8 +323,8 @@ entity-effect-guidebook-extinguish-reaction = { $chance ->
     } вогонь
 
 entity-effect-guidebook-flammable-reaction = { $chance ->
-        [1] Збільшується
-        Збільшення *[other]
+        [1] Збільшує
+        *[other] збільшувати
     } горючість
 
 entity-effect-guidebook-ignite = { $chance ->
@@ -338,9 +338,9 @@ entity-effect-guidebook-make-sentient = { $chance ->
     } розумний метаболізатор
 
 entity-effect-guidebook-make-polymorph = { $chance ->
-        Поліморфи [1]
-        *[other] поліморф
-    } перетворює метаболізатор на { $entityname }
+        [1] Перетворює
+        *[other] перетворювати
+    } метаболізатор на { $entityname }
 
 entity-effect-guidebook-modify-bleed-amount = { $chance ->
         [1] { $deltasign ->
@@ -355,14 +355,14 @@ entity-effect-guidebook-modify-bleed-amount = { $chance ->
 
 entity-effect-guidebook-modify-blood-level = { $chance ->
         [1] { $deltasign ->
-                [1] Збільшується
-                *[-1] Зменшується
+                [1] Збільшує
+                *[-1] Зменшує
             }
         *[other] { $deltasign ->
-                    [1] збільшується
-                    *[-1] зменшується
+                    [1] збільшувати
+                    *[-1] зменшувати
                  }
-    Рівень крові }
+    } рівень крові
 
 entity-effect-guidebook-paralyze = { $chance ->
         [1] Паралізує
@@ -416,7 +416,7 @@ entity-effect-guidebook-add-to-solution-reaction = { $chance ->
 
 entity-effect-guidebook-artifact-unlock = { $chance ->
         [1] Допомагає
-        Допомога *[other]
+        *[other] допомагати
         } розблокувати інопланетний артефакт.
 
 entity-effect-guidebook-artifact-durability-restore =
@@ -441,13 +441,13 @@ entity-effect-guidebook-plant-phalanximine = { $chance ->
     } життєздатність рослини, яка стала нежиттєздатною внаслідок мутації
 
 entity-effect-guidebook-plant-diethylamine = { $chance ->
-        [1] Збільшується
-        Збільшення *[other]
-    } Тривалість життя та/або базове здоров’я рослини з шансом 10% для кожного
+        [1] Збільшує
+        *[other] збільшувати
+    } тривалість життя та/або базове здоров'я рослини з шансом 10% для кожного
 
 entity-effect-guidebook-plant-robust-harvest = { $chance ->
-        [1] Збільшується
-        Збільшення *[other]
+        [1] Збільшує
+        *[other] збільшувати
     } потужність рослини на {$increase} до максимуму {$limit}. Примушує рослину втрачати насіння, коли потенція досягає {$seedlesstreshold}. Спроба збільшити ефективність над {$limit} може призвести до зниження врожайності з імовірністю 10%.
 
 entity-effect-guidebook-plant-seeds-add = { $chance ->
