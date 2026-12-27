@@ -1,6 +1,6 @@
 verb-categories-undies = Змінити білизну
 
-modify-undies-verb-text = {$isVisible ->
+modify-undies-verb-text = {$speechType ->
 *[false] Надіти
 [true] Зняти
 } {$isMine ->

@@ -1,13 +1,12 @@
-guidebook-reagent-effect-description =
-    {$quantity ->
+guidebook-reagent-effect-description = {$quantity ->
         [0] {""}
-        *[other] If there is at least {$quantity}u {$reagent},{" "}
+        *[other] Якщо є хоча б {$quantity}u {$reagent},{" "}
     }{$chance ->
         [1] { $effect }
-        *[other] Has a { NATURALPERCENT($chance, 2) } chance to { $effect }
+        *[other] Має { NATURALPERCENT($chance, 2) } шанс { $effect }
     }{ $conditionCount ->
         [0] .
-        *[other] {" "}when { $conditions }.
+        *[other] {" "}, коли { $conditions }.
     }
 
 guidebook-reagent-name = [bold][color={$color}]{CAPITALIZE($name)}[/color][/bold]
@@ -23,12 +22,12 @@ guidebook-reagent-plant-metabolisms-rate = [bold]Метаболізм росли
 guidebook-reagent-physical-description = [italic]Схоже на {$description} речовину.[/italic]
 guidebook-reagent-recipes-mix-info = {$minTemp ->
     [0] {$hasMax ->
-            [true] {CAPITALIZE($verb)} below {NATURALFIXED($maxTemp, 2)}K
+            [true] {CAPITALIZE($verb)} нижче {NATURALFIXED($maxTemp, 2)}K
             *[false] {CAPITALIZE($verb)}
         }
     *[other] {CAPITALIZE($verb)} {$hasMax ->
-            [true] between {NATURALFIXED($minTemp, 2)}K and {NATURALFIXED($maxTemp, 2)}K
-            *[false] above {NATURALFIXED($minTemp, 2)}K
+            [true] між {NATURALFIXED($minTemp, 2)}K і {NATURALFIXED($maxTemp, 2)}K
+            *[false] вище {NATURALFIXED($minTemp, 2)}K
         }
 }
 

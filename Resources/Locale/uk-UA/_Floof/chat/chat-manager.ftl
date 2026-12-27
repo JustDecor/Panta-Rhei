@@ -1,13 +1,13 @@
 chat-manager-entity-subtle-wrap-message = [italic][color=#d3d3ff]{ PROPER($entity) ->
     *[false] [Name]{$entityName}[/Name] {$message}
-     [true] [Name]{$entityName}[/Name] {$message}
+     [true] [Name]{$entityName}[/Назва] {$message}
 }[/color][/italic]
 
 chat-manager-entity-subtle-looc-wrap-message = [italic][color=#ff7782]SOOC: [Name]{$entityName}[/Name]: {$message}[/color][/italic]
 
 # Показує LanguageIconTag, використовується в інших рядках Fluent.
 # Примітка: тут мають бути як відкривальний, так і закривальний теги, тег не може бути самозакривним, інакше Robust пропустить виклик BeforeText або AfterText
-chat-manager-language-hint = { $language -> 
+chat-manager-language-hint = { $language ->
     [null] {""}
     *[other] {"["}langicon="{$language}"][/langicon]
 }

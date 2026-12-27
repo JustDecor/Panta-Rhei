@@ -1,8 +1,7 @@
-reagent-effect-guidebook-change-glimmer-reaction-effect =
-    { $chance ->
-        [1] Modifies
-        *[other] modify
-    } the glimmer count by {$amount} points
+reagent-effect-guidebook-change-glimmer-reaction-effect = { $chance ->
+        [1] Змінює
+        *[other] змінити
+    } кількість мерехтіння на {$amount} балів
 
 
 

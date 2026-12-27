@@ -11,27 +11,27 @@ stack-unprocessed-bananium-ore = необроблена бананієва ру�
 stack-unprocessed-coal = необроблене вугілля
 stack-unprocessed-artifact-fragment-ore = необроблена руда уламків артефактів
 
-stack-ashwood-plank = {$amount ->
+stack-ashwood-plank = {$speechType ->
 [1] дошка з попелового дерева
 *[other] дошки з попелового дерева
 }
 
-stack-watcher-wing = {$amount ->
+stack-watcher-wing = {$speechType ->
 [1] крило вартового
 *[other] крила вартового
 }
 
-stack-magma-wing = {$amount ->
+stack-magma-wing = {$speechType ->
 [1] крило магмового вартового
 *[other] крила магмового вартового
 }
 
-stack-ice-wing = {$amount ->
+stack-ice-wing = {$speechType ->
 [1] крило крижаного вартового
 *[other] крила крижаного вартового
 }
 
-stack-legion-skull = {$amount ->
+stack-legion-skull = {$speechType ->
 [1] череп легіону
 *[other] черепи легіону
 }

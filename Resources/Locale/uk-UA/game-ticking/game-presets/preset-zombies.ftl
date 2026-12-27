@@ -18,8 +18,8 @@ zombie-alone = Ти відчуваєш себе абсолютно самотн�
 zombie-shuttle-call = Ми виявили, що нежить захопила станцію. Відправляю аварійний шатл за рештою персоналу.
 
 zombie-round-end-initial-count = {$initialCount ->
-    [one] There was one initial infected:
-    *[other] There were {$initialCount} initial infected:
+    [one] Був один початковий інфікований:
+    *[other] Спочатку було заражено {$initialCount}:
 }
 zombie-round-end-user-was-initial = - [color=plum]{$name}[/color] ([color=gray]{$username}[/color]) був одним з перших інфікованих.
 
@@ -30,7 +30,7 @@ zombie-round-end-amount-high = [color=crimson]{$percent}% екіпажу бул�
 zombie-round-end-amount-all = [color=darkred]Вся команда стала зомбі![/color]
 
 zombie-round-end-survivor-count = {$count ->
-    [one] There was only one survivor left:
-    *[other] There were only {$count} survivors left:
+    [one] Залишився лише один вижив:
+    *[other] Вижили залишилися лише {$count}:
 }
 zombie-round-end-user-was-survivor = - [color=White]{$name}[/color] ([color=gray]{$username}[/color]) пережив спалах.

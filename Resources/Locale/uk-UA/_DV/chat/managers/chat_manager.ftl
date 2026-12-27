@@ -40,16 +40,16 @@ chat-speech-verb-feroxi-2 = хльоскає
 chat-speech-verb-feroxi-3 = клацає зубами
 chat-speech-verb-feroxi-4 = гарчить
 
-chat-manager-entity-me-possessive-wrap-message = [italic]{ PROPER($entity) ->
+chat-manager-entity-me-possessive-wrap-message = [italic]{ ВЛАСТИВИЙ ($entity) ->
     *[false] {$message} {$entityName}[/italic]
-     [true] {$message} {CAPITALIZE($entityName)}[/italic]
-    }
-
-chat-manager-entity-me-audible-wrap-message = [italic]{ PROPER($entity) ->
-    *[false] {$entityName} {$message}[/italic]
      [true] {CAPITALIZE($entityName)} {$message}[/italic]
     }
-chat-manager-entity-me-audible-possessive-wrap-message = [italic]{ PROPER($entity) ->
+
+chat-manager-entity-me-audible-wrap-message = [italic]{ ВЛАСТИВИЙ ($entity) ->
+    *[false] {$entityName} {$message}[/italic]
+     [true] {CAPITALIZE($entityName)} {$message}[/курсив]
+    }
+chat-manager-entity-me-audible-possessive-wrap-message = [italic]{ ВЛАСТИВИЙ ($entity) ->
     *[false] {$message} {$entityName}[/italic]
-     [true] {$message} {CAPITALIZE($entityName)}[/italic]
+     [true] {CAPITALIZE($entityName)} {$message}[/italic]
     }
