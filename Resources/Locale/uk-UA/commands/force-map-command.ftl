@@ -1,6 +1,6 @@
-cmd-forcemap-desc = Forces the game to start with a given map next round.
+cmd-forcemap-desc = Примусово починає гру з заданої карти наступного раунду.
 cmd-forcemap-help = Використання: forcemap <map ID>
-cmd-forcemap-success = Forced the game to start with map { $map } next round.
-cmd-forcemap-cleared = Cleared the forced map setting.
-cmd-forcemap-map-not-found = No eligible map exists with name { $map }.
-cmd-forcemap-hint = <map ID>
+cmd-forcemap-success = Змусив гру почати з карти { $map } наступного раунду.
+cmd-forcemap-cleared = Скасовано примусове налаштування карти.
+cmd-forcemap-map-not-found = Не існує відповідної карти з назвою { $map }.
+cmd-forcemap-hint = <ідентифікатор карти>

@@ -1,3 +1,3 @@
-cmd-deadmin-desc = Temporarily de-admins you so you can experience the round as a normal player.
+cmd-deadmin-desc = Тимчасово вимикає вас, щоб ви могли випробувати раунд як звичайний гравець.
 cmd-deadmin-help = Використання: deadmin
                    Use readmin to re-admin after using this.

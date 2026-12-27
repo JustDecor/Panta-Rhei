@@ -70,3 +70,5 @@ steal-target-groups-animal-morty = Морти
 steal-target-groups-animal-renault = Рено
 steal-target-groups-animal-shiva = Шива
 steal-target-groups-animal-tropico = Тропіко
+
+steal-target-groups-huds = HUD

@@ -48,7 +48,7 @@ admin-verbs-unpause-map = Зняти паузу мапи
 admin-verbs-pause-map = Поставити мапу на паузу
 admin-verbs-snap-joints = Роз'єднати з'єднання
 admin-verbs-make-minigun = Зробити мініган
-admin-verbs-set-bullet-amount = Set Bullet Amount
+admin-verbs-set-bullet-amount = Установіть суму маркера
 
 # Toggles verbs
 admin-verbs-bolt = Зачинити на болти

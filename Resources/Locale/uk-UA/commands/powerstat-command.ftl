@@ -1,6 +1,6 @@
-cmd-powerstat-desc = Shows statistics for pow3r.
+cmd-powerstat-desc = Показує статистику для pow3r.
 cmd-powerstat-help = Використання: powerstat
-cmd-powerstat-output = Networks:   {$networks}
-                       Loads:      {$loads}
-                       Supplies:   {$supplies}
-                       Batteries:  {$batteries}
+cmd-powerstat-output = Мережі: {$networks}
+                       Навантаження: {$loads}
+                       Витратні матеріали: {$supplies}
+                       Акумулятори: {$batteries}

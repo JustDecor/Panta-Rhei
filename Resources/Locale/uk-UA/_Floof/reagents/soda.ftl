@@ -1,4 +1,4 @@
-reagent-name-bepis = Bepis
+reagent-name-bepis = Бепіс
 reagent-desc-bepis = Солодкий газований безалкогольний напій.
 
 reagent-name-strawberrbepis = Полуничний Бепіс

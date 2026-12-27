@@ -6,13 +6,13 @@ execution-verb-message = Використовуйте свою зброю, що�
 # victim (the person being executed)
 # weapon (the weapon used for the execution)
 
-execution-popup-gun-initial-internal = You ready the muzzle of {THE($weapon)} against {THE($victim)}'s head.
-execution-popup-gun-initial-external = {CAPITALIZE(THE($attacker))} readies the muzzle of {THE($weapon)} against {THE($victim)}'s head.
-execution-popup-gun-complete-internal = You blast {THE($victim)} in the head!
-execution-popup-gun-complete-external = {CAPITALIZE(THE($attacker))} blasts {THE($victim)} in the head!
-execution-popup-gun-clumsy-internal = You miss {THE($victim)}'s head and shoot your foot instead!
-execution-popup-gun-clumsy-external = {CAPITALIZE(THE($attacker))} misses {THE($victim)} and shoots {POSS-ADJ($attacker)} foot instead!
-execution-popup-gun-empty = {CAPITALIZE(THE($weapon))} clicks.
+execution-popup-gun-initial-internal = Ви готуєте дуло {THE($weapon)} до голови {THE($victim)}.
+execution-popup-gun-initial-external = {CAPITALIZE(THE($attacker))} налаштовує дуло {THE($weapon)} на голову {THE($victim)}.
+execution-popup-gun-complete-internal = Ви підриваєте {THE($victim)} в голову!
+execution-popup-gun-complete-external = {CAPITALIZE(THE($attacker))} вибухає {THE($victim)} в голову!
+execution-popup-gun-clumsy-internal = Ви промахнулися головою {THE($victim)} і замість цього прострелили свою ногу!
+execution-popup-gun-clumsy-external = {CAPITALIZE(THE($attacker))} пропускає {THE($victim)} і натомість стріляє ногою {POSS-ADJ($attacker)}!
+execution-popup-gun-empty = {CAPITALIZE(THE($weapon))} клацає.
 
 execution-popup-melee-initial-internal = Ви готуєте {THE($weapon)} проти горла {$victim}.
 execution-popup-melee-initial-external = {$attacker} готує {$weapon} проти горла {$victim}.

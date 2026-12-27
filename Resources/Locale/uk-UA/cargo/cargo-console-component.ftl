@@ -101,3 +101,12 @@ cargo-acquisition-slip-body = [head=3]Деталі активу[/head]
     {"[bold]Замовник:[/bold]"} {$orderer}
     {"[bold]Причина:[/bold]"} {$reason}
 
+cargo-console-menu-flavor-left = Замовляйте ще більше коробок для піци, ніж зазвичай!
+
+cargo-console-menu-order-row-title = {$productName} (x{$orderAmount} для {$orderPrice}$)
+
+cargo-console-menu-order-row-product-description = Причина: {$orderReason}
+
+cargo-console-menu-order-row-alerts-reason-absent = Причина не уточнюється
+
+cargo-console-menu-order-row-alerts-requester-unknown = Невідомий

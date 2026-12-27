@@ -1,4 +1,4 @@
-no-eorg-popup-title = Delta-V
+no-eorg-popup-title = Дельта-V
 no-eorg-popup-label = Вітаємо в кінці зміни!
 no-eorg-popup-message = [bold]Кінець раунду з ґріферством (EORG)[/bold] на Delta-V заборонений. Залишайтеся в ролі, доки не з'явиться екран лобі, щоб зберегти атмосферу для всіх. Дякуємо, що поважаєте правила спільноти!
 no-eorg-popup-rule = [bold][color=#a4885c]Правило B4: Значне ґріферство в кінці раунду (EORG) заборонене.[/color][/bold]

@@ -129,7 +129,7 @@ marking-AvaliTailTrimTwo-tail_avalibase = Базовий хвіст
 marking-AvaliTailTrimTwo-tail_avali_primary = Основний
 marking-AvaliTailTrimTwo-tail_avali_secondary = Другорядний
 
-rmc-name-avali-1 = Ko
+rmc-name-avali-1 = Ко
 rmc-name-avali-2 = Номі
 rmc-name-avali-3 = Ясьйо
 rmc-name-avali-4 = Несулі

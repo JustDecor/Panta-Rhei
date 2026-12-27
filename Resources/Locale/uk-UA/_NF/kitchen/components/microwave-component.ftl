@@ -1,4 +1,4 @@
-﻿## Entity
+## Entity
 microwave-component-range-interact-item-too-big = { CAPITALIZE(THE($item)) } завеликий, щоб поміститися в духовку!
 microwave-component-assembler-interact-item-too-big = { CAPITALIZE(THE($item)) } завеликий, щоб поміститися в Food-O-Mat!
 microwave-component-medical-assembler-interact-item-too-big = { CAPITALIZE(THE($item)) } завеликий, щоб поміститися в медичний асемблер!
@@ -26,3 +26,5 @@ assembler-menu-footer-flavor-left = Пам’ятайте про зберіга�
 assembler-menu-medical-footer-flavor-left = Сертифіковано на 99.99% наностерильність.
 
 assembler-menu-footer-flavor-right = v0.2.1
+
+microwave-component-upgrade-cook-time = час приготування

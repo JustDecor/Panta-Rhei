@@ -29,3 +29,7 @@ ghost-role-information-friendly-beast-rules = [color=red]Це примусово
 ghost-role-information-pet-spider-name = Домашній павук
 
 ghost-role-information-pet-whimperlet-name = Домашній скиглій
+
+ghost-role-information-clowncar-name = Машина-клоун
+
+ghost-role-information-clowncar-description = Штучна істота чистого зла. Переконайтеся, що станція знає, що вона подала останній сигнал.

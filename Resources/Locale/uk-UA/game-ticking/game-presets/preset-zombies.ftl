@@ -1,8 +1,8 @@
-zombie-title = Zombies
+zombie-title = зомбі
 zombie-description = На станцію випустили мерців! Разом з екіпажем виживіть під час спалаху і захистіть станцію.
 
 zombieteors-title = Zombieteors
-zombieteors-description = The undead have been unleashed on the station amid a cataclysmic meteor shower! Work with your fellow crew and do your best to survive!
+zombieteors-description = Нежить була випущена на станцію серед катаклізмів метеоритного дощу! Працюйте зі своєю командою та робіть усе можливе, щоб вижити!
 
 zombie-not-enough-ready-players = Недостатньо гравців підготувалися до гри! Було підготовлено {$readyPlayersCount} гравців при необхідних {$minimumPlayers}. Неможливо почати гру "Зомбі".
 zombie-no-one-ready = Гравці не готові! Не можу запустити зомбі.

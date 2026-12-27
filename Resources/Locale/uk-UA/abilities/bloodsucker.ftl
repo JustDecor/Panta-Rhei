@@ -4,7 +4,7 @@ action-description-suck-blood = Висмокчіть кров жертви в р
 bloodsucker-fail-helmet = Вам потрібно видалити {THE($helmet)}.
 bloodsucker-fail-mask = Вам потрібно буде зняти маску!
 
-bloodsucker-fail-not-blood = { CAPITALIZE(SUBJECT($target)) } doesn't have delicious, nourishing mortal blood.
+bloodsucker-fail-not-blood = У { CAPITALIZE(SUBJECT($target)) } немає смачної живильної смертної крові.
 bloodsucker-fail-no-blood = { CAPITALIZE(SUBJECT($target)) } не має крові в { POSS-ADJ($target) } тілі.
 bloodsucker-fail-no-blood-bloodsucked = { CAPITALIZE(SUBJECT($target)) } висмоктали досуха.
 

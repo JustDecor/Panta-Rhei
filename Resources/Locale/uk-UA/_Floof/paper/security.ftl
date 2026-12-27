@@ -1,5 +1,5 @@
 paperwork-header-security = {"["}color=#cb0000] ◥[bold]N[/bold]◣ [head=3][bold]СЛУЖБА БЕЗПЕКИ[/bold][/head][/color]
-paperwork-separator-security = {"["}color=#cb0000]‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾[/color]
+paperwork-separator-security = {"["}color=#334e6d]─────────────────────────────────────[/color]
 
 paperwork-security-arrest-report = 
     { paperwork-header-security }

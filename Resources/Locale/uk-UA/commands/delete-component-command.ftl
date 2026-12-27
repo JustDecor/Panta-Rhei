@@ -1,4 +1,4 @@
-cmd-deletecomponent-desc = Deletes all instances of the specified component.
+cmd-deletecomponent-desc = Видаляє всі екземпляри зазначеного компонента.
 cmd-deletecomponent-help = Використання: deletecomponent <name>"
-cmd-deletecomponent-no-component-exists = No component exists with name {$name}.
-cmd-deletecomponent-success = Removed {$count} components with name {$name}.
+cmd-deletecomponent-no-component-exists = Не існує компонента з назвою {$name}.
+cmd-deletecomponent-success = Видалено компоненти {$count} з назвою {$name}.

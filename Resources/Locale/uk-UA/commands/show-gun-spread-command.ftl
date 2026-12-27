@@ -1,3 +1,3 @@
-cmd-showgunspread-desc = Shows gun spread overlay for debugging.
+cmd-showgunspread-desc = Показує накладення розкиду зброї для налагодження.
 cmd-showgunspreade-help = Використання: showgunspread
-cmd-showgunspread-status = Set spread overlay to {$status}.
+cmd-showgunspread-status = Встановіть накладення розповсюдження на {$status}.

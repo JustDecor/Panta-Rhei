@@ -7,7 +7,7 @@ reagent-desc-NNN = Липка, мускусна біла рідина зі см�
 reagent-name-boykisser-energy = Енергія Boykisser
 reagent-desc-boykisser-energy = Пухирчаста, яскраво-малинова рідина, яка підозріло пахне спреєм для тіла з 2009 року.
 
-reagent-name-VB-beer = Viktoria Bitter
+reagent-name-VB-beer = Вікторія Біттер
 reagent-desc-VB-beer = Газоване, мутнувате світло-золоте пиво з виразною гіркотою, що нагадує Австралію.
 flavor-complex-vbbeer = наче ви нарешті сіли після довгого спекотного робочого дня на звичайній роботі з 9 до 17.
 

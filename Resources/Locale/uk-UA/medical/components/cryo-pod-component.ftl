@@ -1,4 +1,4 @@
-﻿# Ejection verb label.
+# Ejection verb label.
 cryo-pod-verb-noun-occupant = Пацієнт
 # Examine text showing whether there's a beaker in the pod and if it is empty.
 cryo-pod-examine = Є {INDEFINITE($beaker)} {$beaker} тут.
@@ -6,7 +6,7 @@ cryo-pod-empty-beaker = Воно порожнє!
 # Shown when a normal ejection through the eject verb is attempted on a locked pod.
 cryo-pod-locked = Механізм виштовхування не реагує!
 
-cryo-pod-window-product-name = Nanotrasen CRPX-229
+cryo-pod-window-product-name = Нанотрасен CRPX-229
 cryo-pod-window-product-subtitle = Кріогенна капсула відновлення
 cryo-pod-window-loading = Завантаження
 cryo-pod-window-atmos-pressure = Тиск

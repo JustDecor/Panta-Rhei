@@ -4,7 +4,7 @@ cmd-lslaws-help = lslaws [ім'я користувача]
 cmd-lslaws-error-bad-player = Не вдалося знайти сутність, підвладну законам, для цього користувача.
 
 cmd-lswatchlisted-desc = Показує список усіх підключених гравців із ватчлистами
-cmd-lswatchlisted-help = lswatchlisted
+cmd-lswatchlisted-help = lswatchled
 
 cmd-getping-desc = Показує поточний пінг вказаного гравця
 cmd-getping-help = getping <ім'я користувача>

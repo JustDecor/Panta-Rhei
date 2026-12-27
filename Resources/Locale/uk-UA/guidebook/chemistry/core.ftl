@@ -31,3 +31,7 @@ guidebook-reagent-recipes-mix-info = {$minTemp ->
             *[false] above {NATURALFIXED($minTemp, 2)}K
         }
 }
+
+guidebook-reagent-effects-metabolite-item = {$reagent} за курсом { NATURALPERCENT($rate, 2) }
+
+guidebook-reagent-effects-metabolites = Метаболізується в { $items }.

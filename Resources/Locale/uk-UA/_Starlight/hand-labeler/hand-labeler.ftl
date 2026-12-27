@@ -15,3 +15,4 @@ hand-labeler-delete-mode-text = Видалення...
 
 #hand-labeler-ui-reset-label-text = Скинути
 #starlight end
+

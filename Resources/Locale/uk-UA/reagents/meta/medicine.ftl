@@ -133,8 +133,8 @@ reagent-desc-insuzine = Швидко відновлює мертві ткани�
 reagent-name-opporozidone = оппорозидон
 reagent-desc-opporozidone= Важко синтезувати кріогенний препарат, який використовується для регенерації гниючої тканини та речовини мозку.
 
-reagent-name-arcryox = arcryox
-reagent-desc-arcryox = A sickeningly blue cryogenics chemical that is able to heal extreme wounds even on the dead. It has trouble stabilizing patients however.
+reagent-name-arcryox = акріокс
+reagent-desc-arcryox = Огидно блакитна кріогенна речовина, яка здатна загоювати серйозні рани навіть на мертвих. Однак він має проблеми зі стабілізацією стану пацієнтів.
 
 reagent-name-aloxadone = алоксадон  
 reagent-desc-aloxadone = Хімічна речовина для кріогенних процедур. Використовується для лікування тяжких опіків і обморожень шляхом регенерації ураженої тканини. Працює незалежно від того, живий пацієнт чи ні.
@@ -153,3 +153,7 @@ reagent-desc-potassium-iodide = Зменшує шкідливий вплив р�
 
 reagent-name-haloperidol = галоперидол
 reagent-desc-haloperidol = Виводить більшість стимулюючих та галюциногенних препаратів. Зменшує ефекти наркотичного сп'яніння та нервозність. Викликає сонливість.
+
+reagent-name-warfarin = варфарин
+
+reagent-desc-warfarin = Зазвичай використовується як антикоагулянт. Спричиняє труднощі з утворенням згустків крові. При передозуванні може викликати внутрішню кровотечу.

@@ -9,14 +9,14 @@ stat-cargo-id = ID
 stat-cargo-price = Ціна
 
 # Melee
-stat-melee-values = Melee weapon damage
+stat-melee-values = Пошкодження зброєю ближнього бою
 stat-melee-id = ID
-stat-melee-base-damage = Base damage
-stat-melee-wield-damage = Wielded damage
-stat-melee-attack-rate = Attack rate
+stat-melee-base-damage = Базовий збиток
+stat-melee-wield-damage = Нанесені пошкодження
+stat-melee-attack-rate = Швидкість атаки
 stat-melee-dps = DPS
-stat-melee-structural-damage = Structure damage
-stat-melee-structural-wield-damage = Wielded structure damage
+stat-melee-structural-damage = Пошкодження конструкції
+stat-melee-structural-wield-damage = Пошкодження конструкції
 
 # Lathe
 stat-lathe-values = Ціни продажу токарних верстатів
@@ -30,6 +30,6 @@ stat-item-id = ID
 stat-item-price = Розмір
 
 # Draw Rate
-stat-drawrate-values = APC draw rate
+stat-drawrate-values = Швидкість залучення БТР
 stat-drawrate-id = ID
-stat-drawrate-rate = Draw Rate (W)
+stat-drawrate-rate = Швидкість витягування (Вт)

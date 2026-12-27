@@ -1,4 +1,4 @@
-cmd-setooc-desc = Allows you to enable or disable OOC.
+cmd-setooc-desc = Дозволяє вмикати або вимикати OOC.
 cmd-setooc-help = Використання: setooc OR setooc [value]
-cmd-setooc-ooc-enabled = OOC chat has been enabled.
-cmd-setooc-ooc-disabled = OOC chat has been disabled.
+cmd-setooc-ooc-enabled = Чат OOC увімкнено.
+cmd-setooc-ooc-disabled = Чат OOC вимкнено.

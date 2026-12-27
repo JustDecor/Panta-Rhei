@@ -21,3 +21,15 @@ weather-tritium-cloud-approaching-1 = Над головою збираються
 weather-tritium-cloud-approaching-2 = Токсична зелена хмара наближається...
 
 weather-tritium-cloud-0 = Відбувається радіоактивне випадіння! Укрийтеся!
+
+weather-stabilizing-4 = Небо проясняється.
+
+weather-hot-3 = Температура на вулиці неприємно висока.
+
+weather-cold-3 = Надворі стає холодніше.
+
+weather-ashfall-4 = Темний попіл покриває землю. Не дихай цим.
+
+weather-tritium-cloud-approaching-3 = Наближається токсична зелена хмара...
+
+weather-tritium-cloud-1 = Радіоактивні опади відбуваються! Сховайся!

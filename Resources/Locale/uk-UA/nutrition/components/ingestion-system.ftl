@@ -26,14 +26,14 @@ ingestion-verb-drink = Пити
 # Edible Component
 
 edible-nom = Ням. {$flavors}{ -edible-satiated(satiated: $satiated, verb: "їсти") }
-edible-nom-other = Nom.
+edible-nom-other = Ном.
 edible-slurp = Сьорб. {$flavors}{ -edible-satiated(satiated: $satiated, verb: "пити") }
-edible-slurp-other = Slurp.
+edible-slurp-other = Хльокати.
 edible-swallow = Ви ковтаєте { THE($food) }. {$flavors}{ -edible-satiated(satiated: $satiated, verb: "ковтати") }
-edible-gulp = Gulp. {$flavors}
-edible-gulp-other = Gulp.
+edible-gulp = ковток. {$flavors}
+edible-gulp-other = ковток.
 
-edible-has-used-storage = You cannot {$verb} { THE($food) } with an item stored inside.
+edible-has-used-storage = Ви не можете {$verb} { THE($food) } з предметом, що зберігається всередині.
 
 ## Nouns
 

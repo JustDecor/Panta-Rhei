@@ -1,6 +1,6 @@
 ## Додаткові види
 ## Не вдалося змусити гру казати Shadowkin у файлі видів, тому тут
-phrase-shadowkin = Shadowkin
+phrase-shadowkin = Шадовкін
 
 ## Компанії
 phrase-hgi = HGI

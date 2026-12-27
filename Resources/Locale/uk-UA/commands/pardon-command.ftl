@@ -1,7 +1,7 @@
-cmd-pardon-desc = Pardon somebody's ban.
+cmd-pardon-desc = Вибачте за чийсь бан.
 cmd-pardon-help = Використання: pardon <ban id>
-cmd-pardon-unable-to-parse = Unable to parse {$id} as a ban id integer.
+cmd-pardon-unable-to-parse = Не вдалося розібрати {$id} як ціле число ідентифікатора заборони.
                              {$help}
-cmd-pardon-already-pardoned = This ban has already been pardoned.
-cmd-pardon-already-pardoned-specific = This ban has already been pardoned by {$admin} in {$time}.
-cmd-pardon-success = Pardoned ban with id {$id}.
+cmd-pardon-already-pardoned = Ця заборона вже помилувана.
+cmd-pardon-already-pardoned-specific = Ця заборона вже була помилувана {$admin} у {$time}.
+cmd-pardon-success = Прощений бан з id {$id}.

@@ -4,4 +4,4 @@ polymorph-self-action-description = Миттєво перетворіть себ
 polymorph-popup-generic = {CAPITALIZE($parent)} перетворився на {$child}.
 polymorph-revert-popup-generic = {CAPITALIZE($parent)} повернуто назад у {$child}.
 
-polymorph-paused-map-name = Polymorph body storage map
+polymorph-paused-map-name = Карта зберігання тіла поліморфа

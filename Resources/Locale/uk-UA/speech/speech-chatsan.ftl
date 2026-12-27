@@ -22,7 +22,7 @@ chatsan-replacement-7 = наскільки мені відомо
 chatsan-word-8 = ik
 chatsan-replacement-8 = я знаю
 
-chatsan-word-9 = ikr
+chatsan-word-9 = ікр
 chatsan-replacement-9 = правда ж, я знаю
 
 chatsan-word-10 = пох
@@ -31,10 +31,10 @@ chatsan-replacement-10 = байдуже
 chatsan-word-12 = tbh
 chatsan-replacement-12 = якщо чесно
 
-chatsan-word-13 = lmk
+chatsan-word-13 = лмк
 chatsan-replacement-13 = дай знати
 
-chatsan-word-14 = ur
+chatsan-word-14 = ур
 chatsan-replacement-14 = твій
 
 chatsan-word-15 = ffs
@@ -52,7 +52,7 @@ chatsan-replacement-18 = я в дорозі
 chatsan-word-19 = nvm
 chatsan-replacement-19 = забудь
 
-chatsan-word-20 = imo
+chatsan-word-20 = імо
 chatsan-replacement-20 = на мою думку
 
 chatsan-word-21 = пж
@@ -60,7 +60,7 @@ chatsan-word-22 = плз
 chatsan-word-23 = бдл
 chatsan-replacement-please = будь ласка
 
-chatsan-word-24 = fr
+chatsan-word-24 = фр
 chatsan-replacement-24 = серйозно
 
 chatsan-word-25 = brb
@@ -75,10 +75,10 @@ chatsan-replacement-27 = жартую
 chatsan-word-28 = дяк
 chatsan-replacement-28 = дякую
 
-chatsan-word-29 = ty
+chatsan-word-29 = ти
 chatsan-replacement-29 = спасибі
 
-chatsan-word-30 = afk
+chatsan-word-30 = афк
 chatsan-replacement-30 = без свідомості
 
 chatsan-word-31 = stfu
@@ -93,7 +93,7 @@ chatsan-replacement-33 = удачі
 chatsan-word-34 = hbu
 chatsan-replacement-34 = а ти?
 
-chatsan-word-35 = hmu
+chatsan-word-35 = хму
 chatsan-replacement-35 = дай знати
 
 chatsan-word-36 = gtfo
@@ -102,7 +102,7 @@ chatsan-replacement-36 = забирайся нахуй
 chatsan-word-37 = wdym
 chatsan-replacement-37 = що ти маєш на увазі
 
-chatsan-word-38 = mf
+chatsan-word-38 = мф
 chatsan-replacement-38 = виродок
 
 chatsan-word-39 = ітд
@@ -121,7 +121,7 @@ chatsan-replacement-43 = мабуть
 chatsan-word-44 = tbf
 chatsan-replacement-44 = якщо бути чесним
 
-chatsan-word-45 = tysm
+chatsan-word-45 = тисм
 chatsan-replacement-45 = дуже дякую
 
 chatsan-word-46 = tyvm
@@ -130,10 +130,10 @@ chatsan-replacement-46 = велике спасибі
 chatsan-word-47 = cya
 chatsan-replacement-47 = побачимось
 
-chatsan-word-48 = rn
+chatsan-word-48 = р-н
 chatsan-replacement-48 = просто зараз
 
-chatsan-word-49 = atm
+chatsan-word-49 = атм
 chatsan-replacement-49 = наразі
 
 chatsan-word-50 = istg
@@ -148,10 +148,10 @@ chatsan-replacement-52 = не хвилюйся
 chatsan-word-53 = wru
 chatsan-replacement-53 = де ти
 
-chatsan-word-54 = fs
+chatsan-word-54 = фс
 chatsan-replacement-54 = точно
 
-chatsan-word-55 = ngl
+chatsan-word-55 = нгл
 chatsan-replacement-55 = не буду брехати
 
 chatsan-word-56 = fml
@@ -163,7 +163,7 @@ chatsan-replacement-57 = що це взагалі за хуйня
 chatsan-word-58 = wsg
 chatsan-replacement-58 = як справи
 
-chatsan-word-59 = mb
+chatsan-word-59 = мб
 chatsan-replacement-59 = моя помилка
 
 chatsan-word-60 = jfc
@@ -172,7 +172,7 @@ chatsan-replacement-60 = Ісусе Христос, бляха
 chatsan-word-61 = omw
 chatsan-replacement-61 = я в дорозі
 
-chatsan-word-62 = otw
+chatsan-word-62 = отв
 chatsan-replacement-62 = по дорозі
 
 chatsan-word-63 = yk
@@ -184,7 +184,7 @@ chatsan-replacement-64 = присягаюся чортовим богом
 chatsan-word-65 = idgaf
 chatsan-replacement-65 = мені абсолютно байдуже
 
-chatsan-word-66 = smth
+chatsan-word-66 = щось
 chatsan-replacement-66 = щось
 
 chatsan-word-67 = allg

@@ -96,3 +96,45 @@ phrase-again = знову
 phrase-we = ми
 phrase-time = час
 phrase-touch = торкатися
+
+phrase-make = зробити
+
+phrase-place = місце
+
+phrase-believe = вірити
+
+phrase-open = відкритий
+
+phrase-close = закрити
+
+phrase-live = жити
+
+phrase-look = подивіться
+
+phrase-same = те саме
+
+phrase-silly = дурний
+
+phrase-fun = веселощі
+
+phrase-problem = проблема
+
+phrase-mean = означає
+
+phrase-easy = легко
+
+phrase-after = після
+
+phrase-real = справжній
+
+phrase-fake = підробка
+
+phrase-normal = нормально
+
+phrase-cool = круто
+
+phrase-fat = жиру
+
+phrase-thin = тонкий
+
+phrase-suggestion = пропозиція

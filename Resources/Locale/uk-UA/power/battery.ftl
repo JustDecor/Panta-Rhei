@@ -1,4 +1,4 @@
-﻿## Strings for the battery (SMES/substation) menu
+## Strings for the battery (SMES/substation) menu
 
 battery-menu-footer-left = Небезпека: висока напруга!
 battery-menu-footer-right = 7.2 REV 6
@@ -14,8 +14,8 @@ battery-menu-stored = Заряд:
 battery-menu-energy = Енергія:
 battery-menu-eta-full = До (повний):
 battery-menu-eta-empty = До (пустий):
-battery-menu-eta-value = ~{ $minutes } min
-battery-menu-eta-value-max = >{ $minutes } min
+battery-menu-eta-value = ~{ $minutes } хв
+battery-menu-eta-value-max = >{ $minutes } хв
 battery-menu-eta-value-na = N/A
 battery-menu-power-value = { POWERWATTS($value) }
 battery-menu-stored-percent-value = { TOSTRING($value, "P1") }

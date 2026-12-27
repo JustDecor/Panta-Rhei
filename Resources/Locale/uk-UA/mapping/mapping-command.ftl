@@ -2,9 +2,9 @@ cmd-mapping-desc = Створює або завантажує мапу і тел
 cmd-mapping-help = Використання: mapping [MapID] [Шлях] [Grid]
 cmd-mapping-server = Тільки гравці можуть використовувати цю команду.
 cmd-mapping-error = При створенні нової мапи сталася помилка.
-cmd-mapping-try-grid = Failed to load the file as a map. Attempting to load the file as a grid...
+cmd-mapping-try-grid = Не вдалося завантажити файл як карту. Спроба завантажити файл у вигляді сітки...
 cmd-mapping-success-load = Створено неініціалізовану карту з файлу {$path} з ідентифікатором {$mapId}.
-cmd-mapping-success-load-grid = Loaded uninitialized grid from file {$path} onto a new map with id {$mapId}.
+cmd-mapping-success-load-grid = Завантажено неініціалізовану сітку з файлу {$path} на нову карту з ідентифікатором {$mapId}.
 cmd-mapping-success = Створено неініціалізовану карту з ідентифікатором {$mapId}.
 cmd-mapping-warning = ПОПЕРЕДЖЕННЯ: На сервері використовується налагоджувальна збірка. Ви ризикуєте втратити свої зміни.
 

@@ -12,7 +12,7 @@ power-charge-window-status-charging = Зарядка
 power-charge-window-status-discharging = Розрядка
 
 ## UI Power Buttons
-power-charge-window-power-on = On
+power-charge-window-power-on = Увімкнено
 power-charge-window-power-off = Вимкнено
 power-charge-window-power-label = { $draw } / { $max } W
 

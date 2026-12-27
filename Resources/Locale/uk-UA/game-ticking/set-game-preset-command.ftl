@@ -4,10 +4,10 @@ set-game-preset-command-hint-1 = <id>
 set-game-preset-command-hint-2 = [number of rounds]
 set-game-preset-command-hint-3 = [decoy preset]
 
-set-game-preset-optional-argument-not-integer = If argument 2 is provided it must be a number.
+set-game-preset-optional-argument-not-integer = Якщо вказано аргумент 2, це має бути число.
 set-game-preset-preset-error = Не вдалося знайти пресет гри "{$preset}"
-set-game-preset-decoy-error = If argument 3 is provided it must be a valid preset. Unable to find game preset "{$preset}"
+set-game-preset-decoy-error = Якщо надано аргумент 3, він має бути дійсним попереднім налаштуванням. Не вдалося знайти налаштування гри "{$preset}"
 
 #set-game-preset-preset-set = Set game preset to "{$preset}"
-set-game-preset-preset-set-finite = Set game preset to "{$preset}" for the next {$rounds} rounds.
-set-game-preset-preset-set-finite-with-decoy = Set game preset to "{$preset}" for the next {$rounds} rounds, showing {$decoy} in the lobby.
+set-game-preset-preset-set-finite = Встановіть налаштування гри на "{$preset}" для наступних раундів {$rounds}.
+set-game-preset-preset-set-finite-with-decoy = Встановіть налаштування гри на «{$preset}» для наступних раундів {$rounds}, показуючи {$decoy} у лобі.

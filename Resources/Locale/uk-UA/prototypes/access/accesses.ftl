@@ -2,7 +2,7 @@ id-card-access-level-command = Командування
 id-card-access-level-captain = Капітан
 id-card-access-level-head-of-personnel = Голова Персоналу
 id-card-access-level-cryogenics = Кріогеніка
-id-card-access-level-emergency-shuttle-repeal = E.Shuttle Repeal All
+id-card-access-level-emergency-shuttle-repeal = E.Shuttle Відмінити всі
 
 id-card-access-level-head-of-security = Голова СБ
 id-card-access-level-security = Служба Безпеки
@@ -28,7 +28,7 @@ id-card-access-level-quartermaster = Керівник Карго
 id-card-access-level-cargo = Карго
 id-card-access-level-salvage = Шахтар
 
-id-card-access-level-funding = Funding
+id-card-access-level-funding = Фінансування
 
 id-card-access-level-bar = Бар
 id-card-access-level-boxer = Боксер
@@ -64,3 +64,5 @@ id-card-access-level-borg = Кіборг
 id-card-access-level-basic-silicon = Робот
 
 id-card-access-level-basic-xenoborg = Ксеноборг
+
+id-card-access-level-psychologist = Психолог

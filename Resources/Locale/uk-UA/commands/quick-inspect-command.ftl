@@ -1,5 +1,5 @@
-cmd-quickinspect-desc = Sets a component name to be opened for a hovered entity via the "Inspect Server/Client Component" keybind.
+cmd-quickinspect-desc = Встановлює назву компонента, який відкривається для наведеної сутності за допомогою сполучення клавіш «Перевірити компонент сервера/клієнта».
 cmd-quickinspect-help = Використання: {$command} <component name>
-cmd-quickinspect-success = Component set to: {$component}.
-    Press {$serverKeybind} to open a VV window for the server.
-    Press {$clientKeybind} to open a VV window for the client.
+cmd-quickinspect-success = Для компонента встановлено: {$component}.
+    Натисніть {$serverKeybind}, щоб відкрити вікно VV для сервера.
+    Натисніть {$clientKeybind}, щоб відкрити вікно VV для клієнта.

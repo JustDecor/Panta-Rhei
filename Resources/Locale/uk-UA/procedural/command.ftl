@@ -15,7 +15,7 @@ cmd-dungen-hint-posy = Позиція Y
 cmd-dungen-hint-seed = [Seed]
 
 cmd-dungen_preset_vis-desc = Створює плитковий попередній перегляд пресетів підземелля.
-cmd-dungen_preset_vis-help = dungen_preset_vis <mapid> <preset>
+cmd-dungen_preset_vis-help = dungen_preset_vis <mapid> <попереднє налаштування>
 
 cmd-dungen_pack_vis-success = Успіх
 cmd-dungen_pack_vis-desc = Створює попередній перегляд набору підземель на основі тайлів.

@@ -1,6 +1,6 @@
 # addobjectives
 cmd-rmobjective-desc = Прибирає ціль із розуму гравця.
-cmd-rmobjective-help = rmobjective <username> <index>
+cmd-rmobjective-help = rmobjective <ім'я користувача> <індекс>
 
 cmd-rmobjective-invalid-args = Очікується рівно 2 аргументи.
 cmd-rmobjective-player-not-found = Не вдалося знайти дані гравця.
@@ -10,5 +10,5 @@ cmd-rmobjective-failed = Не вдалося прибрати ціль. Можл
 cmd-rmobjective-invalid-index = Не вдалося прочитати індекс { $index } як ціле число.
 cmd-rmobjective-invalid-objective-info = НЕДІЙСНО
 
-cmd-rmobjective-player-completion = <Player>
-cmd-rmobjective-index-completion = <Index>
+cmd-rmobjective-player-completion = <Гравець>
+cmd-rmobjective-index-completion = <Індекс>

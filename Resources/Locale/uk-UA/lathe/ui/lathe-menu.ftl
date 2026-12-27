@@ -14,7 +14,7 @@ lathe-menu-reagent-slot-examine = Збоку є гніздо для мензур
 lathe-reagent-dispense-no-container = Рідина виливається з {THE($name)} на підлогу!
 lathe-menu-result-reagent-display = {$reagent} ({$amount}u)
 lathe-menu-material-display = {$material} ({$amount})
-lathe-menu-tooltip-display = {$amount} {$material}
+lathe-menu-tooltip-display = {$amount} з {$material}
 lathe-menu-description-display = [italic]{$description}[/italic]
 lathe-menu-material-amount = { $amount ->
     [1] {NATURALFIXED($amount, 2)} {$unit}

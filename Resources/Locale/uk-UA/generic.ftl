@@ -2,7 +2,7 @@
 
 generic-not-available-shorthand = н/д
 generic-article-a = -
-generic-article-an = -
+generic-article-an = ан
 
 generic-and = і
 generic-or = або

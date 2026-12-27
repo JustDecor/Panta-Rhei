@@ -320,85 +320,85 @@ figurines-queen-4 = Ми — вершина еволюції.
 figurines-queen-5 = Ти всього лише біомаса.
 figurines-queen-6 = Ми повинні еволюціонувати.
 
-figurines-rat-king-1 = Gimme some food, capiche?
+figurines-rat-king-1 = Дай мені трохи їжі, капіче?
 figurines-rat-king-2 = Fugeddaboutit.
-figurines-rat-king-3 = Whack 'em!
-figurines-rat-king-4 = Let me give you an offer you can't refuse, capiche?
-figurines-rat-king-5 = Nothing personal, capiche?
-figurines-rat-king-6 = I run this station now, see? Nyeh!
+figurines-rat-king-3 = Бий їх!
+figurines-rat-king-4 = Дозволь мені дати тобі пропозицію, від якої ти не зможеш відмовитися, капіче?
+figurines-rat-king-5 = Нічого особистого, капіче?
+figurines-rat-king-6 = Зараз я керую цією станцією, розумієте? Най!
 
-figurines-rat-servant-1 = Capiche!
-figurines-rat-servant-2 = Boss says!
-figurines-rat-servant-3 = The boss wants a word with youse.
-figurines-rat-servant-4 = Ay, I'm walkin' here!
-figurines-rat-servant-5 = You get the chedda', then we talk.
+figurines-rat-servant-1 = Капіче!
+figurines-rat-servant-2 = Бос каже!
+figurines-rat-servant-3 = Бос хоче з вами поговорити.
+figurines-rat-servant-4 = Ага, я тут гуляю!
+figurines-rat-servant-5 = Ви отримуєте чедду, тоді ми розмовляємо.
 
-figurines-space-dragon-1 = Fish will consume the station.
-figurines-space-dragon-2 = Dragon de- Actually, nevermind.
-figurines-space-dragon-3 = Crew is delicious.
-figurines-space-dragon-4 = Don't you dare make sushi.
-figurines-space-dragon-5 = This station ain't big enough for the two of us.
+figurines-space-dragon-1 = Риба з'їсть станцію.
+figurines-space-dragon-2 = Dragon de- Насправді, нічого.
+figurines-space-dragon-3 = Екіпаж смачний.
+figurines-space-dragon-4 = Не смій готувати суші.
+figurines-space-dragon-5 = Ця станція недостатньо велика для нас двох.
 
 figurines-skeleton-1 = ACK ACK!
-figurines-skeleton-2 = Ugh, that locker was cramped!
-figurines-skeleton-3 = You're going to have a bad time.
-figurines-skeleton-4 = Got any milk?
-figurines-skeleton-5 = I have a bone to pick with you!
+figurines-skeleton-2 = Ой, ця шафка була тісна!
+figurines-skeleton-3 = Ви погано проведете час.
+figurines-skeleton-4 = Є молоко?
+figurines-skeleton-5 = Я маю з вами кістку!
 
-figurines-thief-1 = You don't have a warrant!
-figurines-thief-2 = This is just a normal beacon!
-figurines-thief-3 = Theres nothing suspicious about this satchel at all, officer.
-figurines-thief-4 = I have NO idea where your pet is...
-figurines-thief-5 = Huh, I didn't know that wall could open up...
+figurines-thief-1 = У вас немає ордера!
+figurines-thief-2 = Це просто звичайний маяк!
+figurines-thief-3 = У цьому ранці немає нічого підозрілого, офіцере.
+figurines-thief-4 = Я ПОНЯТТЯ, де ваш домашній улюбленець...
+figurines-thief-5 = Га, я не знав, що ця стіна може відкритися...
 
 figurines-wizard-1 = EI NATH!!
-figurines-wizard-2 = ONI'SOMA!!
+figurines-wizard-2 = ОНІ'СОМА!!
 figurines-wizard-3 = Skidaddle skadoodle!
-figurines-wizard-4 = Real wizards support trans rights.
-figurines-wizard-5 = Which one of you NERDS is ready to be shoved in a locker?
-figurines-wizard-6 = I'm not the wizard! I'm the captain! I got mind-swapped!
-figurines-wizard-7 = Now you see me, now you don't!
-figurines-wizard-8 = Guns are for losers who can't explode people with their mind.
+figurines-wizard-4 = Справжні чарівники підтримують трансгендерні права.
+figurines-wizard-5 = Кого з вас, БОТАНІВ, готові засунути в шафку?
+figurines-wizard-6 = Я не чарівник! Я капітан! Мені прийшло в голову!
+figurines-wizard-7 = То ти мене бачиш, то ні!
+figurines-wizard-8 = Зброя для невдах, які не можуть підірвати людей своїм розумом.
 
 # Animals
 
-figurines-hamlet-1 = Piep!
-figurines-hamlet-2 = Squeak!
-figurines-hamlet-3 = Chuu!
-figurines-hamlet-4 = Eeee!
-figurines-hamlet-5 = Pip!
+figurines-hamlet-1 = Піп!
+figurines-hamlet-2 = Писк!
+figurines-hamlet-3 = Чуу!
+figurines-hamlet-4 = Е-е-е!
+figurines-hamlet-5 = Піп!
 figurines-hamlet-6 = Fwiep!
-figurines-hamlet-7 = Heep!
-figurines-hamlet-8 = NOT THE MICROWAVE!
+figurines-hamlet-7 = Хіп!
+figurines-hamlet-8 = НЕ МІКРОХВИЛЬОВА ПІЧ!
 
-figurines-mouse-1 = Piep!
-figurines-mouse-2 = Squeak!
-figurines-mouse-3 = Chuu!
-figurines-mouse-4 = Eeee!
-figurines-mouse-5 = Pip!
+figurines-mouse-1 = Піп!
+figurines-mouse-2 = Писк!
+figurines-mouse-3 = Чуу!
+figurines-mouse-4 = Е-е-е!
+figurines-mouse-5 = Піп!
 figurines-mouse-6 = Fwiep!
-figurines-mouse-7 = Heep!
+figurines-mouse-7 = Хіп!
 
-figurines-slime-1 = Blyump.
+figurines-slime-1 = Блюмп.
 figurines-slime-2 = Blimpuf?
-figurines-slime-3 = Blump!
-figurines-slime-4 = Squish!
+figurines-slime-3 = Бламп!
+figurines-slime-4 = Хлюпати!
 
 # Other
 
-figurines-griffin-1 = MUHAHAHAHA, I am so evil!!
-figurines-griffin-2 = The second I see Owlman, they are so dead!!
-figurines-griffin-3 = How do us Griffins deal with stress? We wing it!
-figurines-griffin-4 = My name isn't Gilda!!
-figurines-griffin-5 = Being a criminal mastermind, isn't easy.
+figurines-griffin-1 = МУХАХАХА, я такий злий!!
+figurines-griffin-2 = Другого разу, коли я бачу Сову, вони такі мертві!!
+figurines-griffin-3 = Як нам, грифонам, справлятися зі стресом? Ми це крило!
+figurines-griffin-4 = Мене звуть не Гільда!!
+figurines-griffin-5 = Бути злочинним натхненником непросто.
 
-figurines-owlman-1 = No need to fear, Owlman is here!
-figurines-owlman-2 = Owl be seeing you later!
+figurines-owlman-1 = Не варто боятися, Сова тут!
+figurines-owlman-2 = Сова, побачимося пізніше!
 figurines-owlman-3 = HOOT!!
-figurines-owlman-4 = What do you call an owl magician, HOO-DINI!
-figurines-owlman-5 = Don't worry citizen, I'll save the day!
+figurines-owlman-4 = Як ти називаєш чарівника-сову, ХУ-ДІНІ!
+figurines-owlman-5 = Не хвилюйтеся, громадянин, я врятую ситуацію!
 
-figurines-mech-generic-1 = Systems online.
+figurines-mech-generic-1 = Системи онлайн.
 figurines-mech-generic-2 = WWWHHHRRR!!
-figurines-mech-generic-3 = VRRRMM UURRMMM!!
+figurines-mech-generic-3 = ВРРРММ УУРРМММ!!
 figurines-mech-generic-4 = CLANG!!

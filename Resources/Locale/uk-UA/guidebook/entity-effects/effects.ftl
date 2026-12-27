@@ -472,7 +472,7 @@ entity-effect-guidebook-artifact-unlock =
         } unlock an alien artifact.
 
 entity-effect-guidebook-artifact-durability-restore =
-    Restores {$restored} durability in active alien artifact nodes.
+    Відновлює довговічність {$restored} в активних вузлах чужорідних артефактів.
 
 entity-effect-guidebook-plant-attribute =
     { $chance ->

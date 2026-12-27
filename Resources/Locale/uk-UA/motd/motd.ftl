@@ -1,7 +1,7 @@
 cmd-motd-desc = Друкує або встановлює Повідомлення дня.
 cmd-motd-help = motd [ повідомлення... ]
 cmd-get-motd-desc = Друкує Повідомлення дня.
-cmd-get-motd-help = get-motd
+cmd-get-motd-help = get-mod
 cmd-set-motd-desc = Встановлює або очищає Повідомлення Дня.
 cmd-set-motd-help = set-motd [ повідомлення... ]
 cmd-set-motd-hint-head = [ message... ]

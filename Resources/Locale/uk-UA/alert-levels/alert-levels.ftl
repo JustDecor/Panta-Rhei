@@ -41,7 +41,7 @@ alert-level-epsilon-announcement = Центральне командування
 alert-level-epsilon-instructions = Членам екіпажу рекомендується знайти місце для швидкої і безболісної термінації
 
 ## DeltaV - Cosmic Cult
-alert-level-octarine = Octarine
-alert-level-octarine-announcement = A cataclysmic noospheric event threatens to envelop realspace. Station crew are to contain the event if possible, or else evacuate.
-alert-level-octarine-instructions = Crewmembers are advised to listen to heads of staff for more information.
+alert-level-octarine = Октарин
+alert-level-octarine-announcement = Катаклізмична ноосферна подія загрожує огорнути реальний простір. Екіпаж станції повинен локалізувати подію, якщо це можливо, або евакуюватися.
+alert-level-octarine-instructions = Членам екіпажу радимо слухати керівників персоналу для отримання додаткової інформації.
 

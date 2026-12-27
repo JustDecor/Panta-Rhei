@@ -33,3 +33,5 @@ ui-vote-votekick-success = Голосування за кік { $target } усп
 ui-vote-votekick-failure = Голосування за кік { $target } провалено. Причина кіку: { $reason }
 ui-vote-votekick-not-enough-eligible = Недостатньо гравців, які мають право голосу онлайн, щоб розпочати голосування: { $voters }/{ $requirement }
 ui-vote-votekick-server-cancelled = Голосування за виключення { $target } було скасовано сервером.
+
+ui-vote-map-invalid = { $winner } стала недійсною після голосування за мапу! Її не буде обрано!

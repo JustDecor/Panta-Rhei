@@ -127,3 +127,5 @@ JobStationEngineer = Інженер
 JobTechnicalAssistant = Технічний Асистент
 JobVisitor = Відвідувач
 JobWarden = Наглядач
+
+job-name-psychologist = Психолог

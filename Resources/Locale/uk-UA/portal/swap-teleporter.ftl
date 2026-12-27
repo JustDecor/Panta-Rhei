@@ -5,7 +5,7 @@ swap-teleporter-popup-link-destroyed = Квантовий зв'язок знищ
 swap-teleporter-popup-teleport-cancel-time = Він все ще заряджається!
 swap-teleporter-popup-teleport-cancel-link = Він не пов'язаний з іншим пристроєм!
 swap-teleporter-popup-teleport-other = {CAPITALIZE(THE($entity))} активується, і ви опиняєтеся в іншому місці.
-swap-teleporter-popup-teleport-fail = {CAPITALIZE(THE($entity))} activates and fails to transport you anywhere.
+swap-teleporter-popup-teleport-fail = {CAPITALIZE(THE($entity))} активується і не може транспортувати вас нікуди.
 
 swap-teleporter-verb-destroy-link = Знищити Квантовий Зв'язок
 

@@ -20,12 +20,12 @@ reverse-engineering-last-attempt-result = Результат останньог�
 
 reverse-engineering-total-progress-label = Загалом
 
-reverse-engineering-result-Destruction = CRITICAL FAILURE
-reverse-engineering-result-Stagnation = Minimal Progress
-reverse-engineering-result-SuccessMinor = Minor progress
-reverse-engineering-result-SuccessAverage = Acceptable progress
-reverse-engineering-result-SuccessMajor = Major progress
-reverse-engineering-result-InstantSuccess = Breakthrough
+reverse-engineering-result-Destruction = КРИТИЧНА ПОМИЛКА
+reverse-engineering-result-Stagnation = Мінімальний прогрес
+reverse-engineering-result-SuccessMinor = Незначний прогрес
+reverse-engineering-result-SuccessAverage = Прийнятний прогрес
+reverse-engineering-result-SuccessMajor = Великий прогрес
+reverse-engineering-result-InstantSuccess = Прорив
 
 reverse-engineering-machine-bonus-upgrade = Сила аналізу
 reverse-engineering-machine-aversion-upgrade = Бонус уникнення руйнування
