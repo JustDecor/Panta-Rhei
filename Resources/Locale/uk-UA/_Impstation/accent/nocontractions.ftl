@@ -340,7 +340,7 @@ accent-nocontractions-words-replace-112 = коли
 accent-nocontractions-words-113 = кагда
 accent-nocontractions-words-replace-113 = коли
 
-accent-nocontractions-words-114 = куды
+accent-nocontractions-words-114 = куда
 accent-nocontractions-words-replace-114 = куди
 
 accent-nocontractions-words-115 = чотко
