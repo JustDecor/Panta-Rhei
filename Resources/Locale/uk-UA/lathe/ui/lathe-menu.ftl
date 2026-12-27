@@ -25,7 +25,7 @@ lathe-menu-material-amount-missing = { $amount ->
     *[other] {NATURALFIXED($amount, 2)} {MAKEPLURAL($unit)} {$material} ([color=red]{NATURALFIXED($missingAmount, 2)} {MAKEPLURAL($unit)} відсутні[/color])
 }
 lathe-menu-no-materials-message = Матеріали не завантажені.
-lathe-menu-silo-linked-message = Силос підключено
+lathe-menu-silo-linked-message = Силос приєднано
 lathe-menu-fabricating-message = Виготовляється...
 lathe-menu-materials-title = Матеріали
 lathe-menu-queue-title = Черга виготовлення

@@ -17,7 +17,7 @@ lobby-state-player-status-round-time =
     [1] хвилина
     *[other] хвилин
     }
-lobby-state-song-text = Грає: [color=white]{$songTitle}[/color] by [color=white]{$songArtist}[/color]
+lobby-state-song-text = Грає: [color=white]{$songTitle}[/color] — [color=white]{$songArtist}[/color]
 lobby-state-song-no-song-text = Не грає жодної пісні.
 lobby-state-song-unknown-title = [color=dimgray]Невідома назва[/color]
 lobby-state-song-unknown-artist = [color=dimgray]Невідомий виконавець[/color]

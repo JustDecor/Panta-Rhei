@@ -18,8 +18,8 @@ gas-tank-window-internals-toggle-button = Перемикач
 gas-tank-window-output-pressure-label = Вихідний тиск
 gas-tank-window-tank-pressure-text = Тиск: {$tankPressure} кПа
 gas-tank-window-internal-text = Внутрішні справи: {$status}
-gas-tank-window-internal-connected = [color=green]Підключенно[/color]
-gas-tank-window-internal-disconnected = [color=red]Відключенно[/color]
+gas-tank-window-internal-connected = [color=green]Приєднано[/color]
+gas-tank-window-internal-disconnected = [color=red]Від’єднано[/color]
 
 ## Valve
 comp-gas-tank-open-valve = Відкрити клапан

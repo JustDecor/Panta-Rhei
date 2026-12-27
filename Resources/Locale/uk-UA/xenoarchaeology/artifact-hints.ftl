@@ -73,7 +73,7 @@ xenoarch-trigger-tip-magnet = Магнітні хвилі
 xenoarch-trigger-examine-wrenching = Тут обертається ослаблений фрагмент.
 xenoarch-trigger-examine-prying = З поверхні піднімається панель, котру можна чимось піддіти.
 xenoarch-trigger-examine-screwing = Є виступ із невеликим поглибленням.
-xenoarch-trigger-examine-pulsing = Оголений діод, на котрий можна подати імпульс — стирчить з поверхні артефакту.
+xenoarch-trigger-examine-pulsing = Оголений діод, на який можна подати імпульс — стирчить з поверхні артефакту.
 xenoarch-trigger-examine-timer = Гравіювання й подряпини вкривають поверхню... Лише ледь можна розгледіти число: [italic]{$time}[/italic]
 
 ### Effects hints

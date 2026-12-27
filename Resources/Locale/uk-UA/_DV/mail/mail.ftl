@@ -7,7 +7,7 @@ mail-desc-priority-timer = [color=yellow]Жовта стрічка пріори�
 mail-desc-priority-inactive = [color=#886600]Жовта стрічка пріоритету[/color] замка неактивна.
 mail-unlocked = Систему захисту від розкриття розблоковано.
 mail-unlocked-by-emag = Система захисту від розкриття *БЗЗТ*.
-mail-unlocked-reward = Систему захисту від розкриття розблоковано. На рахунок логістики додано {$bounty} спесо.
+mail-unlocked-reward = Систему захисту від розкриття розблоковано. До логістики додано {$bounty} спесо.
 mail-penalty-lock = ЗАМОК ЗАХИСТУ ЗЛАМАНО. РАХУНОК ЛОГІСТИКИ ОШТРАФОВАНО НА {$credits} СПЕСО.
 mail-penalty-fragile = ЦІЛІСНІСТЬ ПОРУШЕНО. РАХУНОК ЛОГІСТИКИ ОШТРАФОВАНО НА {$credits} СПЕСО.
 mail-penalty-expired = ДОСТАВКУ ПРОСТРОЧЕНО. РАХУНОК ЛОГІСТИКИ ОШТРАФОВАНО НА {$credits} СПЕСО.

@@ -12,9 +12,9 @@ connecting-disconnected = Відключення:
 connecting-tip = Не вмирай!
 connecting-window-tip = Порада { $numberTip }
 connecting-version = вер 0.1
-connecting-fail-reason = Помилка при підключення:
+connecting-fail-reason = Помилка підключення:
                          { $reason }
-connecting-state-NotConnecting = Не підключено
+connecting-state-NotConnecting = Не приєднано
 connecting-state-ResolvingHost = Проблема хосту
 connecting-state-EstablishingConnection = Нестабільне з'єднання
 connecting-state-Handshake = Ручне підключення
