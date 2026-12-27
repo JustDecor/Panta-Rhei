@@ -12,6 +12,10 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
+permissions:
+  contents: read
+  pull-requests: write
+
 jobs:
   build:
     if: github.actor != 'PJBot' && github.event.pull_request.draft == false && github.actor != 'DeltaV-Bot' && github.actor != 'AE9810'
@@ -55,9 +59,81 @@ jobs:
 
     - name: Run Content.IntegrationTests
       shell: pwsh
+      timeout-minutes: 40
       run: |
         $env:DOTNET_gcServer=1
-        dotnet test --no-build --configuration DebugOpt Content.IntegrationTests/Content.IntegrationTests.csproj -- NUnit.ConsoleOut=0 NUnit.MapWarningTo=Failed NUnit.TestOutputXml="logs" NUnit.WorkDirectory="$(pwd)/test_results"
+        New-Item -ItemType Directory -Force -Path test_results | Out-Null
+        # --blame-hang names the test that hangs, so the log is not empty when the runner stops.
+        dotnet test --no-build --configuration DebugOpt --blame-hang --blame-hang-timeout 5m Content.IntegrationTests/Content.IntegrationTests.csproj -- NUnit.ConsoleOut=0 NUnit.MapWarningTo=Failed NUnit.TestOutputXml="logs" NUnit.WorkDirectory="$(pwd)/test_results" 2>&1 | Tee-Object -FilePath test_results/integration.log
+        exit $LASTEXITCODE
+
+    - name: Report failed tests on the pull request
+      if: always() && !success() && github.event_name == 'pull_request'
+      shell: pwsh
+      env:
+        GH_TOKEN: ${{ github.token }}
+        PR_NUMBER: ${{ github.event.pull_request.number }}
+      run: |
+        $failed = New-Object System.Collections.Generic.List[string]
+        # Collect failed test cases from every NUnit XML file, if there are any.
+        Get-ChildItem -Path test_results -Filter *.xml -Recurse -ErrorAction SilentlyContinue | ForEach-Object {
+          try {
+            [xml]$xml = Get-Content -Raw -LiteralPath $_.FullName
+            foreach ($case in $xml.SelectNodes("//test-case[@result='Failed']")) {
+              $failed.Add($case.GetAttribute('fullname'))
+            }
+          } catch {
+            Write-Host "Cannot read $($_.FullName): $_"
+          }
+        }
+
+        $lines = @(
+          '## Failed tests',
+          '',
+          "Workflow run: $env:GITHUB_SERVER_URL/$env:GITHUB_REPOSITORY/actions/runs/$env:GITHUB_RUN_ID",
+          ''
+        )
+        if ($failed.Count -eq 0) {
+          $lines += 'No failed test cases found in the result files. See the log below.'
+        } else {
+          $lines += "Failed test cases: $($failed.Count)"
+          $lines += ''
+          foreach ($name in ($failed | Sort-Object -Unique | Select-Object -First 50)) {
+            $lines += "- $name"
+          }
+        }
+
+        # --blame-hang writes a sequence file that names the test that hung.
+        Get-ChildItem -Path . -Filter 'Sequence_*.xml' -Recurse -ErrorAction SilentlyContinue | ForEach-Object {
+          $lines += ''
+          $lines += "### Hang sequence: $($_.Name)"
+          $lines += '```'
+          try { $lines += Get-Content -LiteralPath $_.FullName -TotalCount 40 } catch { }
+          $lines += '```'
+        }
+
+        $log = 'test_results/integration.log'
+        $lines += ''
+        $lines += '### Last lines of the integration test log'
+        $lines += '```'
+        if (Test-Path $log) {
+          $lines += Get-Content -LiteralPath $log -Tail 100
+        } else {
+          $lines += 'No integration test log was written.'
+        }
+        $lines += '```'
+
+        $body = ($lines -join "`n")
+        if ($body.Length -gt 60000) { $body = $body.Substring(0, 60000) }
+
+        $payload = @{ body = $body } | ConvertTo-Json
+        $headers = @{ Authorization = "Bearer $env:GH_TOKEN"; Accept = 'application/vnd.github+json' }
+        $uri = "https://api.github.com/repos/$env:GITHUB_REPOSITORY/issues/$env:PR_NUMBER/comments"
+        try {
+          Invoke-RestMethod -Method Post -Uri $uri -Headers $headers -Body $payload -ContentType 'application/json'
+        } catch {
+          Write-Host "Cannot post the comment: $_"
+        }
 
     - name: Archive NUnit3 test results.
       if: always()
