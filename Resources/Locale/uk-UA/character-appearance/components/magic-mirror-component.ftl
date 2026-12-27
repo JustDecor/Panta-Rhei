@@ -1,6 +1,6 @@
 magic-mirror-component-activate-user-has-no-hair = Ви не можете мати зачіску!
 
-magic-mirror-window-title = Magic Mirror
+magic-mirror-window-title = Чарівне дзеркало
 magic-mirror-add-slot-self = Ви надаєте собі волосся.
 magic-mirror-remove-slot-self = Ви видаляєте частину свого волосся.
 magic-mirror-change-slot-self = Ти змінюєш зачіску.
