@@ -135,6 +135,49 @@ jobs:
           Write-Host "Cannot post the comment: $_"
         }
 
+    - name: Report failed tests on the pull request
+      if: failure() && github.event_name == 'pull_request'
+      shell: pwsh
+      env:
+        GH_TOKEN: ${{ github.token }}
+        PR_NUMBER: ${{ github.event.pull_request.number }}
+      run: |
+        $failed = New-Object System.Collections.Generic.List[string]
+        # Collect failed test cases from every NUnit XML file, if there are any.
+        Get-ChildItem -Path test_results -Filter *.xml -Recurse -ErrorAction SilentlyContinue | ForEach-Object {
+          try {
+            [xml]$xml = Get-Content -Raw -LiteralPath $_.FullName
+            foreach ($case in $xml.SelectNodes("//test-case[@result='Failed']")) {
+              $failed.Add($case.GetAttribute('fullname'))
+            }
+          } catch {
+            Write-Host "Cannot read $($_.FullName): $_"
+          }
+        }
+
+        $lines = @(
+          '## Failed tests',
+          '',
+          "Workflow run: $env:GITHUB_SERVER_URL/$env:GITHUB_REPOSITORY/actions/runs/$env:GITHUB_RUN_ID",
+          ''
+        )
+        if ($failed.Count -eq 0) {
+          $lines += 'No failed test cases found. The build or a test run failed before NUnit wrote results.'
+        } else {
+          $lines += "Failed test cases: $($failed.Count)"
+          $lines += ''
+          foreach ($name in ($failed | Sort-Object -Unique | Select-Object -First 50)) {
+            $lines += "- $name"
+          }
+        }
+        $body = ($lines -join "`n")
+        if ($body.Length -gt 60000) { $body = $body.Substring(0, 60000) }
+
+        $payload = @{ body = $body } | ConvertTo-Json
+        $headers = @{ Authorization = "Bearer $env:GH_TOKEN"; Accept = 'application/vnd.github+json' }
+        $uri = "https://api.github.com/repos/$env:GITHUB_REPOSITORY/issues/$env:PR_NUMBER/comments"
+        Invoke-RestMethod -Method Post -Uri $uri -Headers $headers -Body $payload -ContentType 'application/json'
+
     - name: Archive NUnit3 test results.
       if: always()
       uses: actions/upload-artifact@v4

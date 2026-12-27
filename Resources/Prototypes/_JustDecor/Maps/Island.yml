@@ -14,7 +14,7 @@
           !type:NanotrasenNameGenerator
           prefixCreator: 'TG'
       - type: StationEmergencyShuttle
-        emergencyShuttlePath: /Maps/Shuttles/emergency_meta.yml
+        emergencyShuttlePath: /Maps/Floof/Shuttles/Evac/emergency_meta.yml
       - type: StationJobs
         availableJobs:
           #service
@@ -64,20 +64,15 @@
           Quartermaster: [ 0, 0 ]
           SalvageSpecialist: [ 0, 0 ]
           CargoTechnician: [ 0, 0 ]
-          MailCarrier: [ 0, 0 ]
           InventorySpecialist: [ 0, 0 ] #FloofStation
           #civilian
           Passenger: [ -1, -1 ]
           Clown: [ 0, 0 ]
           Mime: [ 0, 0 ]
           Musician: [ 0, 0 ]
-          Anomaly: [ 0, 0 ] # Floofstation
           # Silicon
           # StationAi: [ 1, 1 ] #Floofstation - uncomment when we want enabled
           Borg: [ 0, 0 ]
-          MedicalBorg: [ 0, 0 ]
-          ServiceQuadBorg: [ 0, 0 ] #Floofstation
-          MedicalQuadBorg: [ 0, 0 ] #Floofstation
           #justice added by FloofStation
           ChiefJustice: [ 0, 0 ] #FloofStation
           Clerk: [ 0, 0 ] #FloofStation
