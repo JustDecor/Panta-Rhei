@@ -1,1 +1,1 @@
-﻿loadout-group-justice-belts = Justice belts
+loadout-group-justice-belts = Пояси юстиції

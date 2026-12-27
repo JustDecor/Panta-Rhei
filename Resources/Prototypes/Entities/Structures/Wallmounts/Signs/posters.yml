@@ -214,8 +214,8 @@
 - type: entity
   parent: PosterBase
   id: PosterContrabandCommunistState
-  name: "Soviet State" # Euphoria - Hammer and Sickle is primarily Soviet iconography
-  description: "The dream of a people, their fortress secure!" # Euphoria - Lyrics of Paul Robeson's adaption of Soviet Anthem (1949)
+  name: "Communist State"
+  description: "A bold dream of a people and their secure fortress."
   components:
   - type: Sprite
     state: poster18_contraband

@@ -1,1 +1,1 @@
-﻿dance-floor-construction = Light tiles to light up the dance floor and have a party!
+dance-floor-construction = Світлові плитки, щоб підсвітити танцмайданчик і влаштувати вечірку!

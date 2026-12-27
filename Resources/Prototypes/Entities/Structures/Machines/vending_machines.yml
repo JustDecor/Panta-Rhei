@@ -1226,9 +1226,8 @@
 - type: entity
   parent: VendingMachine
   id: VendingMachineSovietSoda
-  name: ВОДА
-  description: An old vending machine containing sweet water.
-  suffix: VODA
+  name: water vendor
+  description: An old vending machine that sells sweet water.
   components:
   - type: VendingMachine
     pack: BodaInventory
@@ -1258,7 +1257,6 @@
     radius: 1.5
     energy: 3.0
     color: "#389690"
-  - type: RussianAccent
 
 - type: entity
   parent: VendingMachine

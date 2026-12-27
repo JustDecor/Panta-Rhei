@@ -1,19 +1,19 @@
 language-SiikMaas-name = Siik'maas
 language-SiikMaas-description =
-    The ancient religious tongue of the Tajara, now the most widely spoken and taught language on Adhomai.
+    Стародавня релігійна мова таджарів, тепер найпоширеніша й найбільш вивчена мова на Адхомаї.
 
 language-NalRasan-name = Nal'rasan
 language-NalRasan-description =
-    A body-focused language, Nal'rasan was developed to communicate discreetly between parties.
+    Мова, зосереджена на тілі: Nal'rasan створили, щоб непомітно спілкуватися між сторонами.
 
 language-SiikTajr-name = Siik'tajr
 language-SiikTajr-description =
-    A modern language for those with expressive ears and tails, combining vocalizations with body language.
+    Сучасна мова для тих, у кого виразні вуха й хвости: вона поєднує звуки з мовою тіла.
 
 language-YaSsa-name = Ya'ssa
 language-YaSsa-description =
-    A refined Siik'maas dialect once spoken by Njarir nobility, revived by the New Kingdom of Adhomai after centuries of disuse.
+    Вишуканий діалект Siik'maas, яким колись говорила знать нджарірів. Нове Королівство Адхомаї відродило його після століть забуття.
 
 language-Delvahii-name = Delvahii
 language-Delvahii-description =
-    A Zhan-Khazan language tied to Ma'take worship, still used in religious rites and favored by farmers resisting government control.
+    Мова жан-хазанів, пов'язана з поклонінням Ма'таке. Її досі вживають у релігійних обрядах, і її шанують фермери, що опираються владі.

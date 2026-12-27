@@ -1,407 +1,407 @@
 accent-nocontractions-words-french = 'im
 accent-nocontractions-words-replace-french = 'im
 
-accent-nocontractions-words-1 = i'm
-accent-nocontractions-words-replace-1 = i am
+accent-nocontractions-words-1 = прив
+accent-nocontractions-words-replace-1 = привіт
 
-accent-nocontractions-words-2 = im
-accent-nocontractions-words-replace-2 = i am
+accent-nocontractions-words-2 = привс
+accent-nocontractions-words-replace-2 = привіт
 
-accent-nocontractions-words-3 = we're
-accent-nocontractions-words-replace-3 = we are
+accent-nocontractions-words-3 = здравстє
+accent-nocontractions-words-replace-3 = добрий день
 
-accent-nocontractions-words-4 = she's
-accent-nocontractions-words-replace-4 = she is
+accent-nocontractions-words-4 = здрастє
+accent-nocontractions-words-replace-4 = добрий день
 
-accent-nocontractions-words-5 = shes
-accent-nocontractions-words-replace-5 = she is
+accent-nocontractions-words-5 = дякс
+accent-nocontractions-words-replace-5 = дякую
 
-accent-nocontractions-words-6 = she'd
-accent-nocontractions-words-replace-6 = she would
+accent-nocontractions-words-6 = дяк
+accent-nocontractions-words-replace-6 = дякую
 
-accent-nocontractions-words-7 = don't
-accent-nocontractions-words-replace-7 = do not
+accent-nocontractions-words-7 = спс
+accent-nocontractions-words-replace-7 = дякую
 
-accent-nocontractions-words-8 = dont
-accent-nocontractions-words-replace-8 = do not
+accent-nocontractions-words-8 = пасіб
+accent-nocontractions-words-replace-8 = дякую
 
-accent-nocontractions-words-9 = didn't
-accent-nocontractions-words-replace-9 = did not
+accent-nocontractions-words-9 = спасіба
+accent-nocontractions-words-replace-9 = дякую
 
-accent-nocontractions-words-10 = didnt
-accent-nocontractions-words-replace-10 = did not
+accent-nocontractions-words-10 = будьлас
+accent-nocontractions-words-replace-10 = будь ласка
 
-accent-nocontractions-words-11 = isn't
-accent-nocontractions-words-replace-11 = is not
+accent-nocontractions-words-11 = плз
+accent-nocontractions-words-replace-11 = будь ласка
 
-accent-nocontractions-words-12 = isnt
-accent-nocontractions-words-replace-12 = is not
+accent-nocontractions-words-12 = плс
+accent-nocontractions-words-replace-12 = будь ласка
 
-accent-nocontractions-words-13 = wasn't
-accent-nocontractions-words-replace-13 = was not
+accent-nocontractions-words-13 = сорян
+accent-nocontractions-words-replace-13 = вибач
 
-accent-nocontractions-words-14 = wasnt
-accent-nocontractions-words-replace-14 = was not
+accent-nocontractions-words-14 = сори
+accent-nocontractions-words-replace-14 = вибач
 
-accent-nocontractions-words-15 = aren't
-accent-nocontractions-words-replace-15 = are not
+accent-nocontractions-words-15 = звиняй
+accent-nocontractions-words-replace-15 = вибач
 
-accent-nocontractions-words-16 = arent
-accent-nocontractions-words-replace-16 = are not
+accent-nocontractions-words-16 = вибачай
+accent-nocontractions-words-replace-16 = вибачте
 
-accent-nocontractions-words-17 = weren't
-accent-nocontractions-words-replace-17 = were not
+accent-nocontractions-words-17 = ага
+accent-nocontractions-words-replace-17 = так
 
-accent-nocontractions-words-18 = werent
-accent-nocontractions-words-replace-18 = were not
+accent-nocontractions-words-18 = агась
+accent-nocontractions-words-replace-18 = так
 
-accent-nocontractions-words-19 = hasn't
-accent-nocontractions-words-replace-19 = has not
+accent-nocontractions-words-19 = неа
+accent-nocontractions-words-replace-19 = ні
 
-accent-nocontractions-words-20 = hasnt
-accent-nocontractions-words-replace-20 = has not
+accent-nocontractions-words-20 = нет
+accent-nocontractions-words-replace-20 = ні
 
-accent-nocontractions-words-21 = haven't
-accent-nocontractions-words-replace-21 = have not
+accent-nocontractions-words-21 = ок
+accent-nocontractions-words-replace-21 = добре
 
-accent-nocontractions-words-22 = havent
-accent-nocontractions-words-replace-22 = have not
+accent-nocontractions-words-22 = окей
+accent-nocontractions-words-replace-22 = добре
 
-accent-nocontractions-words-23 = hadn't
-accent-nocontractions-words-replace-23 = had not
+accent-nocontractions-words-23 = норм
+accent-nocontractions-words-replace-23 = нормально
 
-accent-nocontractions-words-24 = hadnt
-accent-nocontractions-words-replace-24 = had not
+accent-nocontractions-words-24 = нормас
+accent-nocontractions-words-replace-24 = нормально
 
-accent-nocontractions-words-25 = can't
-accent-nocontractions-words-replace-25 = can not
+accent-nocontractions-words-25 = пздц
+accent-nocontractions-words-replace-25 = жах
 
-accent-nocontractions-words-26 = cant
-accent-nocontractions-words-replace-26 = can not
+accent-nocontractions-words-26 = треш
+accent-nocontractions-words-replace-26 = жах
 
-accent-nocontractions-words-27 = couldn't
-accent-nocontractions-words-replace-27 = could not
+accent-nocontractions-words-27 = жесть
+accent-nocontractions-words-replace-27 = жах
 
-accent-nocontractions-words-28 = couldnt
-accent-nocontractions-words-replace-28 = could not
+accent-nocontractions-words-28 = жєсть
+accent-nocontractions-words-replace-28 = жах
 
-accent-nocontractions-words-29 = shan't
-accent-nocontractions-words-replace-29 = shall not
+accent-nocontractions-words-29 = піпец
+accent-nocontractions-words-replace-29 = жах
 
-accent-nocontractions-words-30 = shant
-accent-nocontractions-words-replace-30 = shall not
+accent-nocontractions-words-30 = капець
+accent-nocontractions-words-replace-30 = кінець
 
-accent-nocontractions-words-31 = shouldn't
-accent-nocontractions-words-replace-31 = should not
+accent-nocontractions-words-31 = шо
+accent-nocontractions-words-replace-31 = що
 
-accent-nocontractions-words-32 = shouldnt
-accent-nocontractions-words-replace-32 = should not
+accent-nocontractions-words-32 = шось
+accent-nocontractions-words-replace-32 = щось
 
-accent-nocontractions-words-33 = won't
-accent-nocontractions-words-replace-33 = will not
+accent-nocontractions-words-33 = шоб
+accent-nocontractions-words-replace-33 = щоб
 
-accent-nocontractions-words-34 = wont
-accent-nocontractions-words-replace-34 = will not
+accent-nocontractions-words-34 = якшо
+accent-nocontractions-words-replace-34 = якщо
 
-accent-nocontractions-words-35 = wouldn't
-accent-nocontractions-words-replace-35 = would not
+accent-nocontractions-words-35 = нічо
+accent-nocontractions-words-replace-35 = нічого
 
-accent-nocontractions-words-36 = wouldnt
-accent-nocontractions-words-replace-36 = would not
+accent-nocontractions-words-36 = чьо
+accent-nocontractions-words-replace-36 = чому
 
-accent-nocontractions-words-37 = mightn't
-accent-nocontractions-words-replace-37 = might not
+accent-nocontractions-words-37 = чо
+accent-nocontractions-words-replace-37 = чому
 
-accent-nocontractions-words-38 = mightnt
-accent-nocontractions-words-replace-38 = might not
+accent-nocontractions-words-38 = куда
+accent-nocontractions-words-replace-38 = куди
 
-accent-nocontractions-words-39 = mustn't
-accent-nocontractions-words-replace-39 = must not
+accent-nocontractions-words-39 = кудой
+accent-nocontractions-words-replace-39 = куди
 
-accent-nocontractions-words-40 = mustnt
-accent-nocontractions-words-replace-40 = must not
+accent-nocontractions-words-40 = туда
+accent-nocontractions-words-replace-40 = туди
 
-accent-nocontractions-words-41 = could've
-accent-nocontractions-words-replace-41 = could have
+accent-nocontractions-words-41 = сюда
+accent-nocontractions-words-replace-41 = сюди
 
-accent-nocontractions-words-42 = couldve
-accent-nocontractions-words-replace-42 = could have
+accent-nocontractions-words-42 = тута
+accent-nocontractions-words-replace-42 = тут
 
-accent-nocontractions-words-43 = should've
-accent-nocontractions-words-replace-43 = should have
+accent-nocontractions-words-43 = тама
+accent-nocontractions-words-replace-43 = там
 
-accent-nocontractions-words-44 = shouldve
-accent-nocontractions-words-replace-44 = should have
+accent-nocontractions-words-44 = тудой
+accent-nocontractions-words-replace-44 = туди
 
-accent-nocontractions-words-45 = would've
-accent-nocontractions-words-replace-45 = would have
+accent-nocontractions-words-45 = сюдой
+accent-nocontractions-words-replace-45 = сюди
 
-accent-nocontractions-words-46 = wouldve
-accent-nocontractions-words-replace-46 = would have
+accent-nocontractions-words-46 = щас
+accent-nocontractions-words-replace-46 = зараз
 
-accent-nocontractions-words-47 = might've
-accent-nocontractions-words-replace-47 = might have
+accent-nocontractions-words-47 = січас
+accent-nocontractions-words-replace-47 = зараз
 
-accent-nocontractions-words-48 = mightve
-accent-nocontractions-words-replace-48 = might have
+accent-nocontractions-words-48 = ща
+accent-nocontractions-words-replace-48 = зараз
 
-accent-nocontractions-words-49 = must've
-accent-nocontractions-words-replace-49 = must have
+accent-nocontractions-words-49 = теперечки
+accent-nocontractions-words-replace-49 = тепер
 
-accent-nocontractions-words-50 = mustve
-accent-nocontractions-words-replace-50 = must have
+accent-nocontractions-words-50 = кароч
+accent-nocontractions-words-replace-50 = коротше
 
-accent-nocontractions-words-51 = you're
-accent-nocontractions-words-replace-51 = you are
+accent-nocontractions-words-51 = короч
+accent-nocontractions-words-replace-51 = коротше
 
-accent-nocontractions-words-52 = youre
-accent-nocontractions-words-replace-52 = you are
+accent-nocontractions-words-52 = крч
+accent-nocontractions-words-replace-52 = коротше
 
-accent-nocontractions-words-53 = he's
-accent-nocontractions-words-replace-53 = he is
+accent-nocontractions-words-53 = ващє
+accent-nocontractions-words-replace-53 = взагалі
 
-accent-nocontractions-words-54 = hes
-accent-nocontractions-words-replace-54 = he is
+accent-nocontractions-words-54 = ваще
+accent-nocontractions-words-replace-54 = взагалі
 
-accent-nocontractions-words-55 = it's
-accent-nocontractions-words-replace-55 = it is
+accent-nocontractions-words-55 = вобще
+accent-nocontractions-words-replace-55 = взагалі
 
-accent-nocontractions-words-56 = we're
-accent-nocontractions-words-replace-56 = we are
+accent-nocontractions-words-56 = канеш
+accent-nocontractions-words-replace-56 = звичайно
 
-accent-nocontractions-words-57 = they're
-accent-nocontractions-words-replace-57 = they are
+accent-nocontractions-words-57 = конешн
+accent-nocontractions-words-replace-57 = звичайно
 
-accent-nocontractions-words-58 = i've
-accent-nocontractions-words-replace-58 = i have
+accent-nocontractions-words-58 = конєшно
+accent-nocontractions-words-replace-58 = звичайно
 
-accent-nocontractions-words-59 = ive
-accent-nocontractions-words-replace-59 = i have
+accent-nocontractions-words-59 = походу
+accent-nocontractions-words-replace-59 = здається
 
-accent-nocontractions-words-60 = you've
-accent-nocontractions-words-replace-60 = you have
+accent-nocontractions-words-60 = тіпа
+accent-nocontractions-words-replace-60 = ніби
 
-accent-nocontractions-words-61 = youve
-accent-nocontractions-words-replace-61 = you have
+accent-nocontractions-words-61 = типа
+accent-nocontractions-words-replace-61 = ніби
 
-accent-nocontractions-words-62 = we've
-accent-nocontractions-words-replace-62 = we have
+accent-nocontractions-words-62 = мабудь
+accent-nocontractions-words-replace-62 = мабуть
 
-accent-nocontractions-words-63 = weve
-accent-nocontractions-words-replace-63 = we have
+accent-nocontractions-words-63 = наверно
+accent-nocontractions-words-replace-63 = напевно
 
-accent-nocontractions-words-64 = they've
-accent-nocontractions-words-replace-64 = they have
+accent-nocontractions-words-64 = наверне
+accent-nocontractions-words-replace-64 = напевно
 
-accent-nocontractions-words-65 = theyve
-accent-nocontractions-words-replace-65 = they have
+accent-nocontractions-words-65 = точняк
+accent-nocontractions-words-replace-65 = точно
 
-accent-nocontractions-words-66 = i'll
-accent-nocontractions-words-replace-66 = i will
+accent-nocontractions-words-66 = стопудово
+accent-nocontractions-words-replace-66 = точно
 
-accent-nocontractions-words-67 = you'll
-accent-nocontractions-words-replace-67 = you will
+accent-nocontractions-words-67 = мб
+accent-nocontractions-words-replace-67 = можливо
 
-accent-nocontractions-words-68 = youll
-accent-nocontractions-words-replace-68 = you will
+accent-nocontractions-words-68 = нз
+accent-nocontractions-words-replace-68 = не знаю
 
-accent-nocontractions-words-69 = he'll
-accent-nocontractions-words-replace-69 = he will
+accent-nocontractions-words-69 = хз
+accent-nocontractions-words-replace-69 = не знаю
 
-accent-nocontractions-words-70 = she'll
-accent-nocontractions-words-replace-70 = she will
+accent-nocontractions-words-70 = незнаю
+accent-nocontractions-words-replace-70 = не знаю
 
-accent-nocontractions-words-71 = it'll
-accent-nocontractions-words-replace-71 = it will
+accent-nocontractions-words-71 = ізі
+accent-nocontractions-words-replace-71 = легко
 
-accent-nocontractions-words-72 = itll
-accent-nocontractions-words-replace-72 = it will
+accent-nocontractions-words-72 = імхо
+accent-nocontractions-words-replace-72 = на мою думку
 
-accent-nocontractions-words-73 = we'll
-accent-nocontractions-words-replace-73 = we will
+accent-nocontractions-words-73 = бтв
+accent-nocontractions-words-replace-73 = до речі
 
-accent-nocontractions-words-74 = they'll
-accent-nocontractions-words-replace-74 = they will
+accent-nocontractions-words-74 = рофл
+accent-nocontractions-words-replace-74 = смішно
 
-accent-nocontractions-words-75 = theyll
-accent-nocontractions-words-replace-75 = they will
+accent-nocontractions-words-75 = лол
+accent-nocontractions-words-replace-75 = смішно
 
-accent-nocontractions-words-76 = i'd've
-accent-nocontractions-words-replace-76 = i would have
+accent-nocontractions-words-76 = ору
+accent-nocontractions-words-replace-76 = смішно
 
-accent-nocontractions-words-77 = you'd've
-accent-nocontractions-words-replace-77 = you would have
+accent-nocontractions-words-77 = ржака
+accent-nocontractions-words-replace-77 = смішно
 
-accent-nocontractions-words-78 = youdve
-accent-nocontractions-words-replace-78 = you would have
+accent-nocontractions-words-78 = хаха
+accent-nocontractions-words-replace-78 = смішно
 
-accent-nocontractions-words-79 = idve
-accent-nocontractions-words-replace-79 = i would have
+accent-nocontractions-words-79 = ахах
+accent-nocontractions-words-replace-79 = смішно
 
-accent-nocontractions-words-80 = she'd've
-accent-nocontractions-words-replace-80 = she would have
+accent-nocontractions-words-80 = кринж
+accent-nocontractions-words-replace-80 = соромно
 
-accent-nocontractions-words-81 = shedve
-accent-nocontractions-words-replace-81 = she would have
+accent-nocontractions-words-81 = топ
+accent-nocontractions-words-replace-81 = найкраще
 
-accent-nocontractions-words-82 = he'd've
-accent-nocontractions-words-replace-82 = he would have
+accent-nocontractions-words-82 = фейл
+accent-nocontractions-words-replace-82 = провал
 
-accent-nocontractions-words-83 = hedve
-accent-nocontractions-words-replace-83 = he would have
+accent-nocontractions-words-83 = факап
+accent-nocontractions-words-replace-83 = провал
 
-accent-nocontractions-words-84 = it'd've
-accent-nocontractions-words-replace-84 = it would have
+accent-nocontractions-words-84 = треб
+accent-nocontractions-words-replace-84 = треба
 
-accent-nocontractions-words-85 = itdve
-accent-nocontractions-words-replace-85 = it would have
+accent-nocontractions-words-85 = нада
+accent-nocontractions-words-replace-85 = треба
 
-accent-nocontractions-words-86 = we'd've
-accent-nocontractions-words-replace-86 = we would have
+accent-nocontractions-words-86 = нема
+accent-nocontractions-words-replace-86 = не має
 
-accent-nocontractions-words-87 = wedve
-accent-nocontractions-words-replace-87 = we would have
+accent-nocontractions-words-87 = булоб
+accent-nocontractions-words-replace-87 = було б
 
-accent-nocontractions-words-88 = they'd've
-accent-nocontractions-words-replace-88 = they would have
+accent-nocontractions-words-88 = зробивби
+accent-nocontractions-words-replace-88 = зробив би
 
-accent-nocontractions-words-89 = theydve
-accent-nocontractions-words-replace-89 = they would have
+accent-nocontractions-words-89 = хай
+accent-nocontractions-words-replace-89 = нехай
 
-accent-nocontractions-words-90 = that've
-accent-nocontractions-words-replace-90 = that have
+accent-nocontractions-words-90 = ладно
+accent-nocontractions-words-replace-90 = гаразд
 
-accent-nocontractions-words-91 = thatve
-accent-nocontractions-words-replace-91 = that have
+accent-nocontractions-words-91 = пон
+accent-nocontractions-words-replace-91 = зрозуміло
 
-accent-nocontractions-words-92 = that'd
-accent-nocontractions-words-replace-92 = that would
+accent-nocontractions-words-92 = поняв
+accent-nocontractions-words-replace-92 = зрозумів
 
-accent-nocontractions-words-93 = thatd
-accent-nocontractions-words-replace-93 = that would
+accent-nocontractions-words-93 = поняла
+accent-nocontractions-words-replace-93 = зрозуміла
 
-accent-nocontractions-words-94 = which've
-accent-nocontractions-words-replace-94 = which have
+accent-nocontractions-words-94 = понятно
+accent-nocontractions-words-replace-94 = зрозуміло
 
-accent-nocontractions-words-95 = who're
-accent-nocontractions-words-replace-95 = who are
+accent-nocontractions-words-95 = ясн
+accent-nocontractions-words-replace-95 = зрозуміло
 
-accent-nocontractions-words-96 = who've
-accent-nocontractions-words-replace-96 = who have
+accent-nocontractions-words-96 = спок
+accent-nocontractions-words-replace-96 = спокійно
 
-accent-nocontractions-words-97 = whove
-accent-nocontractions-words-replace-97 = who have
+accent-nocontractions-words-97 = бай
+accent-nocontractions-words-replace-97 = до побачення
 
-accent-nocontractions-words-98 = who'll
-accent-nocontractions-words-replace-98 = who will
+accent-nocontractions-words-98 = поки
+accent-nocontractions-words-replace-98 = до побачення
 
-accent-nocontractions-words-99 = wholl
-accent-nocontractions-words-replace-99 = who will
+accent-nocontractions-words-99 = сьодні
+accent-nocontractions-words-replace-99 = сьогодні
 
-accent-nocontractions-words-100 = what're
-accent-nocontractions-words-replace-100 = what are
+accent-nocontractions-words-100 = сьогодня
+accent-nocontractions-words-replace-100 = сьогодні
 
-accent-nocontractions-words-101 = whatre
-accent-nocontractions-words-replace-101 = what are
+accent-nocontractions-words-101 = сьоня
+accent-nocontractions-words-replace-101 = сьогодні
 
-accent-nocontractions-words-102 = what'll
-accent-nocontractions-words-replace-102 = what will
+accent-nocontractions-words-102 = тілько
+accent-nocontractions-words-replace-102 = тільки
 
-accent-nocontractions-words-103 = whatll
-accent-nocontractions-words-replace-103 = what will
+accent-nocontractions-words-103 = тока
+accent-nocontractions-words-replace-103 = тільки
 
-accent-nocontractions-words-104 = where's
-accent-nocontractions-words-replace-104 = where is
+accent-nocontractions-words-104 = лиш
+accent-nocontractions-words-replace-104 = лише
 
-accent-nocontractions-words-105 = wheres
-accent-nocontractions-words-replace-105 = where is
+accent-nocontractions-words-105 = тіко
+accent-nocontractions-words-replace-105 = тільки
 
-accent-nocontractions-words-106 = where'd
-accent-nocontractions-words-replace-106 = where did
+accent-nocontractions-words-106 = скоко
+accent-nocontractions-words-replace-106 = скільки
 
-accent-nocontractions-words-107 = whered
-accent-nocontractions-words-replace-107 = where did
+accent-nocontractions-words-107 = скілько
+accent-nocontractions-words-replace-107 = скільки
 
-accent-nocontractions-words-108 = when's
-accent-nocontractions-words-replace-108 = when is
+accent-nocontractions-words-108 = сколко
+accent-nocontractions-words-replace-108 = скільки
 
-accent-nocontractions-words-109 = whens
-accent-nocontractions-words-replace-109 = when is
+accent-nocontractions-words-109 = поч
+accent-nocontractions-words-replace-109 = чому
 
-accent-nocontractions-words-110 = why's
-accent-nocontractions-words-replace-110 = why is
+accent-nocontractions-words-110 = почаму
+accent-nocontractions-words-replace-110 = чому
 
-accent-nocontractions-words-111 = whys
-accent-nocontractions-words-replace-111 = why is
+accent-nocontractions-words-111 = када
+accent-nocontractions-words-replace-111 = коли
 
-accent-nocontractions-words-112 = why'd
-accent-nocontractions-words-replace-112 = why did
+accent-nocontractions-words-112 = когда
+accent-nocontractions-words-replace-112 = коли
 
-accent-nocontractions-words-113 = how's
-accent-nocontractions-words-replace-113 = how is
+accent-nocontractions-words-113 = кагда
+accent-nocontractions-words-replace-113 = коли
 
-accent-nocontractions-words-114 = hows
-accent-nocontractions-words-replace-114 = how is
+accent-nocontractions-words-114 = куды
+accent-nocontractions-words-replace-114 = куди
 
-accent-nocontractions-words-115 = here's
-accent-nocontractions-words-replace-115 = here is
+accent-nocontractions-words-115 = чотко
+accent-nocontractions-words-replace-115 = чітко
 
-accent-nocontractions-words-116 = heres
-accent-nocontractions-words-replace-116 = here is
+accent-nocontractions-words-116 = фігня
+accent-nocontractions-words-replace-116 = дурниця
 
-accent-nocontractions-words-117 = there's
-accent-nocontractions-words-replace-117 = there is
+accent-nocontractions-words-117 = туфта
+accent-nocontractions-words-replace-117 = дурниця
 
-accent-nocontractions-words-118 = theres
-accent-nocontractions-words-replace-118 = there is
+accent-nocontractions-words-118 = офігеть
+accent-nocontractions-words-replace-118 = вражаюче
 
-accent-nocontractions-words-119 = there'll
-accent-nocontractions-words-replace-119 = there will
+accent-nocontractions-words-119 = фігасі
+accent-nocontractions-words-replace-119 = вражаюче
 
-accent-nocontractions-words-120 = therell
-accent-nocontractions-words-replace-120 = there will
+accent-nocontractions-words-120 = клас
+accent-nocontractions-words-replace-120 = чудово
 
-accent-nocontractions-words-121 = someone's
-accent-nocontractions-words-replace-121 = someone is
+accent-nocontractions-words-121 = кльово
+accent-nocontractions-words-replace-121 = чудово
 
-accent-nocontractions-words-122 = somebody's
-accent-nocontractions-words-replace-122 = somebody is
+accent-nocontractions-words-122 = супер
+accent-nocontractions-words-replace-122 = чудово
 
-accent-nocontractions-words-123 = one's
-accent-nocontractions-words-replace-123 = one is
+accent-nocontractions-words-123 = кайф
+accent-nocontractions-words-replace-123 = задоволення
 
-accent-nocontractions-words-124 = nobody's
-accent-nocontractions-words-replace-124 = nobody is
+accent-nocontractions-words-124 = прикольно
+accent-nocontractions-words-replace-124 = цікаво
 
-accent-nocontractions-words-125 = something's
-accent-nocontractions-words-replace-125 = something is
+accent-nocontractions-words-125 = прикол
+accent-nocontractions-words-replace-125 = жарт
 
-accent-nocontractions-words-126 = somethings
-accent-nocontractions-words-replace-126 = something is
+accent-nocontractions-words-126 = впадлу
+accent-nocontractions-words-replace-126 = не хочеться
 
-accent-nocontractions-words-127 = nothing's
-accent-nocontractions-words-replace-127 = nothing is
+accent-nocontractions-words-127 = лінь
+accent-nocontractions-words-replace-127 = лінощі
 
-accent-nocontractions-words-128 = nothings
-accent-nocontractions-words-replace-128 = nothing is
+accent-nocontractions-words-128 = лєнь
+accent-nocontractions-words-replace-128 = лінощі
 
-accent-nocontractions-words-129 = let's
-accent-nocontractions-words-replace-129 = let us
+accent-nocontractions-words-129 = хв
+accent-nocontractions-words-replace-129 = хвилин
 
-accent-nocontractions-words-130 = lets
-accent-nocontractions-words-replace-130 = let us
+accent-nocontractions-words-130 = сек
+accent-nocontractions-words-replace-130 = секунд
 
-accent-nocontractions-words-131 = ma'am
-accent-nocontractions-words-replace-131 = madame
+accent-nocontractions-words-131 = хвіл
+accent-nocontractions-words-replace-131 = хвилин
 
-accent-nocontractions-words-132 = maam
-accent-nocontractions-words-replace-132 = madame
+accent-nocontractions-words-132 = камон
+accent-nocontractions-words-replace-132 = ну ж бо
 
-accent-nocontractions-words-133 = o'clock
-accent-nocontractions-words-replace-133 = of the clock
+accent-nocontractions-words-133 = салют
+accent-nocontractions-words-replace-133 = привіт
 
-accent-nocontractions-words-134 = oclock
-accent-nocontractions-words-replace-134 = of the clock
+accent-nocontractions-words-134 = хелп
+accent-nocontractions-words-replace-134 = допоможіть
 
-accent-nocontractions-words-135 = whyd
-accent-nocontractions-words-replace-135 = why did
+accent-nocontractions-words-135 = гуд
+accent-nocontractions-words-replace-135 = добре

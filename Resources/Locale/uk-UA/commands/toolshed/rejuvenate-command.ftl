@@ -1,2 +1,2 @@
 command-description-rejuvenate =
-    Rejuvenates the given entities, restoring them to full health, clearing status effects, etc.
+    Відновлює вказані сутності: повне здоров'я, зняття статусів тощо.

@@ -1,8 +1,8 @@
-cmd-announce-desc = Send an in-game announcement with custom color and sound.
-cmd-announce-help = {$command} <message> [sender] [color] [sound] - Send announcement. Sender defaults to CentCom, color to Gold, sound to announce.ogg. The color should be in a #RRGGBB format.
+cmd-announce-desc = Надіслати оголошення в грі з власним кольором і звуком.
+cmd-announce-help = {$command} <message> [sender] [color] [sound] - Надіслати оголошення. За замовчуванням відправник — Центральне командування, колір — золотий, звук — announce.ogg. Колір має бути у форматі #RRGGBB.
 
 # The default sender for the announcement
-cmd-announce-sender = Central Command
+cmd-announce-sender = Центральне командування
 
 # Completion hints
 cmd-announce-arg-message = <message>

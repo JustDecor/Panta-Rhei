@@ -94,3 +94,17 @@ flavor-base-awful = жахливий
 candy-flavor-profile = Ця цукерка має смак {$flavor}.
 candy-flavor-profile-multiple = Ця цукерка має смак {$flavors} і {$lastFlavor}.
 candy-flavor-profile-unknown = Ви не маєте жодного уявлення, який смак повинна мати ця цукерка.
+
+flavor-complex-firebolt-deltav = як вище, але палаючи, як нижче
+flavor-complex-pure = як найчистіша вода
+flavor-complex-clarifying = як старе спогад, що згадується ясно
+flavor-complex-tart = терпкий
+flavor-complex-icecream-apple-caramel = як яблучний пиріг
+flavor-complex-icecream-caramel-fudge = як рідкий карамельний брауні
+flavor-complex-icecream-cobbler = десерт з кризою ідентичності
+flavor-complex-icecream-cookiedough = як вихідні у бабусі
+flavor-complex-icecream-neapolitan = як шоколад, ваніль і вишня
+flavor-complex-icecream-rockyroad = як вибоїста автострада
+flavor-complex-icecream-tower = як вежа сили
+flavor-complex-sherbert-rainbow = як веселка смаків
+flavor-base-prickly = колючий

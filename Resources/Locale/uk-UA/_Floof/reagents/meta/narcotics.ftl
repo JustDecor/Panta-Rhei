@@ -1,8 +1,8 @@
-reagent-name-pomelustine = pomelustine
-reagent-desc-pomelustine = A weak aphrodisiac, present naturally within certain fruits such as pomegranate, usually in too small of a dose to do too much harm.
+reagent-name-pomelustine = помелюстин
+reagent-desc-pomelustine = Слабкий афродизіак, природно наявний у деяких фруктах, наприклад у гранаті, зазвичай у надто малій дозі, щоб завдати великої шкоди.
 
-reagent-name-philterex = philterex
-reagent-desc-philterex = A mild aphrodisiac. It is known for its high use in particular sectors.
+reagent-name-philterex = фільтерекс
+reagent-desc-philterex = Помірний афродизіак. Відомий частим вживанням у певних секторах.
 
-reagent-name-libidozenithizine = libidozenithizine
-reagent-desc-libidozenithizine = An incredibly potent aphrodisiac. It will cause even the most reserved to lose their inhibition. Overdose is known to cause Nymphomania.
+reagent-name-libidozenithizine = лібідозенітизин
+reagent-desc-libidozenithizine = Неймовірно сильний афродизіак. Він змусить навіть найстриманіших втратити контроль. Передозування, як відомо, спричиняє німфоманію.

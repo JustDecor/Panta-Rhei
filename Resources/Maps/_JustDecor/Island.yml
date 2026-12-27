@@ -99,7 +99,7 @@ entities:
   - uid: 1
     components:
     - type: MetaData
-      name: ERP Island
+      name: Острів
     - type: Transform
     - type: Map
       mapPaused: True
@@ -128,12 +128,12 @@ entities:
   - uid: 2
     components:
     - type: MetaData
-      name: ERP Main Island
+      name: Головний острів
     - type: Transform
       pos: -0.5,-0.5
       parent: 1
     - type: BecomesStation
-      id: ERPIsland
+      id: Island
     - type: MapGrid
       chunks:
         0,0:

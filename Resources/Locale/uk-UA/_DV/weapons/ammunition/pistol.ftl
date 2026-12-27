@@ -1,8 +1,8 @@
 ent-MagazinePistolHighCapacityPractice =
-    .desc = 20-round double-stack single feed magazine for machine pistols. Intended to hold harmless practice ammunition.
+    .desc = Магазин на 20 патронів, двобортний з одинарною подачею, для автоматичних пістолетів. Призначений для безпечних навчальних патронів.
 
 ent-MagazinePistolHighCapacity =
-    .desc = 20-round double-stack single feed magazine for machine pistols. Intended to hold general-purpose kinetic ammunition.
+    .desc = Магазин на 20 патронів, двобортний з одинарною подачею, для автоматичних пістолетів. Призначений для звичайних кінетичних патронів.
 
 ent-MagazinePistolHighCapacityEmpty =
-    .desc = 20-round double-stack single feed magazine for machine pistols.
+    .desc = Магазин на 20 патронів, двобортний з одинарною подачею, для автоматичних пістолетів.

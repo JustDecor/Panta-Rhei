@@ -1,2 +1,2 @@
-invoke-verb-command-no-perms = Must be admin to invoke verbs as UID other than "self".
-list-verbs-command-no-perms = Must be admin to list verbs as UID other than "self".
+invoke-verb-command-no-perms = Треба бути адміністратором, щоб викликати дієслова з UID, відмінним від "self".
+list-verbs-command-no-perms = Треба бути адміністратором, щоб показувати дієслова з UID, відмінним від "self".

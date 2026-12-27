@@ -1,2 +1,2 @@
-﻿cmd-asay-desc = Send chat messages to the private admin chat channel.
-cmd-asay-help = Usage: asay <text>
+cmd-asay-desc = Надсилає повідомлення в приватний адміністраторський канал.
+cmd-asay-help = Використання: asay <text>

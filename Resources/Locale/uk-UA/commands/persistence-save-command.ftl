@@ -1,3 +1,3 @@
-cmd-persistencesave-desc = Saves server data to a persistence file to be loaded later.
-cmd-persistencesave-usage = persistencesave [mapId] [filePath - default: game.map (CCVar) ]
-cmd-persistencesave-no-path = filePath was not specified and CCVar {$cvar} is not set. Manually set the filePath param in order to save the map.
+cmd-persistencesave-desc = Зберігає дані сервера у файл стану для подальшого завантаження.
+cmd-persistencesave-usage = persistencesave [mapId] [filePath - за замовчуванням: game.map (CCVar) ]
+cmd-persistencesave-no-path = filePath не вказано, а CCVar {$cvar} не задано. Вкажіть параметр filePath вручну, щоб зберегти мапу.

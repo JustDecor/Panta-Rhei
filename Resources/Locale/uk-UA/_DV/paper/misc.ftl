@@ -1,9 +1,9 @@
-paper-fake-nuke-codes = [color=red]TOP SECRET![/color]
-    nuclear fission explosive (NT-XXXXXX) code: XXXXXX
+paper-fake-nuke-codes = [color=red]ЦІЛКОМ ТАЄМНО![/color]
+    код ядерного фісійного вибухового пристрою (NT-XXXXXX): XXXXXX
 
-paper-briefcase-uplink-instructions = This DNA-Secure and extra-spacious briefcase is an uplink to one of our surplus warehouses.
+paper-briefcase-uplink-instructions = Цей захищений ДНК і надпросторий портфель — це аплінк до одного з наших надлишкових складів.
 
-    Use them as incentives to join for potential recruits, or to reward yourself for a job well done.
+    Використовуйте його, щоб стимулювати потенційних рекрутів приєднатися або винагородити себе за добре виконану роботу.
 
-    You have been given an initial budget of 50"TC", spend it wisely.
-    To insert more, make sure the briefcase is locked before inserting the TC.
+    Вам дано початковий бюджет у 50 «TC», витрачайте його мудро.
+    Щоб вкласти більше, переконайтеся, що портфель замкнений перед вставленням TC.

@@ -1,44 +1,44 @@
-reagent-name-libital = libital
-reagent-desc-libital = A common but weak medicine used to heal brute trauma. Usually paired with other chemicals.
+reagent-name-libital = лібітал
+reagent-desc-libital = Поширені, але слабкі ліки для лікування тупих травм. Зазвичай застосовують разом з іншими хімікатами.
 
-reagent-name-probital = probital
-reagent-desc-probital = A common analgesic that is effective at treating general brute trauma, at the cost of slowing you down.
+reagent-name-probital = пробітал
+reagent-desc-probital = Поширений знеболювач, ефективний проти загальних тупих травм, але сповільнює вас.
 
-reagent-name-salicylicacid = salicylic acid
-reagent-desc-salicylicacid = A heavy-duty analgesic that stabilizes the severely beaten, but is barely effective on people with less wounds. However, overdosing will reverse the effect.
+reagent-name-salicylicacid = саліцилова кислота
+reagent-desc-salicylicacid = Потужний знеболювач, що стабілізує тяжко побитих, але майже не діє на людей з меншими пораненнями. Передозування дає зворотний ефект.
 
-reagent-name-aiuri = aiuri
-reagent-desc-aiuri = A common, but weak medicine used to heal brute injuries. Usually paired with other chemicals.
+reagent-name-aiuri = айурі
+reagent-desc-aiuri = Поширені, але слабкі ліки для лікування тупих поранень. Зазвичай застосовують разом з іншими хімікатами.
 
-reagent-name-lenturi = lenturi
-reagent-desc-lenturi = A common chemical that is effective at treating burn damage by using the water inside your body.
+reagent-name-lenturi = лентурі
+reagent-desc-lenturi = Поширений хімікат, ефективний проти опіків, бо використовує воду з вашого тіла.
 
-reagent-name-oxandrolone = oxandrolone
-reagent-desc-oxandrolone = A heavy-duty chemical that stabilizes the severely burned, but is barely effective on people with less wounds. However, overdosing will reverse the effect.
+reagent-name-oxandrolone = оксандролон
+reagent-desc-oxandrolone = Потужний хімікат, що стабілізує тяжко обпечених, але майже не діє на людей з меншими пораненнями. Передозування дає зворотний ефект.
 
-reagent-name-salbutamol = salbutamol
-reagent-desc-salbutamol = A heavy-duty chemical that stabilizes the suffocated and reverses the effect of bloodloss, but is ineffective on people with less wounds. However, overdosing will reverse the effect.
+reagent-name-salbutamol = сальбутамол
+reagent-desc-salbutamol = Потужний хімікат, що стабілізує задиханих і обертає втрату крові, але не діє на людей з меншими пораненнями. Передозування дає зворотний ефект.
 
-reagent-name-convermol = convermol
-reagent-desc-convermol = A fast-acting asphyxiation medicine that has the side effect of putting heavy strain on the body, dose carefully.
+reagent-name-convermol = конвермол
+reagent-desc-convermol = Швидкодійні ліки від задухи з побічним ефектом сильного навантаження на тіло. Дозуйте обережно.
 
-reagent-name-multiver = multiver
-reagent-desc-multiver = A common antitoxin used to treat poison.
+reagent-name-multiver = мультивір
+reagent-desc-multiver = Поширена протиотрута для лікування отруєння.
 
-reagent-name-penteticacid = pentetic acid
-reagent-desc-penteticacid = A complicated anti-toxin solution that quickly flushes out toxins and heals the damage left behind. Overdose causes extreme pain.
+reagent-name-penteticacid = пентетинова кислота
+reagent-desc-penteticacid = Складна протиотруйна суміш, що швидко вимиває токсини й лікує залишену шкоду. Передозування спричиняє сильний біль.
 
-reagent-name-granibitulari = granibitulari
-reagent-desc-granibitulari = A common, slow-acting medicine for all types of injuries.
+reagent-name-granibitulari = гранібітулярі
+reagent-desc-granibitulari = Поширені повільно діючі ліки від усіх видів поранень.
 
-reagent-name-hypothium = hypothium
-reagent-desc-hypothium = A difficult to synthesize drug used to cure most wounds and clot blood.
+reagent-name-hypothium = гіпотій
+reagent-desc-hypothium = Препарат, який важко синтезувати; лікує більшість ран і згортає кров.
 
-reagent-name-pyroxadone = pyroxadone
-reagent-desc-pyroxadone = A chemical that works inversely of cryoxadone, requiring high temperatures in order to work. Heals most damage.
+reagent-name-pyroxadone = піроксадон
+reagent-desc-pyroxadone = Хімікат, що діє протилежно кріоксадону й потребує високої температури. Лікує більшість ушкоджень.
 
-reagent-name-ardthyrnkole = ardthyrnkole
-reagent-desc-ardthyrnkole = A pyrogenics chemical used to treat severe frostbite on corpses by rapidly defrosting and regenerating frozen tissue.
+reagent-name-ardthyrnkole = ардтирнкол
+reagent-desc-ardthyrnkole = Пірогенний хімікат для лікування тяжкого обмороження в трупів: швидко розморожує й відновлює замерзлі тканини.
 
-reagent-name-natusixadone = natusixadone
-reagent-desc-natusixadone = A pyrogenics chemical that burns away cancerous cells, regardless of if they are alive or dead.
+reagent-name-natusixadone = натусіксадон
+reagent-desc-natusixadone = Пірогенний хімікат, що випалює ракові клітини, живі вони чи мертві.

@@ -1,24 +1,25 @@
 ﻿# UI
-game-hud-open-consent-window-button-tooltip = Open consent menu.
-ui-options-function-open-consent-window = Open consent menu
-consent-window-title = OOC Consent & Preferences
-consent-window-text = This information is shown to other players to help with RP and used to opt-in or out of certain gameplay systems.
-consent-window-freetext-label = Freetext
-consent-window-freetext-placeholder = Put your ERP info here, such as:
+game-hud-open-consent-window-button-tooltip = Відкрити меню згоди.
+ui-options-function-open-consent-window = Відкрити меню згоди
+consent-window-title = OOC-згода та налаштування
+consent-window-text = Цю інформацію бачать інші гравці, щоб допомогти з RP. Вона також вмикає або вимикає певні ігрові системи.
+consent-window-freetext-label = Вільний текст
+consent-window-freetext-placeholder = Напишіть тут свою ERP-інформацію, наприклад:
     Sub/Dom/Switch
-    If you are okay with IC noncon
-    Which gender(s) you want your partners to be
-    Likes and dislikes
-consent-window-toggles-label = Mechanics toggles
-consent-window-unsaved-changes = You have unsaved changes
-consent-window-char-limit-warning = Character limit exceeded ({$length} / {$maxLength})
+    Чи згодні ви на IC noncon
+    Якої статі мають бути ваші партнери
+    Що вам подобається і що ні
+consent-window-toggles-label = Перемикачі механік
+consent-window-save-button = Зберегти
+consent-window-unsaved-changes = У вас є незбережені зміни
+consent-window-char-limit-warning = Перевищено ліміт символів ({$length} / {$maxLength})
 
 # Guidebook
-reagent-effect-condition-guidebook-consent-condition = the target has consented to "{ $consent }"
+reagent-effect-condition-guidebook-consent-condition = ціль дала згоду на "{ $consent }"
 
 # Verb
-consent-examine-verb = Consent Info
-consent-examine-not-set = This player has no consent preferences set. Ask for consent first before engaging in any erotic roleplay.
+consent-examine-verb = Інформація про згоду
+consent-examine-not-set = Цей гравець не встановив налаштування згоди. Спершу запитайте згоду, перш ніж починати будь-яку еротичну рольову гру.
 
 # To localize consent toggle names and descriptions into other languages,
 # make a new .ftl file like this:

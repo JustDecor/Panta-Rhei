@@ -1,19 +1,19 @@
-﻿roles-antag-changeling-name = Changeling
-roles-antag-changeling-objective = A intelligent predator that assumes the identities of its victims.
+﻿roles-antag-changeling-name = Перевертень
+roles-antag-changeling-objective = Розумний хижак, що прибирає особи своїх жертв.
 
-changeling-devour-attempt-failed-rotting = This corpse has only rotted biomass.
-changeling-devour-attempt-failed-protected = This victim's biomass is protected by armor!
+changeling-devour-attempt-failed-rotting = У цьому трупі лише згнила біомаса.
+changeling-devour-attempt-failed-protected = Біомасу цієї жертви захищає броня!
 
-changeling-devour-begin-windup-self = Our uncanny mouth reveals itself with otherworldly hunger.
-changeling-devour-begin-windup-others = { CAPITALIZE(POSS-ADJ($user)) } uncanny mouth reveals itself with otherworldly hunger.
-changeling-devour-begin-consume-self = The uncanny mouth digs deep into its victim.
-changeling-devour-begin-consume-others = { CAPITALIZE(POSS-ADJ($user)) } uncanny mouth digs deep into { POSS-ADJ($user) } victim.
+changeling-devour-begin-windup-self = Наш моторошний рот розкривається з потойбічним голодом.
+changeling-devour-begin-windup-others = { CAPITALIZE(POSS-ADJ($user)) } моторошний рот розкривається з потойбічним голодом.
+changeling-devour-begin-consume-self = Моторошний рот глибоко вгризається в жертву.
+changeling-devour-begin-consume-others = { CAPITALIZE(POSS-ADJ($user)) } моторошний рот глибоко вгризається в жертву.
 
-changeling-devour-consume-failed-not-dead = This body yet lives! We cannot consume it alive!
-changeling-devour-consume-complete-self = Our uncanny mouth retreats, biomass consumed.
-changeling-devour-consume-complete-others = { CAPITALIZE(POSS-ADJ($user)) } uncanny mouth retreats.
+changeling-devour-consume-failed-not-dead = Це тіло ще живе! Ми не можемо з'їсти його живим!
+changeling-devour-consume-complete-self = Наш моторошний рот відступає, біомасу з'їдено.
+changeling-devour-consume-complete-others = { CAPITALIZE(POSS-ADJ($user)) } моторошний рот відступає.
 
-changeling-transform-attempt-self = Our bones snap, muscles tear, one flesh becomes another.
-changeling-transform-attempt-others = { CAPITALIZE(POSS-ADJ($user)) } bones snap, muscles tear, body shifts into another.
+changeling-transform-attempt-self = Наші кістки хрускають, м'язи рвуться, одне тіло стає іншим.
+changeling-transform-attempt-others = { CAPITALIZE(POSS-ADJ($user)) } кістки хрускають, м'язи рвуться, тіло стає іншим.
 
-changeling-paused-map-name = Changeling identity storage map
+changeling-paused-map-name = Мапа сховища особи перевертня

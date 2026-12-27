@@ -1,2 +1,2 @@
-objective-paradox-anomaly-kill-title = Kill this universe's {$targetName}
-objective-paradox-anomaly-friend-title = Keep your new friend {$targetName} alive
+objective-paradox-anomaly-kill-title = Убийте {$targetName} з цього всесвіту
+objective-paradox-anomaly-friend-title = Збережіть життя вашому новому другові {$targetName}

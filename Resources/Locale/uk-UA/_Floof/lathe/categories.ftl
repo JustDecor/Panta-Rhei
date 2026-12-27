@@ -1,14 +1,14 @@
-lathe-category-collars = Collars
+lathe-category-collars = Нашийники
 
 # Document Printer
 
-lathe-category-paper-template-command = Command
-lathe-category-paper-template-common = Common
-lathe-category-paper-template-engineering = Engineering
-lathe-category-paper-template-epistemics = Epistemics
-lathe-category-paper-template-hop = Head of Personnel
-lathe-category-paper-template-justice = Justice
-lathe-category-paper-template-logistics = Logistics
-lathe-category-paper-template-medical = Medical
-lathe-category-paper-template-security = Security
-lathe-category-paper-template-service = Service
+lathe-category-paper-template-command = Командування
+lathe-category-paper-template-common = Загальні
+lathe-category-paper-template-engineering = Інженерія
+lathe-category-paper-template-epistemics = Епістеміка
+lathe-category-paper-template-hop = Голова персоналу
+lathe-category-paper-template-justice = Юстиція
+lathe-category-paper-template-logistics = Логістика
+lathe-category-paper-template-medical = Медицина
+lathe-category-paper-template-security = Безпека
+lathe-category-paper-template-service = Сервіс

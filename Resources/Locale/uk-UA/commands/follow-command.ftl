@@ -1,2 +1,2 @@
-cmd-follow-desc = Makes you begin following an entity.
-cmd-follow-help = Usage: follow [netEntity]
+cmd-follow-desc = Починає стеження за сутністю.
+cmd-follow-help = Використання: follow [netEntity]

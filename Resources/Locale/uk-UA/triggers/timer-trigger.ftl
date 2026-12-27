@@ -1,10 +1,9 @@
+timer-trigger-verb-set = {$time} секунд
+timer-trigger-verb-set-current = {$time} секунд (поточні)
+timer-trigger-verb-cycle = Перемкнути затримку часу
 
-timer-trigger-verb-set = {$time} Seconds
-timer-trigger-verb-set-current = {$time} Seconds (current)
-timer-trigger-verb-cycle = Cycle Time Delay
+timer-trigger-examine = Таймер встановлено на {$time} секунд.
 
-timer-trigger-examine = The timer is set to {$time} seconds.
+timer-trigger-popup-set = Таймер встановлено на {$time} секунд.
 
-timer-trigger-popup-set = Timer set to {$time} seconds.
-
-timer-trigger-activated = You activate {THE($device)}.
+timer-trigger-activated = Ви активуєте {THE($device)}.

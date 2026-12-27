@@ -1,7 +1,3 @@
-phrase-location-left = left
-phrase-location-right = right
-phrase-location-up = up
-phrase-location-down = down
-phrase-location-bottom = bottom
-phrase-location-middle = middle
-phrase-location-top = top
+phrase-location-bottom = знизу
+phrase-location-middle = посередині
+phrase-location-top = зверху

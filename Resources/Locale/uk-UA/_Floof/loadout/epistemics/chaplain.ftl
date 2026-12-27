@@ -1,2 +1,2 @@
-﻿loadout-group-epistemics-chaplain-gloves = Chaplain gloves
-loadout-group-epistemics-chaplain-shoes = Chaplain shoes
+loadout-group-epistemics-chaplain-gloves = Рукавиці капелана
+loadout-group-epistemics-chaplain-shoes = Взуття капелана

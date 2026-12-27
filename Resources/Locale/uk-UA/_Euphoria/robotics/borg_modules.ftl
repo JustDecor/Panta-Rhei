@@ -1,2 +1,2 @@
-borg-slot-stamps-empty = stamps
-borg-slot-paper-folders-empty = paper and folders
+borg-slot-stamps-empty = печатки
+borg-slot-paper-folders-empty = папір і теки

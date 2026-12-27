@@ -101,3 +101,7 @@ role-name-pun-pun = Пун-Пун
 # Специфічні для станції
 job-name-boxer = Боксер
 job-name-zookeeper = Доглядач зоопарку
+
+job-alt-title-nuclear-scientist = Оператор реактора
+role-name-baba = Баба
+role-name-k9-officer = K9-офіцер

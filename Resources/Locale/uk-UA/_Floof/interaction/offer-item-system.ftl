@@ -14,3 +14,5 @@ offer-item-no-give-target = {$user} більше не пропонує вам {T
 
 alerts-offer-name = Прийняти пропозицію
 alerts-offer-desc = Натисніть на це сповіщення, щоб прийняти запропонований вам предмет.
+
+ui-options-function-offer-item = Запропонувати предмет

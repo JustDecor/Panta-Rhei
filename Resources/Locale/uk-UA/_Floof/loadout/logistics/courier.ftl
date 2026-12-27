@@ -1,1 +1,1 @@
-﻿loadout-group-logistics-courier-gloves = Courier gloves
+loadout-group-logistics-courier-gloves = Рукавиці кур'єра

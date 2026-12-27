@@ -1,2 +1,2 @@
-ent-LibrarianPDA = archivist PDA
-ent-LibrarianIDCard = archivist ID card
+ent-LibrarianPDA = КПК архівіста
+ent-LibrarianIDCard = ID-картка архівіста

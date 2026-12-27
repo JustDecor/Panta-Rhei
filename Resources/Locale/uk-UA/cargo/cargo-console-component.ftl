@@ -48,7 +48,7 @@ cargo-console-fund-transfer-broadcast = [bold]{$name} переказав {$amoun
 cargo-console-fund-transfer-user-unknown = Невідомо
 
 cargo-console-paper-reason-default = Без причини
-cargo-console-paper-approver-default = Unknown
+cargo-console-paper-approver-default = Невідомо
 cargo-console-paper-print-name = Замовлення №{$orderNumber}
 cargo-console-paper-print-text =
     {"[color=#7b6640]"}█▄ █ ▀█▀{"[/color]"} {"[head=2]"}НАЗВА СТАНЦІЇ{"[/head]"}
