@@ -5,7 +5,7 @@ ion-storm-law-scrambled-number = [font="Monospace"][scramble rate=250 length={$l
 ion-storm-you = ВИ
 ion-storm-the-station = СТАНЦІЯ
 ion-storm-the-crew = ЕКІПАЖ
-ion-storm-the-job = THE {$job}
+ion-storm-the-job = ПОСАДА {$job}
 ion-storm-clowns = КЛОУНИ
 ion-storm-heads = ГЛАВИ ПЕРСОНАЛУ
 ion-storm-crew = ЕКІПАЖ

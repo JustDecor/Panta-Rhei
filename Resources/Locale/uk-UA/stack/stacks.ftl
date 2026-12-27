@@ -46,7 +46,7 @@ stack-wood-plank = {$amount ->
 }
 stack-durathread = {$amount ->
     [1] міцне волокно
-    *[other] міцних волокна
+    *[other] міцні волокна
 }
 stack-rods = {$amount ->
     [1] стрижень
@@ -54,9 +54,9 @@ stack-rods = {$amount ->
 }
 stack-meat-sheet = {$amount ->
     [1] м'ясний лист
-    *[other] м'ясний листи
+    *[other] м'ясні листи
 }
-stack-space-carp-tooth = space carp {$amount ->
+stack-space-carp-tooth = космічного коропа {$amount ->
     [1] зуб
     *[other] зуби
 }
@@ -157,7 +157,7 @@ stack-white-steel-mono-tile = біла сталева моно плитка
 stack-white-steel-pavement = білий сталевий тротуар
 stack-white-steel-vertical-pavement = білий сталевий вертикальний тротуар
 stack-steel-dark-checker-tile = сталевий темний шаховий кахель
-stack-steel-light-checker-tile = сталева легка шашка
+stack-steel-light-checker-tile = світло-сталевий шаховий кахель
 stack-steel-tile = сталева черепиця
 stack-wood-floor = дерев'яна підлога
 stack-techmaint-floor = технічний поверх
@@ -173,12 +173,12 @@ stack-linoleum-floor = підлога з лінолеуму
 stack-hydro-tile = гідроплитка
 stack-lime-tile = вапняна плитка
 stack-dirty-tile = брудна плитка
-stack-white-shuttle-tile = біла плитка човник
-stack-blue-shuttle-tile = плитка синій човник
-stack-orange-shuttle-tile = помаранчева плитка-човник
-stack-purple-shuttle-tile = фіолетова плитка човник
+stack-white-shuttle-tile = біла човникова плитка
+stack-blue-shuttle-tile = синя човникова плитка
+stack-orange-shuttle-tile = помаранчева човникова плитка
+stack-purple-shuttle-tile = фіолетова човникова плитка
 stack-red-shuttle-tile = червона човникова плитка
-stack-grey-shuttle-tile = плитка човник сіра
+stack-grey-shuttle-tile = сіра човникова плитка
 stack-black-shuttle-tile = чорна човникова плитка
 stack-eighties-floor-tile = підлогова плитка вісімдесятих
 stack-blue-arcade-tile = синя аркадна плитка
@@ -193,7 +193,7 @@ stack-purple-carpet-tile = фіолетова килимова плитка
 stack-pink-carpet-tile = рожева килимова плитка
 stack-cyan-carpet-tile = блакитна килимова плитка
 stack-white-carpet-tile = біла килимова плитка
-stack-clown-carpet-tile = килимова плитка клоун
+stack-clown-carpet-tile = клоунська килимова плитка
 stack-office-carpet-tile = офісна килимова плитка
 stack-boxing-ring-tile = плитка боксерського рингу
 stack-gym-floor-tile = плитка для підлоги в спортзалі
@@ -203,9 +203,9 @@ stack-blue-floor-tile = синя плитка для підлоги
 stack-mining-floor-tile = гірнича плитка для підлоги
 stack-dark-mining-floor-tile = темна гірнича плитка для підлоги
 stack-light-mining-floor-tile = легка гірнича плитка для підлоги
-stack-item-bar-floor-tile = п. бар плитка для підлоги
-stack-clown-floor-tile = плитка для підлоги клоун
-stack-mime-floor-tile = мім плитка для підлоги
+stack-item-bar-floor-tile = плитка для підлоги бару предметів
+stack-clown-floor-tile = клоунська плитка для підлоги
+stack-mime-floor-tile = мімська плитка для підлоги
 stack-kitchen-floor-tile = кухонна плитка
 stack-laundry-floor-tile = плитка для підлоги пральні
 stack-concrete-tile = бетонна плитка
@@ -219,40 +219,40 @@ stack-old-concrete-mono-tile = стара бетонна моно плитка
 stack-old-concrete-smooth = старий бетон гладкий
 stack-ironsand-concrete-tile = чавунно-бетонна плитка
 stack-ironsand-concrete-mono-tile = бетонна моно плитка
-stack-ironsand-concrete-smooth = залізоі бетон гладкий
+stack-ironsand-concrete-smooth = залізо-бетон гладкий
 stack-silver-floor-tile = срібляста плитка для підлоги
-stack-bcircuit-floor-tile = bcircuit плитка для підлоги
+stack-bcircuit-floor-tile = плитка для підлоги bcircuit
 stack-grass-floor-tile = плитка для трав'яної підлоги
 stack-grass-jungle-floor-tile = плитка для підлоги з трав'яних джунглів
 stack-snow-floor-tile = снігова плитка для підлоги
 stack-wood-patter-floor = підлога з дерев'яним візерунком
 stack-flesh-floor = м'яка підлога
-stack-steel-maint-floor = сталева основна підлога
-stack-grating-maint-floor = решітка основна підлога
-stack-web-tile = веб плитка
+stack-steel-maint-floor = сталева технічна підлога
+stack-grating-maint-floor = решітчаста технічна підлога
+stack-web-tile = павутинна плитка
 stack-astro-grass-floor = астро-трав'яний пол
 stack-dark-astro-grass-floor = темна астро-трав'яна підлога
 stack-light-astro-grass-floor = світла астро-трав'яна підлога
-stack-mowed-astro-grass-floor = скошена астро-травяна підлога
-stack-jungle-astro-grass-floor = джунглі астро-трав'яна підлога
+stack-mowed-astro-grass-floor = скошена астро-трав'яна підлога
+stack-jungle-astro-grass-floor = астро-трав'яна підлога джунглів
 stack-astro-ice-floor = астро-крижана підлога
-stack-astro-snow-floor = астро-снігова пол
+stack-astro-snow-floor = астро-снігова підлога
 stack-large-wood-floor = велика дерев'яна підлога
 stack-red-circuit-floor = червоний поверх
-stack-asteroid-astro-sand-floor = астероїд астро-піщане дно
-stack-desert-astro-sand-floor = пустельний астропіщаний пол
-stack-xeno-floor = ксено пол
+stack-asteroid-astro-sand-floor = астро-піщана підлога астероїда
+stack-desert-astro-sand-floor = пустельна астро-піщана підлога
+stack-xeno-floor = ксено-підлога
 stack-xeno-steel = ксеносталева плитка
 stack-xeno-steel-corner = ксеносталева кутова плитка
-stack-xenoborg = плитка xenoborg
-stack-xeno-maint = xeno techmaint
+stack-xenoborg = плитка ксеноборга
+stack-xeno-maint = ксено-технічна підлога
 stack-dark-squiggly = темна сталева хвиляста плитка
 stack-white-marble-floor = підлога з білого мармуру
 stack-dark-marble-floor = темна мармурова підлога
 stack-plasma-marble-floor = плазмова підлога
 stack-uranium-marble-floor = підлога з уранового мармуру
-stack-astro-ironsand-floor = astro-ironsі пол
-stack-astro-ironsand-floor-borderless = без полів астро-залізаі пол
+stack-astro-ironsand-floor = астро-залізна підлога
+stack-astro-ironsand-floor-borderless = астро-залізна підлога без меж
 
 stack-dark-steel-horizontal-slats-tile-bordered = горизонтальна рейкова плитка з темною сталевою межею
 
