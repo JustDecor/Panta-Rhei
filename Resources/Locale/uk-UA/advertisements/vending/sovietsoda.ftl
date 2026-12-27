@@ -2,7 +2,7 @@
 advertisement-sovietsoda-2 = Ви вже випили води сьогодні?
 advertisement-sovietsoda-3 = Дуже освіжає!
 advertisement-sovietsoda-4 = Прості напої для простих людей.
-advertisement-sovietsoda-5 = Ніяких проблем — лише вода.
+advertisement-sovietsoda-5 = Ніяких проблем — лише газованка.
 advertisement-sovietsoda-6 = Годиться на щодень — годиться і для вас!
 thankyou-sovietsoda-1 = Смачного!
 thankyou-sovietsoda-2 = Заходьте ще.
