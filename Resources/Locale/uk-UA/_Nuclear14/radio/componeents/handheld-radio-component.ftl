@@ -10,6 +10,6 @@ handheld-radio-current-text-frequency = Частота мовлення
 
 handheld-radio-button-text-mic = мікрофон
 
-handheld-radio-button-text-speaker = Spkr.
+handheld-radio-button-text-speaker = Динам.
 
 handheld-radio-flavor-text-left = HandiComms, 1000-3000 кГц

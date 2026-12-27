@@ -17,7 +17,7 @@ cargo-console-menu-categories-label = Категорії:{" "}
 cargo-console-menu-search-bar-placeholder = Пошук
 cargo-console-menu-requests-label = Запити
 cargo-console-menu-orders-label = Замовлення
-cargo-console-menu-order-reason-description = Reasons: {$reason}
+cargo-console-menu-order-reason-description = Причини: {$reason}
 cargo-console-menu-populate-categories-all-text = Усі
 cargo-console-menu-populate-orders-cargo-order-row-product-name-text = Запитано: {$orderRequester} з [color={$accountColor}]{$account}[/color]
 cargo-console-menu-order-row-button-approve = Схвалити
