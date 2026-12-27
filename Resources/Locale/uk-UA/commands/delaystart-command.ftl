@@ -1,7 +1,7 @@
-cmd-delaystart-desc = Delays the round start.
+cmd-delaystart-desc = Затримує початок раунду.
 cmd-delaystart-help = Використання: delaystart [seconds]
                       If no arguments are passed, the round will be paused or resumed accordingly.
-cmd-delaystart-invalid-seconds = {$value} isn't a valid amount of seconds.
-cmd-delaystart-paused = Paused the countdown.
-cmd-delaystart-unpaused = Resumed the countdown.
-cmd-delaystart-too-late = Round start could not be delayed in time!
+cmd-delaystart-invalid-seconds = {$value} не ​​є дійсною кількістю секунд.
+cmd-delaystart-paused = Зупинив зворотній відлік.
+cmd-delaystart-unpaused = Відновив зворотний відлік.
+cmd-delaystart-too-late = Початок туру не можна було зволікати вчасно!

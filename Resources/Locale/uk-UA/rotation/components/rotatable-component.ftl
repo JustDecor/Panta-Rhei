@@ -8,4 +8,4 @@ rotate-verb-get-data-text = Обертати за годинниковою ст�
 rotate-counter-verb-get-data-text = Обертати проти годинникової стрілки
 
 # ResetVerb
-rotate-reset-verb-get-data-text = Reset
+rotate-reset-verb-get-data-text = Скинути

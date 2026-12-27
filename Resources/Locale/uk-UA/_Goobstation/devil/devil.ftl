@@ -40,3 +40,5 @@ invalid-possession-target = Ви не можете заволодіти цією
 devil-power-level-increase-weak = Шматочки полум'я вириваються з ваших кінчиків пальців. Ваш зв'язок із пеклом посилився.
 devil-power-level-increase-moderate = Ви відчуваєте сплеск сили. Ваш зв'язок із пеклом посилився.
 devil-power-level-increase-powerful = Ви майже завершили свої завдання тут. Ще кілька душ.
+
+devil-clauses-name = Диявольські пункти

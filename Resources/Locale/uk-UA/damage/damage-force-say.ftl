@@ -9,10 +9,10 @@ damage-force-say-5 = OW!
 damage-force-say-6 = АХ!
 damage-force-say-7 = ПХХ!
 
-damage-force-say-sleep-1 = zzz...
+damage-force-say-sleep-1 = ззз...
 
-damage-force-say-numb-1 = oh-
-damage-force-say-numb-2 = ow-
-damage-force-say-numb-3 = oof-
-damage-force-say-numb-4 = ah-
-damage-force-say-numb-5 = ugh-
+damage-force-say-numb-1 = о-
+damage-force-say-numb-2 = ой-
+damage-force-say-numb-3 = оф-
+damage-force-say-numb-4 = ах-
+damage-force-say-numb-5 = тьфу-

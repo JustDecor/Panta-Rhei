@@ -5,8 +5,8 @@ upgradeable-gun-popup-too-many = У вас занадто багато цих н
 
 gun-upgrade-cost-examine = [color=cyan]Займає [bold]{$cost}%[/bold] місткості модів.[/color]
 upgradeable-gun-cost-examine = [color={$remaining ->
-    [0] red
-    *[other] cyan
+    [0] червоний
+    *[other] блакитний
 }][bold]{$remaining}%[/bold] місткості модів залишилось.[/color]
 
 gun-upgrade-examine-text-indoors = Має покращену [color=red][bold]шкоду в приміщенні.[/bold][/color]

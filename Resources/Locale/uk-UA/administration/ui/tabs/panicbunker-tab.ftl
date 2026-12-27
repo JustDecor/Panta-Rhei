@@ -1,7 +1,7 @@
 admin-ui-panic-bunker-window-title = Панік-бункер
 
 admin-ui-panic-bunker-enabled = Бункер Увімкнено
-admin-ui-panic-bunker-disabled = Бункер Відключено
+admin-ui-panic-bunker-disabled = Бункер вимкнено
 admin-ui-panic-bunker-tooltip = Бункер обмежує приєднання гравців, якщо їхній акаунт занадто новий або вони не мають достатнього загального ігрового часу на цьому сервері.
 
 admin-ui-panic-bunker-disable-automatically = Вимкнути Автоматично

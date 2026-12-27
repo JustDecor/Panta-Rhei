@@ -1,4 +1,4 @@
-loadcharacter-command-description = Applies your currently selected character to an entity
+loadcharacter-command-description = Застосовує ваш поточний вибраний персонаж до сутності
 loadcharacter-command-help = Використання: loadcharacter | loadcharacter <entityUid> | loadcharacter <entityUid> <characterName>
 loadcharacter-command-mismatch = Виявлено невідповідність виду між персонажем і вибраним об'єктом, це може призвести до несподіваних результатів.
 loadcharacter-command-complete = Персонаж завантажено.

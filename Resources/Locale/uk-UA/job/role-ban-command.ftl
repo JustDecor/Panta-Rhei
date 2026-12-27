@@ -22,7 +22,7 @@ cmd-roleban-hint-duration-6 = 1 місяць
 
 cmd-roleunban-desc = Знімає бан з ролі гравця
 cmd-roleunban-help = Використання: roleunban <ID бану ролі>
-cmd-roleunban-unable-to-parse-id = Unable to parse {$id} as a ban id integer.
+cmd-roleunban-unable-to-parse-id = Не вдалося розібрати {$id} як ціле число ідентифікатора заборони.
                                    {$help}
 
 ## Completion result hints
@@ -40,11 +40,11 @@ cmd-rolebanlist-hint-2 = [include unbanned]
 
 
 cmd-roleban-minutes-parse = {$time} не є дійсною кількістю хвилин.\n{$help}
-cmd-roleban-severity-parse = ${severity} is not a valid severity\n{$help}.
+cmd-roleban-severity-parse = ${severity} не є дійсним ступенем серйозності\n{$help}.
 cmd-roleban-arg-count = Невірна кількість аргументів.
 cmd-roleban-job-parse = Професія {$job} не існує.
 cmd-roleban-name-parse = Не вдалося знайти гравця з таким ім'ям.
-cmd-roleban-existing = {$target} already has a role ban for {$role}.
+cmd-roleban-existing = {$target} уже має бан на роль {$role}.
 cmd-roleban-success = Забанено гравця {$target} від ролі {$role} з причиною {$reason} {$length}.
 
 cmd-roleban-inf = назавжди

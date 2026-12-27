@@ -5,7 +5,7 @@ store-currency-inserted-implant = {CAPITALIZE($used)} введено у ваш �
 store-currency-free = Безкоштовно
 store-currency-display-debugdollar = {$amount ->
     [one] Debug Dollar
-    *[other] Debug Dollars
+    *[other] Налагодження доларів
 }
 store-currency-display-telecrystal = ТК
 store-currency-display-stolen-essence = Поглинені душі

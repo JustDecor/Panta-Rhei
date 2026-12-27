@@ -1,4 +1,4 @@
-norepinephricacid-effect-eyelids = Your eyelids are rapidly twitching.
+norepinephricacid-effect-eyelids = Ваші повіки швидко сіпаються.
 norepinephricacid-effect-eyes-itch = У вас сверблять очі.
 norepinephricacid-effect-vision-fade = Ви відчуваєте, як ваш зір згасає.
 norepinephricacid-effect-vision-fail = Ви відчуваєте, як ваш зір підводить вас.

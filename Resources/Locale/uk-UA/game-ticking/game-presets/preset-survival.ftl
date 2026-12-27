@@ -1,5 +1,5 @@
 survival-title = Виживання
 survival-description = Внутрішніх загроз немає, але як довго станція зможе витримувати все більш хаотичні та часті події?
 
-kessler-syndrome-title = Kessler Syndrome
-kessler-syndrome-description = No internal threats, but the station is quickly falling into a belt of meteors!
+kessler-syndrome-title = Синдром Кесслера
+kessler-syndrome-description = Внутрішніх загроз немає, але станція швидко потрапляє в пояс метеоритів!

@@ -1,10 +1,10 @@
 ninja-no-power = Недостатній заряд батареї костюма!
 ninja-revealed = Тебе викрито!
 ninja-suit-cooldown = Костюму потрібен час, щоб відновитися після останньої атаки.
-ninja-cell-downgrade = The suit will only accept a new power cell that is better than the current one!
-ninja-cell-too-large = This power source does not fit in the ninja suit!
+ninja-cell-downgrade = Костюм прийме лише новий елемент живлення, який кращий за поточний!
+ninja-cell-too-large = Це джерело живлення не підходить до костюма ніндзя!
 
-ninja-download-fail = Server has no research data...
+ninja-download-fail = Сервер не має даних дослідження...
 ninja-research-steal-fail = Жодних нових вузлів дослідження не було вкрадено...
 ninja-research-steal-success = Вкрадено {$count} нових вузлів з {THE($server)}.
 

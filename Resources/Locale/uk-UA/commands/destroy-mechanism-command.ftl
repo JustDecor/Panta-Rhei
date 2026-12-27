@@ -1,4 +1,4 @@
-cmd-destroymechanism-desc = Destroys a mechanism from your entity.
+cmd-destroymechanism-desc = Знищує механізм вашої сутності.
 cmd-destroymechanism-help = Використання: destroymechanism <mechanism>
-cmd-destroymechanism-success = Mechanism with name {$name} has been destroyed.
-cmd-destroymechanism-no-mechanism-found = No mechanism was found with name {$name}.
+cmd-destroymechanism-success = Механізм під назвою {$name} знищено.
+cmd-destroymechanism-no-mechanism-found = Не знайдено жодного механізму з назвою {$name}.

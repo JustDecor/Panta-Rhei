@@ -27,7 +27,7 @@ cmd-banpanel-player-err = Вказаного гравця не знайдено
 cmd-banlist-desc = Показати активні бани користувача.
 cmd-banlist-help = Використання: banlist <ім'я або ID користувача>
 cmd-banlist-empty = Активних банів для {$user} не знайдено
-cmd-banlist-hint = <name/user ID>
+cmd-banlist-hint = <ім'я/ідентифікатор користувача>
 
 cmd-ban_exemption_update-desc = Встановити виняток з типу бану для гравця.
 cmd-ban_exemption_update-help = Використання: ban_exemption_update <гравець> <прапор> [<прапор> [...]]
@@ -77,7 +77,7 @@ ban-panel-permanent = Назавжди
 ban-panel-ip-hwid-tooltip = Залиште порожнім та поставте галочку нижче, щоб використовувати дані з останнього підключення
 ban-panel-severity = Серйозність:
 ban-panel-erase = Видалити повідомлення чату та гравця з раунду
-ban-panel-expiry-error = err
+ban-panel-expiry-error = помилка
 
 # Ban string
 server-ban-string = {$admin} створив бан з серйозністю {$severity}, який закінчується {$expires} для [{$name}, {$ip}, {$hwid}], з причиною: {$reason}

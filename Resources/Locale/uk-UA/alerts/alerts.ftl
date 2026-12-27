@@ -120,5 +120,9 @@ alerts-revenant-corporeal-desc = Ви проявились фізично. Лю�
 alerts-rooted-name = Вкорінений
 alerts-rooted-desc = Ви прив’язані до землі. Ви не можете посковзнутися, але ви вбираєте рідину під собою.
 
-alerts-stealthy-name = Pickpocketing
-alerts-stealthy-desc = Whether you are currently pickpocketing. Click to toggle.
+alerts-stealthy-name = Кишенькові крадіжки
+alerts-stealthy-desc = Чи займаєтеся ви зараз кишеньковими крадіжками. Натисніть, щоб перемкнути.
+
+alerts-prying-name = Допитливий
+
+alerts-prying-desc = Ви можете природно відчинити двері за допомогою альтернативної взаємодії.

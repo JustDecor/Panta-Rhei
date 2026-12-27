@@ -1,6 +1,6 @@
-cmd-pauseatmos-desc = Pauses or unpauses the atmosphere simulation for the provided grid entity.
+cmd-pauseatmos-desc = Призупиняє або відновлює симуляцію атмосфери для наданого об’єкта сітки.
 cmd-pauseatmos-help = Використання: {$command} <EntityUid>
 
-cmd-pauseatmos-set-atmos-simulation = Set atmospherics simulation on {$grid} to state {$state}.
+cmd-pauseatmos-set-atmos-simulation = Встановіть симуляцію атмосфери на {$grid} у стан {$state}.
 
-cmd-pauseatmos-completion-grid-pause = EntityUid of the grid you want to pause/unpause. Automatically uses the grid you're standing on if empty.
+cmd-pauseatmos-completion-grid-pause = EntityUid сітки, яку потрібно призупинити/відновити. Автоматично використовує сітку, на якій ви стоїте, якщо вона порожня.

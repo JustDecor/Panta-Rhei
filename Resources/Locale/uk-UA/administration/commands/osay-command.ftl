@@ -1,4 +1,4 @@
-cmd-osay-desc = Forces another entity to try to send a message
+cmd-osay-desc = Змушує іншу сутність спробувати надіслати повідомлення
 cmd-osay-help = Використання: {$command} <uid> <type> <message>
 
 osay-command-arg-uid = джерело uid

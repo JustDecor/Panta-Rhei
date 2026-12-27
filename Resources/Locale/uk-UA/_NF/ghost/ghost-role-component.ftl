@@ -7,3 +7,7 @@ ghost-role-information-emotional-support-rules = Ви — [color=lightpink][bold
 
 ghost-role-information-clippy-name = Кліппі
 ghost-role-information-clippy-description = Вірний працівник представника станції, пахне картоном і паперами.
+
+ghost-role-information-jerma-name = Єрма
+
+ghost-role-information-jerma-description = Пог момент

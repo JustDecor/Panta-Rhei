@@ -7,7 +7,7 @@ chat-manager-entity-subtle-looc-wrap-message = [italic][color=#ff7782]SOOC: [Nam
 
 # Показує LanguageIconTag, використовується в інших рядках Fluent.
 # Примітка: тут мають бути як відкривальний, так і закривальний теги, тег не може бути самозакривним, інакше Robust пропустить виклик BeforeText або AfterText
-chat-manager-language-hint = { $language -> 
+chat-manager-language-hint = { $language ->
     [null] {""}
     *[other] {"["}langicon="{$language}"][/langicon]
 }

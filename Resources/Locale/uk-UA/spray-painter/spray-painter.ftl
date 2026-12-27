@@ -4,7 +4,7 @@ spray-painter-ammo-after-interact-full = Балончик повний!
 spray-painter-ammo-after-interact-refilled = Ви заправляєте балончик.
 
 spray-painter-interact-no-charges = Фарби лишилося замало.
-spray-painter-interact-nothing-to-remove = Nothing to remove!
+spray-painter-interact-nothing-to-remove = Нічого видаляти!
 
 spray-painter-on-examined-painted-message = Схоже, його нещодавно пофарбували.
 spray-painter-style-not-available = Не можна застосувати вибраний стиль до цього об'єкта.
@@ -63,7 +63,7 @@ spray-painter-tab-group-walllocker = Із замком (настінний)
 
 # Airlocks
 spray-painter-style-airlockstandard-atmospherics = Атмосферний
-spray-painter-style-airlockstandard-basic = Basic
+spray-painter-style-airlockstandard-basic = Базовий
 # DeltaV: Logistics
 spray-painter-style-airlockstandard-cargo = Логістика
 spray-painter-style-airlockstandard-chemistry = Хімія
@@ -80,7 +80,7 @@ spray-painter-style-airlockstandard-security = Безпека
 spray-painter-style-airlockstandard-virology = Вірусологія
 
 spray-painter-style-airlockglass-atmospherics = Атмосферика
-spray-painter-style-airlockglass-basic = Basic
+spray-painter-style-airlockglass-basic = Базовий
 # DeltaV: Logistics
 spray-painter-style-airlockglass-cargo = Логістика
 spray-painter-style-airlockglass-chemistry = Хімія

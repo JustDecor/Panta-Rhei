@@ -17,7 +17,7 @@ materials-unit-web = павутина
 # chunks of ore
 materials-unit-chunk = шматок
 # boll of cotton
-materials-unit-boll = boll
+materials-unit-boll = коробочка
 
 # bills of spesos... not very good but they are not (yet?) used for crafting anything
 # also the lathe/atm would need bigger denominations to output...

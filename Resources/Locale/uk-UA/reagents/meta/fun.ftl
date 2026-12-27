@@ -36,3 +36,7 @@ reagent-desc-catessence = Тип канцерогенного ферменту, 
 
 reagent-name-canidessence = каніназа
 reagent-desc-canidessence = Тип канцерогенного ферменту, відомий тим, що розщеплює білки, які знаходяться у голосових зв'язках більшості тварин. Змішувати НЕ рекомендується.
+
+reagent-name-saxoite = саксоїт
+
+reagent-desc-saxoite = Пахне джазом.

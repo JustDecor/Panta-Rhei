@@ -1,2 +1,2 @@
 ent-CrateVendingMachineRestockPride = { ent-CrateVendingMachineRestockPrideFilled }
-    .desc = { ent-CrateVendingMachineRestockPrideFilled.desc }
+    .desc =  { ent-CrateVendingMachineRestockPrideFilled.desc }

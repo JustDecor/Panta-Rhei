@@ -9,3 +9,5 @@ metabolizer-type-plant = Рослина
 metabolizer-type-dwarf = Гном
 metabolizer-type-moth = Міль
 metabolizer-type-arachnid = Павукоподібний
+
+metabolizer-type-shadowkin = Шадекін

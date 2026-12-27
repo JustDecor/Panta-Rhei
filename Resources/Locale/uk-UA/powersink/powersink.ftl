@@ -1,2 +1,2 @@
 powersink-examine-drain-amount = Викачувач енергії споживає [color={$markupDrainColor}]{$amount} кВт[/color].
-powersink-imminent-explosion-announcement = System scans have detected a rogue power consuming device is becoming unstable.  Staff are advised to locate and disconnect this device immediately before the station is damaged.
+powersink-imminent-explosion-announcement = Сканування системи виявило, що фальшивий енергоспоживаючий пристрій працює нестабільно.  Персоналу рекомендується знайти та від’єднати цей пристрій безпосередньо до того, як станцію буде пошкоджено.

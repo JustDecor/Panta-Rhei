@@ -39,7 +39,7 @@ steal-target-groups-fire-axe = пожежна сокира
 steal-target-groups-ame-part-flatpack = деталь АМД
 steal-target-groups-salvage-expeditions-computer-circuitboard = комп'ютерна плата рятувальних експедицій
 steal-target-groups-cargo-shuttle-console-circuitboard = комп'ютерна плата вантажного шатла
-steal-target-groups-clothing-eyes-hud-beer = beer goggles
+steal-target-groups-clothing-eyes-hud-beer = пивні окуляри
 steal-target-groups-bible = біблія
 steal-target-groups-clothing-neck-goldmedal = золота медаль екіпажу
 steal-target-groups-clothing-neck-clownmedal = медаль клоуна
@@ -70,3 +70,5 @@ steal-target-groups-animal-morty = Морти
 steal-target-groups-animal-renault = Рено
 steal-target-groups-animal-shiva = Шива
 steal-target-groups-animal-tropico = Тропіко
+
+steal-target-groups-huds = HUD

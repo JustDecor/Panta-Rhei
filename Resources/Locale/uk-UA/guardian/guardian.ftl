@@ -9,7 +9,7 @@ guardian-activator-empty-examine = [color=#ba1919]Інжектор витрач�
 guardian-activator-invalid-target = Неможливо зробити ін'єкцію: { THE($entity) }!
 guardian-no-soul = Твій охоронець не має душі.
 guardian-available = Твій охоронець тепер має душу.
-guardian-inside-container = There's no room to release your guardian!
+guardian-inside-container = Немає можливості звільнити свого опікуна!
 
 ## Guardian entity specific
 

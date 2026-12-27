@@ -1,35 +1,35 @@
-marking-HairResomiBackstrafe = Resomi: назад
+marking-HairResomiBackstrafe = Резомі: назад
 
-marking-HairResomiBurstShort = Resomi: короткий вибух
+marking-HairResomiBurstShort = Резомі: короткий вибух
 
-marking-HairResomiDefault = Resomi: стандартне
+marking-HairResomiDefault = Резомі: стандартне
 
-marking-HairResomiDroopy = Resomi: обвисле
+marking-HairResomiDroopy = Резомі: обвисле
 
-marking-HairResomiEars = Resomi: вуха
+marking-HairResomiEars = Резомі: вуха
 
-marking-HairResomiFluffymohawk = Resomi: пухнастий ірокез
+marking-HairResomiFluffymohawk = Резомі: пухнастий ірокез
 
-marking-HairResomiHedge = Resomi: живопліт
+marking-HairResomiHedge = Резомі: живопліт
 
-marking-HairResomiLong = Resomi: довге
+marking-HairResomiLong = Резомі: довге
 
-marking-HairResomiLongway = Resomi: довге вбік
+marking-HairResomiLongway = Резомі: довге вбік
 
-marking-HairResomiMane = Resomi: грива
+marking-HairResomiMane = Резомі: грива
 
-marking-HairResomiManeBeardless = Resomi: грива (без бороди)
+marking-HairResomiManeBeardless = Резомі: грива (без бороди)
 
-marking-HairResomiMohawk = Resomi: ірокез
+marking-HairResomiMohawk = Резомі: ірокез
 
-marking-HairResomiMushroom = Resomi: гриб
+marking-HairResomiMushroom = Резомі: гриб
 
-marking-HairResomiNotree = Resomi: без дерева
+marking-HairResomiNotree = Резомі: без дерева
 
-marking-HairResomiPointy = Resomi: гостроконечне
+marking-HairResomiPointy = Резомі: гостроконечне
 
-marking-HairResomiSpiky = Resomi: колюче
+marking-HairResomiSpiky = Резомі: колюче
 
-marking-HairResomiTwies = Resomi: хвостики
+marking-HairResomiTwies = Резомі: хвостики
 
-marking-HairResomiUpright = Resomi: пряме
+marking-HairResomiUpright = Резомі: пряме

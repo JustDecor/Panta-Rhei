@@ -12,6 +12,6 @@ signal-linker-component-out-of-range = З'єднання поза зоною д�
 # Verbs
 signal-linking-verb-text-link-default = Зв'язати порти за замовчуванням
 signal-linking-verb-success = Усі стандартні посилання для {$machine} успішно підключені.
-signal-linking-verb-fail = Не вдалося підключити всі стандартні посилання до {$machine}.
+signal-linking-verb-fail = Не вдалося приєднати всі стандартні посилання до {$machine}.
 signal-linking-verb-disabled-no-transmitter = Спочатку взаємодійте з передавачем, а потім зв'яжіть порти за замовчуванням.
 signal-linking-verb-disabled-no-receiver = Спочатку взаємодійте з приймачем, а потім зв'яжіть порти за замовчуванням.

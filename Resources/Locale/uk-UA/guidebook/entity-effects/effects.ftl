@@ -1,337 +1,304 @@
--create-3rd-person =
-    { $chance ->
-        [1] Creates
-        *[other] create
+-create-3rd-person = { $chance ->
+        [1] Створює
+        *[other] створити
     }
 
--cause-3rd-person =
-    { $chance ->
-        [1] Causes
-        *[other] cause
+-cause-3rd-person = { $chance ->
+        [1] Спричиняє
+        *[other] спричинити
     }
 
--satiate-3rd-person =
-    { $chance ->
-        [1] Satiates
-        *[other] satiate
+-satiate-3rd-person = { $chance ->
+        [1] насичує
+        *[other] наситити
     }
 
-entity-effect-guidebook-spawn-entity =
-    { $chance ->
-        [1] Creates
-        *[other] create
+entity-effect-guidebook-spawn-entity = { $chance ->
+        [1] Створює
+        *[other] створити
     } { $amount ->
         [1] {INDEFINITE($entname)}
         *[other] {$amount} {MAKEPLURAL($entname)}
     }
 
-entity-effect-guidebook-destroy =
-    { $chance ->
-        [1] Destroys
-        *[other] destroy
-    } the object
+entity-effect-guidebook-destroy = { $chance ->
+        [1] Знищує
+        *[other] знищити
+    } об'єкт
 
-entity-effect-guidebook-break =
-    { $chance ->
-        [1] Breaks
-        *[other] break
-    } the object
+entity-effect-guidebook-break = { $chance ->
+        [1] Перерви
+        *[other] розрив
+    } об'єкт
 
-entity-effect-guidebook-explosion =
-    { $chance ->
-        [1] Causes
-        *[other] cause
-    } an explosion
+entity-effect-guidebook-explosion = { $chance ->
+        [1] Спричиняє
+        *[other] спричинити
+    } вибух
 
-entity-effect-guidebook-emp =
-    { $chance ->
-        [1] Causes
-        *[other] cause
-    } an electromagnetic pulse
+entity-effect-guidebook-emp = { $chance ->
+        [1] Спричиняє
+        *[other] спричинити
+    } електромагнітний імпульс
 
-entity-effect-guidebook-flash =
-    { $chance ->
-        [1] Causes
-        *[other] cause
-    } a blinding flash
+entity-effect-guidebook-flash = { $chance ->
+        [1] Спричиняє
+        *[other] спричинити
+    } сліпучий спалах
 
-entity-effect-guidebook-foam-area =
-    { $chance ->
-        [1] Creates
-        *[other] create
-    } large quantities of foam
+entity-effect-guidebook-foam-area = { $chance ->
+        [1] Створює
+        *[other] створити
+    } велика кількість піни
 
-entity-effect-guidebook-smoke-area =
-    { $chance ->
-        [1] Creates
-        *[other] create
-    } large quantities of smoke
+entity-effect-guidebook-smoke-area = { $chance ->
+        [1] Створює
+        *[other] створити
+    } велика кількість диму
 
-entity-effect-guidebook-satiate-thirst =
-    { $chance ->
-        [1] Satiates
-        *[other] satiate
+entity-effect-guidebook-satiate-thirst = { $chance ->
+        [1] насичує
+        *[other] наситити
     } { $relative ->
-        [1] thirst averagely
-        *[other] thirst at {NATURALFIXED($relative, 3)}x the average rate
+        [1] спрага середня
+        *[other] спрага при {NATURALFIXED($relative, 3)}x середній показник
     }
 
-entity-effect-guidebook-satiate-hunger =
-    { $chance ->
-        [1] Satiates
-        *[other] satiate
+entity-effect-guidebook-satiate-hunger = { $chance ->
+        [1] насичує
+        *[other] наситити
     } { $relative ->
-        [1] hunger averagely
-        *[other] hunger at {NATURALFIXED($relative, 3)}x the average rate
+        [1] голод середній
+        *[other] голод при {NATURALFIXED($relative, 3)}x середньому показнику
     }
 
-entity-effect-guidebook-health-change =
-    { $chance ->
+entity-effect-guidebook-health-change = { $chance ->
         [1] { $healsordeals ->
-                [heals] Heals
-                [deals] Deals
-                *[both] Modifies health by
+                [heals] Лікує
+                Угоди [deals]
+                *[both] Змінює здоров'я на
              }
         *[other] { $healsordeals ->
-                    [heals] heal
-                    [deals] deal
-                    *[both] modify health by
+                    [heals] зцілити
+                    Угода [deals]
+                    *[both] змінити здоров'я на
                  }
     } { $changes }
 
-entity-effect-guidebook-even-health-change =
-    { $chance ->
+entity-effect-guidebook-even-health-change = { $chance ->
         [1] { $healsordeals ->
-            [heals] Evenly heals
-            [deals] Evenly deals
-            *[both] Evenly modifies health by
+            [heals] Рівномірно лікує
+            [deals] Рівномірні угоди
+            *[both] Рівномірно змінює здоров'я на
         }
         *[other] { $healsordeals ->
-            [heals] evenly heal
-            [deals] evenly deal
-            *[both] evenly modify health by
+            [heals] рівномірно заживає
+            [deals] рівномірна угода
+            *[both] рівномірно змінює здоров'я шляхом
         }
     } { $changes }
 
-entity-effect-guidebook-status-effect-old =
-    { $type ->
+entity-effect-guidebook-status-effect-old = { $type ->
         [update]{ $chance ->
-                    [1] Causes
-                     *[other] cause
-                 } {LOC($key)} for at least {NATURALFIXED($time, 3)} {MANY("second", $time)} without accumulation
-        [add]   { $chance ->
-                    [1] Causes
-                    *[other] cause
-                } {LOC($key)} for at least {NATURALFIXED($time, 3)} {MANY("second", $time)} with accumulation
-        [set]  { $chance ->
-                    [1] Causes
-                    *[other] cause
-                } {LOC($key)} for {NATURALFIXED($time, 3)} {MANY("second", $time)} without accumulation
+                    [1] Спричиняє
+                     *[other] спричинити
+                 } {LOC($key)} принаймні {NATURALFIXED($time, 3)} {MANY("second", $time)} без накопичення
+        [add] { $chance ->
+                    [1] Спричиняє
+                    *[other] спричинити
+                } {LOC($key)} принаймні для {NATURALFIXED($time, 3)} {MANY("second", $time)} з накопиченням
+        [set] { $chance ->
+                    [1] Спричиняє
+                    *[other] спричинити
+                } {LOC($key)} для {NATURALFIXED($time, 3)} {MANY("second", $time)} без накопичення
         *[remove]{ $chance ->
-                    [1] Removes
-                    *[other] remove
-                } {NATURALFIXED($time, 3)} {MANY("second", $time)} of {LOC($key)}
+                    [1] Видаляє
+                    *[other] видалити
+                } {NATURALFIXED($time, 3)} {MANY("second", $time)} з {LOC($key)}
     }
 
-entity-effect-guidebook-status-effect =
-    { $type ->
+entity-effect-guidebook-status-effect = { $type ->
         [update]{ $chance ->
-                    [1] Causes
-                    *[other] cause
-                 } {LOC($key)} for at least {NATURALFIXED($time, 3)} {MANY("second", $time)} without accumulation
-        [add]   { $chance ->
-                    [1] Causes
-                    *[other] cause
-                } {LOC($key)} for at least {NATURALFIXED($time, 3)} {MANY("second", $time)} with accumulation
-        [set]  { $chance ->
-                    [1] Causes
-                    *[other] cause
-                } {LOC($key)} for at least {NATURALFIXED($time, 3)} {MANY("second", $time)} without accumulation
+                    [1] Спричиняє
+                    *[other] спричинити
+                 } {LOC($key)} принаймні {NATURALFIXED($time, 3)} {MANY("second", $time)} без накопичення
+        [add] { $chance ->
+                    [1] Спричиняє
+                    *[other] спричинити
+                } {LOC($key)} принаймні для {NATURALFIXED($time, 3)} {MANY("second", $time)} з накопиченням
+        [set] { $chance ->
+                    [1] Спричиняє
+                    *[other] спричинити
+                } {LOC($key)} принаймні {NATURALFIXED($time, 3)} {MANY("second", $time)} без накопичення
         *[remove]{ $chance ->
-                    [1] Removes
-                    *[other] remove
-                } {NATURALFIXED($time, 3)} {MANY("second", $time)} of {LOC($key)}
+                    [1] Видаляє
+                    *[other] видалити
+                } {NATURALFIXED($time, 3)} {MANY("second", $time)} з {LOC($key)}
     } { $delay ->
-        [0] immediately
-        *[other] after a {NATURALFIXED($delay, 3)} second delay
+        [0] негайно
+        *[other] після секундної затримки {NATURALFIXED($delay, 3)}
     }
 
-entity-effect-guidebook-status-effect-indef =
-    { $type ->
+entity-effect-guidebook-status-effect-indef = { $type ->
         [update]{ $chance ->
-                    [1] Causes
-                    *[other] cause
-                 } permanent {LOC($key)}
-        [add]   { $chance ->
-                    [1] Causes
-                    *[other] cause
-                } permanent {LOC($key)}
-        [set]  { $chance ->
-                    [1] Causes
-                    *[other] cause
-                } permanent {LOC($key)}
+                    [1] Спричиняє
+                    *[other] спричинити
+                 } постійний {LOC($key)}
+        [add] { $chance ->
+                    [1] Спричиняє
+                    *[other] спричинити
+                } постійний {LOC($key)}
+        [set] { $chance ->
+                    [1] Спричиняє
+                    *[other] спричинити
+                } постійний {LOC($key)}
         *[remove]{ $chance ->
-                    [1] Removes
-                    *[other] remove
+                    [1] Видаляє
+                    *[other] видалити
                 } {LOC($key)}
     } { $delay ->
-        [0] immediately
-        *[other] after a {NATURALFIXED($delay, 3)} second delay
+        [0] негайно
+        *[other] після секундної затримки {NATURALFIXED($delay, 3)}
     }
 
-entity-effect-guidebook-knockdown =
-    { $type ->
+entity-effect-guidebook-knockdown = { $type ->
         [update]{ $chance ->
-                    [1] Causes
-                    *[other] cause
-                    } {LOC($key)} for at least {NATURALFIXED($time, 3)} {MANY("second", $time)} without accumulation
-        [add]   { $chance ->
-                    [1] Causes
-                    *[other] cause
-                } knockdown for at least {NATURALFIXED($time, 3)} {MANY("second", $time)} with accumulation
-        *[set]  { $chance ->
-                    [1] Causes
-                    *[other] cause
-                } knockdown for at least {NATURALFIXED($time, 3)} {MANY("second", $time)} without accumulation
+                    [1] Спричиняє
+                    *[other] спричинити
+                    } {LOC($key)} принаймні {NATURALFIXED($time, 3)} {MANY("second", $time)} без накопичення
+        [add] { $chance ->
+                    [1] Спричиняє
+                    *[other] спричинити
+                } нокдаун принаймні {NATURALFIXED($time, 3)} {MANY("second", $time)} з накопиченням
+        *[set] { $chance ->
+                    [1] Спричиняє
+                    *[other] спричинити
+                } нокдаун принаймні {NATURALFIXED($time, 3)} {MANY("second", $time)} без накопичення
         [remove]{ $chance ->
-                    [1] Removes
-                    *[other] remove
-                } {NATURALFIXED($time, 3)} {MANY("second", $time)} of knockdown
+                    [1] Видаляє
+                    *[other] видалити
+                } {NATURALFIXED($time, 3)} {MANY("second", $time)} нокдауну
     }
 
-entity-effect-guidebook-set-solution-temperature-effect =
-    { $chance ->
-        [1] Sets
-        *[other] set
-    } the solution temperature to exactly {NATURALFIXED($temperature, 2)}k
+entity-effect-guidebook-set-solution-temperature-effect = { $chance ->
+        [1] Встановлює
+        *[other] встановлювати
+    } температуру розчину точно до {NATURALFIXED($temperature, 2)}k
 
-entity-effect-guidebook-adjust-solution-temperature-effect =
-    { $chance ->
+entity-effect-guidebook-adjust-solution-temperature-effect = { $chance ->
         [1] { $deltasign ->
-                [1] Adds
-                *[-1] Removes
+                [1] Додає
+                *[-1] Видаляє
             }
         *[other]
             { $deltasign ->
-                [1] add
-                *[-1] remove
+                [1] дод
+                *[-1] видалити
             }
-    } heat from the solution until it reaches { $deltasign ->
-                [1] at most {NATURALFIXED($maxtemp, 2)}k
-                *[-1] at least {NATURALFIXED($mintemp, 2)}k
+    } нагрівається від розчину, поки він не досягне { $deltasign ->
+                [1] не більше {NATURALFIXED($maxtemp, 2)}k
+                *[-1] принаймні {NATURALFIXED($mintemp, 2)}k
             }
 
-entity-effect-guidebook-adjust-reagent-reagent =
-    { $chance ->
+entity-effect-guidebook-adjust-reagent-reagent = { $chance ->
         [1] { $deltasign ->
-                [1] Adds
-                *[-1] Removes
+                [1] Додає
+                *[-1] Видаляє
             }
         *[other]
             { $deltasign ->
-                [1] add
-                *[-1] remove
+                [1] дод
+                *[-1] видалити
             }
-    } {NATURALFIXED($amount, 2)}u of {$reagent} { $deltasign ->
-        [1] to
-        *[-1] from
-    } the solution
+    } {NATURALFIXED($amount, 2)}u з {$reagent} { $deltasign ->
+        [1] до
+        *[-1] від
+    } рішення
 
-entity-effect-guidebook-adjust-reagent-group =
-    { $chance ->
+entity-effect-guidebook-adjust-reagent-group = { $chance ->
         [1] { $deltasign ->
-                [1] Adds
-                *[-1] Removes
+                [1] Додає
+                *[-1] Видаляє
             }
         *[other]
             { $deltasign ->
-                [1] add
-                *[-1] remove
+                [1] дод
+                *[-1] видалити
             }
-    } {NATURALFIXED($amount, 2)}u of reagents in the group {$group} { $deltasign ->
-            [1] to
-            *[-1] from
-        } the solution
+    } {NATURALFIXED($amount, 2)}u реагентів групи {$group} { $deltasign ->
+            [1] до
+            *[-1] від
+        } рішення
 
-entity-effect-guidebook-adjust-temperature =
-    { $chance ->
+entity-effect-guidebook-adjust-temperature = { $chance ->
         [1] { $deltasign ->
-                [1] Adds
-                *[-1] Removes
+                [1] Додає
+                *[-1] Видаляє
             }
         *[other]
             { $deltasign ->
-                [1] add
-                *[-1] remove
+                [1] дод
+                *[-1] видалити
             }
-    } {POWERJOULES($amount)} of heat { $deltasign ->
-            [1] to
-            *[-1] from
-        } the body it's in
+    } {POWERJOULES($amount)} тепла { $deltasign ->
+            [1] до
+            *[-1] від
+        } тіло, в якому він знаходиться
 
-entity-effect-guidebook-chem-cause-disease =
-    { $chance ->
-        [1] Causes
-        *[other] cause
-    } the disease { $disease }
+entity-effect-guidebook-chem-cause-disease = { $chance ->
+        [1] Спричиняє
+        *[other] спричинити
+    } хвороба { $disease }
 
-entity-effect-guidebook-chem-cause-random-disease =
-    { $chance ->
-        [1] Causes
-        *[other] cause
-    } the diseases { $diseases }
+entity-effect-guidebook-chem-cause-random-disease = { $chance ->
+        [1] Спричиняє
+        *[other] спричинити
+    } хвороби { $diseases }
 
-entity-effect-guidebook-jittering =
-    { $chance ->
-        [1] Causes
-        *[other] cause
-    } jittering
+entity-effect-guidebook-jittering = { $chance ->
+        [1] Спричиняє
+        *[other] спричинити
+    } тремтить
 
-entity-effect-guidebook-clean-bloodstream =
-    { $chance ->
-        [1] Cleanses
-        *[other] cleanse
-    } the bloodstream of other chemicals
+entity-effect-guidebook-clean-bloodstream = { $chance ->
+        [1] Очищає
+        *[other] очистити
+    } кровотік інших хімічних речовин
 
-entity-effect-guidebook-cure-disease =
-    { $chance ->
-        [1] Cures
-        *[other] cure
-    } diseases
+entity-effect-guidebook-cure-disease = { $chance ->
+        [1] Лікує
+        *[other] лікувати
+    } хвороби
 
-entity-effect-guidebook-eye-damage =
-    { $chance ->
+entity-effect-guidebook-eye-damage = { $chance ->
         [1] { $deltasign ->
-                [1] Deals
-                *[-1] Heals
+                [1] Завдає
+                *[-1] Лікує
             }
         *[other]
             { $deltasign ->
-                [1] deal
-                *[-1] heal
+                [1] завдавати
+                *[-1] лікувати
             }
-    } eye damage
+    } пошкодження очей
 
-entity-effect-guidebook-vomit =
-    { $chance ->
-        [1] Causes
-        *[other] cause
-    } vomiting
+entity-effect-guidebook-vomit = { $chance ->
+        [1] Спричиняє
+        *[other] спричинити
+    } блювота
 
-entity-effect-guidebook-create-gas =
-    { $chance ->
-        [1] Creates
-        *[other] create
+entity-effect-guidebook-create-gas = { $chance ->
+        [1] Створює
+        *[other] створити
     } { $moles } { $moles ->
-        [1] mole
-        *[other] moles
-    } of { $gas }
+        [1] моль
+        *[other] молі
+    } з { $gas }
 
-entity-effect-guidebook-drunk =
-    { $chance ->
-        [1] Causes
-        *[other] cause
-    } drunkness
+entity-effect-guidebook-drunk = { $chance ->
+        [1] Спричиняє
+        *[other] спричинити
+    } пияцтво
 
 entity-effect-guidebook-electrocute =
     { $chance ->
@@ -345,182 +312,155 @@ entity-effect-guidebook-electrocute =
             }
     } метаболізатор протягом {NATURALFIXED($time, 3)} с
 
-entity-effect-guidebook-emote =
-    { $chance ->
-        [1] Will force
-        *[other] force
-    } the metabolizer to [bold][color=white]{$emote}[/color][/bold]
+entity-effect-guidebook-emote = { $chance ->
+        [1] Змусить
+        *[other] сила
+    } метаболізатор до [bold][color=white]{$emote}[/color][/bold]
 
-entity-effect-guidebook-extinguish-reaction =
-    { $chance ->
-        [1] Extinguishes
-        *[other] extinguish
-    } fire
+entity-effect-guidebook-extinguish-reaction = { $chance ->
+        [1] Гасить
+        *[other] гасити
+    } вогонь
 
-entity-effect-guidebook-flammable-reaction =
-    { $chance ->
-        [1] Increases
-        *[other] increase
-    } flammability
+entity-effect-guidebook-flammable-reaction = { $chance ->
+        [1] Збільшує
+        *[other] збільшувати
+    } горючість
 
-entity-effect-guidebook-ignite =
-    { $chance ->
-        [1] Ignites
-        *[other] ignite
-    } the metabolizer
+entity-effect-guidebook-ignite = { $chance ->
+        [1] Запалюється
+        *[other] запалити
+    } метаболізатор
 
-entity-effect-guidebook-make-sentient =
-    { $chance ->
-        [1] Makes
-        *[other] make
-    } the metabolizer sentient
+entity-effect-guidebook-make-sentient = { $chance ->
+        [1] Робить
+        *[other] марка
+    } розумний метаболізатор
 
-entity-effect-guidebook-make-polymorph =
-    { $chance ->
-        [1] Polymorphs
-        *[other] polymorph
-    } the metabolizer into a { $entityname }
+entity-effect-guidebook-make-polymorph = { $chance ->
+        [1] Перетворює
+        *[other] перетворювати
+    } метаболізатор на { $entityname }
 
-entity-effect-guidebook-modify-bleed-amount =
-    { $chance ->
+entity-effect-guidebook-modify-bleed-amount = { $chance ->
         [1] { $deltasign ->
-                [1] Induces
-                *[-1] Reduces
+                [1] Спонукає
+                *[-1] Зменшує
             }
         *[other] { $deltasign ->
-                    [1] induce
-                    *[-1] reduce
+                    [1] індукувати
+                    *[-1] зменшити
                  }
-    } bleeding
+    } кровотеча
 
-entity-effect-guidebook-modify-blood-level =
-    { $chance ->
+entity-effect-guidebook-modify-blood-level = { $chance ->
         [1] { $deltasign ->
-                [1] Increases
-                *[-1] Decreases
+                [1] Збільшує
+                *[-1] Зменшує
             }
         *[other] { $deltasign ->
-                    [1] increases
-                    *[-1] decreases
+                    [1] збільшувати
+                    *[-1] зменшувати
                  }
-    } blood level
+    } рівень крові
 
-entity-effect-guidebook-paralyze =
-    { $chance ->
-        [1] Paralyzes
-        *[other] paralyze
-    } the metabolizer for at least {NATURALFIXED($time, 3)} {MANY("second", $time)}
+entity-effect-guidebook-paralyze = { $chance ->
+        [1] Паралізує
+        *[other] паралізувати
+    } метаболізатор принаймні {NATURALFIXED($time, 3)} {MANY("second", $time)}
 
-entity-effect-guidebook-movespeed-modifier =
-    { $chance ->
-        [1] Modifies
-        *[other] modify
-    } movement speed by {NATURALFIXED($sprintspeed, 3)}x for at least {NATURALFIXED($time, 3)} {MANY("second", $time)}
+entity-effect-guidebook-movespeed-modifier = { $chance ->
+        [1] Змінює
+        *[other] змінити
+    } швидкість руху на {NATURALFIXED($sprintspeed, 3)}x принаймні {NATURALFIXED($time, 3)} {MANY("second", $time)}
 
-entity-effect-guidebook-reset-narcolepsy =
-    { $chance ->
-        [1] Temporarily staves
-        *[other] temporarily stave
-    } off narcolepsy
+entity-effect-guidebook-reset-narcolepsy = { $chance ->
+        [1] Тимчасово стави
+        *[other] тимчасово припинено
+    } від нарколепсії
 
-entity-effect-guidebook-wash-cream-pie-reaction =
-    { $chance ->
-        [1] Washes
-        *[other] wash
-    } off cream pie from one's face
+entity-effect-guidebook-wash-cream-pie-reaction = { $chance ->
+        [1] Миє
+        *[other] мити
+    } зняти кремовий пиріг з обличчя
 
-entity-effect-guidebook-cure-zombie-infection =
-    { $chance ->
-        [1] Cures
-        *[other] cure
-    } an ongoing zombie infection
+entity-effect-guidebook-cure-zombie-infection = { $chance ->
+        [1] Лікує
+        *[other] лікування
+    } - постійна зомбі-інфекція
 
-entity-effect-guidebook-cause-zombie-infection =
-    { $chance ->
-        [1] Gives
-        *[other] give
-    } an individual the zombie infection
+entity-effect-guidebook-cause-zombie-infection = { $chance ->
+        [1] Дає
+        *[other] дати
+    } особина інфекція зомбі
 
-entity-effect-guidebook-innoculate-zombie-infection =
-    { $chance ->
-        [1] Cures
-        *[other] cure
-    } an ongoing zombie infection, and provides immunity to future infections
+entity-effect-guidebook-innoculate-zombie-infection = { $chance ->
+        [1] Лікує
+        *[other] лікування
+    } — постійна зомбі-інфекція, яка забезпечує імунітет до майбутніх інфекцій
 
-entity-effect-guidebook-reduce-rotting =
-    { $chance ->
-        [1] Regenerates
-        *[other] regenerate
-    } {NATURALFIXED($time, 3)} {MANY("second", $time)} of rotting
+entity-effect-guidebook-reduce-rotting = { $chance ->
+        [1] Регенерує
+        *[other] регенерувати
+    } {NATURALFIXED($time, 3)} {MANY("second", $time)} гниття
 
-entity-effect-guidebook-area-reaction =
-    { $chance ->
-        [1] Causes
-        *[other] cause
-    } a smoke or foam reaction for {NATURALFIXED($duration, 3)} {MANY("second", $duration)}
+entity-effect-guidebook-area-reaction = { $chance ->
+        [1] Спричиняє
+        *[other] спричинити
+    } реакція диму або піни для {NATURALFIXED($duration, 3)} {MANY("second", $duration)}
 
-entity-effect-guidebook-add-to-solution-reaction =
-    { $chance ->
-        [1] Causes
-        *[other] cause
-    } {$reagent} to be added to its internal solution container
+entity-effect-guidebook-add-to-solution-reaction = { $chance ->
+        [1] Спричиняє
+        *[other] спричинити
+    } {$reagent} потрібно додати до внутрішнього контейнера розчину
 
-entity-effect-guidebook-artifact-unlock =
-    { $chance ->
-        [1] Helps
-        *[other] help
-        } unlock an alien artifact.
+entity-effect-guidebook-artifact-unlock = { $chance ->
+        [1] Допомагає
+        *[other] допомагати
+        } розблокувати інопланетний артефакт.
 
 entity-effect-guidebook-artifact-durability-restore =
-    Restores {$restored} durability in active alien artifact nodes.
+    Відновлює довговічність {$restored} в активних вузлах чужорідних артефактів.
 
-entity-effect-guidebook-plant-attribute =
-    { $chance ->
-        [1] Adjusts
-        *[other] adjust
-    } {$attribute} by {$positive ->
+entity-effect-guidebook-plant-attribute = { $chance ->
+        [1] Регулює
+        *[other] налаштувати
+    } {$attribute} від {$positive ->
     [true] [color=red]{$amount}[/color]
     *[false] [color=green]{$amount}[/color]
     }
 
-entity-effect-guidebook-plant-cryoxadone =
-    { $chance ->
-        [1] Ages back
-        *[other] age back
-    } the plant, depending on the plant's age and time to grow
+entity-effect-guidebook-plant-cryoxadone = { $chance ->
+        [1] Століття назад
+        *[other] вік назад
+    } рослина, залежно від віку рослини та часу росту
 
-entity-effect-guidebook-plant-phalanximine =
-    { $chance ->
-        [1] Restores
-        *[other] restore
-    } viability to a plant rendered nonviable by a mutation
+entity-effect-guidebook-plant-phalanximine = { $chance ->
+        [1] Відновлює
+        *[other] відновлення
+    } життєздатність рослини, яка стала нежиттєздатною внаслідок мутації
 
-entity-effect-guidebook-plant-diethylamine =
-    { $chance ->
-        [1] Increases
-        *[other] increase
-    } the plant's lifespan and/or base health with 10% chance for each
+entity-effect-guidebook-plant-diethylamine = { $chance ->
+        [1] Збільшує
+        *[other] збільшувати
+    } тривалість життя та/або базове здоров'я рослини з шансом 10% для кожного
 
-entity-effect-guidebook-plant-robust-harvest =
-    { $chance ->
-        [1] Increases
-        *[other] increase
-    } the plant's potency by {$increase} up to a maximum of {$limit}. Causes the plant to lose its seeds once the potency reaches {$seedlesstreshold}. Trying to add potency over {$limit} may cause decrease in yield at a 10% chance
+entity-effect-guidebook-plant-robust-harvest = { $chance ->
+        [1] Збільшує
+        *[other] збільшувати
+    } потужність рослини на {$increase} до максимуму {$limit}. Примушує рослину втрачати насіння, коли потенція досягає {$seedlesstreshold}. Спроба збільшити ефективність над {$limit} може призвести до зниження врожайності з імовірністю 10%.
 
-entity-effect-guidebook-plant-seeds-add =
-    { $chance ->
-        [1] Restores the
-        *[other] restore the
-    } seeds of the plant
+entity-effect-guidebook-plant-seeds-add = { $chance ->
+        [1] Відновлює
+        *[other] відновити
+    } насіння рослини
 
-entity-effect-guidebook-plant-seeds-remove =
-    { $chance ->
-        [1] Removes the
-        *[other] remove the
-    } seeds of the plant
+entity-effect-guidebook-plant-seeds-remove = { $chance ->
+        [1] Видаляє
+        *[other] видалити
+    } насіння рослини
 
-entity-effect-guidebook-plant-mutate-chemicals =
-    { $chance ->
-        [1] Mutates
-        *[other] mutate
-    } a plant to produce {$name}
+entity-effect-guidebook-plant-mutate-chemicals = { $chance ->
+        [1] мутує
+        *[other] мутує
+    } завод з виробництва {$name}

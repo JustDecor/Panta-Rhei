@@ -50,3 +50,5 @@ injector-component-spray-injecting-target = {CAPITALIZE($user)} намагаєт
 
 ## Target Popup Success messages
 injector-component-feel-prick-message = Ви відчуваєте легкий укол!
+
+injector-component-deny-chitinid = Екзоскелет {CAPITALIZE(THE($target))} занадто товстий, щоб голка могла проткнути його.

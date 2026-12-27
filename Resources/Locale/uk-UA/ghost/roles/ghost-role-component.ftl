@@ -39,7 +39,7 @@ ghost-role-information-mothroach-name = Тарганоміль
 ghost-role-information-mothroach-description = Милий, але пустотливий тарганоміль.
 
 ghost-role-information-moproach-name = Moproach
-ghost-role-information-moproach-description = A cute mothroach with more cute moplike shoes on its feet.
+ghost-role-information-moproach-description = Симпатичний молотка з ще симпатичнішими черевиками на ногах.
 
 ghost-role-information-snail-name = Равлик
 ghost-role-information-snail-description = Маленький равлик, який не проти трохи простору. Просто залишайся на сітці!
@@ -52,7 +52,7 @@ ghost-role-information-snoth-description = Маленький слимачок, 
 
 ghost-role-information-giant-spider-name = Гігантський павук
 ghost-role-information-giant-spider-description = Мешканці цієї станції виглядають дуже смачно, а ваша липка павутина ідеально підходить для того, щоб їх зловити!
-ghost-role-information-giant-spider-rules = You are a [color={role-type-team-antagonist-color}][bold]{role-type-team-antagonist-name}[/bold][/color] with all other giant spiders.
+ghost-role-information-giant-spider-rules = Ви [color={role-type-team-antagonist-color}][bold]{role-type-team-antagonist-name}[/bold][/color] з усіма іншими гігантськими павуками.
 
 ghost-role-information-cognizine-description = Став свідомим за допомогою магії пізнання.
 
@@ -212,13 +212,13 @@ ghost-role-information-Cak-description = Ви улюблена дитина ше
 ghost-role-information-BreadDog-name = ХлібоПес
 ghost-role-information-BreadDog-description = Ви улюблена дитина шеф-кухаря. Ти живий хліб собака.
 
-ghost-role-information-Shiva-name = Shiva
-ghost-role-information-Shiva-description = Shiva, the stations first defender. Help the Head of Security in their work
-ghost-role-information-Shiva-rules = Protect security staff and the crew from danger. Stay with Security staff or around the Security department, try to disable criminals and not kill them if the situation allows for it.
+ghost-role-information-Shiva-name = Шива
+ghost-role-information-Shiva-description = Шива, перший захисник станцій. Допомагайте начальнику служби безпеки в роботі
+ghost-role-information-Shiva-rules = Захистіть персонал служби безпеки та екіпаж від небезпеки. Залишайтеся з персоналом служби безпеки або біля відділу безпеки, намагайтеся вивести з ладу злочинців і не вбивати їх, якщо це дозволяє ситуація.
 
-ghost-role-information-exterminator-name = Exterminator
-ghost-role-information-exterminator-description = You been been sent back in time to terminate a target with high importance to the future.
-ghost-role-information-exterminator-rules = You are an antagonist and may kill anyone that tries to stop you, but killing the target is always your top priority.
+ghost-role-information-exterminator-name = Знищувач
+ghost-role-information-exterminator-description = Вас відправили назад у часі, щоб знищити ціль, яка має велике значення для майбутнього.
+ghost-role-information-exterminator-rules = Ви антагоніст і можете вбити будь-кого, хто спробує зупинити вас, але вбивство цілі завжди є вашим головним пріоритетом.
 
 ghost-role-information-space-ninja-name = Космічний ніндзя
 ghost-role-information-space-ninja-description = Використовуйте скритність і обман, щоб диверсувати станцію.

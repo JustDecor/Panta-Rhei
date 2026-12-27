@@ -19,7 +19,7 @@ ui-options-value-percent = { TOSTRING($value, "P0") }
 
 ui-options-discordrich = Увімкнути Discord Rich Presence
 ui-options-general-ui-style = UI Стиль
-ui-options-general-discord = Discord
+ui-options-general-discord = Розбрат
 ui-options-general-cursor = Курсор
 ui-options-general-speech = Промова
 ui-options-general-storage = Зберігання

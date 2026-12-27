@@ -19,3 +19,5 @@ sandbox-window-toggle-suicide-button = Самогубство
 sandbox-window-show-spawns-button = Показати спавни
 sandbox-window-show-bb-button = Показати BB
 sandbox-window-show-npc-button = Показати NPC
+
+sandbox-window-toggle-thermal-vision = Увімкнути тепловізор

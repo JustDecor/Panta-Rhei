@@ -1,4 +1,4 @@
-cmd-tilepry-desc = Pries up all tiles in a radius around the user.
+cmd-tilepry-desc = Піднімає всі плитки в радіусі навколо користувача.
 cmd-tilepry-help = Використання: tilepry <radius>
-cmd-tilepry-radius-must-be-positive = Radius must be positive.
-cmd-tilepry-arg-must-be-number = {$arg} isn't a valid integer.
+cmd-tilepry-radius-must-be-positive = Радіус має бути позитивним.
+cmd-tilepry-arg-must-be-number = {$arg} не ​​є дійсним цілим числом.

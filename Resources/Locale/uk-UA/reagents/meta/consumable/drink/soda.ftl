@@ -25,7 +25,7 @@ reagent-desc-lemon-lime = Пікантний лайм і лимонна газо
 reagent-name-lemon-lime-cranberry = Смайт Журавлиний
 reagent-desc-lemon-lime-cranberry = Терпка журавлина, різдвяний, з нотками лимону та лайму.
 
-reagent-name-pwr-game = PWR Game
+reagent-name-pwr-game = Гра PWR
 reagent-desc-pwr-game = Єдиний напій що містить PWR, якого прагнуть справжні геймери. Коли геймер говорить про геймерпаливо, він має на увазі саме його.
 
 reagent-name-root-beer = кореневе пиво
@@ -49,7 +49,7 @@ reagent-desc-space-up = На смак як пробоїна корпусу, ті
 reagent-name-starkist = СтарКіст
 reagent-desc-starkist = Солодкий безалкогольний напій зі смаком апельсина.
 
-reagent-name-fourteen-loko = Fourteen Loko
+reagent-name-fourteen-loko = Чотирнадцять Локо
 reagent-desc-fourteen-loko = Високоочищена рідка речовина, що ледь-ледь відповідає міжгалактичним санітарним нормам для безалкогольних напоїв.
 
 reagent-name-shamblers-juice = Сік Шамблерів

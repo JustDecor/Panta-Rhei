@@ -5,7 +5,7 @@ reagent-name-phenol = фенол
 reagent-desc-phenol = Ароматичне кільце вуглецю з гідроксильною групою. Корисний попередник деяких ліків, але сам по собі не має лікувальних властивостей.
 
 reagent-name-sodium-carbonate = Карбонат натрію
-reagent-desc-sodium-carbonate = Біла, без запаху, водорозчинна сіль, яка утворює лужний розчин у воді.  Також відомий як кальцинована сода.
+reagent-desc-sodium-carbonate = Біла, без запаху, водорозчинна сіль, яка утворює лужний розчин у воді. Також відомий як кальцинована сода.
 
 reagent-name-artifexium = артифексій
 reagent-desc-artifexium = Пахуча суміш мікроскопічних фрагментів артефактів і сильної кислоти. Має здатність до активувації артефактів.
@@ -34,8 +34,8 @@ reagent-desc-cellulose = Кристалічний полімер полідек�
 reagent-name-rororium = Роріум
 reagent-desc-rororium = Дивна речовина, яка наповнює ядра хайлордів, що блукають шахтарським астероїдом. Вважається джерелом їхньої регенеративної сили.
 
-reagent-name-salicylic-acid = salicylic acid
-reagent-desc-salicylic-acid = A powdery substance used for dermatological treatments.
+reagent-name-salicylic-acid = саліцилова кислота
+reagent-desc-salicylic-acid = Порошкоподібна речовина, яка використовується для дерматологічного лікування.
 
 reagent-name-lye = Луг
 reagent-desc-lye = Прозорий помаранчевий лужний розчин, який використовують у традиційному виробництві мила.

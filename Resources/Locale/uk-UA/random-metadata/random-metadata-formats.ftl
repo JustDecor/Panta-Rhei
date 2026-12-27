@@ -4,7 +4,7 @@ random-metadata-description-format-default = {$part0}
 # Used for standard humanoid names - "<firstName> <lastName>"
 name-format-standard = {$part0} {$part1}
 
-name-format-regal-rat = {$part0} {$part1}
+name-format-regal-rat = {$part1} {$part0}
 name-format-revenant = {$part0} з {$part1} {$part2}
 name-format-ninja = {$part0} {$part1}
 name-format-wizard = {$part0} {$part1}

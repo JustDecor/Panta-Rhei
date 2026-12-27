@@ -1,2 +1,2 @@
-reagent-name-nausium = nausium
+reagent-name-nausium = наусій
 reagent-desc-nausium = Огидний.

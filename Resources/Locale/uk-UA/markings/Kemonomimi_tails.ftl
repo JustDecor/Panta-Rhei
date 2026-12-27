@@ -1,8 +1,8 @@
 marking-BunnyTail = Зайчика Хвостик
 marking-BunnyTail-bunnytail = Хвіст
 
-marking-BunnyTailAlt = Bunny Tail, Альтернатива
-marking-BunnyTailAlt-bunnytailalt = Bunny Tail, Альтернатива
+marking-BunnyTailAlt = Хвіст зайчика (Альтернатива)
+marking-BunnyTailAlt-bunnytailalt = Хвіст зайчика (Альтернатива)
 
 marking-DobleFur = Добрий Хвіст
 marking-DobleFur-doblefurtailtone1 = Зовнішній

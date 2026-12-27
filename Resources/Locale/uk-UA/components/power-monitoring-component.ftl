@@ -22,7 +22,7 @@ power-monitoring-window-show-hv-cable = Висока напруга
 power-monitoring-window-show-mv-cable = Середня напруга
 power-monitoring-window-show-lv-cable = Низька напруга
 
-power-monitoring-window-flavor-left = [user@nanotrasen] $run power_net_query
+power-monitoring-window-flavor-left = [user@nanotrasen] $запустити power_net_query
 power-monitoring-window-flavor-right = v1.3
 power-monitoring-window-rogue-power-consumer = [color=white][font size=14][bold]! ПОПЕРЕДЖЕННЯ – ВИЯВЛЕНО НЕПРАВИЛЬНИЙ ЕНЕРГОСПОЖИВАЧИЙ ПРИСТРІЙ ![/bold][/font][/color]
-power-monitoring-window-power-net-abnormalities = [color=white][font size=14][bold]УВАГА - НЕНОРМАЛЬНА АКТИВНІСТЬ У POWER NET[/bold][/font][/color]
+power-monitoring-window-power-net-abnormalities = [color=white][font size=14][bold]УВАГА - АНОМАЛЬНА АКТИВНІСТЬ В ЕНЕРГОМЕРЕЖІ[/bold][/font][/color]

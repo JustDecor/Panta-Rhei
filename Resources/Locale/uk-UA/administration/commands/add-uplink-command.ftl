@@ -1,4 +1,4 @@
-cmd-adduplink-desc = Creates uplink on selected item and link it to users account
+cmd-adduplink-desc = Створює аплінк на вибраному предметі й прив'язує його до акаунта користувача
 cmd-adduplink-help = Використання: adduplink [username] [item-id] [discountEnabled]
 
 add-uplink-command-completion-1 = Ім'я користувача (за замовчуванням self)

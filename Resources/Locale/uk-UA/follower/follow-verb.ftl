@@ -1,2 +1,2 @@
-verb-follow-text = Follow
+verb-follow-text = Слідуйте
 verb-follow-me-text = Режим стеження

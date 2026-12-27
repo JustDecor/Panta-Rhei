@@ -37,7 +37,7 @@ gas-turbine-repair-fail-stator = Спершу треба замінити ста
 turbine-repair-ruined = Ви ремонтуєте корпус {$target} за допомогою {$tool}.
 turbine-repair = Ви ремонтуєте частину пошкоджень {$target} за допомогою {$tool}.
 turbine-no-damage = У {$target} немає пошкоджень для ремонту за допомогою {$tool}.
-turbine-show-damage = BladeHealth {$health}, BladeHealthMax {$healthMax}.
+turbine-show-damage = Міцність лопаті {$health}, максимум {$healthMax}.
 
 # Anchoring warnings
 turbine-unanchor-warning = Не можна відкріпити газову турбіну, поки вона обертається!

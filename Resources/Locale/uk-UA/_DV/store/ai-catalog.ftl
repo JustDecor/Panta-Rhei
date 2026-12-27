@@ -4,7 +4,7 @@ ent-ActionStationAiRgbLighting = RGB-освітлення
 ent-ActionStationAiLightSynthesizer = Синтезатор ламп
   .desc = Надсилає нанітів, щоб синтезувати запасну лампу в світильнику
 
-ent-ActionStationAiBikeHorn = HONK.mp3
+ent-ActionStationAiBikeHorn = СВИДОК.mp3
   .desc = Відтворює кумедний аудіокліп з голопада
 
 ent-ActionStationAiHoloPointer = Головказівник

@@ -12,5 +12,5 @@ admin-fax-message-placeholder = Ваше повідомлення тут...
 admin-fax-stamp = Іконка штампу:
 admin-fax-stamp-color = Колір штампу:
 admin-fax-send = Надіслати
-admin-fax-lock-page = Lock Page
-admin-fax-lock-page-tooltip = Lock the paper such that it cannot be edited even by things such as cybersun pens.
+admin-fax-lock-page = Заблокувати сторінку
+admin-fax-lock-page-tooltip = Зафіксуйте папір так, щоб його не можна було редагувати навіть такими речами, як ручки Cybersun.

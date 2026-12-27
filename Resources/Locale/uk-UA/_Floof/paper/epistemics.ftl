@@ -1,6 +1,6 @@
 
 paperwork-header-epistemics = {"["}color=#c96dbf] ◥[bold]N[/bold]◣ [bold]ЕПІСТЕМІКА[/bold][/color]
-paperwork-separator-epistemics = {"["}color=#c96dbf]‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾[/color]
+paperwork-separator-epistemics = {"["}color=#c96dbf]‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾ [/color]
 
 paperwork-separator-epistemics-borgification-notice = 
     { paperwork-header-epistemics }

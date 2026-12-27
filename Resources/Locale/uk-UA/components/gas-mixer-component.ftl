@@ -1,6 +1,6 @@
-comp-gas-mixer-ui-mixer-status = Status:
-comp-gas-mixer-ui-status-enabled = On
-comp-gas-mixer-ui-status-disabled = Off
+comp-gas-mixer-ui-mixer-status = Стан:
+comp-gas-mixer-ui-status-enabled = Увімкнено
+comp-gas-mixer-ui-status-disabled = Вимкнено
 
 comp-gas-mixer-ui-mixer-output-pressure = Вихідний тиск (кПа):
 

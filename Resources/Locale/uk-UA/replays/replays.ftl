@@ -8,8 +8,8 @@ replay-loading-initializing = Ініціалізація Сутностей
 replay-loading-starting = Стартування Сутностей
 replay-loading-failed = Помилка при завантаженні повторення:
                         {$reason}
-replay-loading-retry = Try load with more exception tolerance - MAY CAUSE BUGS!
-replay-loading-cancel = Cancel
+replay-loading-retry = Спробуйте завантажити з більшою толерантністю до винятків - МОЖУТЬ Спричинити ПОМИЛКИ!
+replay-loading-cancel = Скасувати
 
 # Main Menu
 replay-menu-subtext = Клієнт Повтору
@@ -43,4 +43,4 @@ cmd-replay-spectate-help = replay_spectate [необов'язкова сутні
 cmd-replay-spectate-desc = Приєднує або від'єднує локального гравця до заданого uid сутності.
 cmd-replay-spectate-hint = Необов'язковий EntityUid
 
-cmd-replay-toggleui-desc = Toggles the replay control UI.
+cmd-replay-toggleui-desc = Перемикає інтерфейс керування відтворенням.

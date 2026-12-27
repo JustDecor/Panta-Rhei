@@ -6,7 +6,7 @@ nuke-component-announcement-unarmed = Самознищення станції б
 nuke-component-announcement-send-codes = Увага! Запитані коди самознищення були надіслані до пультів зв'язку.
 nuke-component-doafter-warning = Ви починаєте возитися з дротами та набалдашниками, щоб знешкодити ядерну зброю... Це може зайняти деякий час.
 
-nuke-disk-component-microwave = The disk sparks and fizzles a bit, but seems mostly unharmed?
+nuke-disk-component-microwave = Диск трохи іскрить і шипить, але здається майже неушкодженим?
 
 # Nuke UI
 nuke-user-interface-title = Вибухівка Ядерного Розщеплення

@@ -1,5 +1,5 @@
 paperwork-header-security = {"["}color=#cb0000] ◥[bold]N[/bold]◣ [head=3][bold]СЛУЖБА БЕЗПЕКИ[/bold][/head][/color]
-paperwork-separator-security = {"["}color=#cb0000]‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾[/color]
+paperwork-separator-security = {"["}color=#334e6d]─────────────────────────────────────[/color]
 
 paperwork-security-arrest-report = 
     { paperwork-header-security }
@@ -108,7 +108,7 @@ paperwork-security-arrest-warrant =
 
     { paperwork-separator-security }
         {"["}head=3]Розділ C[/head]
-        {"["}color=gray][italic]Щоб ордер був дійсним, його має підписати прокурор, секретар суду або головний суддя. Якщо жоден із них недоступний або є пом'якшувальні обставини, ордер може підписати наглядач чи голова служби безпеки.[/color][/italic]
+        {"["}color=gray][italic]Щоб ордер був дійсним, його має підписати прокурор, секретар суду або головний суддя. Якщо жоден із них недоступний або є пом'якшувальні обставини, ордер може підписати наглядач чи голова служби безпеки.[/italic][/color]
 
         {"["}bold]ПІДПИС І ПЕЧАТКА ПРОКУРОРА:[/bold]
         {"["}bold]ПІДПИС І ПЕЧАТКА СЕКРЕТАРЯ СУДУ:[/bold]
@@ -202,7 +202,7 @@ paperwork-security-furlough-request =
     Ті, хто зловживає наданим дозволом, можуть бути оштрафовані до 5000 спесо згідно з довідником NT §16-8.7c[/color]
 
     { paperwork-separator-security }
-    {"["}color=red][italic]Підписуючи тут, ув'язнений погоджується дотримуватися умов, викладених у цій формі.[/color][/italic]
+    {"["}color=red][italic]Підписуючи тут, ув'язнений погоджується дотримуватися умов, викладених у цій формі.[/italic][/color]
     {"["}bold]Підпис затверджувача:[/bold]
     {"["}bold]Підпис ув'язненого:[/bold]
 
@@ -289,13 +289,13 @@ paperwork-security-visitation-request =
     Ця форма відповідає космічному праву NT.
     Ті, хто зловживає наданим дозволом, можуть бути оштрафовані до 5000 спесо згідно з довідником NT §16-8.7c[/color]
     { paperwork-separator-security }
-    {"["}color=red][italic]Підписуючи тут, відвідувач і ув'язнений погоджуються дотримуватися умов, викладених у цій формі.[/color][/italic]
+    {"["}color=red][italic]Підписуючи тут, відвідувач і ув'язнений погоджуються дотримуватися умов, викладених у цій формі.[/italic][/color]
     {"["}bold]Підпис відвідувача, що робить запит:[/bold]
     {"["}bold]Підпис ув'язненого:[/bold]
 
 paperwork-security-search-warrant =
     { paperwork-header-security }
-        {"["}mono] █ █ █▄█ ▄█▄ [/mono][/color][head=2]ОРДЕР НА ОБШУК[/head]
+        {"["}mono] █ █ █▄█ ▄█▄ [/mono][head=2]ОРДЕР НА ОБШУК[/head]
     { paperwork-separator-security }
     { paperwork-duplication-notice }
         {"["}head=3]Розділ A[/head]
@@ -318,7 +318,7 @@ paperwork-security-search-warrant =
         
     { paperwork-separator-security }
         {"["}head=3]Розділ C[/head]
-        {"["}color=gray][italic]Щоб цей ордер був дійсним, його має затвердити прокурор, секретар суду або головний суддя. Якщо нікого з них немає або є пом'якшувальні обставини, замість них може затвердити наглядач або голова служби безпеки.[/color][/italic]
+        {"["}color=gray][italic]Щоб цей ордер був дійсним, його має затвердити прокурор, секретар суду або головний суддя. Якщо нікого з них немає або є пом'якшувальні обставини, замість них може затвердити наглядач або голова служби безпеки.[/italic][/color]
         
         {"["}bold]ПІДПИС І ПЕЧАТКА ПРОКУРОРА:[/bold]
         {"["}bold]ПІДПИС І ПЕЧАТКА СЕКРЕТАРЯ СУДУ:[/bold]
@@ -332,7 +332,7 @@ paperwork-security-search-warrant =
     
 paperwork-security-departmental-search-warrant =
     { paperwork-header-security }
-        {"["}mono] █ █ █▄█ ▄█▄ [/mono][/color][head=2]ОРДЕР НА ОБШУК ВІДДІЛУ[/head]
+        {"["}mono] █ █ █▄█ ▄█▄ [/mono][head=2]ОРДЕР НА ОБШУК ВІДДІЛУ[/head]
     { paperwork-separator-security }
     { paperwork-duplication-notice }
         {"["}head=3]Розділ A[/head]
@@ -356,7 +356,7 @@ paperwork-security-departmental-search-warrant =
         
     { paperwork-separator-security }
         {"["}head=3]Розділ C[/head]
-        {"["}color=gray][italic]Щоб цей ордер був дійсним, його має затвердити головний суддя. Якщо головного судді немає, може затвердити секретар суду; за відсутності судового відділу або капітана ордер на обшук відділу може затвердити голова служби безпеки.[/color][/italic]
+        {"["}color=gray][italic]Щоб цей ордер був дійсним, його має затвердити головний суддя. Якщо головного судді немає, може затвердити секретар суду; за відсутності судового відділу або капітана ордер на обшук відділу може затвердити голова служби безпеки.[/italic][/color]
 
         {"["}bold]ПІДПИС І ПЕЧАТКА ГОЛОВНОГО СУДДІ:[/bold]
     
@@ -368,7 +368,7 @@ paperwork-security-departmental-search-warrant =
         
 paperwork-security-implant-search-warrant =
     { paperwork-header-security }
-        {"["}mono] █ █ █▄█ ▄█▄ [/mono][/color][head=2]ОРДЕР НА ОБШУК ІМПЛАНТІВ[/head]
+        {"["}mono] █ █ █▄█ ▄█▄ [/mono][head=2]ОРДЕР НА ОБШУК ІМПЛАНТІВ[/head]
     { paperwork-separator-security }
     { paperwork-duplication-notice }
         {"["}head=3]Розділ A[/head]
@@ -391,7 +391,7 @@ paperwork-security-implant-search-warrant =
         
     { paperwork-separator-security }
         {"["}head=3]Розділ C[/head]
-        {"["}color=gray][italic]Щоб цей ордер був дійсним, його мають затвердити головний лікар і голова служби безпеки. Якщо головного лікаря немає, замість нього може затвердити капітан; замість капітана або головного лікаря затвердити може будь-який медик. Якщо голова служби безпеки недоступний, замість нього може затвердити наглядач.[/color][/italic]
+        {"["}color=gray][italic]Щоб цей ордер був дійсним, його мають затвердити головний лікар і голова служби безпеки. Якщо головного лікаря немає, замість нього може затвердити капітан; замість капітана або головного лікаря затвердити може будь-який медик. Якщо голова служби безпеки недоступний, замість нього може затвердити наглядач.[/italic][/color]
         
         {"["}bold][color=OrangeRed]Цей ордер на обшук завжди потребує двох підписів, щоб бути дійсним.[/color][/bold]
         
@@ -406,7 +406,7 @@ paperwork-security-implant-search-warrant =
     
 paperwork-security-warden-appointment =
     { paperwork-header-security }
-        {"["}mono] █ █ █▄█ ▄█▄ [/mono][/color][head=2]ПРИЗНАЧЕННЯ В.О. НАГЛЯДАЧА[/head]
+        {"["}mono] █ █ █▄█ ▄█▄ [/mono][head=2]ПРИЗНАЧЕННЯ В.О. НАГЛЯДАЧА[/head]
     { paperwork-separator-security }
         {"["}head=3]Розділ A[/head]
         
@@ -424,7 +424,7 @@ paperwork-security-warden-appointment =
         
     { paperwork-separator-security }
         {"["}head=3]Розділ C[/head]
-        {"["}color=gray][italic]Щоб це призначення було дійсним, його має затвердити капітан або голова служби безпеки.[/color][/italic]
+        {"["}color=gray][italic]Щоб це призначення було дійсним, його має затвердити капітан або голова служби безпеки.[/italic][/color]
         
         {"["}bold]ПІДПИС І ПЕЧАТКА КАПІТАНА:[/bold]
         {"["}bold]ПІДПИС І ПЕЧАТКА ГОЛОВИ СЛУЖБИ БЕЗПЕКИ:[/bold]
@@ -432,7 +432,7 @@ paperwork-security-warden-appointment =
         
 paperwork-security-do-not-resuscitate =
     { paperwork-header-security }
-        {"["}mono] █ █ █▄█ ▄█▄ [/mono][/color][head=2]НАКАЗ ПРО НЕРЕАНІМАЦІЮ (СЛУЖБА БЕЗПЕКИ)[/head]
+        {"["}mono] █ █ █▄█ ▄█▄ [/mono][head=2]НАКАЗ ПРО НЕРЕАНІМАЦІЮ (СЛУЖБА БЕЗПЕКИ)[/head]
     { paperwork-separator-security }
         {"["}head=3]Розділ A[/head]
         
@@ -451,10 +451,10 @@ paperwork-security-do-not-resuscitate =
         
         {"["}bold]ПРИЧИНА НАКАЗУ:[/bold]
         
-        {"["}color=gray][italic]Накази про нереанімацію можуть видавати лише капітан або голова служби безпеки. Накази про нереанімацію має затвердити головний лікар. Екстрені накази про нереанімацію може видати наглядач (або, за його відсутності, санітар) під час надзвичайної ситуації; такі екстрені накази має переглянути голова служби безпеки або капітан за першої можливості.[/color][/italic]
+        {"["}color=gray][italic]Накази про нереанімацію можуть видавати лише капітан або голова служби безпеки. Накази про нереанімацію має затвердити головний лікар. Екстрені накази про нереанімацію може видати наглядач (або, за його відсутності, санітар) під час надзвичайної ситуації; такі екстрені накази має переглянути голова служби безпеки або капітан за першої можливості.[/italic][/color]
     { paperwork-separator-security }
         {"["}head=3]Розділ C[/head]
-        {"["}color=gray][italic]Щоб цей наказ був дійсним, його має затвердити голова служби безпеки або наглядач.[/color][/italic]
+        {"["}color=gray][italic]Щоб цей наказ був дійсним, його має затвердити голова служби безпеки або наглядач.[/italic][/color]
         
         {"["}bold]ПІДПИС І ПЕЧАТКА КАПІТАНА:[/bold]
         {"["}bold]ПІДПИС І ПЕЧАТКА ГОЛОВИ СЛУЖБИ БЕЗПЕКИ:[/bold]
@@ -466,7 +466,7 @@ paperwork-security-do-not-resuscitate =
         
 paperwork-security-interrogation-authorization =
     { paperwork-header-security }
-        {"["}mono] █ █ █▄█ ▄█▄ [/mono][/color][head=2]ДОЗВІЛ НА ДОПИТ[/head]
+        {"["}mono] █ █ █▄█ ▄█▄ [/mono][head=2]ДОЗВІЛ НА ДОПИТ[/head]
     { paperwork-separator-security }
         {"["}head=3]Розділ A[/head]
         
@@ -484,10 +484,10 @@ paperwork-security-interrogation-authorization =
         
         {"["}bold]ПРИСУТНІ ПРЕДСТАВНИКИ ЮСТИЦІЇ (НЕОБОВ'ЯЗКОВО):[/bold]
         
-        {"["}color=gray][italic]Під час допиту можуть бути присутні не більше трьох офіцерів служби безпеки. Допит не має тривати понад двадцять хвилин.[/color][/italic]
+        {"["}color=gray][italic]Під час допиту можуть бути присутні не більше трьох офіцерів служби безпеки. Допит не має тривати понад двадцять хвилин.[/italic][/color]
     { paperwork-separator-security }
         {"["}head=3]Розділ C[/head]
-        {"["}color=gray][italic]Щоб цей дозвіл був дійсним, його має затвердити голова служби безпеки або наглядач. Усі офіцери, що проводять допит, мають підписати цю форму.[/color][/italic]
+        {"["}color=gray][italic]Щоб цей дозвіл був дійсним, його має затвердити голова служби безпеки або наглядач. Усі офіцери, що проводять допит, мають підписати цю форму.[/italic][/color]
         
         {"["}bold]ПІДПИС І ПЕЧАТКА ГОЛОВИ СЛУЖБИ БЕЗПЕКИ:[/bold]
         {"["}bold]ПІДПИС І ПЕЧАТКА НАГЛЯДАЧА:[/bold]
@@ -495,7 +495,7 @@ paperwork-security-interrogation-authorization =
 
 security-paperwork-stasis-order =
     { paperwork-header-security }
-        {"["}mono] █ █ █▄█ ▄█▄ [/mono][/color][head=2]НАКАЗ ПРО СТАЗИС[/head]
+        {"["}mono] █ █ █▄█ ▄█▄ [/mono][head=2]НАКАЗ ПРО СТАЗИС[/head]
     { paperwork-separator-security }
         {"["}head=3]Розділ A[/head]
         
@@ -530,10 +530,10 @@ security-paperwork-stasis-order =
         \{"["} ] Капелан
         \{"["} ] Психолог
         
-        {"["}color=gray][italic]Додаткові вимоги до стазису дивіться у стандартних операційних процедурах служби безпеки.[/color][/italic]
+        {"["}color=gray][italic]Додаткові вимоги до стазису дивіться у стандартних операційних процедурах служби безпеки.[/italic][/color]
     { paperwork-separator-security }
         {"["}head=3]Розділ C[/head]
-        {"["}color=gray][italic]Щоб цей наказ був дійсним, його має затвердити капітан або головний суддя.[/color][/italic]
+        {"["}color=gray][italic]Щоб цей наказ був дійсним, його має затвердити капітан або головний суддя.[/italic][/color]
         
         {"["}bold]ПІДПИС І ПЕЧАТКА КАПІТАНА:[/bold]
         {"["}bold]ПІДПИС І ПЕЧАТКА ГОЛОВИ СЛУЖБИ БЕЗПЕКИ:[/bold]
@@ -544,7 +544,7 @@ security-paperwork-stasis-order =
         
 paperwork-security-visitation-form =
     { paperwork-header-security }
-        {"["}mono] █ █ █▄█ ▄█▄ [/mono][/color][head=2]ФОРМА ЗАПИТУ НА ВІДВІДУВАННЯ УВ'ЯЗНЕНОГО[/head]
+        {"["}mono] █ █ █▄█ ▄█▄ [/mono][head=2]ФОРМА ЗАПИТУ НА ВІДВІДУВАННЯ УВ'ЯЗНЕНОГО[/head]
     { paperwork-separator-security }
         {"["}head=3]Розділ A[/head]
         
@@ -560,7 +560,7 @@ paperwork-security-visitation-form =
         
         {"["}bold]ІМ'Я ВІДВІДУВАЧА:[/bold]
         
-        {"["}color=gray][italic]Заповнюючи цю форму, ви розумієте, що відвідати ув'язненого можна лише за його згодою. Надзвичайні ситуації можуть скоротити відвідування. Перед відвідуванням вас обшукають; зброю й інструменти, що не є контрабандою, повернуть після завершення відвідування.[/color][/italic]
+        {"["}color=gray][italic]Заповнюючи цю форму, ви розумієте, що відвідати ув'язненого можна лише за його згодою. Надзвичайні ситуації можуть скоротити відвідування. Перед відвідуванням вас обшукають; зброю й інструменти, що не є контрабандою, повернуть після завершення відвідування.[/italic][/color]
     { paperwork-separator-security }
         {"["}head=3]Розділ C[/head]
         

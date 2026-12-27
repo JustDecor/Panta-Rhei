@@ -108,3 +108,33 @@ pain-effect1 = Тупий біль пульсує по всьому тілу.
 pain-effect2 = Різкі напади болю змушують вас здригатися.
 pain-effect3 = Ви відчуваєте сильний, пульсуючий біль, який затьмарює ваші думки.
 pain-effect4 = Хвилі нестерпного болю заважають зосередитися на чомусь іншому.
+
+reagent-effect-medaddiction-9 = Все таке відчуття, ніби воно перекидається.
+
+reagent-effect-medaddiction-10 = Вам на мить стає погано.
+
+reagent-effect-medaddiction-11 = Вас накриває хвиля нудоти.
+
+reagent-effect-medaddiction-12 = Ви відчуваєте сухість у роті.
+
+reagent-effect-medaddiction-13 = Ваші очі пекуть.
+
+reagent-effect-medaddiction-14 = Не можна фокусуватися на чомусь далекому.
+
+reagent-effect-medaddiction-15 = Ви раптово відчуваєте бажання плакати.
+
+reagent-effect-medaddiction-16 = Ви раптово відчуваєте роздратування.
+
+reagent-effect-medaddiction-17 = У вас є сильне бажання вдарити щось.
+
+reagent-effect-medaddiction-18 = Все смішно - треба тільки сміятися!
+
+reagent-effect-medaddiction-19 = Світло занадто яскраве.
+
+reagent-effect-medaddiction-20 = Все, що ви чуєте, продовжує лунати у вашій голові.
+
+reagent-effect-medaddiction-21 = Все, чого ви торкаєтеся, має занадто багато текстури.
+
+reagent-effect-medaddiction-22 = Озноб мучить тіло.
+
+reagent-effect-medaddiction-23 = Ваша шкіра занадто гаряча.

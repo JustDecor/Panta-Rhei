@@ -5,7 +5,7 @@ cmd-announce-help = {$command} <message> [sender] [color] [sound] - Надісл
 cmd-announce-sender = Центральне командування
 
 # Completion hints
-cmd-announce-arg-message = <message>
+cmd-announce-arg-message = <повідомлення>
 cmd-announce-arg-sender = [sender]
 cmd-announce-arg-color = [color]
 cmd-announce-arg-sound = [sound]
