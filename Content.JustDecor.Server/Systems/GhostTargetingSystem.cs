@@ -2,7 +2,6 @@ using System;
 using System.Linq;
 using System.Collections.Generic;
 using Robust.Shared.Audio.Systems;
-using Content.Shared._Goobstation.Wizard.Projectiles;
 using Robust.Shared.Map;
 using Robust.Shared.Audio;
 using Robust.Shared.Utility;
@@ -25,8 +24,6 @@ using Content.Shared.Ghost;
 using Content.Shared.Emoting;
 using Content.Shared.Actions;
 using Content.Shared.Actions.Components;
-using Content.Shared._Shitmed.Body.Components;
-using Content.Shared._RMC14.GhostColor;
 using Content.Shared.Popups;
 using Content.Shared.Damage.Components;
 using Content.Shared.Mind;
@@ -45,10 +42,11 @@ using Content.Shared.Zombies;
 using Content.Server.Atmos.Components;
 using Content.Server.Speech.Components;
 using Content.Server.Actions;
-using Content.Server._EinsteinEngines.Language;
-using Content.Shared._EinsteinEngines.Language.Components;
-using Content.Goobstation.Shared.Religion;
-using Content.Goobstation.Common.CrematorImmune;
+using Content.Shared._Floof.Language.Components;
+using Content.Shared._Goobstation.Body.Components;
+using Content.Shared._Goobstation.Religion;
+using Content.Shared._Goobstation.CrematorImmune;
+using Content.JustDecor.Server.Components;
 using Content.JustDecor.Shared.Components;
 using Content.JustDecor.Shared;
 
@@ -135,14 +133,6 @@ namespace Content.JustDecor.Server.Systems
                 var visSys = entityManager.System<VisibilitySystem>();
                 visSys.AddLayer((effect, visComp), (int) Content.Shared.Eye.VisibilityFlags.TargetingGhost, false);
                 visSys.RefreshVisibility(effect, visibilityComponent: visComp);
-
-                if (entityManager.TryGetComponent<TrailComponent>(effect, out var trail))
-                {
-                    var transformSystem = entityManager.System<SharedTransformSystem>();
-                    trail.SpawnPosition = coords.ToMap(entityManager, transformSystem).Position;
-                    trail.RenderedEntity = uid;
-                    Dirty(effect, trail);
-                }
             }
 
             SpawnSwapEffect(oldPos);
@@ -582,7 +572,7 @@ namespace Content.JustDecor.Server.Systems
                 comp.SavedState = new GhostStateSnapshot();
 
             comp.SavedState.HadZombieImmune = EntityManager.HasComponent<ZombieImmuneComponent>(uid);
-            comp.SavedState.HadBreathingImmunity = EntityManager.HasComponent<BreathingImmunityComponent>(uid);
+            comp.SavedState.HadBreathingImmunity = EntityManager.HasComponent<SpecialBreathingImmunityComponent>(uid);
             comp.SavedState.HadPressureImmunity = EntityManager.HasComponent<PressureImmunityComponent>(uid);
             comp.SavedState.HadActiveListener = EntityManager.HasComponent<ActiveListenerComponent>(uid);
             comp.SavedState.HadWeakToHoly = EntityManager.HasComponent<WeakToHolyComponent>(uid);
@@ -622,7 +612,7 @@ namespace Content.JustDecor.Server.Systems
             if (!comp.SavedState.HadZombieImmune)
                 EntityManager.EnsureComponent<ZombieImmuneComponent>(uid);
             if (!comp.SavedState.HadBreathingImmunity)
-                EntityManager.EnsureComponent<BreathingImmunityComponent>(uid);
+                EntityManager.EnsureComponent<SpecialBreathingImmunityComponent>(uid);
             if (!comp.SavedState.HadPressureImmunity)
                 EntityManager.EnsureComponent<PressureImmunityComponent>(uid);
             if (!comp.SavedState.HadActiveListener)
@@ -778,8 +768,8 @@ namespace Content.JustDecor.Server.Systems
 
             if (!comp.SavedState.HadZombieImmune && EntityManager.HasComponent<ZombieImmuneComponent>(uid))
                 EntityManager.RemoveComponent<ZombieImmuneComponent>(uid);
-            if (!comp.SavedState.HadBreathingImmunity && EntityManager.HasComponent<BreathingImmunityComponent>(uid))
-                EntityManager.RemoveComponent<BreathingImmunityComponent>(uid);
+            if (!comp.SavedState.HadBreathingImmunity && EntityManager.HasComponent<SpecialBreathingImmunityComponent>(uid))
+                EntityManager.RemoveComponent<SpecialBreathingImmunityComponent>(uid);
             if (!comp.SavedState.HadPressureImmunity && EntityManager.HasComponent<PressureImmunityComponent>(uid))
                 EntityManager.RemoveComponent<PressureImmunityComponent>(uid);
             if (!comp.SavedState.HadActiveListener && EntityManager.HasComponent<ActiveListenerComponent>(uid))
