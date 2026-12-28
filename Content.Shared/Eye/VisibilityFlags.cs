@@ -14,5 +14,6 @@ namespace Content.Shared.Eye
         TelegnosticProjection = PsionicInvisibility | Normal, // DeltaV - Telegnostic Projection
         CosmicCultMonument = 1 << 4, // DeltaV - Cosmic Cult
         Admin = 1 << 10, // Reserved for admins in stealth mode and admin tools. (DV - our flags are all over the place)
+        TargetingGhost = 1 << 11, // JustDecor - для ghost targeting system
     }
 }
