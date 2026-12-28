@@ -1,9 +1,9 @@
-using Content.Shared.Damage.Components; // Pirate: upstream damage namespace migration.
-using Content.Shared.Damage.Systems; // Pirate: upstream damage namespace migration.
-using Content.Shared.FixedPoint;
 using Content.JustDecor.Shared.Witch.Components;
 using Content.Shared.Damage;
+using Content.Shared.Damage.Components;
 using Content.Shared.Damage.Prototypes;
+using Content.Shared.Damage.Systems;
+using Content.Shared.FixedPoint;
 using Content.Shared.Mobs.Components;
 using Content.Shared.Physics;
 using Content.Shared.StatusEffectNew.Components;
@@ -15,12 +15,21 @@ namespace Content.JustDecor.Server.Witch.Systems;
 
 public sealed class WitchSubstitutionSystem : EntitySystem
 {
+    private const string FallbackDamageType = "Blunt";
+
     [Dependency] private readonly DamageableSystem _damageable = default!;
     [Dependency] private readonly EntityLookupSystem _lookup = default!;
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly IPrototypeManager _prototype = default!;
     [Dependency] private readonly IRobustRandom _random = default!;
     [Dependency] private readonly SharedTransformSystem _transform = default!;
+
+    public override void Initialize()
+    {
+        base.Initialize();
+
+        SubscribeLocalEvent<WitchSubstitutionStatusEffectComponent, ComponentStartup>(OnStartup);
+    }
 
     public override void Update(float frameTime)
     {
@@ -37,20 +46,11 @@ public sealed class WitchSubstitutionSystem : EntitySystem
         }
     }
 
-    public override void Initialize()
-    {
-        base.Initialize();
-
-        SubscribeLocalEvent<WitchSubstitutionStatusEffectComponent, ComponentStartup>(OnStartup);
-    }
-
     private void OnStartup(Entity<WitchSubstitutionStatusEffectComponent> ent, ref ComponentStartup args)
     {
         if (!TryComp<StatusEffectComponent>(ent.Owner, out var status)
             || status.AppliedTo is not { } target)
-        {
             return;
-        }
 
         ent.Comp.NextAttempt = _timing.CurTime + TimeSpan.FromSeconds(ent.Comp.Interval);
         TrySubstitute(target, ent.Comp);
@@ -58,7 +58,7 @@ public sealed class WitchSubstitutionSystem : EntitySystem
 
     private void TrySubstitute(EntityUid target, WitchSubstitutionStatusEffectComponent comp)
     {
-        if (!TryComp<MobStateComponent>(target, out _) || !TryComp<DamageableComponent>(target, out _))
+        if (!HasComp<MobStateComponent>(target) || !HasComp<DamageableComponent>(target))
             return;
 
         var candidates = new List<EntityUid>();
@@ -66,10 +66,10 @@ public sealed class WitchSubstitutionSystem : EntitySystem
 
         foreach (var entity in _lookup.GetEntitiesInRange(target, comp.Range, LookupFlags.Dynamic | LookupFlags.Sundries))
         {
-            if (entity == target || !TryComp<MobStateComponent>(entity, out _) || !TryComp<DamageableComponent>(entity, out _))
-                continue;
-
-            if (Transform(entity).MapID != targetXform.MapID)
+            if (entity == target
+                || !HasComp<MobStateComponent>(entity)
+                || !HasComp<DamageableComponent>(entity)
+                || Transform(entity).MapID != targetXform.MapID)
                 continue;
 
             candidates.Add(entity);
@@ -80,7 +80,9 @@ public sealed class WitchSubstitutionSystem : EntitySystem
             if (comp.FallbackDamage <= 0)
                 return;
 
-            var damage = new DamageSpecifier(_prototype.Index<DamageTypePrototype>("Blunt"), FixedPoint2.New(comp.FallbackDamage));
+            var damage = new DamageSpecifier(
+                _prototype.Index<DamageTypePrototype>(FallbackDamageType),
+                FixedPoint2.New(comp.FallbackDamage));
             _damageable.TryChangeDamage(target, damage, true, origin: target);
             return;
         }

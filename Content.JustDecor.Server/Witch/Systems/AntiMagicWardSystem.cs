@@ -1,10 +1,8 @@
-using Content.JustDecor.Shared.Witch;
 using Content.JustDecor.Shared.Witch.Components;
 using Content.Shared.Damage;
 using Content.Shared.Damage.Components;
 using Content.Shared.Damage.Systems;
 using Content.Shared.Magic.Components;
-using Content.Shared.StatusEffectNew;
 using Content.Shared.Weapons.Ranged.Components;
 using Content.Shared.Weapons.Reflect;
 using Robust.Shared.Prototypes;
@@ -13,9 +11,9 @@ namespace Content.JustDecor.Server.Witch.Systems;
 
 public sealed class AntiMagicWardSystem : EntitySystem
 {
-    [Dependency] private readonly IPrototypeManager _prototype = default!;
-
     private const float MagicAttackDamageMultiplier = 0.6f;
+
+    [Dependency] private readonly IPrototypeManager _prototype = default!;
 
     public override void Initialize()
     {
@@ -23,7 +21,6 @@ public sealed class AntiMagicWardSystem : EntitySystem
 
         SubscribeLocalEvent<AntiMagicWardComponent, ComponentInit>(OnInit);
         SubscribeLocalEvent<AntiMagicWardComponent, ComponentShutdown>(OnShutdown);
-        SubscribeLocalEvent<AntiMagicWardComponent, BeforeStatusEffectAddedEvent>(OnBeforeStatusEffectAdded);
         SubscribeLocalEvent<AntiMagicWardComponent, DamageModifyEvent>(OnDamageModify);
     }
 
@@ -47,36 +44,28 @@ public sealed class AntiMagicWardSystem : EntitySystem
             RemComp<DamageProtectionBuffComponent>(ent.Owner);
     }
 
-    private void OnBeforeStatusEffectAdded(Entity<AntiMagicWardComponent> ent, ref BeforeStatusEffectAddedEvent args)
-    {
-        // Witch effect blocking (custom effect IDs not ported to this version)
-    }
-
     private void OnDamageModify(Entity<AntiMagicWardComponent> ent, ref DamageModifyEvent args)
     {
-        if (HasHolyDamage(args.Damage))
-            return;
-
-        if (!IsMagicOrigin(args.Origin))
+        if (HasHolyDamage(args.Damage) || !IsMagicOrigin(args.Origin))
             return;
 
         args.Damage *= MagicAttackDamageMultiplier;
     }
 
-    private bool HasHolyDamage(DamageSpecifier damage)
+    private static bool HasHolyDamage(DamageSpecifier damage)
     {
         return damage.DamageDict.TryGetValue("Holy", out var holy) && holy > 0;
     }
 
     private bool IsMagicOrigin(EntityUid? origin)
     {
-        if (origin == null || !Exists(origin.Value))
+        if (origin is not { } originUid || !Exists(originUid))
             return false;
 
-        if (TryComp<ReflectiveComponent>(origin.Value, out var reflective) &&
-            (reflective.Reflective & ReflectType.Energy) != 0)
+        if (TryComp<ReflectiveComponent>(originUid, out var reflective)
+            && (reflective.Reflective & ReflectType.Energy) != 0)
             return true;
 
-        return HasComp<MagicComponent>(origin.Value);
+        return HasComp<MagicComponent>(originUid);
     }
 }
