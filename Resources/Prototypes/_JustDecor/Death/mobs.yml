@@ -4,9 +4,6 @@
   parent: MobSkeletonPerson
   suffix: JustDecor, Death
   components:
-    - type: HumanoidAppearance
-      species: Skeleton
-      skinColor: "#000000"
     - type: Damageable
       damageContainer: Biological
       damageModifierSet: Skeleton
@@ -68,8 +65,6 @@
     - type: BypassInteractionChecks
     - type: SupermatterImmune
     - type: MovementIgnoreGravity
-    - type: AutoImplant
-      implants: [ ShiftImplant, BlinkImplant, FreedomImplant, ScramImplant, StopTimeImplant, NutrimentPumpImplant, SpaceProofImplant, StypticStimulatorImplant ]
     - type: Respirator
       damage:
         types:

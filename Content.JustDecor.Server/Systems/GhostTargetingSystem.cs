@@ -106,8 +106,8 @@ namespace Content.JustDecor.Server.Systems
             var oldPos = xform.Coordinates;
             var newPos = oldPos.Offset(direction * distance);
 
-            var effectProto = "SwapSpellEffect";
-            var soundProto = new SoundPathSpecifier("/Audio/_Goobstation/Wizard/swap.ogg");
+            var effectProto = "EffectVoidBlink";
+            var soundProto = new SoundPathSpecifier("/Audio/Magic/blink.ogg");
             var audioSys = entityManager.System<SharedAudioSystem>();
 
             EntityUid? soundTarget = null;
