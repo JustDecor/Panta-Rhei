@@ -1,9 +1,8 @@
-using Content.Shared.Damage.Components; // Pirate: upstream damage namespace migration.
-using Content.Shared.Damage.Systems; // Pirate: upstream damage namespace migration.
-using System.Linq;
-using Content.Shared.FixedPoint;
 using Content.JustDecor.Shared.Alchemy.Components;
 using Content.Shared.Damage;
+using Content.Shared.Damage.Components;
+using Content.Shared.Damage.Systems;
+using Content.Shared.FixedPoint;
 using Content.Shared.Inventory;
 using Robust.Shared.Containers;
 using Robust.Shared.Random;
@@ -11,7 +10,9 @@ using Robust.Shared.Timing;
 
 namespace Content.JustDecor.Server.Alchemy.Systems;
 
-// Slowly ruins worn gear and spills bag contents first.
+/// <summary>
+/// Slowly ruins worn gear and spills bag contents before destroying it.
+/// </summary>
 public sealed class AlchemistSoulCopperasSystem : EntitySystem
 {
     private const SlotFlags CorrodedSlots =
@@ -37,6 +38,13 @@ public sealed class AlchemistSoulCopperasSystem : EntitySystem
 
     private readonly Dictionary<EntityUid, CorrosionState> _corrosion = [];
 
+    public override void Initialize()
+    {
+        base.Initialize();
+
+        SubscribeLocalEvent<EntityTerminatingEvent>(OnTerminating);
+    }
+
     public override void Update(float frameTime)
     {
         base.Update(frameTime);
@@ -53,21 +61,24 @@ public sealed class AlchemistSoulCopperasSystem : EntitySystem
             var enumerator = _inventory.GetSlotEnumerator((uid, inventory), CorrodedSlots);
             while (enumerator.NextItem(out var item))
             {
-                if (Deleted(item) || Terminating(item))
-                    continue;
-
-                candidates.Add(item);
+                if (!TerminatingOrDeleted(item))
+                    candidates.Add(item);
             }
 
             if (candidates.Count == 0)
                 continue;
 
             var target = _random.Pick(candidates);
-            if (TryComp<DamageableComponent>(target, out _))
+            if (HasComp<DamageableComponent>(target))
             {
-                var damage = new DamageSpecifier();
-                damage.DamageDict["Caustic"] = FixedPoint2.New(comp.DamagePerTick);
-                damage.DamageDict["Heat"] = FixedPoint2.New(comp.DamagePerTick * 0.5f);
+                var damage = new DamageSpecifier
+                {
+                    DamageDict =
+                    {
+                        ["Caustic"] = FixedPoint2.New(comp.DamagePerTick),
+                        ["Heat"] = FixedPoint2.New(comp.DamagePerTick * 0.5f),
+                    },
+                };
                 _damageable.TryChangeDamage(target, damage, true, origin: uid);
                 continue;
             }
@@ -78,39 +89,27 @@ public sealed class AlchemistSoulCopperasSystem : EntitySystem
                 continue;
             }
 
-            if (_corrosion.TryGetValue(target, out var corrosion) &&
-                (corrosion.EquippedOwner != equippedOwner || corrosion.SlotName != equippedSlot))
+            if (_corrosion.TryGetValue(target, out var corrosion)
+                && (corrosion.EquippedOwner != equippedOwner || corrosion.SlotName != equippedSlot))
             {
-                _corrosion.Remove(target);
                 corrosion = default;
             }
 
             corrosion = new CorrosionState(corrosion.Amount + comp.DamagePerTick, equippedOwner, equippedSlot);
             _corrosion[target] = corrosion;
-            if (corrosion.Amount < comp.CorrodeThreshold)
-                continue;
 
-            _corrosion.Remove(target);
-            SpillContainedItems(target);
-            QueueDel(target);
-        }
-
-        foreach (var item in _corrosion.Keys.ToArray())
-        {
-            if (!Exists(item) || Deleted(item) || Terminating(item))
+            if (corrosion.Amount >= comp.CorrodeThreshold)
             {
-                _corrosion.Remove(item);
-                continue;
-            }
-
-            if (!_corrosion.TryGetValue(item, out var corrosion)
-                || !TryGetTrackedEquipLocation(item, out var equippedOwner, out var equippedSlot)
-                || corrosion.EquippedOwner != equippedOwner
-                || corrosion.SlotName != equippedSlot)
-            {
-                _corrosion.Remove(item);
+                _corrosion.Remove(target);
+                SpillContainedItems(target);
+                QueueDel(target);
             }
         }
+    }
+
+    private void OnTerminating(ref EntityTerminatingEvent args)
+    {
+        _corrosion.Remove(args.Entity);
     }
 
     private void SpillContainedItems(EntityUid uid)
@@ -118,7 +117,6 @@ public sealed class AlchemistSoulCopperasSystem : EntitySystem
         if (!TryComp<ContainerManagerComponent>(uid, out var containerManager))
             return;
 
-        // Spill contents before the container disappears.
         var coordinates = Transform(uid).Coordinates;
         foreach (var container in _container.GetAllContainers(uid, containerManager))
         {
@@ -133,10 +131,8 @@ public sealed class AlchemistSoulCopperasSystem : EntitySystem
 
         if (!_container.TryGetContainingContainer(item, out var container)
             || !_inventory.TryGetSlot(container.Owner, container.ID, out var slot)
-            || (slot.SlotFlags & CorrodedSlots) != slot.SlotFlags)
-        {
+            || (slot.SlotFlags & CorrodedSlots) == 0)
             return false;
-        }
 
         owner = container.Owner;
         slotName = slot.Name;

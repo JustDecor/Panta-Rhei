@@ -1,4 +1,4 @@
-﻿using Content.JustDecor.Shared.Alchemy.Components;
+using Content.JustDecor.Shared.Alchemy.Components;
 using Content.Shared.Stunnable;
 
 namespace Content.JustDecor.Server.Alchemy.Systems;
@@ -19,7 +19,13 @@ public sealed class AlchemistMagnusElixirSystem : EntitySystem
         if (TerminatingOrDeleted(ent.Owner))
             return;
 
-        _stun.TryKnockdown(ent.Owner, TimeSpan.FromSeconds(ent.Comp.CollapseKnockdownSeconds), true, false, true, true);
+        _stun.TryKnockdown(
+            ent.Owner,
+            TimeSpan.FromSeconds(ent.Comp.CollapseKnockdownSeconds),
+            refresh: true,
+            autoStand: false,
+            drop: true,
+            force: true);
         _stun.TryAddParalyzeDuration(ent.Owner, TimeSpan.FromSeconds(ent.Comp.CollapseParalyzeSeconds));
     }
 }

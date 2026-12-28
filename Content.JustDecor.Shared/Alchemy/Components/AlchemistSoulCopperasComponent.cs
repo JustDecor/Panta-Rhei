@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using Robust.Shared.GameStates;
 
 namespace Content.JustDecor.Shared.Alchemy.Components;
@@ -15,6 +15,5 @@ public sealed partial class AlchemistSoulCopperasComponent : Component
     [DataField, AutoNetworkedField]
     public float Interval = 2f;
 
-    [DataField, AutoNetworkedField]
     public TimeSpan NextUpdate;
 }

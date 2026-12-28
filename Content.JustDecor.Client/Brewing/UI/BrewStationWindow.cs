@@ -6,8 +6,6 @@ using Content.Shared.Chemistry.Reagent;
 using Robust.Client.UserInterface.Controls;
 using Robust.Client.UserInterface.CustomControls;
 using Robust.Shared.Prototypes;
-using Robust.Shared.Localization;
-using Robust.Shared.IoC;
 using static Robust.Client.UserInterface.Controls.BoxContainer;
 
 namespace Content.JustDecor.Client.Brewing.UI;
@@ -16,12 +14,12 @@ public sealed class BrewStationWindow : DefaultWindow
 {
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
 
-    private readonly RichTextLabel VoiceHintLabel;
-    private readonly Button StartButton;
-    private readonly SpriteView ContainerSprite;
-    private readonly Label ContainerNameLabel;
-    private readonly Label VolumeLabel;
-    private readonly BoxContainer ReagentList;
+    private readonly RichTextLabel _voiceHintLabel;
+    private readonly Button _startButton;
+    private readonly SpriteView _containerSprite;
+    private readonly Label _containerNameLabel;
+    private readonly Label _volumeLabel;
+    private readonly BoxContainer _reagentList;
 
     public event Action? StartPressed;
 
@@ -37,71 +35,81 @@ public sealed class BrewStationWindow : DefaultWindow
             SeparationOverride = 6,
         };
 
-        VoiceHintLabel = new RichTextLabel();
-        StartButton = new Button();
-        StartButton.OnPressed += _ => StartPressed?.Invoke();
+        _voiceHintLabel = new RichTextLabel();
+        _startButton = new Button();
+        _startButton.OnPressed += _ => StartPressed?.Invoke();
 
-        ContainerSprite = new SpriteView
+        _containerSprite = new SpriteView
         {
             SetSize = new Vector2(96, 96),
             Scale = new Vector2(3, 3),
         };
 
-        ContainerNameLabel = new Label();
-        VolumeLabel = new Label();
-        ReagentList = new BoxContainer
+        _containerNameLabel = new Label();
+        _volumeLabel = new Label();
+        _reagentList = new BoxContainer
         {
             Orientation = LayoutOrientation.Vertical,
             SeparationOverride = 2,
         };
 
-        root.AddChild(VoiceHintLabel);
-        root.AddChild(StartButton);
-        root.AddChild(ContainerSprite);
-        root.AddChild(ContainerNameLabel);
-        root.AddChild(VolumeLabel);
+        root.AddChild(_voiceHintLabel);
+        root.AddChild(_startButton);
+        root.AddChild(_containerSprite);
+        root.AddChild(_containerNameLabel);
+        root.AddChild(_volumeLabel);
+
         var reagentScroll = new ScrollContainer
         {
             VerticalExpand = true,
         };
-        reagentScroll.AddChild(ReagentList);
+        reagentScroll.AddChild(_reagentList);
 
         var reagentPanel = new PanelContainer();
         reagentPanel.AddChild(reagentScroll);
         root.AddChild(reagentPanel);
 
         Contents.AddChild(root);
-        UpdateState(new BrewStationBoundUserInterfaceState(Loc.GetString("brew-station-ui-title"), string.Empty, null, null, null, null, null, false));
+        UpdateState(new BrewStationBoundUserInterfaceState(
+            Loc.GetString("brew-station-ui-title"),
+            string.Empty,
+            null,
+            null,
+            null,
+            null,
+            null,
+            false));
     }
 
     public void UpdateState(BrewStationBoundUserInterfaceState state)
     {
         Title = state.Title;
-        VoiceHintLabel.SetMessage(Loc.GetString("brew-station-ui-voice", ("commands", state.VoiceHint)));
-        StartButton.Text = state.Mixing
+        _voiceHintLabel.SetMessage(Loc.GetString("brew-station-ui-voice", ("commands", state.VoiceHint)));
+        _startButton.Text = state.Mixing
             ? Loc.GetString("brew-station-ui-mixing")
             : Loc.GetString("brew-station-ui-start");
-        StartButton.Disabled = state.Mixing;
+        _startButton.Disabled = state.Mixing;
 
         if (state.Container is { } container)
         {
-            ContainerSprite.SetEntity(container);
-            ContainerSprite.Visible = true;
+            _containerSprite.SetEntity(container);
+            _containerSprite.Visible = true;
         }
         else
         {
-            ContainerSprite.SetEntity(null);
-            ContainerSprite.Visible = false;
+            _containerSprite.SetEntity(null);
+            _containerSprite.Visible = false;
         }
-        ContainerNameLabel.Text = state.ContainerName ?? Loc.GetString("brew-station-ui-empty");
-        VolumeLabel.Text = state.Volume != null && state.MaxVolume != null
+
+        _containerNameLabel.Text = state.ContainerName ?? Loc.GetString("brew-station-ui-empty");
+        _volumeLabel.Text = state.Volume != null && state.MaxVolume != null
             ? Loc.GetString("brew-station-ui-volume", ("current", state.Volume), ("max", state.MaxVolume))
             : string.Empty;
 
-        ReagentList.RemoveAllChildren();
-        if (state.Reagents == null || state.Reagents.Count == 0)
+        _reagentList.RemoveAllChildren();
+        if (state.Reagents is not { Count: > 0 })
         {
-            ReagentList.AddChild(new Label { Text = Loc.GetString("brew-station-ui-no-reagents") });
+            _reagentList.AddChild(new Label { Text = Loc.GetString("brew-station-ui-no-reagents") });
             return;
         }
 
@@ -111,7 +119,7 @@ public sealed class BrewStationWindow : DefaultWindow
             if (_prototypeManager.TryIndex<ReagentPrototype>(reagent.Prototype, out var proto))
                 reagentName = proto.LocalizedName;
 
-            ReagentList.AddChild(new Label
+            _reagentList.AddChild(new Label
             {
                 Text = Loc.GetString("brew-station-ui-reagent", ("reagent", reagentName), ("amount", quantity)),
             });

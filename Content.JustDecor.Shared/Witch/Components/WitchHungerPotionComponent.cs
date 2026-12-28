@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using Robust.Shared.GameStates;
 
 namespace Content.JustDecor.Shared.Witch.Components;
@@ -21,6 +21,5 @@ public sealed partial class WitchHungerPotionComponent : Component
     [DataField, AutoNetworkedField]
     public float StasiziumPerVictim = 3f;
 
-    [DataField, AutoNetworkedField]
     public TimeSpan NextUpdate;
 }

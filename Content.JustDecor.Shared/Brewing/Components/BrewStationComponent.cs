@@ -1,7 +1,5 @@
-using System.Collections.Generic;
 using Content.Shared.Chat;
 using Content.Shared.Speech.Components;
-using Robust.Shared.GameStates;
 
 namespace Content.JustDecor.Shared.Brewing.Components;
 
@@ -9,12 +7,14 @@ namespace Content.JustDecor.Shared.Brewing.Components;
 public sealed partial class BrewStationComponent : Component
 {
     [DataField(required: true)]
-    public List<string> VoiceCommands = new();
+    public List<string> VoiceCommands = [];
 
     [DataField]
     public float ListenRange = SharedChatSystem.VoiceRange;
 
-    // Shown in the UI so players know what to say near the station.
+    /// <summary>
+    /// Shown in the UI so players know what to say near the station.
+    /// </summary>
     [DataField]
     public string VoiceHint = string.Empty;
 

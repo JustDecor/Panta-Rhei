@@ -45,7 +45,6 @@
     - type: GhostTakeoverAvailable
     - type: Loadout
       prototypes: [SkeletonDeathGear]
-    - type: GhostTargeting
     - type: ActionGrant
       actions:
       - ActionToggleLighting
@@ -83,9 +82,7 @@
       visMask:
         - Normal
         - Ghost
-        - TargetingGhost
         - CosmicCultMonument # DeltaV - Cosmic Cult
-        - Abductor # Shitmed - Starlight Abductors
 
 - type: typingIndicator
   id: death

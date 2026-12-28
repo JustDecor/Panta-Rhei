@@ -12,21 +12,22 @@ public sealed class MissionRuleSystem : GameRuleSystem<MissionRuleComponent>
     [Dependency] private readonly GameTicker _ticker = default!;
     [Dependency] private readonly IRobustRandom _random = default!;
 
+    public override void Initialize()
+    {
+        base.Initialize();
+
+        SubscribeLocalEvent<MissionSpawnerComponent, MapInitEvent>(OnSpawnerMapInit);
+    }
+
     protected override void Started(EntityUid uid, MissionRuleComponent component, GameRuleComponent gameRule, GameRuleStartedEvent args)
     {
         base.Started(uid, component, gameRule, args);
         SpawnForRule(args.RuleId);
     }
 
-    public override void Initialize()
-    {
-        base.Initialize();
-        SubscribeLocalEvent<MissionSpawnerComponent, MapInitEvent>(OnSpawnerMapInit);
-    }
-
     private void OnSpawnerMapInit(EntityUid uid, MissionSpawnerComponent component, MapInitEvent args)
     {
-        TrySpawn(uid, component);
+        TrySpawnForMapInit(uid, component);
     }
 
     private void SpawnForRule(string ruleId)
@@ -34,38 +35,35 @@ public sealed class MissionRuleSystem : GameRuleSystem<MissionRuleComponent>
         var query = EntityQueryEnumerator<MissionSpawnerComponent>();
         while (query.MoveNext(out var uid, out var spawner))
         {
-            if (spawner.Spawned)
+            if (spawner.Spawned || !spawner.GameRules.Contains(ruleId))
                 continue;
 
-            if (!spawner.GameRules.Contains(ruleId))
-                continue;
-
-            Spawn(uid, spawner);
+            SpawnMission(uid, spawner);
         }
     }
 
-    private void TrySpawn(EntityUid uid, MissionSpawnerComponent component)
+    private void TrySpawnForMapInit(EntityUid uid, MissionSpawnerComponent component)
     {
         if (component.Spawned)
             return;
 
         if (component.GameRules.Count == 0)
         {
-            Spawn(uid, component);
+            SpawnMission(uid, component);
             return;
         }
 
         foreach (var rule in component.GameRules)
         {
-            if (!_ticker.IsGameRuleActive(rule))
-                continue;
-
-            Spawn(uid, component);
-            return;
+            if (_ticker.IsGameRuleActive(rule))
+            {
+                SpawnMission(uid, component);
+                return;
+            }
         }
     }
 
-    private void Spawn(EntityUid uid, MissionSpawnerComponent component)
+    private void SpawnMission(EntityUid uid, MissionSpawnerComponent component)
     {
         if (component.Chance != 1.0f && !_random.Prob(component.Chance))
             return;
@@ -77,19 +75,14 @@ public sealed class MissionRuleSystem : GameRuleSystem<MissionRuleComponent>
         }
 
         var coords = Transform(uid).Coordinates;
-
         if (component.SpawnAll)
         {
             foreach (var proto in component.Prototypes)
-            {
-                var offsetCoords = coords.Offset(RandomOffset(component.Offset));
-                Spawn(proto, offsetCoords);
-            }
+                Spawn(proto, coords.Offset(RandomOffset(component.Offset)));
         }
         else
         {
-            var offsetCoords = coords.Offset(RandomOffset(component.Offset));
-            Spawn(_random.Pick(component.Prototypes), offsetCoords);
+            Spawn(_random.Pick(component.Prototypes), coords.Offset(RandomOffset(component.Offset)));
         }
 
         component.Spawned = true;
@@ -103,8 +96,8 @@ public sealed class MissionRuleSystem : GameRuleSystem<MissionRuleComponent>
         if (offset <= 0f)
             return Vector2.Zero;
 
-        var x = _random.NextFloat(-offset, offset);
-        var y = _random.NextFloat(-offset, offset);
-        return new Vector2(x, y);
+        return new Vector2(
+            _random.NextFloat(-offset, offset),
+            _random.NextFloat(-offset, offset));
     }
 }

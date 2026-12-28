@@ -19,6 +19,7 @@ public sealed class FultonOnTriggerSystem : EntitySystem
     public override void Initialize()
     {
         base.Initialize();
+
         SubscribeLocalEvent<FultonOnTriggerComponent, MobStateChangedEvent>(OnMobStateChanged);
         SubscribeLocalEvent<FultonOnTriggerComponent, MapInitEvent>(OnMapInit);
         SubscribeLocalEvent<FultonOnTriggerComponent, ExaminedEvent>(OnExamined);
@@ -27,12 +28,9 @@ public sealed class FultonOnTriggerSystem : EntitySystem
 
     private void OnAfterInteract(EntityUid uid, FultonOnTriggerComponent component, AfterInteractEvent args)
     {
-        if (args.Target == null || args.Handled || !args.CanReach)
+        if (args.Target is not { } target || args.Handled || !args.CanReach)
             return;
 
-        var target = args.Target.Value;
-
-        // Try to link to a beacon
         if (HasComp<FultonBeaconComponent>(target))
         {
             component.Beacon = target;
@@ -45,7 +43,7 @@ public sealed class FultonOnTriggerSystem : EntitySystem
         if (!HasComp<MobStateComponent>(target))
             return;
 
-        if (component.Beacon == null || Deleted(component.Beacon))
+        if (!TryGetBeacon(component.Beacon, out _))
         {
             _popup.PopupEntity(Loc.GetString("fulton-on-trigger-no-beacon"), target, args.User);
             return;
@@ -69,15 +67,10 @@ public sealed class FultonOnTriggerSystem : EntitySystem
         _popup.PopupEntity(Loc.GetString("fulton-on-trigger-applied"), target, args.User);
         TryActivateCurrentState(target, newComp);
 
-        // Handle stack consumption
         if (TryComp<StackComponent>(uid, out var stack))
-        {
             _stack.TryUse((uid, stack), 1);
-        }
         else
-        {
             QueueDel(uid);
-        }
 
         args.Handled = true;
     }
@@ -103,10 +96,7 @@ public sealed class FultonOnTriggerSystem : EntitySystem
 
     private void TryActivateCurrentState(EntityUid uid, FultonOnTriggerComponent component)
     {
-        if (!component.Enabled)
-            return;
-
-        if (!TryComp<MobStateComponent>(uid, out var mobState))
+        if (!component.Enabled || !TryComp<MobStateComponent>(uid, out var mobState))
             return;
 
         TryActivate(uid, component, mobState.CurrentState);
@@ -114,25 +104,18 @@ public sealed class FultonOnTriggerSystem : EntitySystem
 
     private void TryActivate(EntityUid uid, FultonOnTriggerComponent component, MobState newState)
     {
-        if (!component.Enabled || newState != component.TargetState)
-            return;
-
-        if (HasComp<FultonedComponent>(uid))
+        if (!component.Enabled || newState != component.TargetState || HasComp<FultonedComponent>(uid))
             return;
 
         var beacon = component.Beacon;
-
-        // If no beacon on our component, check if there's a FultonComponent we can borrow from
         if (beacon == null && TryComp<FultonComponent>(uid, out var fulton))
-        {
             beacon = fulton.Beacon;
-        }
 
-        if (beacon == null || Deleted(beacon))
+        if (!TryGetBeacon(beacon, out var beaconUid))
             return;
 
         var fultoned = AddComp<FultonedComponent>(uid);
-        fultoned.Beacon = beacon;
+        fultoned.Beacon = beaconUid;
         fultoned.FultonDuration = component.FultonDuration;
         fultoned.NextFulton = _timing.CurTime + component.FultonDuration;
         fultoned.Removeable = component.Removable;
@@ -141,8 +124,18 @@ public sealed class FultonOnTriggerSystem : EntitySystem
 
         _popup.PopupEntity(Loc.GetString("fulton-on-trigger-popup"), uid, uid);
 
-        // Remove the trigger component after use (one-shot)
+        // One-shot: remove the trigger component after use.
         RemComp<FultonOnTriggerComponent>(uid);
+    }
+
+    private bool TryGetBeacon(EntityUid? beacon, out EntityUid beaconUid)
+    {
+        beaconUid = EntityUid.Invalid;
+        if (beacon is not { } uid || TerminatingOrDeleted(uid))
+            return false;
+
+        beaconUid = uid;
+        return true;
     }
 
     private string GetMobStateDisplay(MobState state)

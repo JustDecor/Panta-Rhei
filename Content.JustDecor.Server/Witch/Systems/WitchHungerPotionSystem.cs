@@ -1,9 +1,7 @@
-using Content.JustDecor.Shared.Witch.Components;
-using Content.Shared.FixedPoint;
 using System.Linq;
+using Content.JustDecor.Shared.Witch.Components;
 using Content.Server.NPC.Components;
 using Content.Server.NPC.Systems;
-using Robust.Shared.GameObjects;
 using Content.Shared.Body.Components;
 using Content.Shared.Body.Systems;
 using Content.Shared.Chemistry.Components;
@@ -11,10 +9,10 @@ using Content.Shared.Chemistry.EntitySystems;
 using Content.Shared.Devour;
 using Content.Shared.Devour.Components;
 using Content.Shared.DoAfter;
+using Content.Shared.FixedPoint;
+using Content.Shared.Gibbing;
 using Content.Shared.Mobs;
 using Content.Shared.Mobs.Components;
-using Content.Shared.Body.Events;
-using Content.Shared.Gibbing;
 using Content.Shared.Nutrition.Components;
 using Content.Shared.Nutrition.EntitySystems;
 using Content.Shared.Popups;
@@ -67,17 +65,14 @@ public sealed class WitchHungerPotionSystem : EntitySystem
             var sawFood = false;
             foreach (var nearby in _lookup.GetEntitiesInRange(uid, comp.Radius, LookupFlags.Dynamic))
             {
-                if (nearby != uid &&
-                    TryComp<MobStateComponent>(nearby, out var state) &&
-                    state.CurrentState == MobState.Alive)
-                {
-                    sawFood = true;
-                }
-
-                if (nearby == uid || !TryComp<NPCRetaliationComponent>(nearby, out var retaliation))
+                if (nearby == uid)
                     continue;
 
-                _retaliation.TryRetaliate(new Entity<NPCRetaliationComponent>(nearby, retaliation), uid);
+                if (TryComp<NPCRetaliationComponent>(nearby, out var retaliation))
+                    _retaliation.TryRetaliate(new Entity<NPCRetaliationComponent>(nearby, retaliation), uid);
+
+                if (TryComp<MobStateComponent>(nearby, out var state) && state.CurrentState == MobState.Alive)
+                    sawFood = true;
             }
 
             if (sawFood)
@@ -105,20 +100,18 @@ public sealed class WitchHungerPotionSystem : EntitySystem
 
     private void OnMobStateChanged(Entity<WitchHungerPotionComponent> ent, ref MobStateChangedEvent args)
     {
-        if (args.NewMobState is not (MobState.Critical or MobState.Dead))
-            return;
-
-        RegurgitateVictims(ent.Owner, true);
+        if (args.NewMobState is MobState.Critical or MobState.Dead)
+            RegurgitateVictims(ent.Owner);
     }
 
     private void OnBeingGibbed(Entity<WitchHungerPotionComponent> ent, ref BeingGibbedEvent args)
     {
-        RegurgitateVictims(ent.Owner, true);
+        RegurgitateVictims(ent.Owner);
     }
 
     private void OnShutdown(Entity<WitchHungerPotionComponent> ent, ref ComponentShutdown args)
     {
-        RegurgitateVictims(ent.Owner, true);
+        RegurgitateVictims(ent.Owner);
     }
 
     private void OnDevourDoAfter(Entity<WitchHungerPotionComponent> ent, ref DevourDoAfterEvent args)
@@ -135,18 +128,13 @@ public sealed class WitchHungerPotionSystem : EntitySystem
         _bloodstream.TryAddToBloodstream((ent.Owner, bloodstream), boost);
     }
 
-    private void RegurgitateVictims(EntityUid uid, bool showPopup = false)
+    private void RegurgitateVictims(EntityUid uid)
     {
         if (!TryComp<DevourerComponent>(uid, out var devourer)
             || devourer.Stomach.ContainedEntities.Count == 0)
             return;
 
-        foreach (var victim in devourer.Stomach.ContainedEntities.ToArray())
-        {
-        }
-
         _container.EmptyContainer(devourer.Stomach, force: true, destination: Transform(uid).Coordinates);
-        if (showPopup)
-            _popup.PopupEntity(Loc.GetString("witch-hunger-potion-popup-regurgitate"), uid, uid, PopupType.LargeCaution);
+        _popup.PopupEntity(Loc.GetString("witch-hunger-potion-popup-regurgitate"), uid, uid, PopupType.LargeCaution);
     }
 }

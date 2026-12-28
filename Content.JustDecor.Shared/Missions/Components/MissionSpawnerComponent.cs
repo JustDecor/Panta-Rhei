@@ -7,28 +7,28 @@ public sealed partial class MissionSpawnerComponent : Component
 {
     [ViewVariables(VVAccess.ReadWrite)]
     [DataField]
-    public List<EntProtoId> Prototypes { get; set; } = new();
+    public List<EntProtoId> Prototypes { get; set; } = [];
 
     [ViewVariables(VVAccess.ReadWrite)]
     [DataField]
-    public List<EntProtoId> GameRules { get; set; } = new();
+    public List<EntProtoId> GameRules { get; set; } = [];
 
     [ViewVariables(VVAccess.ReadWrite)]
     [DataField]
-    public float Chance { get; set; } = 1.0f;
+    public float Chance { get; set; } = 1f;
 
     [ViewVariables(VVAccess.ReadWrite)]
     [DataField]
-    public bool SpawnAll { get; set; } = false;
+    public bool SpawnAll { get; set; }
 
     [ViewVariables(VVAccess.ReadWrite)]
     [DataField]
-    public float Offset { get; set; } = 0f;
+    public float Offset { get; set; }
 
     [ViewVariables(VVAccess.ReadWrite)]
     [DataField]
-    public bool DeleteAfterSpawn { get; set; } = false;
+    public bool DeleteAfterSpawn { get; set; }
 
     [DataField]
-    public bool Spawned = false;
+    public bool Spawned;
 }

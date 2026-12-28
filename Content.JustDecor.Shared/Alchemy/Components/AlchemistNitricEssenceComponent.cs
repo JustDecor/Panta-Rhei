@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using Robust.Shared.GameStates;
 using Robust.Shared.Prototypes;
 
@@ -25,6 +25,5 @@ public sealed partial class AlchemistNitricEssenceComponent : Component
     [DataField, AutoNetworkedField]
     public float SlowdownSeconds = 2f;
 
-    [DataField, AutoNetworkedField]
     public TimeSpan NextUpdate;
 }

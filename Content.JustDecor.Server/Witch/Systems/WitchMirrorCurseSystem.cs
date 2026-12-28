@@ -12,6 +12,8 @@ namespace Content.JustDecor.Server.Witch.Systems;
 
 public sealed class WitchMirrorCurseSystem : EntitySystem
 {
+    private static readonly TimeSpan RetargetDelay = TimeSpan.FromSeconds(0.4);
+
     [Dependency] private readonly EntityLookupSystem _lookup = default!;
     [Dependency] private readonly SharedEyeSystem _eye = default!;
     [Dependency] private readonly SharedInteractionSystem _interaction = default!;
@@ -19,11 +21,7 @@ public sealed class WitchMirrorCurseSystem : EntitySystem
     [Dependency] private readonly MobStateSystem _mobState = default!;
     [Dependency] private readonly IRobustRandom _random = default!;
 
-    private static readonly TimeSpan RetargetDelay = TimeSpan.FromSeconds(0.4);
-
-    private readonly Dictionary<EntityUid, EntityUid?> _previousTargets = new();
-    private readonly Dictionary<EntityUid, EntityUid> _currentTargets = new();
-    private readonly Dictionary<EntityUid, TimeSpan> _nextRetarget = new();
+    private readonly Dictionary<EntityUid, CurseState> _states = [];
 
     public override void Initialize()
     {
@@ -35,13 +33,22 @@ public sealed class WitchMirrorCurseSystem : EntitySystem
 
     private void OnStartup(Entity<WitchMirrorCurseComponent> ent, ref ComponentStartup args)
     {
-        if (!TryComp<ActorComponent>(ent.Owner, out _)
+        if (!HasComp<ActorComponent>(ent.Owner)
             || !TryComp<EyeComponent>(ent.Owner, out var eye))
             return;
 
-        _previousTargets[ent.Owner] = eye.Target;
-        _nextRetarget[ent.Owner] = TimeSpan.Zero;
-        TryUpdateTarget(ent, eye);
+        var state = new CurseState { PreviousTarget = eye.Target };
+        _states[ent.Owner] = state;
+        TryUpdateTarget(ent, eye, state);
+    }
+
+    private void OnShutdown(Entity<WitchMirrorCurseComponent> ent, ref ComponentShutdown args)
+    {
+        if (!_states.Remove(ent.Owner, out var state))
+            return;
+
+        if (TryComp<EyeComponent>(ent.Owner, out var eye))
+            _eye.SetTarget(ent.Owner, state.PreviousTarget, eye);
     }
 
     public override void Update(float frameTime)
@@ -51,32 +58,21 @@ public sealed class WitchMirrorCurseSystem : EntitySystem
         var query = EntityQueryEnumerator<WitchMirrorCurseComponent, EyeComponent>();
         while (query.MoveNext(out var uid, out var comp, out var eye))
         {
-            if (!TryComp<ActorComponent>(uid, out _))
+            if (!_states.TryGetValue(uid, out var state) || _timing.CurTime < state.NextRetarget)
                 continue;
 
-            if (_nextRetarget.TryGetValue(uid, out var next) && _timing.CurTime < next)
+            if (!HasComp<ActorComponent>(uid))
                 continue;
 
-            TryUpdateTarget((uid, comp), eye);
+            TryUpdateTarget((uid, comp), eye, state);
         }
     }
 
-    private void OnShutdown(Entity<WitchMirrorCurseComponent> ent, ref ComponentShutdown args)
+    private void TryUpdateTarget(Entity<WitchMirrorCurseComponent> ent, EyeComponent eye, CurseState state)
     {
-        _previousTargets.TryGetValue(ent.Owner, out var previous);
-        _previousTargets.Remove(ent.Owner);
-        _currentTargets.Remove(ent.Owner);
-        _nextRetarget.Remove(ent.Owner);
+        state.NextRetarget = _timing.CurTime + RetargetDelay;
 
-        if (TryComp<EyeComponent>(ent.Owner, out var eye))
-            _eye.SetTarget(ent.Owner, previous, eye);
-    }
-
-    private void TryUpdateTarget(Entity<WitchMirrorCurseComponent> ent, EyeComponent eye)
-    {
-        _nextRetarget[ent.Owner] = _timing.CurTime + RetargetDelay;
-
-        if (_currentTargets.TryGetValue(ent.Owner, out var current) && IsValidTarget(ent, current))
+        if (state.CurrentTarget is { } current && IsValidTarget(ent, current))
         {
             var currentView = GetViewTarget(current);
             if (eye.Target != currentView)
@@ -87,13 +83,14 @@ public sealed class WitchMirrorCurseSystem : EntitySystem
 
         if (!TryFindTarget(ent, out var target))
         {
-            _currentTargets.Remove(ent.Owner);
-            _previousTargets.TryGetValue(ent.Owner, out var previous);
-            _eye.SetTarget(ent.Owner, previous, eye);
+            state.CurrentTarget = null;
+            if (eye.Target != state.PreviousTarget)
+                _eye.SetTarget(ent.Owner, state.PreviousTarget, eye);
+
             return;
         }
 
-        _currentTargets[ent.Owner] = target;
+        state.CurrentTarget = target;
         _eye.SetTarget(ent.Owner, GetViewTarget(target), eye);
     }
 
@@ -102,10 +99,8 @@ public sealed class WitchMirrorCurseSystem : EntitySystem
         var candidates = new List<EntityUid>();
         foreach (var candidate in _lookup.GetEntitiesInRange(ent, ent.Comp.Range, LookupFlags.Dynamic))
         {
-            if (!IsValidTarget(ent, candidate))
-                continue;
-
-            candidates.Add(candidate);
+            if (IsValidTarget(ent, candidate))
+                candidates.Add(candidate);
         }
 
         if (candidates.Count > 0)
@@ -120,16 +115,10 @@ public sealed class WitchMirrorCurseSystem : EntitySystem
 
     private bool IsValidTarget(Entity<WitchMirrorCurseComponent> ent, EntityUid candidate)
     {
-        if (candidate == ent.Owner || !TryComp<MobStateComponent>(candidate, out _))
-            return false;
-
-        if (!_mobState.IsAlive(candidate))
-            return false;
-
-        if (!_interaction.InRangeUnobstructed(candidate, ent.Owner, ent.Comp.Range))
-            return false;
-
-        return true;
+        return candidate != ent.Owner
+            && HasComp<MobStateComponent>(candidate)
+            && _mobState.IsAlive(candidate)
+            && _interaction.InRangeUnobstructed(candidate, ent.Owner, ent.Comp.Range);
     }
 
     private EntityUid GetViewTarget(EntityUid candidate)
@@ -139,4 +128,10 @@ public sealed class WitchMirrorCurseSystem : EntitySystem
             : candidate;
     }
 
+    private sealed class CurseState
+    {
+        public EntityUid? PreviousTarget;
+        public EntityUid? CurrentTarget;
+        public TimeSpan NextRetarget;
+    }
 }
