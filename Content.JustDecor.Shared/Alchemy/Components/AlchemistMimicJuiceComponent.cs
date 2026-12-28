@@ -9,20 +9,16 @@ public sealed partial class AlchemistMimicJuiceComponent : Component
     public EntProtoId ProjectorPrototype = "PirateMimicJuiceProjector";
 
     [DataField]
-    public EntProtoId DisguisePrototype = "ChameleonDisguise";
-
-    [DataField]
     public float SearchRadius = 6f;
 
     [DataField]
-    public List<EntProtoId> FallbackPrototypes = new()
-    {
+    public List<EntProtoId> FallbackPrototypes =
+    [
         "Crowbar",
         "Wrench",
         "Screwdriver",
         "Wirecutter",
-    };
+    ];
 
     public EntityUid? ProjectorEntity;
-    public EntityUid? DisguiseEntity;
 }

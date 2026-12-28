@@ -41,7 +41,10 @@ public sealed class BrewStationBoundUI : BoundUserInterface
     protected override void Dispose(bool disposing)
     {
         base.Dispose(disposing);
-        _window?.Close();
+        if (!disposing)
+            return;
+
+        _window?.Orphan();
         _window = null;
     }
 }
