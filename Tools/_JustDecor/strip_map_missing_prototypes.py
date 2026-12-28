@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """
-Генерує stripped версію мапи _JustDecor/Missions.yml, видаляючи усі entity
+Генерує stripped версію мапи _JustDecor/Missions_old.yml, видаляючи усі entity
 з прототипами, яких немає в поточному репозиторії (Resources/Prototypes).
+Результат записується в _JustDecor/Missions.yml.
 
 Використання:
     python3 Tools/_JustDecor/strip_map_missing_prototypes.py
@@ -14,8 +15,8 @@ import re
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[2]  # Tools/_JustDecor -> repo root
-MAP_PATH = REPO_ROOT / "Resources" / "Maps" / "_JustDecor" / "Missions.yml"
-OUT_PATH = REPO_ROOT / "Resources" / "Maps" / "_JustDecor" / "Missions_strip.yml"
+MAP_PATH = REPO_ROOT / "Resources" / "Maps" / "_JustDecor" / "Missions_old.yml"
+OUT_PATH = REPO_ROOT / "Resources" / "Maps" / "_JustDecor" / "Missions.yml"
 PROTOTYPES_GLOB = REPO_ROOT / "Resources" / "Prototypes" / "**" / "*.yml"
 
 
