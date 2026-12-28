@@ -206,7 +206,7 @@
 
 - type: entity
   suffix: JustDecor, Death
-  parent: ClothingShoesBootsMagEmergencyResponseTeam
+  parent: ClothingShoesBootsMagERT
   id: ClothingShoesBootsMagDeath
   name: "Черевики"
   description: "Звук цих черевиків, це останнє, що ти почуєш..."

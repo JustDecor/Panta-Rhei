@@ -1,7 +1,7 @@
 - type: entity
   id: MobDeathSkeleton
   name: Кістлява смерть
-  parent: BaseMobSkeletonPerson
+  parent: MobSkeletonPerson
   suffix: JustDecor, Death
   components:
     - type: HumanoidAppearance
