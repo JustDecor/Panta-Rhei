@@ -115,17 +115,17 @@
     interfaces:
       enum.StorageUiKey.Key:
         type: StorageBoundUserInterface
-  - type: StorageFill
-    contents:
-      - id: AmnestizineHypospray
-      - id: BoxAmnestizineCartridge
+  # - type: StorageFill
+  #   contents:
+  #     # - id: AmnestizineHypospray
+  #     # - id: BoxAmnestizineCartridge
   - type: Sprite
     sprite: _Goobstation/Clothing/Armor/covert_armor.rsi
   - type: Clothing
     sprite: _Goobstation/Clothing/Armor/covert_armor.rsi
   # - type: ModifyDelayedKnockdown
-#     delayDelta: 3
-#     knockdownTimeDelta: -3
+  #     delayDelta: 3
+  #     knockdownTimeDelta: -3
   - type: StaminaResistance
     damageCoefficient: 0.5
   # - type: StripMenuInvisible # No peeking!
@@ -150,7 +150,7 @@
           tags:
           - Write
         insertOnInteract: false
-        startingItem: PenFuture
+        startingItem: Pen
 
 - type: entity
   suffix: JustDecor, Death
@@ -166,15 +166,15 @@
     sprite: _JustDecor/Clothing/Death/cloakequiped.rsi
   - type: ContainerContainer
     containers:
-      toggleable-clothing: !type:Container { }
+      toggleable-clothing: !type:ContainerSlot {}
       storagebase: !type:Container
         ents: [ ]
   - type: ToggleableClothing
-    requiredSlot: neck
+    clothingPrototype: ClothingHeadHatDeath
+    slot: head
+    requiredSlot: NECK
     blockUnequipWhenAttached: false
     replaceCurrentClothing: true
-    clothingPrototypes:
-      head: ClothingHeadHatDeath
 
 - type: entity
   parent: ClothingHeadBase
