@@ -8,10 +8,11 @@ namespace Content.JustDecor.Server.Alchemy.Systems;
 
 public sealed class AlchemistCatalystSystem : EntitySystem
 {
+    private static readonly EntProtoId CatalystEffect = "StatusEffectAlchemistCatalyst";
+
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly StatusEffectsSystem _statusEffects = default!;
 
-    private const string CatalystEffect = "StatusEffectAlchemistCatalyst";
     private readonly HashSet<EntityUid> _boosting = [];
     private readonly Dictionary<EntityUid, EntProtoId> _pendingEffects = [];
 
@@ -40,7 +41,7 @@ public sealed class AlchemistCatalystSystem : EntitySystem
     private void OnEndTimeUpdated(Entity<StatusEffectComponent> ent, ref StatusEffectEndTimeUpdatedEvent args)
     {
         if (!HasComp<AlchemistCatalystComponent>(args.Target)
-            || args.EndTime is null
+            || args.EndTime is not { } endTime
             || !_boosting.Add(ent.Owner))
             return;
 
@@ -52,7 +53,7 @@ public sealed class AlchemistCatalystSystem : EntitySystem
             if (_pendingEffects.TryGetValue(args.Target, out var pending) && pending != effectProto.ID)
                 return;
 
-            var remaining = args.EndTime.Value - _timing.CurTime;
+            var remaining = endTime - _timing.CurTime;
             if (remaining <= TimeSpan.Zero)
                 return;
 

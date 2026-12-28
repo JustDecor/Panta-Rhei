@@ -1,7 +1,6 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
-using Content.Shared.FixedPoint;
 using Content.JustDecor.Shared.Brewing;
 using Content.JustDecor.Shared.Brewing.Components;
 using Content.Server.Chemistry.EntitySystems;
@@ -9,6 +8,7 @@ using Content.Shared.Chemistry.Components;
 using Content.Shared.Chemistry.EntitySystems;
 using Content.Shared.Chemistry.Reagent;
 using Content.Shared.Containers.ItemSlots;
+using Content.Shared.FixedPoint;
 using Content.Shared.Interaction;
 using Content.Shared.Popups;
 using Content.Shared.Speech;
@@ -16,7 +16,6 @@ using Content.Shared.Speech.Components;
 using Content.Shared.UserInterface;
 using Robust.Server.GameObjects;
 using Robust.Shared.Containers;
-using Robust.Shared.GameObjects;
 
 namespace Content.JustDecor.Server.Brewing.Systems;
 
@@ -30,6 +29,8 @@ public sealed class BrewStationSystem : EntitySystem
 
     public override void Initialize()
     {
+        base.Initialize();
+
         SubscribeLocalEvent<BrewStationComponent, ComponentInit>(OnInit);
         SubscribeLocalEvent<BrewStationComponent, InteractHandEvent>(OnInteractHand);
         SubscribeLocalEvent<BrewStationComponent, ListenEvent>(OnListen);
@@ -57,9 +58,9 @@ public sealed class BrewStationSystem : EntitySystem
 
     private void OnInit(Entity<BrewStationComponent> ent, ref ComponentInit args)
     {
-        var listener = EnsureComp<ActiveListenerComponent>(ent);
+        var listener = EnsureComp<ActiveListenerComponent>(ent.Owner);
         listener.Range = ent.Comp.ListenRange;
-        ent.Comp.LastMixingState = TryComp<SolutionContainerMixerComponent>(ent, out var mixer) && mixer.Mixing;
+        ent.Comp.LastMixingState = TryComp<SolutionContainerMixerComponent>(ent.Owner, out var mixer) && mixer.Mixing;
     }
 
     private void OnInteractHand(Entity<BrewStationComponent> ent, ref InteractHandEvent args)
@@ -74,38 +75,30 @@ public sealed class BrewStationSystem : EntitySystem
     private void OnListen(Entity<BrewStationComponent> ent, ref ListenEvent args)
     {
         var message = args.Message.Trim();
-        if (string.IsNullOrWhiteSpace(message))
+        if (string.IsNullOrWhiteSpace(message)
+            || !ent.Comp.VoiceCommands.Any(cmd => message.Contains(cmd, StringComparison.OrdinalIgnoreCase)))
             return;
 
-        if (!ent.Comp.VoiceCommands.Any(cmd => message.Contains(cmd, StringComparison.OrdinalIgnoreCase)))
-            return;
-
-        if (!TryComp<SolutionContainerMixerComponent>(ent, out var mixer))
-            return;
-
-        if (!Transform(ent).Anchored)
-        {
-            _popup.PopupEntity(Loc.GetString("brew-station-popup-needs-anchor"), ent, args.Source, PopupType.MediumCaution);
-            return;
-        }
-
-        _mixers.TryStartMix((ent.Owner, mixer), args.Source);
-        ent.Comp.LastMixingState = mixer.Mixing;
-        UpdateUiState(ent);
+        TryStartMix(ent, args.Source);
     }
 
     private void OnStartMixMessage(Entity<BrewStationComponent> ent, ref BrewStationStartMixMessage args)
     {
-        if (!TryComp<SolutionContainerMixerComponent>(ent, out var mixer))
+        TryStartMix(ent, args.Actor);
+    }
+
+    private void TryStartMix(Entity<BrewStationComponent> ent, EntityUid user)
+    {
+        if (!TryComp<SolutionContainerMixerComponent>(ent.Owner, out var mixer))
             return;
 
-        if (!Transform(ent).Anchored)
+        if (!Transform(ent.Owner).Anchored)
         {
-            _popup.PopupEntity(Loc.GetString("brew-station-popup-needs-anchor"), ent, args.Actor, PopupType.MediumCaution);
+            _popup.PopupEntity(Loc.GetString("brew-station-popup-needs-anchor"), ent.Owner, user, PopupType.MediumCaution);
             return;
         }
 
-        _mixers.TryStartMix((ent.Owner, mixer), args.Actor);
+        _mixers.TryStartMix((ent.Owner, mixer), user);
         ent.Comp.LastMixingState = mixer.Mixing;
         UpdateUiState(ent);
     }
@@ -122,14 +115,15 @@ public sealed class BrewStationSystem : EntitySystem
         FixedPoint2? volume = null;
         FixedPoint2? maxVolume = null;
         List<ReagentQuantity>? reagents = null;
-        var mixing = TryComp<SolutionContainerMixerComponent>(ent, out var mixer) && mixer.Mixing;
+        var mixing = TryComp<SolutionContainerMixerComponent>(ent.Owner, out var mixer) && mixer.Mixing;
 
         if (mixer != null)
         {
             var inserted = _itemSlots.GetItemOrNull(ent.Owner, mixer.ContainerId);
-            if (inserted != null && _solutions.TryGetFitsInDispenser(inserted.Value, out var soln, out var solution))
+            if (inserted is { } item
+                && _solutions.TryGetFitsInDispenser(item, out _, out var solution))
             {
-                containerNet = GetNetEntity(inserted.Value);
+                containerNet = GetNetEntity(item);
                 containerName = solution.Name;
                 volume = solution.Volume;
                 maxVolume = solution.MaxVolume;
