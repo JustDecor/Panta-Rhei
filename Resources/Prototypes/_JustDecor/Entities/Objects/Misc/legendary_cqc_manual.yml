@@ -12,7 +12,7 @@
     size: Small
   - type: StaticPrice
     price: 3000
-  - type: GrantLegendaryCQC
+  # - type: GrantLegendaryCQC
   - type: GuideHelp
     guides:
     - LegendaryCQC

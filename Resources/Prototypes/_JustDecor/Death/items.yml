@@ -41,8 +41,8 @@
     slots:
     - back
     - suitstorage
-  - type: BoneSaw
-    speed: 0.35
+  # - type: BoneSaw
+  #   speed: 0.35
   - type: SurgeryTool
     startSound:
       path: /Audio/_Shitmed/Medical/Surgery/saw.ogg
@@ -82,7 +82,7 @@
       types:
         Slash: 12
         Holy: 12
-  - type: Boomerang
+  # - type: Boomerang
   - type: Execution
 
 - type: entity
@@ -123,12 +123,12 @@
     sprite: _Goobstation/Clothing/Armor/covert_armor.rsi
   - type: Clothing
     sprite: _Goobstation/Clothing/Armor/covert_armor.rsi
-  - type: ModifyDelayedKnockdown
-    delayDelta: 3
-    knockdownTimeDelta: -3
+  # - type: ModifyDelayedKnockdown
+#     delayDelta: 3
+#     knockdownTimeDelta: -3
   - type: StaminaResistance
     damageCoefficient: 0.5
-  - type: StripMenuInvisible # No peeking!
+  # - type: StripMenuInvisible # No peeking!
   - type: ExplosionResistance
     damageCoefficient: 0.2
 
@@ -260,5 +260,5 @@
       BSCrystal: 50
   - type: StaticPrice
     price: 1850
-  - type: HideContrabandContent
-  - type: StripMenuInvisible
+  # - type: HideContrabandContent
+  # - type: StripMenuInvisible
