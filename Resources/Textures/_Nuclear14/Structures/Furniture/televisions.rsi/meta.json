@@ -13,6 +13,22 @@
     {
       "name": "wood_tv",
       "directions": 4
+    },
+    {
+      "name": "small_tv",
+      "directions": 4
+    },
+    {
+      "name": "small_tv1",
+      "directions": 4
+    },
+    {
+      "name": "tiny_tv",
+      "directions": 4
+    },
+    {
+      "name": "tiny_tv1",
+      "directions": 4
     }
   ]
 }

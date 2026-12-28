@@ -1,7 +1,7 @@
-department-Cargo-description = Complete bounties, earn Spessos, and order useful supplies for the crew.
+department-Cargo-description = Виконуйте нагороди, заробляйте Spessos і замовляйте корисні припаси для екіпажу.
 department-Civilian-description = Виконуйте невеликі корисні завдання, щоб підтримувати здоровий глузд і добре обслуговування станції.
 department-Command-description = Керуйте екіпажем та підтримуйте його ефективну роботу.
-department-CentralCommand-description = Manage the crew and keep them working efficiently.
+department-CentralCommand-description = Керуйте командою та забезпечуйте її ефективну роботу.
 department-Engineering-description = Підтримуйте живлення та працездатність станції.
 department-Medical-description = Підтримуйте здоров'я екіпажу.
 department-Security-description = Підтримуйте мир на станції.

@@ -28,7 +28,7 @@ cmd-panicbunker_min_account_age-help = Використання: panicbunker_min
 panicbunker-command-min-account-age-is = Мінімальний вік акаунта для панік-бункера: {$minutes} хв.
 panicbunker-command-min-account-age-set = Мінімальний вік акаунта для панік-бункера встановлено на {$minutes} хв.
 
-cmd-panicbunker_min_overall_minutes-desc = Gets or sets the minimum overall playtime in minutes that an account must have to be allowed to connect with the panic bunker enabled.
-cmd-panicbunker_min_overall_minutes-help = Usage: panicbunker_min_overall_minutes <minutes>
-panicbunker-command-min-overall-minutes-is = The minimum overall playtime for the panic bunker is {$minutes} minutes.
-panicbunker-command-min-overall-minutes-set = Set the minimum overall playtime for the panic bunker to {$minutes} minutes.
+cmd-panicbunker_min_overall_minutes-desc = Отримує або встановлює мінімальний загальний час відтворення в хвилинах, який повинен мати обліковий запис для підключення з увімкненим бункером паніки.
+cmd-panicbunker_min_overall_minutes-help = Використання: panicbunker_min_overall_minutes <minutes>
+panicbunker-command-min-overall-minutes-is = Мінімальний загальний час гри для бункера паніки становить {$minutes} хвилин.
+panicbunker-command-min-overall-minutes-set = Встановіть мінімальний загальний час гри для бункера паніки на {$minutes} хвилин.

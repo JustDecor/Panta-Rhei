@@ -1,1 +1,1 @@
-station-event-greytide-virus-start-announcement = Gr3y.T1d3 virus detected in the station's secure locking encryption subroutines. Severity level of { $severity }. Recommend station AI involvement.
+station-event-greytide-virus-start-announcement = У підпрограмах шифрування замків станції виявлено вірус Gr3y.T1d3. Рівень небезпеки { $severity }. Рекомендовано залучити ШІ станції.

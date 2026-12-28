@@ -1,8 +1,8 @@
-﻿cd-allergies-editor-allergies = Allergies
-cd-allergies-editor-search = Search
-cd-allergies-editor-intensity = Intensity
+cd-allergies-editor-allergies = Алергії
+cd-allergies-editor-search = Пошук
+cd-allergies-editor-intensity = Інтенсивність
 
-cd-allergies-editor-intensity-mild = Mild
-cd-allergies-editor-intensity-moderate = Moderate
-cd-allergies-editor-intensity-severe = Severe
-cd-allergies-editor-intensity-extreme = Extreme
+cd-allergies-editor-intensity-mild = Легка
+cd-allergies-editor-intensity-moderate = Помірна
+cd-allergies-editor-intensity-severe = Тяжка
+cd-allergies-editor-intensity-extreme = Екстремальна

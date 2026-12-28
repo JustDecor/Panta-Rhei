@@ -1,2 +1,2 @@
-﻿ent-PrinterDoc = document printer
-    .desc = Bureaucratic perfection. Stores a database of all Nanotrasen documents, and lets you print them as long as you have paper.
+ent-PrinterDoc = принтер документів
+    .desc = Бюрократична досконалість. Зберігає базу всіх документів NanoTrasen і дозволяє друкувати їх, поки є папір.

@@ -9,9 +9,9 @@ pneumatic-cannon-component-fire-no-gas = { CAPITALIZE(THE($cannon)) } клаца
 ## Shown when changing power.
 
 pneumatic-cannon-component-change-power = { $power ->
-    [High] You set the limiter to maximum power. It feels a little too powerful...
-    [Medium] You set the limiter to medium power.
-    *[Low] You set the limiter to low power.
+    [High] Ви встановлюєте обмежувач на максимальну потужність. Це відчувається занадто сильно...
+    [Medium] Ви встановили обмежувач на середню потужність.
+    *[Low] Ви встановили обмежувач на низьку потужність.
 }
 
 ## Shown when being stunned by having the power too high.

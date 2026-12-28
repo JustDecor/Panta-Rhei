@@ -1,6 +1,6 @@
-handheld-grinder-cannot-juice = You cannot juice {THE($item)}!
-handheld-grinder-cannot-grind = You cannot grind {THE($item)}!
+handheld-grinder-cannot-juice = Ви не можете видавити сік із {THE($item)}!
+handheld-grinder-cannot-grind = Ви не можете подрібнити {THE($item)}!
 
-handheld-grinder-default = You finished processing {THE($item)}.
-handheld-grinder-juiced = You finished juicing {THE($item)}.
-handheld-grinder-grinded = You finished grinding {THE($item)}.
+handheld-grinder-default = Ви завершили обробку {THE($item)}.
+handheld-grinder-juiced = Ви завершили видушування соку з {THE($item)}.
+handheld-grinder-grinded = Ви завершили подрібнення {THE($item)}.

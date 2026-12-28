@@ -5,7 +5,7 @@ autodoc-item-organ = Орган
 autodoc-item-part = Частина тіла
 autodoc-program-step-store-item = зберегти предмет
 autodoc-program-step-set-label = встановити мітку: '{$label}'
-autodoc-program-step-wait = чекати {$length} секунд
+autodoc-program-step-wait = чекати {$length} с
 
 autodoc-program-completed = ПРОГРАМУ ЗАВЕРШЕНО
 autodoc-error = ПОМИЛКА: {$error}
@@ -27,15 +27,15 @@ autodoc-program-title = НАЗВА ПРОГРАМИ
 autodoc-program-title-placeholder = Програма {$number}
 autodoc-abort-program = СКАСУВАТИ ПРОГРАМУ
 
-autodoc-view-program-title = VIEW PROGRAM ПЕРЕГЛЯД
-autodoc-safety-enabled = SAFETY ON БЕЗПЕКА УВІМК.
-autodoc-safety-disabled = SAFETY OFF БЕЗПЕКА ВИМК.
-autodoc-remove-program = REMOVE PROGRAM ВИДАЛИТИ ПРОГРАМУ
-autodoc-add-step = ADD STEP ДОДАТИ ДІЮ
-autodoc-remove-step = REMOVE STEP ВИДАЛИТИ ДІЮ
-autodoc-start-program = START PROGRAM ЗАПУСТИТИ ПРОГРАМУ
-autodoc-import-program = IMPORT PROGRAM ІМПОРТ ПРОГРАМИ
-autodoc-export-program = EXPORT PROGRAM ЕКСПОРТ ПРОГРАМИ
+autodoc-view-program-title = ПЕРЕГЛЯД ПРОГРАМИ
+autodoc-safety-enabled = БЕЗПЕКА УВІМК.
+autodoc-safety-disabled = БЕЗПЕКА ВИМК.
+autodoc-remove-program = ВИДАЛИТИ ПРОГРАМУ
+autodoc-add-step = ДОДАТИ КРОК
+autodoc-remove-step = ВИДАЛИТИ КРОК
+autodoc-start-program = ЗАПУСТИТИ ПРОГРАМУ
+autodoc-import-program = ІМПОРТ ПРОГРАМИ
+autodoc-export-program = ЕКСПОРТ ПРОГРАМИ
 
 autodoc-add-step-surgery = ВИКОНАТИ ОПЕРАЦІЮ
 autodoc-add-step-grab-item = ВЗЯТИ ПРЕДМЕТ

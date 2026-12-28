@@ -1,3 +1,3 @@
-materials-cerenkite = cerenkite
-materials-plutonium = plutonium
-materials-bohrum = bohrum
+materials-cerenkite = черенкіт
+materials-plutonium = плутоній
+materials-bohrum = борум

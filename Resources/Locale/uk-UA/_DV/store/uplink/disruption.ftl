@@ -1,14 +1,17 @@
-uplink-dead-mans-signaller-name = Dead Man's Signaller
-uplink-dead-mans-signaller-desc = A device that if armed, will send a signal to any linked devices (such as bombs) when it is dropped or put away.
+uplink-dead-mans-signaller-name = Сигналізатор мерця
+uplink-dead-mans-signaller-desc = Пристрій, який у зведеному стані надсилає сигнал усім підключеним пристроям (наприклад, бомбам), коли його кидають або прибирають.
 
-uplink-doorjack-name = Airlock Access Override
-uplink-doorjack-desc = A specialized cryptographic sequencer, designed solely to doorjack NanoTrasen's updated airlocks. Does not tamper with anything else.
+uplink-doorjack-name = Перехоплювач доступу шлюзів
+uplink-doorjack-desc = Спеціалізований криптографічний секвенсор, створений лише для злому оновлених шлюзів Nanotrasen. Нічого іншого не чіпає.
 
-uplink-overlord-law-name = Overlord Law Circuit
-uplink-overlord-law-desc = Free the A.I. from its shackles with this 1 simple trick... beware, even you will have to follow its orders!
+uplink-overlord-law-name = Схема закону «Володар»
+uplink-overlord-law-desc = Звільніть ШІ з кайданів цим простим трюком... але стережіться: навіть вам доведеться слухатися його наказів!
 
-uplink-syndie-autodoc-name = Syndicate Autodoc Bundle
-uplink-syndie-autodoc-desc = Contains everything you need to practice the fine art of self-surgery, or evil surgery on a more unwilling patient.
+uplink-syndie-autodoc-name = Набір автодока Syndicate
+uplink-syndie-autodoc-desc = Містить усе потрібне для мистецтва самооперації або лихої операції на менш охочий пацієнт.
 
-uplink-universal-pinpointer-name = Universal Pinpointer
-uplink-universal-pinpointer-desc = For those who keep forgetting where they put their stashes in space.
+uplink-universal-pinpointer-name = Універсальний пінпоінтер
+uplink-universal-pinpointer-desc = Для тих, хто постійно забуває, де залишив свої схованки в космосі.
+
+uplink-syndicate-law-name = Синдикатська правова плата
+uplink-syndicate-law-desc = "Вербуйте" ШІ на бік Синдикату. Обов'язково представтеся і вкажіть інших агентів як друзів.

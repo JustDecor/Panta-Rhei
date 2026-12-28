@@ -2,7 +2,7 @@
 # Mostly help + error messages.
 
 invoke-verb-command-description = Викликає дієслово з заданим іменем на сутності, з сутністю гравець
-invoke-verb-command-help = invokeverb <playerUid | "self"> <targetUid> <verbName | "interaction" | "activation" | "alternative">
+invoke-verb-command-help = invokeverb <playerUid | "self"> <targetUid> <verbName | «взаємодія» | "активація" | "альтернатива">
 
 invoke-verb-command-invalid-args = invokeverb отримує 2 аргументи.
 

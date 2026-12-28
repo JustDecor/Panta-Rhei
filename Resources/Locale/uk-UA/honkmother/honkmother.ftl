@@ -1,2 +1,2 @@
-honkmother-has-risen = THE HONKMOTHER HAS AWOKEN
+honkmother-has-risen = ГОНКМАТИ ПРОКИНУЛАСЬ
 honkmother-has-risen-sender = ???

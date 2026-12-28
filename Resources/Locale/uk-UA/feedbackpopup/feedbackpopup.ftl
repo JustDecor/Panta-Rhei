@@ -15,8 +15,8 @@ command-description-feedback-show = Відкриває вікно запиту �
 command-description-feedback-add = Додає прототип запиту відгуку вказаним клієнтам і відкриває вікно, якщо прототипу ще не було в списку.
 command-description-feedback-remove = Видаляє прототип запиту відгуку у вказаних клієнтів.
 
-feedbackpopup-give-command-name = givefeedbackpopup
-feedbackpopup-show-command-name = showfeedbackpopup
+feedbackpopup-give-command-name = дати відгук
+feedbackpopup-show-command-name = showfeedbackspopup
 cmd-givefeedbackpopup-desc = Дає цільовому гравцеві запит відгуку.
 cmd-givefeedbackpopup-help = Використання: givefeedbackpopup <playerUid> <prototypeId>
 cmd-showfeedbackpopup-desc = Відкриває вікно запиту відгуку.

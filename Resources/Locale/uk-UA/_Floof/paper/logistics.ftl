@@ -1,5 +1,5 @@
 paperwork-header-logistics = {"["}color=#b18644] ◥[bold]N[/bold]◣ [head=3][bold]ЛОГІСТИКА [/bold][/color][/head]
-paperwork-separator-logistics = {"["}color=#b18644]‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾[/color]
+paperwork-separator-logistics = {"["}color=#b18644]‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾ [/color]
 
 paperwork-logistics-cargo-request = 
     { paperwork-header-logistics }
@@ -17,7 +17,7 @@ paperwork-logistics-cargo-request =
     { paperwork-separator-logistics }
     {"["}italic]ПРИМІТКА: Будь ласка, поставте X з кількістю бажаних предметів. Якщо це особисте замовлення, напишіть "особисте" під відділом.
 
-    {"["}color=red]This document is not valid unless stamped by at least one of the required personnel.[/color]
+    {"["}color=red]Цей документ недійсний, якщо не проштампований принаймні одним із необхідних осіб.[/color]
 
-    • Quartermasters Signature:
-    • Quartermasters Stamp:
+    • Підпис квартірмейстера:
+    • Штамп квартірмейстера:

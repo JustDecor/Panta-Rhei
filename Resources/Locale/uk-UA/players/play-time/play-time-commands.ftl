@@ -1,4 +1,4 @@
-parse-minutes-fail = Unable to parse '{$minutes}' as minutes
+parse-minutes-fail = Не вдалося розібрати '{$minutes}' як хвилини
 parse-session-fail = Не знайдено сесію для '{$username}'
 
 ## Role Timer Commands
@@ -16,7 +16,7 @@ cmd-playtime_addrole-desc = Додає вказані хвилини до час
 cmd-playtime_addrole-help = Використання: {$command} <ім'я користувача> <роль> <хвилини>
 cmd-playtime_addrole-succeed = Збільшено час гри для {$username} / \'{$role}\' до {TOSTRING($time, "dddd\\:hh\\:mm")}
 cmd-playtime_addrole-arg-user = <ім'я користувача
-cmd-playtime_addrole-arg-role = <role>
+cmd-playtime_addrole-arg-role = <роль>
 cmd-playtime_addrole-arg-minutes = <хвилини>
 cmd-playtime_addrole-error-args = Очікувані рівно три аргументи
 
@@ -35,7 +35,7 @@ cmd-playtime_getrole-role = Роль: {$role}, Час гри: {$time}
 cmd-playtime_getrole-overall = Загальний час гри становить {$time}
 cmd-playtime_getrole-succeed = Час гри для {$username} є: {TOSTRING($time, "dddd\\:hh\\:mm")}.
 cmd-playtime_getrole-arg-user = <ім'я користувача
-cmd-playtime_getrole-arg-role = <role|'Overall'>
+cmd-playtime_getrole-arg-role = <роль|'Загальний'>
 cmd-playtime_getrole-error-args = Очікується рівно один-два аргументи
 
 # - playtime_save

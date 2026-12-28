@@ -1,10 +1,8 @@
-# IPC
-fibers-steel = steel
 # Borg, coloured with the chassis colour for non-generic borgs
-fibers-plasteel = plasteel
-fibers-degraded-plasteel = degraded plasteel
-fibers-replicated-plasteel = replicated plasteel
-fibers-nanomachine = nanomachine
+fibers-plasteel = пласталь
+fibers-degraded-plasteel = пошкоджена пласталь
+fibers-replicated-plasteel = відтворена пласталь
+fibers-nanomachine = наномашина
 # Forensic pads should show the fiber prints
-forensic-pad-fibers = {LOC($material)} fibers ; {$fiberprint}
-forensic-pad-fibers-colored = {LOC($color)} {LOC($material)} fibers ; {$fiberprint}
+forensic-pad-fibers = волокна {LOC($material)} ; {$fiberprint}
+forensic-pad-fibers-colored = {$color} волокна {LOC($material)} ; {$fiberprint}

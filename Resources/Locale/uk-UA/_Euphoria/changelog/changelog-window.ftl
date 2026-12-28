@@ -1,1 +1,1 @@
-﻿changelog-tab-title-Euphoria = Euphoria
+changelog-tab-title-Euphoria = Ейфорія

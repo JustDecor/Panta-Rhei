@@ -33,10 +33,10 @@ zzzz-fmt-power-joules = { TOSTRING($divided, "F1") } { $places ->
 # Used internally by the ENERGYWATTHOURS() function.
 zzzz-fmt-energy-watt-hours = { TOSTRING($divided, "F1") } { $places ->
     [0] Wh
-    [1] kWh
-    [2] MWh
-    [3] GWh
-    [4] TWh
+    [1] кВт/год
+    [2] МВт-год
+    [3] ГВт-год
+    [4] ТВт-год
     *[5] ???
 }
 

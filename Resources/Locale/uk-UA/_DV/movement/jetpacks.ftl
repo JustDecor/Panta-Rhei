@@ -1,4 +1,6 @@
-jetpack-activated-on-grid = The jetpack will automatically turn on when leaving the station.
-jetpack-activated-off-grid = The jetpack turns on.
-jetpack-activates-automatically = The jetpack automatically turns on.
-jetpack-deactivated = The jetpack will no longer turn on.
+jetpack-activated-on-grid = Реактивний ранець увімкнеться сам, коли ви покинете станцію.
+jetpack-activated-off-grid = Реактивний ранець увімкнувся.
+jetpack-activates-automatically = Реактивний ранець увімкнувся сам.
+jetpack-deactivated = Реактивний ранець більше не вмикатиметься.
+
+jetpack-too-complex = Джетпак здається надто складним для керування.

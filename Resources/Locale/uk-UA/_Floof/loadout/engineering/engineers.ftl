@@ -1,1 +1,1 @@
-﻿loadout-group-engi-glasses = Engineering Glasses
+loadout-group-engi-glasses = Інженерні окуляри

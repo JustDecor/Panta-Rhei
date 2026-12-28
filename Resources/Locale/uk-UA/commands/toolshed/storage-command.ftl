@@ -1,4 +1,7 @@
 command-description-storage-fasttake =
-    Takes the most recently placed item from the piped storage entity.
+    Бере найсвіжіший покладений предмет із конвеєрного сховища.
 command-description-storage-insert =
-    Inserts the piped entity into the given storage entity.
+    Кладе конвеєрну сутність у вказане сховище.
+
+command-description-storage-query =
+    Отримує сутності в базі зберігання переданих сутностей і передає їх.

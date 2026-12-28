@@ -1,5 +1,8 @@
-energy-magnum-bundle-name = Energy Magnum
-energy-magnum-bundle-description = A heavy duty, slow recharging, energy revolver with the ability act as both a balastic and energy firearm.
+energy-magnum-bundle-name = Енергомагнум
+energy-magnum-bundle-description = Важкий енергетичний револьвер із повільною підзарядкою, що працює і як балістична, і як енергетична зброя.
 
 x01-bundle-name = X-01
-x01-bundle-description = A fast firing, high capacity, compact, energy gun perfect for dishing out consistent quick damage.
+x01-bundle-description = Компактний енергопістолет із високою швидкістроку і великим боєзапасом — ідеальний для стабільної швидкої шкоди.
+
+grav-gauntlet-bundle-name = Гравітаційна рукавиця
+grav-gauntlet-bundle-description = Міцна, повільна рукавиця, що може притягувати цілі, вражені нею.

@@ -1,2 +1,2 @@
-changeling-arm-blade-name = Retractable Arm Blade
-changeling-arm-blade-desc = Transform your arm into a terrifying flesh blade. Can be toggled.
+changeling-arm-blade-name = Висувне лезо з руки
+changeling-arm-blade-desc = Перетворіть руку на жахливе лезо з плоті. Можна вмикати й вимикати.

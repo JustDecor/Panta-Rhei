@@ -1,12 +1,12 @@
 command-description-tag-list =
-    Lists tags on the given entities.
+    Показує теги вказаних сутностей.
 command-description-tag-with =
-    Returns only the entities with the given tag from the piped list of entities.
+    Повертає лише сутності з вказаним тегом із конвеєрного списку.
 command-description-tag-add =
-    Adds a tag to the given entities.
+    Додає тег вказаним сутностям.
 command-description-tag-rm =
-    Removes a tag from the given entities.
+    Прибирає тег у вказаних сутностей.
 command-description-tag-addmany =
-    Adds a list of tags to the given entities.
+    Додає список тегів вказаним сутностям.
 command-description-tag-rmmany =
-    Removes a list of tags from the given entities.
+    Прибирає список тегів у вказаних сутностей.

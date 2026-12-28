@@ -1,1 +1,1 @@
-﻿dead-startup-system-reboot-unrevivable = {$target}'s boot system failed.
+dead-startup-system-reboot-unrevivable = Система завантаження {$target} не працює.

@@ -1,3 +1,3 @@
-﻿cmd-ghostkick-desc = Kick a client from the server as if their network just dropped.
-cmd-ghostkick-help = Usage: ghostkick <Player> [Reason]
-cmd-ghostkick-default-reason = Ghost kicked by console.
+cmd-ghostkick-desc = Відштовхніть клієнта від сервера так, ніби його мережа щойно впала.
+cmd-ghostkick-help = Використання: ghostkick <Player> [Reason]
+cmd-ghostkick-default-reason = Привид ударений консоллю.

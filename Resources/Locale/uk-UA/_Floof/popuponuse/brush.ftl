@@ -1,2 +1,2 @@
-﻿self-brushing-success = You brush your self with {THE($used)}.
-target-brushing-success = {THE($user)} brushes {THE($target)} with {THE($used)}.
+self-brushing-success = Ви чистите себе за допомогою {THE($used)}.
+target-brushing-success = {THE($user)} чистить {THE($target)} за допомогою {THE($used)}.

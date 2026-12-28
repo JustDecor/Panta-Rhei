@@ -1,4 +1,4 @@
-﻿# Window headers
+# Window headers
 holopad-window-title = {CAPITALIZE($title)}
 holopad-window-subtitle = [color=white][bold]Голографічна комунікаційна система[/bold][/color]
 holopad-window-options = [color=darkgray][font size=10][italic]Будь ласка, оберіть варіант зі списку нижче[/italic][/font][/color]
@@ -36,7 +36,7 @@ holopad-window-flavor-left = ⚠ Не ставайте на голопад, ко
 holopad-window-flavor-right = v3.0.9
 
 # Holograms
-holopad-hologram-name = hologram of {THE($name)}
+holopad-hologram-name = голограма {THE($name)}
 
 # Holopad actions
 holopad-activate-projector-verb = Увімкнути проєктор для голопаду

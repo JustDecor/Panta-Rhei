@@ -14,7 +14,7 @@ lathe-menu-reagent-slot-examine = Збоку є гніздо для мензур
 lathe-reagent-dispense-no-container = Рідина виливається з {THE($name)} на підлогу!
 lathe-menu-result-reagent-display = {$reagent} ({$amount}u)
 lathe-menu-material-display = {$material} ({$amount})
-lathe-menu-tooltip-display = {$amount} {$material}
+lathe-menu-tooltip-display = {$amount} з {$material}
 lathe-menu-description-display = [italic]{$description}[/italic]
 lathe-menu-material-amount = { $amount ->
     [1] {NATURALFIXED($amount, 2)} {$unit}
@@ -25,7 +25,7 @@ lathe-menu-material-amount-missing = { $amount ->
     *[other] {NATURALFIXED($amount, 2)} {MAKEPLURAL($unit)} {$material} ([color=red]{NATURALFIXED($missingAmount, 2)} {MAKEPLURAL($unit)} відсутні[/color])
 }
 lathe-menu-no-materials-message = Матеріали не завантажені.
-lathe-menu-silo-linked-message = Силос підключено
+lathe-menu-silo-linked-message = Силос приєднано
 lathe-menu-fabricating-message = Виготовляється...
 lathe-menu-materials-title = Матеріали
 lathe-menu-queue-title = Черга виготовлення

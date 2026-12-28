@@ -1,4 +1,4 @@
-cmd-bql_select-desc = Show results of a BQL query in a client-side window
+cmd-bql_select-desc = Показувати результати запиту BQL у вікні клієнта
 cmd-bql_select-help = Використання: bql_select <bql-запит>.
     У вікні, що відкриється, ви можете телепортуватися до отриманих сутностей або переглянути їхні змінні.
 

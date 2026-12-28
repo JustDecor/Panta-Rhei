@@ -1,1 +1,3 @@
-﻿loadout-group-medical-paramedic-gloves = Paramedic gloves
+loadout-group-medical-paramedic-gloves = Рукавиці парамедика
+
+loadout-group-medical-paramed-belts = Пояси парамедика

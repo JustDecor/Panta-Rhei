@@ -1,0 +1,153 @@
+name: Build & Test Debug
+
+on:
+  push:
+    branches: [ master ]
+  merge_group:
+  pull_request:
+    types: [ opened, reopened, synchronize, ready_for_review ]
+    branches: [ master ]
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  build:
+    if: github.actor != 'PJBot' && github.event.pull_request.draft == false && github.actor != 'DeltaV-Bot' && github.actor != 'AE9810'
+    strategy:
+      matrix:
+        os: [ubuntu-latest]
+
+    runs-on: ${{ matrix.os }}
+
+    steps:
+    - name: Checkout Master
+      uses: actions/checkout@v4.2.2
+
+    - name: Setup Submodule
+      run: |
+        git submodule update --init --recursive
+
+    - name: Pull engine updates
+      uses: space-wizards/submodule-dependency@v0.1.5
+
+    - name: Update Engine Submodules
+      run: |
+        cd RobustToolbox/
+        git submodule update --init --recursive
+        rm Robust.Shared.Tests/Networking/NetEncryptionDoSTest.cs # DeltaV - work around bug in the backport
+
+    - name: Setup .NET Core
+      uses: actions/setup-dotnet@v4.1.0
+      with:
+        dotnet-version: 10.0.x
+
+    - name: Install dependencies
+      run: dotnet restore
+
+    - name: Build Project
+      run: dotnet build --configuration DebugOpt --no-restore /m
+
+    - name: Run Content.Tests
+      shell: pwsh
+      run: dotnet test --no-build --configuration DebugOpt Content.Tests/Content.Tests.csproj -- NUnit.ConsoleOut=0 NUnit.TestOutputXml="logs" NUnit.WorkDirectory="$(pwd)/test_results"
+
+    - name: Run Content.IntegrationTests
+      shell: pwsh
+      timeout-minutes: 40
+      run: |
+        $env:DOTNET_gcServer=1
+        New-Item -ItemType Directory -Force -Path test_results | Out-Null
+        # --blame-hang names the test that hangs, so the log is not empty when the runner stops.
+        dotnet test --no-build --configuration DebugOpt --blame-hang --blame-hang-timeout 5m Content.IntegrationTests/Content.IntegrationTests.csproj -- NUnit.ConsoleOut=0 NUnit.MapWarningTo=Failed NUnit.TestOutputXml="logs" NUnit.WorkDirectory="$(pwd)/test_results" 2>&1 | Tee-Object -FilePath test_results/integration.log
+        exit $LASTEXITCODE
+
+    - name: Report failed tests on the pull request
+      if: always() && !success() && github.event_name == 'pull_request'
+      shell: pwsh
+      env:
+        GH_TOKEN: ${{ github.token }}
+        PR_NUMBER: ${{ github.event.pull_request.number }}
+      run: |
+        $failed = New-Object System.Collections.Generic.List[string]
+        # Collect failed test cases from every NUnit XML file, if there are any.
+        Get-ChildItem -Path test_results -Filter *.xml -Recurse -ErrorAction SilentlyContinue | ForEach-Object {
+          try {
+            [xml]$xml = Get-Content -Raw -LiteralPath $_.FullName
+            foreach ($case in $xml.SelectNodes("//test-case[@result='Failed']")) {
+              $failed.Add($case.GetAttribute('fullname'))
+            }
+          } catch {
+            Write-Host "Cannot read $($_.FullName): $_"
+          }
+        }
+
+        $lines = @(
+          '## Failed tests',
+          '',
+          "Workflow run: $env:GITHUB_SERVER_URL/$env:GITHUB_REPOSITORY/actions/runs/$env:GITHUB_RUN_ID",
+          ''
+        )
+        if ($failed.Count -eq 0) {
+          $lines += 'No failed test cases found in the result files. See the log below.'
+        } else {
+          $lines += "Failed test cases: $($failed.Count)"
+          $lines += ''
+          foreach ($name in ($failed | Sort-Object -Unique | Select-Object -First 50)) {
+            $lines += "- $name"
+          }
+        }
+
+        # --blame-hang writes a sequence file that names the test that hung.
+        Get-ChildItem -Path . -Filter 'Sequence_*.xml' -Recurse -ErrorAction SilentlyContinue | ForEach-Object {
+          $lines += ''
+          $lines += "### Hang sequence: $($_.Name)"
+          $lines += '```'
+          try { $lines += Get-Content -LiteralPath $_.FullName -TotalCount 40 } catch { }
+          $lines += '```'
+        }
+
+        $log = 'test_results/integration.log'
+        $lines += ''
+        $lines += '### Last lines of the integration test log'
+        $lines += '```'
+        if (Test-Path $log) {
+          $lines += Get-Content -LiteralPath $log -Tail 100
+        } else {
+          $lines += 'No integration test log was written.'
+        }
+        $lines += '```'
+
+        $body = ($lines -join "`n")
+        if ($body.Length -gt 60000) { $body = $body.Substring(0, 60000) }
+
+        $payload = @{ body = $body } | ConvertTo-Json
+        $headers = @{ Authorization = "Bearer $env:GH_TOKEN"; Accept = 'application/vnd.github+json' }
+        $uri = "https://api.github.com/repos/$env:GITHUB_REPOSITORY/issues/$env:PR_NUMBER/comments"
+        try {
+          Invoke-RestMethod -Method Post -Uri $uri -Headers $headers -Body $payload -ContentType 'application/json'
+        } catch {
+          Write-Host "Cannot post the comment: $_"
+        }
+
+    - name: Archive NUnit3 test results.
+      if: always()
+      uses: actions/upload-artifact@v4
+      with:
+        name: nunit3-results-${{ matrix.os }}
+        path: test_results/*
+        retention-days: 7
+        compression-level: 9
+  ci-success:
+    name: Build & Test Debug
+    needs:
+      - build
+    runs-on: ubuntu-latest
+    steps:
+      - name: CI succeeded
+        run: exit 0

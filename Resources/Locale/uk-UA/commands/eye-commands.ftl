@@ -1,10 +1,10 @@
-﻿parse-bool-fail = Unable to parse {$arg} as a bool
-parse-float-fail = Unable to parse {$arg} as a float
+parse-bool-fail = Неможливо проаналізувати {$arg} як bool
+parse-float-fail = Не вдалося розібрати {$arg} як число з плаваючою точкою
 
-cmd-lockeyes-desc = Prevents eyes from being rotated any further.
-cmd-lockeyes-help = Usage: lockeyes <true/false>
+cmd-lockeyes-desc = Запобігає подальшому обертанню очей.
+cmd-lockeyes-help = Використання: lockeyes <true/false>
 
-cmd-rotateeyes-desc = Rotates every player's current eye to the specified rotation
-cmd-rotateeyes-help = rotateeyes <degrees (default 0)>
-cmd-rotateeyes-command-count = Set {$count} eye rotations
+cmd-rotateeyes-desc = Обертає поточне око кожного гравця до вказаного оберту
+cmd-rotateeyes-help = rotateeyes <градуси (за замовчуванням 0)>
+cmd-rotateeyes-command-count = Встановити {$count} обертання очей
 

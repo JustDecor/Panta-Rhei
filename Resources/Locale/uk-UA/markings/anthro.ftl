@@ -2,11 +2,11 @@
 
 ### CANID ###
 
-marking-SnoutCanidAlt2-snout_canid_alt2 = Псова морда ALT 2
-marking-SnoutCanidAlt2 = Псова морда ALT 2
+marking-SnoutCanidAlt2-snout_canid_alt2 = Псова морда (Альт. 2)
+marking-SnoutCanidAlt2 = Псова морда (Альт. 2)
 
-marking-SnoutCanidAlt-snout_canid_alt = Псова морда ALT
-marking-SnoutCanidAlt = Псова морда ALT
+marking-SnoutCanidAlt-snout_canid_alt = Псова морда (Альт.)
+marking-SnoutCanidAlt = Псова морда (Альт.)
 
 marking-SnoutFLCanid = Псова морда FL
 marking-SnoutFLCanid-snout_flcanid_primary = Псова морда FL (Основний)
@@ -16,20 +16,20 @@ marking-SnoutLCanid = Довга псова морда
 marking-SnoutLCanid-snout_lcanid_primary = Довга псова морда (Основний)
 marking-SnoutLCanid-snout_lcanid_secondary = Довга псова морда (Додатковий)
 
-marking-SnoutFLCanidAlt = Псова морда FL Alt
-marking-SnoutFLCanidAlt-snout_flcanidalt_primary = Псова морда FL Alt (Основний)
+marking-SnoutFLCanidAlt = Псова морда (FL Альт.)
+marking-SnoutFLCanidAlt-snout_flcanidalt_primary = Псова морда (FL Альт.) (Основний)
 
 marking-SnoutFLCanidStripe = Смугаста псова морда FL
 marking-SnoutFLCanidStripe-snout_flcanidstripe_primary = Смугаста псова морда FL (Основний)
 marking-SnoutFLCanidStripe-snout_flcanidstripe_secondary = Смугаста псова морда FL (Додатковий)
 
-marking-SnoutFLCanidStripeAlt = Смугаста псова морда Alt FL
-marking-SnoutFLCanidStripeAlt-snout_flcanidstripealt_primary = Смугаста псова морда Alt FL (Основний)
-marking-SnoutFLCanidStripeAlt-snout_flcanidstripealt_secondary = Смугаста псова морда Alt FL (Додатковий)
+marking-SnoutFLCanidStripeAlt = Смугаста псова морда (FL Альт.)
+marking-SnoutFLCanidStripeAlt-snout_flcanidstripealt_primary = Смугаста псова морда (FL Альт.) (Основний)
+marking-SnoutFLCanidStripeAlt-snout_flcanidstripealt_secondary = Смугаста псова морда (FL Альт.) (Додатковий)
 
-marking-SnoutLCanidStripeAlt = Смугаста псова морда Alt L
-marking-SnoutLCanidStripeAlt-snout_lcanidstripealt_primary = Смугаста псова морда Alt L (Основний)
-marking-SnoutLCanidStripeAlt-snout_lcanidstripealt_secondary = Смугаста псова морда Alt L (Додатковий)
+marking-SnoutLCanidStripeAlt = Смугаста псова морда (L Альт.)
+marking-SnoutLCanidStripeAlt-snout_lcanidstripealt_primary = Смугаста псова морда (L Альт.) (Основний)
+marking-SnoutLCanidStripeAlt-snout_lcanidstripealt_secondary = Смугаста псова морда (L Альт.) (Додатковий)
 
 marking-SnoutFHusky = Морда хаскі F
 marking-SnoutFHusky-snout_fhusky_primary = Морда хаскі F (Основний)
@@ -43,34 +43,34 @@ marking-SnoutFWolf = Вовча морда F
 marking-SnoutFWolf-snout_fwolf_primary = Вовча морда F (Основний)
 marking-SnoutFWolf-snout_fwolf_secondary = Вовча морда F (Додатковий)
 
-marking-SnoutFWolfAlt = Вовча морда Alt F
-marking-SnoutFWolfAlt-snout_fwolfalt = Вовча морда Alt F
+marking-SnoutFWolfAlt = Вовча морда (F Альт.)
+marking-SnoutFWolfAlt-snout_fwolfalt = Вовча морда (F Альт.)
 
-marking-SnoutWolfAlt = Вовча морда Alt
-marking-SnoutWolfAlt-snout_wolfalt = Вовча морда Alt
+marking-SnoutWolfAlt = Вовча морда (Альт.)
+marking-SnoutWolfAlt-snout_wolfalt = Вовча морда (Альт.)
 
 marking-SnoutFSCanid = Псова морда FS
 marking-SnoutFSCanid-snout_fscanid_primary = Псова морда FS (Основний)
 marking-SnoutFSCanid-snout_fscanid_secondary = Псова морда FS (Додатковий)
 
-marking-SnoutFSCanidAlt = Псова морда FS Alt
-marking-SnoutFSCanidAlt-snout_fscanidalt_primary = Псова морда FS Alt (Основний)
-marking-SnoutFSCanidAlt-snout_fscanidalt_secondary = Псова морда FS Alt (Додатковий)
+marking-SnoutFSCanidAlt = Псова морда (FS Альт.)
+marking-SnoutFSCanidAlt-snout_fscanidalt_primary = Псова морда (FS Альт.) (Основний)
+marking-SnoutFSCanidAlt-snout_fscanidalt_secondary = Псова морда (FS Альт.) (Додатковий)
 
-marking-SnoutFSCanidAlt2 = Псова морда FS Alt 2
-marking-SnoutFSCanidAlt2-snout_fscanidalt2_primary = Псова морда FS Alt 2
+marking-SnoutFSCanidAlt2 = Псова морда (FS Альт. 2)
+marking-SnoutFSCanidAlt2-snout_fscanidalt2_primary = Псова морда (FS Альт. 2)
 
-marking-SnoutFSCanidAlt3 = Псова морда FS Alt 3
-marking-SnoutFSCanidAlt3-snout_fscanidalt3_primary = Псова морда FS Alt 3 (Основний)
-marking-SnoutFSCanidAlt3-snout_fscanidalt3_secondary = Псова морда FS Alt 3 (Додатковий)
+marking-SnoutFSCanidAlt3 = Псова морда (FS Альт. 3)
+marking-SnoutFSCanidAlt3-snout_fscanidalt3_primary = Псова морда (FS Альт. 3) (Основний)
+marking-SnoutFSCanidAlt3-snout_fscanidalt3_secondary = Псова морда (FS Альт. 3) (Додатковий)
 
 marking-SnoutSCanid = Псова морда S
 marking-SnoutSCanid-snout_scanidalt3_primary = Псова морда S (Основний)
 marking-SnoutSCanid-snout_scanidalt3_secondary = Псова морда S (Додатковий)
 
-marking-SnoutSCanidAlt3 = Псова морда Alt 3 S
-marking-SnoutSCanidAlt3-snout_scanidalt3_primary = Псова морда Alt 3 S (Основний)
-marking-SnoutSCanidAlt3-snout_scanidalt3_secondary = Псова морда Alt 3 S (Додатковий)
+marking-SnoutSCanidAlt3 = Псова морда (S Альт. 3)
+marking-SnoutSCanidAlt3-snout_scanidalt3_primary = Псова морда (S Альт. 3) (Основний)
+marking-SnoutSCanidAlt3-snout_scanidalt3_secondary = Псова морда (S Альт. 3) (Додатковий)
 
 ### LIZARD ###
 
@@ -129,8 +129,8 @@ marking-SnoutBigBeakShort-snout_bigbeakshort_ADJ_primary = Великий кор
 marking-SnoutSlimBeak = Тонкий пташиний дзьоб
 marking-SnoutSlimBeak-snout_slimbeak_primary = Тонкий пташиний дзьоб
 
-marking-SnoutSlimBeakAlt = Тонкий пташиний дзьоб Alt
-marking-SnoutSlimBeakAlt-snout_slimbeakalt_primary = Тонкий пташиний дзьоб Alt
+marking-SnoutSlimBeakAlt = Тонкий пташиний дзьоб (Альт.)
+marking-SnoutSlimBeakAlt-snout_slimbeakalt_primary = Тонкий пташиний дзьоб (Альт.)
 
 marking-SnoutSlimBeakShort = Короткий тонкий пташиний дзьоб
 marking-SnoutSlimBeakShort-snout_slimbeakshort_primary = Короткий тонкий пташиний дзьоб
@@ -153,13 +153,13 @@ marking-SnoutWah-snout_wah_primary = Морда червоної панди (О�
 marking-SnoutWah-snout_wah_secondary = Морда червоної панди (Додатковий)
 marking-SnoutWah-snout_wah_tertiary = Морда червоної панди (Додатковий)
 
-marking-SnoutFWahAlt = Морда червоної панди Alt F
-marking-SnoutFWahAlt-snout_fwahalt_primary = Морда червоної панди Alt F (Основний)
-marking-SnoutFWahAlt-snout_fwahalt_secondary = Морда червоної панди Alt F (Додатковий)
+marking-SnoutFWahAlt = Морда червоної панди (F Альт.)
+marking-SnoutFWahAlt-snout_fwahalt_primary = Морда червоної панди (F Альт.) (Основний)
+marking-SnoutFWahAlt-snout_fwahalt_secondary = Морда червоної панди (F Альт.) (Додатковий)
 
-marking-SnoutWahAlt = Морда червоної панди Alt
-marking-SnoutWahAlt-snout_wahalt_primary = Морда червоної панди Alt (Основний)
-marking-SnoutWahAlt-snout_wahalt_secondary = Морда червоної панди Alt (Додатковий)
+marking-SnoutWahAlt = Морда червоної панди (Альт.)
+marking-SnoutWahAlt-snout_wahalt_primary = Морда червоної панди (Альт.) (Основний)
+marking-SnoutWahAlt-snout_wahalt_secondary = Морда червоної панди (Альт.) (Додатковий)
 
 marking-SnoutFOtie = Морда оті F
 marking-SnoutFOtie-snout_fotie_primary = Морда оті F (Основний)

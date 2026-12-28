@@ -1,20 +1,26 @@
-uplink-hardsuit-nullifier-helmet-name = Psionic Nullifier Hardsuit Helmet
-uplink-hardsuit-nullifier-helmet-desc = Psionically insulates the head inside it, and protects that same head from the vacuum of space. A "must purchase" item for delving into psionic spaces.
+uplink-hardsuit-nullifier-helmet-name = Шолом скафандра псіонічного нуліфікатора
+uplink-hardsuit-nullifier-helmet-desc = Псіонічно ізолює голову всередині й захищає ту саму голову від космічного вакууму. Обов'язкова покупка для мандрів у псіонічні простори.
 
-uplink-hardsuit-commander-syndie-name = Commander's Hardsuit
-uplink-hardsuit-commander-syndie-desc = The premiere blood-red hardsuit, with improved mobility and superior protection. Limit of 1.
+uplink-hardsuit-commander-syndie-name = Скафандр командира
+uplink-hardsuit-commander-syndie-desc = Найкращий криваво-червоний скафандр: краща рухливість і вищий захист. Ліміт — 1.
 
-uplink-hardsuit-agent-syndie-name = Agent's Hardsuit
-uplink-hardsuit-agent-syndie-desc = The iconic blood-white hardsuit, painted with patterns specifically designed to make you a less appealing target. Limit of 1.
+uplink-hardsuit-agent-syndie-name = Скафандр агента
+uplink-hardsuit-agent-syndie-desc = Знаковий криваво-білий скафандр із візерунками, що роблять вас менш привабливою ціллю. Ліміт — 1.
 
-uplink-hardsuit-syndieelite-delta-name = Syndicate Thermal Hardsuit
-uplink-hardsuit-syndieelite-desc-deltav = An alternate version of the blood-red hardsuit, with improved mobility and fireproofing, but less resistance to physical damage. Property of Gorlex Marauders.
+uplink-hardsuit-syndieelite-delta-name = Термічний скафандр Синдикату
+uplink-hardsuit-syndieelite-desc-deltav = Альтернативна версія криваво-червоного скафандра: краща рухливість і вогнестійкість, але менший опір фізичним ушкодженням. Власність мародерів Ґорлекс.
 
-uplink-cwpgorlex-name = Gorlex Cold Weather Poncho
-uplink-cwpgorlex-desc = A warm poncho for extreme weather. Made of cut-proof fabric, and protects against freezing weapons as well.
+uplink-cwpgorlex-name = Холодостійке пончо Ґорлекс
+uplink-cwpgorlex-desc = Тепле пончо для екстремальної погоди. Зроблене з тканини, що не ріжеться, і захищає також від заморожувальної зброї.
 
-uplink-night-vision-goggles-name = Night Vision Goggles
-uplink-night-vision-goggles-desc = High-tech goggles that allow you to see in the dark.
+uplink-voice-mask-name = Маска голосу
+uplink-voice-mask-desc = Протигаз, що дає змогу налаштувати голос під будь-кого, про кого ви подумаєте. Також використовує передову технологію хамелеона.
 
-uplink-thermal-goggles-name = Thermal Goggles
-uplink-thermal-goggles-desc = High-tech goggles that allow you to see heat signatures. These ones look like Night Vision Goggles to avoid detection.
+uplink-chameleon-armor-name = Хамелеон-жилет із бронею
+uplink-chameleon-armor-desc = Хамелеон-жилет із середнім захистом від більшості проявів жорстокості безпеки. Пам'ятайте, що захист видно при ретельному огляді.
+
+uplink-night-vision-goggles-name = Окуляри нічного бачення
+uplink-night-vision-goggles-desc = Високотехнологічні окуляри, що дають змогу бачити в темряві.
+
+uplink-thermal-goggles-name = Термічні окуляри
+uplink-thermal-goggles-desc = Високотехнологічні окуляри, що дають змогу бачити теплові сліди. Ці виглядають як окуляри нічного бачення, щоб вас не викрили.

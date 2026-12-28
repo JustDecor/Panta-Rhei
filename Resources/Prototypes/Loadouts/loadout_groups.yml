@@ -90,6 +90,7 @@
   - MatchboxGorlex
   - NoviceMark # from imp
   # End DeltaV Additions
+  - EyepatchWhite # Euphoria
 
 - type: loadoutGroup
   id: Glasses
@@ -172,6 +173,8 @@
   - CaptainJumpskirt
   - CaptainFormalSuit
   - CaptainFormalSkirt
+  - CaptainJumpsuitFormal
+  - CaptainJumpskirtFormal
   - CaptainLongJumpskirt # Euph
 
 - type: loadoutGroup
@@ -1078,6 +1081,7 @@
   minLimit: 0
   loadouts:
   - LizardPlushieQuartermaster
+  - ClothingEyesGlassesLOsShades # Euphoria
 
 - type: loadoutGroup
   id: CargoTechnicianHead
@@ -1700,7 +1704,7 @@
   - SecurityJumpskirt
   - SecurityJumpsuitGrey
   - SecurityJumpskirtGrey
-  - SecurityLongJumpskirt # Euph 
+  - SecurityLongJumpskirt # Euph
   # Begin DeltaV changes
   - SecurityJumpsuitWhite
   - SecurityJumpskirtWhite

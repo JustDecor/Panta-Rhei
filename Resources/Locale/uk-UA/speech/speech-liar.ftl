@@ -113,3 +113,25 @@ liar-word-replacement-37 = чую
 
 liar-word-38 = чую
 liar-word-replacement-38 = не чую
+
+liar-word-5-2 = ага
+
+liar-word-7-2 = так
+
+liar-word-7-3 = yis
+
+liar-word-14-2 = не було
+
+liar-word-16-2 = не є
+
+liar-word-18-2 = не буде
+
+liar-word-20-2 = не можу
+
+liar-word-22-2 = не повинен
+
+liar-word-37-2 = не є
+
+liar-word-39 = невинний
+
+liar-word-replacement-39 = винним

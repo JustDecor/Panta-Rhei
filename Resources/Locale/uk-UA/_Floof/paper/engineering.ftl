@@ -1,5 +1,5 @@
 paperwork-header-engineering = {"["}color=#f39f27] ◥[bold]N[/bold]◣ [head=3][bold]ІНЖЕНЕРІЯ [/bold][/color][/head]
-paperwork-separator-engineering = {"["}color=#f39f27]‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾[/color]
+paperwork-separator-engineering = {"["}color=#f39f27]‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾ [/color]
 
 paperwork-separator-engineering-building-permit = 
     { paperwork-header-engineering }
@@ -19,10 +19,10 @@ paperwork-separator-engineering-building-permit =
 
     { paperwork-separator-engineering }
 
-    {"["}color=red]This document is not valid unless stamped by at least one of the required personnel.[/color]
+    {"["}color=red]Цей документ недійсний, якщо не проштампований принаймні одним із необхідних осіб.[/color]
 
-    {"["}italic][colour=gray]NOTE: Completion of this form may require you to fill out an addtional form for additional resources.[/color][/italic]
+    {"["}italic][color=gray]ПРИМІТКА: Заповнення цієї форми може вимагати заповнення додаткової форми для додаткових ресурсів.[/color][/italic]
 
-    • Chief Engineer Signature:
-    • Head of Personnel Stamp:
+    • Підпис головного інженера:
+    • Штамп голови персоналу:
 

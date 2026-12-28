@@ -1,6 +1,6 @@
 identity-blocker-examine =
-    This item covers your {$coverage ->
-    [1] mouth.
-    [2] eyes.
-    *[other] whole face.
+    Цей предмет закриває {$coverage ->
+    [1] ваш рот.
+    [2] ваші очі.
+    *[other] усе ваше обличчя.
 }

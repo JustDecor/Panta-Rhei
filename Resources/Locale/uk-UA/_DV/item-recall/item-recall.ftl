@@ -1,1 +1,1 @@
-item-recall-item-steal-target = {CAPITALIZE(THE($item))}'s potential rejects the mark.
+item-recall-item-steal-target = Потенціал {CAPITALIZE(THE($item))} відкидає мітку.

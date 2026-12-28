@@ -1,15 +1,15 @@
-﻿cmd-changecvar-no-arguments = You must specify a cvar.
-cmd-changecvar-cvar-not-registered = The cvar {$cvar} is not registered.
-cmd-changecvar-cvar-not-allowed = You cannot change this cvar.
-cmd-changecvar-value-out-of-range = The value is out of range. The range is {$min} to {$max}.
-cmd-changecvar-desc = Change a cvar value.
-cmd-changecvar-help = Usage: changecvar <cvar | ? | search> <value>
-cmd-changecvar-available-cvars = Listing available cvars:
-cmd-changecvar-no-cvars = No cvars found that you are allowed to change.
-cmd-changecvar-success = CVar {$cvar} changed from "{$old}" to "{$value}".
+cmd-changecvar-no-arguments = Ви повинні вказати cvar.
+cmd-changecvar-cvar-not-registered = Cvar {$cvar} не ​​зареєстровано.
+cmd-changecvar-cvar-not-allowed = Ви не можете змінити цю cvar.
+cmd-changecvar-value-out-of-range = Значення виходить за межі діапазону. Діапазон від {$min} до {$max}.
+cmd-changecvar-desc = Змініть значення cvar.
+cmd-changecvar-help = Використання: changecvar <cvar | ? | search> <value>
+cmd-changecvar-available-cvars = Список доступних CVAR:
+cmd-changecvar-no-cvars = Не знайдено жодних CVAR, які вам дозволено змінювати.
+cmd-changecvar-success = CVar {$cvar} змінено з "{$old}" на "{$value}".
 
-cmd-changecvar-search-no-arguments = You must specify a search term.
-cmd-changecvar-search-no-matches = No cvars found matching the search term.
-cmd-changecvar-search-matches = Found {$count} cvars matching the search term:
+cmd-changecvar-search-no-arguments = Необхідно вказати термін пошуку.
+cmd-changecvar-search-no-matches = Не знайдено CVAR, що відповідають пошуковому терміну.
+cmd-changecvar-search-matches = Знайдено {$count} cvars, що відповідають пошуковому терміну:
 
-cmd-changecvar-arg-name = <name | ? | search>
+cmd-changecvar-arg-name = <ім'я | ? | пошук>

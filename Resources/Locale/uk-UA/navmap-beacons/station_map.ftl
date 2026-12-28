@@ -16,5 +16,5 @@ nav-beacon-examine-text = Він [color={$enabled ->
 
 nav-beacon-pos-no-beacons = в глушині
 nav-beacon-pos-format = [color={$color}]поруч {$marker}[/color]
-nav-beacon-pos-format-direction = [color={$color}]{$modifier}{$direction} {$marker}[/color]
+nav-beacon-pos-format-direction = [color={$color}]{$modifier}{$direction} з {$marker}[/color]
 nav-beacon-pos-format-direction-mod-far = далеко {""}

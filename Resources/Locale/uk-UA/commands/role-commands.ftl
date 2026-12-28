@@ -1,12 +1,12 @@
-﻿cmd-addrole-desc = Adds a role to a player's mind.
-cmd-addrole-help = Usage: addrole <session ID> <role>
-cmd-addrole-mind-not-found = Can't find that mind.
-cmd-addrole-role-not-found = Can't find that role.
-cmd-addrole-mind-already-has-role = Mind already has that role.
+cmd-addrole-desc = Додає роль у розум гравця.
+cmd-addrole-help = Використання: addrole <session ID> <role>
+cmd-addrole-mind-not-found = Не можу знайти той розум.
+cmd-addrole-role-not-found = Не можу знайти цю роль.
+cmd-addrole-mind-already-has-role = Розум уже виконує цю роль.
 
-cmd-listroles-desc = List all available roles.
-cmd-listroles-help = Usage: listroles
+cmd-listroles-desc = Перелічіть усі доступні ролі.
+cmd-listroles-help = Використання: listroles
 
-cmd-rmrole-desc = Removes a role from a player's mind.
-cmd-rmrole-help = Usage: rmrole <session ID> <Role Type>
+cmd-rmrole-desc = Видаляє роль з голови гравця.
+cmd-rmrole-help = Використання: rmrole <session ID> <Role Type>
                   The role type is the actual C# type name.

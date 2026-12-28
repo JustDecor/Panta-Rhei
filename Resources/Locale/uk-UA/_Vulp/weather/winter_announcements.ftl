@@ -13,3 +13,11 @@ weather-winter-warm-2 = Зовні тепліше, ніж зазвичай.
 weather-winter-cold-0 = Зовні просто лютий мороз!
 weather-winter-cold-1 = Повітря зовні крижано холодне.
 weather-winter-cold-2 = Зовні стає холодніше.
+
+weather-winter-stabilizing-2 = Атмосфера налагоджується.
+
+weather-winter-hot-4 = Надворі тане сніг.
+
+weather-winter-warm-3 = Надворі тепліше, ніж зазвичай.
+
+weather-winter-cold-3 = Надворі стає холодніше.

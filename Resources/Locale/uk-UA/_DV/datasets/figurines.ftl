@@ -1,70 +1,71 @@
-figurines-secretary-1 = One soy latté, coming up.
-figurines-secretary-2 = Who was I meant to send a fax again?
-figurines-secretary-3 = Wait I have a job?
-figurines-secretary-4 = Wait what did you want me to write?
+figurines-secretary-1 = Одно соєве лате, вже роблю.
+figurines-secretary-2 = Кому я мав надіслати факс?
+figurines-secretary-3 = Стій, у мене є робота?
+figurines-secretary-4 = Стій, а що ви хотіли, щоб я написав?
 
-figurines-cj-1 = Prisoners must be provided with food, water, clothing, free movement within the brig, adequate medical care, access to the Common and Prison radio channels, and moral, spiritual, or legal counseling if requested and available.
-figurines-cj-2 = Hos, demote the Warden.
-figurines-cj-3 = ORDER!!
+figurines-cj-1 = В'язням треба давати їжу, воду, одяг, вільний рух у бригу, належну медичну допомогу, доступ до загального й тюремного радіоканалів, а також моральну, духовну чи правову пораду, якщо її просять і вона доступна.
+figurines-cj-2 = Голова служби безпеки, понизьте наглядача.
+figurines-cj-3 = ТИШИНА!!
 
-figurines-clerk-1 = HOLY $!?& A TRIAL!
-figurines-clerk-2 = Where's my stamp...
-figurines-clerk-3 = No you can’t raid epi without a warrant.
+figurines-clerk-1 = О ГОСПОДИ, СУД!
+figurines-clerk-2 = Де моя печатка...
+figurines-clerk-3 = Ні, без ордера ви не можете штурмувати дослідницький відділ.
 
-figurines-corpsman-1 = HOLD STILL SO I CAN HEAL YOU
-figurines-corpsman-2 = Another Perma is crit.
+figurines-corpsman-1 = НЕ РУХАЙСЯ, Я ТЕБЕ ЛІКУЮ
+figurines-corpsman-2 = Ще один довічник у критичному стані.
 
-figurines-gladiator-1 = ORDER MORE BEASTS!!
-figurines-gladiator-2 = parole please.
-figurines-gladiator-3 = BLOOD FOR THE BLOOD GOD.
+figurines-gladiator-1 = ЗАМОВТЕ БІЛЬШЕ ЗВІРІВ!!
+figurines-gladiator-2 = дострокове, будь ласка.
+figurines-gladiator-3 = КРОВ ДЛЯ БОГА КРОВІ.
 
-figurines-mantis-1 = CODE WHITE!!
-figurines-mantis-2 = please stop using psionics...
-figurines-mantis-3 = I need to mindbreak the mime.
-figurines-mantis-4 = Pulse is useless.
+figurines-mantis-1 = БІЛИЙ КОД!!
+figurines-mantis-2 = будь ласка, припиніть користуватися психонікою...
+figurines-mantis-3 = Мені треба зламати розум міму.
+figurines-mantis-4 = Імпульс ні на що не здатен.
 
-figurines-prisoner-1 = Plushies and weed please.
-figurines-prisoner-2 = Warden is abusing me!
-figurines-prisoner-3 = Hissssss.
+figurines-prisoner-1 = Плюшевих іграшок і трави, будь ласка.
+figurines-prisoner-2 = Наглядач мене знущає!
+figurines-prisoner-3 = Шшшшшш.
 
-figurines-prisonguard-1 = What do you mean I need to stay in Perma.
-figurines-prisonguard-2 = No you can't have a knife.
+figurines-prisonguard-1 = Що значить, я мушу сидіти в довічнику.
+figurines-prisonguard-2 = Ні, ножа ви не отримаєте.
 
-figurines-prosec-1 = HEARSAY!
-figurines-prosec-2 = He shot the clown? Pardoned.
-figurines-prosec-3 = If you would take a look at this updated autopsy report.
+figurines-prosec-1 = ЧУТКИ!
+figurines-prosec-2 = Він застрелив клоуна? Помилуваний.
+figurines-prosec-3 = Погляньте, будь ласка, на оновлений протокол розтину.
 
-figurines-roboticist-1 = Wanna get borged?
-figurines-roboticist-2 = I wish I had binary...
+figurines-roboticist-1 = Хочеш стати боргом?
+figurines-roboticist-2 = Шкода, я не знаю двійкової...
 
-figurines-slimechem-1 = So much cogni...
-figurines-slimechem-2 = WHO BOMBED MY MEDS?
+figurines-slimechem-1 = Стільки когні...
+figurines-slimechem-2 = ХТО ПІДІРВАВ МОЇ ЛІКИ?
 
-figurines-lpo-1 = BLOOD-RED IN BRIDGE (They're really in engi).
-figurines-lpo-2 = Yes you can have all access.
-figurines-lpo-3 = No YOURE not real.
-figurines-lpo-4 = Nobody reads faxes...
+figurines-lpo-1 = КРОВАВО-ЧЕРВОНИЙ У МОСТИКУ (насправді вони в інженерії).
+figurines-lpo-2 = Так, у вас може бути повний доступ.
+figurines-lpo-3 = Ні, ТИ не справжній.
+figurines-lpo-4 = Ніхто не читає факси...
 
-figurines-synthesis-1 = Uranium please.
-figurines-synthesis-2 = Hey kid wanna buy some stims?
-figurines-synthesis-3 = For the health of Hu- I mean Sophontkind.
-figurines-synthesis-4 = Interdynes, the only Cigarette worth smoking.
+figurines-synthesis-1 = Урану, будь ласка.
+figurines-synthesis-2 = Гей, малий, хочеш стимулянтів?
+figurines-synthesis-3 = За здоров'я лю- тобто розумних істот.
+figurines-synthesis-4 = Interdynes — єдині цигарки, варті куріння.
 
-figurines-recruiter-1 = Use my pen. why? Its company policy.
-figurines-recruiter-2 = You're not mindshielded, right?
-figurines-recruiter-3 = Give me back my pen!!
-figurines-recruiter-4 = Did I mention the sign-on bonus?
+figurines-recruiter-1 = Візьміть мою ручку. Чому? Таке правило компанії.
+figurines-recruiter-2 = У вас немає щита розуму, так?
+figurines-recruiter-3 = Віддайте мою ручку!!
 
-figurines-neuroticist-1 = Borgs shall control the station.
-figurines-neuroticist-2 = MUAHAHAHAHAHAHA.
-figurines-neuroticist-3 = I have come to make an announcement.
-figurines-neuroticist-4 = You work for me now.
+figurines-recruiter-4 = Я вже казав про бонус за підписання?
 
-figurines-cosmiccultist-1 = This is the end.
-figurines-cosmiccultist-2 = It's lambda, not delta.
-figurines-cosmiccultist-3 = Nothing to see here.
-figurines-cosmiccultist-4 = I know, I'm simply breathtaking.
-figurines-cosmiccultist-5 = My cult so cosmic!
-figurines-cosmiccultist-6 = Wanna go stargazing?
-figurines-cosmiccultist-7 = No, I don't know where the rift went.
-figurines-cosmiccultist-8 = Join us. We've got lollipops.
+figurines-neuroticist-1 = Борги правитимуть станцією.
+figurines-neuroticist-2 = МУАХАХАХАХАХА.
+figurines-neuroticist-3 = Я прийшов зробити заяву.
+figurines-neuroticist-4 = Тепер ви працюєте на мене.
+
+figurines-cosmiccultist-1 = Це кінець.
+figurines-cosmiccultist-2 = Це лямбда, а не дельта.
+figurines-cosmiccultist-3 = Тут нічого немає.
+figurines-cosmiccultist-4 = Я знаю, я просто захопливий.
+figurines-cosmiccultist-5 = Мій культ такий космічний!
+figurines-cosmiccultist-6 = Хочеш подивитися на зорі?
+figurines-cosmiccultist-7 = Ні, я не знаю, куди поділився розлам.
+figurines-cosmiccultist-8 = Приєднуйся. У нас є льодяники.

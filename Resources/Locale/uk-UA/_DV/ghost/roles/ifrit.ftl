@@ -1,3 +1,3 @@
-ghost-role-information-ifritDV-name = Ifrit, the mystagogue's guardian
-ghost-role-information-ifritDV-description = A powerful guardian from the Noösphere brought forth by a contract between the ifrit and the mystagogue to defend and protect the mystagogue and their department.
-ghost-role-information-ifritDV-rules = You are an ifrit, a familiar and guardian. You are contracted with the mystagogue, and must follow their commands. You may act on your own will in lieu of instruction, but you are always on the side of the station.
+ghost-role-information-ifritDV-name = Іфрит, охоронець містагога
+ghost-role-information-ifritDV-description = Потужний охоронець з Ноосфери, викликаний угодою між іфритом і містагогом, щоб захищати містагога та його відділ.
+ghost-role-information-ifritDV-rules = Ви іфрит, фамільяр і охоронець. Ви пов'язані угодою з містагогом і мусите виконувати його накази. Без вказівок ви можете діяти за власною волею, але завжди на боці станції.

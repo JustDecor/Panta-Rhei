@@ -1,3 +1,3 @@
-stack-oil-pack = oil pack
-stack-omni-patch = omni patch
-stack-purifying-salts = purifying salts
+stack-oil-pack = набір олії
+stack-omni-patch = універсальний пластир
+stack-purifying-salts = очищувальні солі

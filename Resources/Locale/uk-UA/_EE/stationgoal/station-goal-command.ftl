@@ -1,6 +1,6 @@
-send-station-goal-command-description = Sends the selected station target to all faxes that can receive it
-send-station-goal-command-help-text = Usage: { $command } <Goal Prototype ID>
-send-station-goal-command-arg-id = Goal Prototype ID
+﻿send-station-goal-command-description = Надсилає обрану ціль станції на всі факси, які можуть її отримати
+send-station-goal-command-help-text = Використання: { $command } <ID прототипу цілі>
+send-station-goal-command-arg-id = ID прототипу цілі
 
-send-station-goal-command-error-no-goal-proto = No station goal found with ID {$id}
-send-station-goal-command-error-couldnt-fax = Couldn't send station goal, probably due to a lack of fax machines that are able to recieve it
+send-station-goal-command-error-no-goal-proto = Цілі станції з ID {$id} не знайдено
+send-station-goal-command-error-couldnt-fax = Не вдалося надіслати ціль станції, ймовірно, через брак факсів, які можуть її отримати

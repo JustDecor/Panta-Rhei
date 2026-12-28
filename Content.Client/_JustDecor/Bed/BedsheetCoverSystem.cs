@@ -4,6 +4,7 @@ using Robust.Client.GameObjects;
 using Robust.Shared.GameObjects;
 using Robust.Shared.Map;
 using Robust.Shared.Map.Components;
+using Robust.Shared.Physics;
 
 namespace Content.Client.Bed;
 
@@ -119,6 +120,14 @@ public sealed class BedsheetCoverSystem : EntitySystem
     /// </summary>
     private void RefreshBedsAt(EntityCoordinates coordinates)
     {
+        // The old position may reference an entity that is already gone, or a map without a broadphase.
+        if (!coordinates.IsValid(EntityManager))
+            return;
+
+        var xform = Transform(coordinates.EntityId);
+        if (xform.MapUid is not { } mapUid || !HasComp<BroadphaseComponent>(mapUid))
+            return;
+
         foreach (var other in _lookup.GetEntitiesIntersecting(coordinates, Flags))
         {
             if (!_beds.TryGetValue(other, out var mobs))

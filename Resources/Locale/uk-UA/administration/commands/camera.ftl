@@ -1,5 +1,5 @@
-﻿cmd-camera-desc = Opens a remote camera window for an entity.
-cmd-camera-help = Usage: camera <entityUid or player>
+cmd-camera-desc = Відкриває вікно віддаленої камери для сутності.
+cmd-camera-help = Використання: camera <entityUid or player>
 
-cmd-camera-hint = <entityUid or player>
-cmd-camera-wrong-argument = Argument must be a valid netUid or a player name.
+cmd-camera-hint = <entityUid або player>
+cmd-camera-wrong-argument = Аргументом має бути дійсний netUid або ім’я гравця.

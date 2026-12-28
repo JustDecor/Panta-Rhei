@@ -27,7 +27,7 @@ book-text-ame-scribbles = Я не знаю, чи ви вже навчені, т�
       Вище - спалить двигун і врешті-решт призведе до його вибуху. Не робіть цього.
       Не забувайте заправляти його, він має тенденцію зупинятися в найгірший можливий час.
 
-book-text-agrichemkit-manual = Thank you for choosing the safe-for-all-ages NanoTrasen Agri-Chem is Fun! chemistry kit, the best learning-adjacent toy of 2468! Be prepared to discover all about the biggest innovations in agriculture since people buried fish with their corn seeds.
+book-text-agrichemkit-manual = Дякуємо, що вибрали безпечний для будь-якого віку NanoTrasen Agri-Chem is Fun! хімічний набір, найкраща навчальна іграшка з 2468! Будьте готові дізнатися все про найбільші інновації в сільському господарстві відтоді, як люди закопували рибу разом із насінням кукурудзи.
 
       Contents:
       5 handily labeled 30u bottles, 1 each of nitrogen, phosphorus, hydrogen, potassium, and ethanol

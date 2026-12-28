@@ -1,1 +1,1 @@
-borg-type-research = [color= #76417b]research cyborgs[/color]
+borg-type-research = [color= #76417b]наукові кіборги[/color]

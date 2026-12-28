@@ -5,7 +5,7 @@ ui-vote-initiator-server = Сервер
 
 ui-vote-restart-title = Перезапуск
 ui-vote-restart-succeeded = Успішно перезапущено голосування!
-ui-vote-restart-failed = Неуспішний перезапуск: (need { TOSTRING($ratio, "P0") }).
+ui-vote-restart-failed = Неуспішний перезапуск: (потрібно { TOSTRING($ratio, "P0") }).
 ui-vote-restart-fail-not-enough-ghost-players = Помилка голосування за перезапуск: для ініціювання голосування за перезапуск потрібна мінімум { $ghostPlayerRequirement }% гравців-привидів. Наразі не вистачає гравців-привидів.
 ui-vote-restart-yes = Так
 ui-vote-restart-no = Ні
@@ -32,4 +32,6 @@ ui-vote-votekick-abstain = Утриматися
 ui-vote-votekick-success = Голосування за кік { $target } успішне. Причина кіку: { $reason }
 ui-vote-votekick-failure = Голосування за кік { $target } провалено. Причина кіку: { $reason }
 ui-vote-votekick-not-enough-eligible = Недостатньо гравців, які мають право голосу онлайн, щоб розпочати голосування: { $voters }/{ $requirement }
-ui-vote-votekick-server-cancelled = Голосування за виключення { $target } було скасовано сервером.
+ui-vote-votekick-server-cancelled = Голосування за вигнання { $target } було скасовано сервером.
+
+ui-vote-map-invalid = { $winner } стала недійсною після голосування за мапу! Її не буде обрано!

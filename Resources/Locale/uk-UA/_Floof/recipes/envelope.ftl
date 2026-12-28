@@ -1,1 +1,1 @@
-﻿crafting-material-paper = Paper
+crafting-material-paper = Папір

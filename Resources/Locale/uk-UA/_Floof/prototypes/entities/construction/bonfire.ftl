@@ -1,2 +1,2 @@
-﻿bonfire-construction-name = bonfire
-bonfire-construction-description = What can be better than late evening under the sky with guitar and friends?
+bonfire-construction-name = багаття
+bonfire-construction-description = Що може бути краще за пізній вечір під небом із гітарою та друзями?

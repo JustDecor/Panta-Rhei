@@ -42,7 +42,7 @@ chat-speech-verb-feroxi-4 = гарчить
 
 chat-manager-entity-me-possessive-wrap-message = [italic]{ PROPER($entity) ->
     *[false] {$message} {$entityName}[/italic]
-     [true] {$message} {CAPITALIZE($entityName)}[/italic]
+     [true] {CAPITALIZE($entityName)} {$message}[/italic]
     }
 
 chat-manager-entity-me-audible-wrap-message = [italic]{ PROPER($entity) ->
@@ -51,5 +51,5 @@ chat-manager-entity-me-audible-wrap-message = [italic]{ PROPER($entity) ->
     }
 chat-manager-entity-me-audible-possessive-wrap-message = [italic]{ PROPER($entity) ->
     *[false] {$message} {$entityName}[/italic]
-     [true] {$message} {CAPITALIZE($entityName)}[/italic]
+     [true] {CAPITALIZE($entityName)} {$message}[/italic]
     }

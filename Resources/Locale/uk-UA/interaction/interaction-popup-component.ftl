@@ -2,35 +2,35 @@
 
 ## Petting animals
 
-petting-success-generic = {$target} отримує ваші пестощі по своїй голові.
-petting-success-soft-floofy = {$target} отримує ваші пестощі по своїй м'якій та пухнастій голові.
+petting-success-generic = {CAPITALIZE($target)} отримує ваші пестощі по своїй голові.
+petting-success-soft-floofy = {CAPITALIZE($target)} отримує ваші пестощі по своїй м'якій та пухнастій голові.
 
-petting-success-bingus = {$target} отримує ваші пестощі по своїй зморшкуватій голівці.
-petting-success-bird = {$target} отримує ваші пестощі по своїй милій пір'ястій голові.
-petting-success-carp = {$target} отримує ваші пестощі по своїй милій риб'ячій голові.
-petting-success-cat = {$target} отримує ваші пестощі по своїй милій та пухнастій голівці.
-petting-success-corrupted-corgi = {$target} гордиливо отримує ваші пестощі по своїй проклятій голівонці.
-petting-success-crab = {$target} отримує ваші пестощі по своїй твердій голові.
+petting-success-bingus = {CAPITALIZE($target)} отримує ваші пестощі по своїй зморшкуватій голівці.
+petting-success-bird = {CAPITALIZE($target)} отримує ваші пестощі по своїй милій пір'ястій голові.
+petting-success-carp = {CAPITALIZE($target)} отримує ваші пестощі по своїй милій риб'ячій голові.
+petting-success-cat = {CAPITALIZE($target)} отримує ваші пестощі по своїй милій та пухнастій голівці.
+petting-success-corrupted-corgi = {CAPITALIZE($target)} гордиливо отримує ваші пестощі по своїй проклятій голівонці.
+petting-success-crab = {CAPITALIZE($target)} отримує ваші пестощі по своїй твердій голові.
 petting-success-dehydrated-carp = Ви пестите {$target} по його висушеній маленькій голові. {CAPITALIZE($target)} схоже тепер тебе любить!
-petting-success-dog = {$target} отримує ваші пестощі по своїй м'якій та пухнастій голові.
-petting-success-frog = {$target} отримує ваші пестощі по своїй слизькій голівці.
-petting-success-goat = {$target} отримує ваші пестощі по своїй рогатій пухнастій голові.
+petting-success-dog = {CAPITALIZE($target)} отримує ваші пестощі по своїй м'якій та пухнастій голові.
+petting-success-frog = {CAPITALIZE($target)} отримує ваші пестощі по своїй слизькій голівці.
+petting-success-goat = {CAPITALIZE($target)} отримує ваші пестощі по своїй рогатій пухнастій голові.
 petting-success-goose = Наперекір всьому, {$target} отримує ваші пестощі по своїй жахливій голівці.
 petting-success-kangaroo = Ви пестите {$target} по його австралійській голові.
-petting-success-possum = {$target} отримує ваші пестощі по своїй страшній голівці.
-petting-success-pig = {$target} отримує ваші пестощі по своїй волохатій голові.
-petting-success-raccoon = {$target} отримує ваші пестощі по своїй сміттєядній маленькій голові.
-petting-success-reptile = {$target} отримує ваші пестощі по своїй лускатій голівці.
-petting-success-sloth = {$target} отримує ваші пестощі по своїй голові, що повільно рухається.
-petting-success-space-cat = {$target} отримує ваші пестощі по своєму скляному куполу.
-petting-success-tarantula = {$target} отримує ваші пестощі по своїй хітиновій голівці.
-petting-success-holo = {$target} отримує ваші пестощі по своїй металево-голографічній та шипастій голові.
+petting-success-possum = {CAPITALIZE($target)} отримує ваші пестощі по своїй страшній голівці.
+petting-success-pig = {CAPITALIZE($target)} отримує ваші пестощі по своїй волохатій голові.
+petting-success-raccoon = {CAPITALIZE($target)} отримує ваші пестощі по своїй сміттєядній маленькій голові.
+petting-success-reptile = {CAPITALIZE($target)} отримує ваші пестощі по своїй лускатій голівці.
+petting-success-sloth = {CAPITALIZE($target)} отримує ваші пестощі по своїй голові, що повільно рухається.
+petting-success-space-cat = {CAPITALIZE($target)} отримує ваші пестощі по своєму скляному куполу.
+petting-success-tarantula = {CAPITALIZE($target)} отримує ваші пестощі по своїй хітиновій голівці.
+petting-success-holo = {CAPITALIZE($target)} отримує ваші пестощі по своїй металево-голографічній та шипастій голові.
 petting-success-dragon = Ухиляючись від зубів, пазурів та вогню – ви пестите {$target} по його масивній лускатій голові.
-petting-success-hamster = {$target} отримує ваші пестощі по своїй м'якій та пухнастій голові.
+petting-success-hamster = {CAPITALIZE($target)} отримує ваші пестощі по своїй м'якій та пухнастій голові.
 petting-success-bear = Ви неохоче пестите {$target} по його містично-волохатій голові.
-petting-success-slimes = {$target} отримує ваші пестощі по своїй слизькій голівці?..
-petting-success-snake = {$target} отримує ваші пестощі по своїй лускатій та великій голові.
-petting-success-monkey = {$target} отримує ваші пестощі по своїй пустотливій голівці.
+petting-success-slimes = {CAPITALIZE($target)} отримує ваші пестощі по своїй слизькій голівці?..
+petting-success-snake = {CAPITALIZE($target)} отримує ваші пестощі по своїй лускатій та великій голові.
+petting-success-monkey = {CAPITALIZE($target)} отримує ваші пестощі по своїй пустотливій голівці.
 petting-success-nymph = Ви гладите {$target} по її(?) дерев’яній голівці.
 petting-success-scurret = Ви гладите {$target} по його/її вавальній голові.
 
@@ -97,7 +97,7 @@ fence-rattle-success = *брязкає*
 
 ## Hugging players
 
-hugging-success-generic = {$target} тане у ваших обіймах.
+hugging-success-generic = {CAPITALIZE($target)} тане у ваших обіймах.
 hugging-success-generic-others = {CAPITALIZE($user)} обіймає {$target}.
 hugging-success-generic-target = {CAPITALIZE($user)} обіймає вас.
 

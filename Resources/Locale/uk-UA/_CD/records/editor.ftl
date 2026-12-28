@@ -38,3 +38,5 @@ cd-records-entry-edit-popup-title-required = Потрібно вказати н�
 cd-records-entry-edit-popup-involved-required = Автор(и) обов'язковий(і)
 cd-records-entry-edit-popup-description-required = Опис обов'язковий
 cd-records-entry-edit-popup-description-too-long = Опис занадто довгий! ({$current}/{$max} символів)
+
+humanoid-profile-editor-cd-allergies-tab = алергії

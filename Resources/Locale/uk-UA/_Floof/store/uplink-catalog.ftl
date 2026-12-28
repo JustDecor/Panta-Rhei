@@ -1,6 +1,6 @@
-uplink-pistol-magazine-caseless-name-subsonic = Pistol Magazine (.25 caseless subsonic)
-uplink-pistol-magazine-caseless-desc-subsonic = Pistol magazine with 10 subsonic cartridges. Copatible with the Cobra. This one is designed for stealth.
-uplink-fireaxe-name = Fireaxe
-uplink-fireaxe-desc = Why fight fire with an axe when you can fight with fire and axe? Now featuring rugged rubberized handle!
-uplink-cheese-grenade-name = Foam Cheese Slice Grenade
-uplink-cheese-grenade-desc = Cheesed to meet you, its time to get silly and cheese em!
+uplink-pistol-magazine-caseless-name-subsonic = Магазин пістолета (.25 безгільзовий дозвуковий)
+uplink-pistol-magazine-caseless-desc-subsonic = Магазин пістолета на 10 дозвукових патронів. Підходить до «Кобри». Цей розрахований на скритність.
+uplink-fireaxe-name = Пожежна сокира
+uplink-fireaxe-desc = Навіщо гасити вогонь сокирою, якщо можна бити вогнем і сокирою? Тепер із міцною ґумованою ручкою!
+uplink-cheese-grenade-name = Граната «Скибка пінного сиру»
+uplink-cheese-grenade-desc = Приємно познайомитися, час дуріти й сирити всіх!

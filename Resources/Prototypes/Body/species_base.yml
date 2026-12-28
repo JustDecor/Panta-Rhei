@@ -183,6 +183,7 @@
     action: ActionToggleWaggingVulpkanin
   - type: OfferItem
   - type: CrawlingExtensions # under-furniture crawling
+  - type: NoCollisionWake
   # End Euphoria additions
   - type: RMCSetPose # DeltaV - RMC pose port
 
@@ -197,12 +198,28 @@
   id: BaseSpeciesMobOrganic
   save: false
   components:
+  #Euphoria changes start
+  - type: Surgery
+    surgeryStates:
+    - skinRetracted
+    - muscleRetracted
+    - boneRetracted
+    - bleeding
+    surgeryList: humanoidDefault
+  - type: UserInterface
+    interfaces:
+      enum.SurgeryUiKey.Key:
+        type: SurgeryBoundUserInterface
+  - type: ActivatableUI
+    verbOnly: true
+    key: enum.SurgeryUiKey.Key
+  #Euphoria changes end+
   - type: Hunger
   - type: Thirst
   - type: Barotrauma
     damage:
       types:
-        Blunt: 0.50
+        Blunt: 1.0 #Euphoria change: Doubled from 0.5 to 1.0
         Heat: 0.1
   - type: PassiveDamage
     allowedStates:

@@ -1,4 +1,4 @@
-﻿# Popups
+# Popups
 
 network-configurator-device-saved = Успішно збережено мережевий пристрій {$device} з адресою {$address}!
 network-configurator-device-failed = Не вдалося зберегти мережевий пристрій {$device}! Адреса не вказана!
@@ -21,16 +21,16 @@ network-configurator-start-link = Почати зв'язування
 network-configurator-link = Зв'язати
 
 # ui
-network-configurator-title-saved-devices = Збереженi пристрої
+network-configurator-title-saved-devices = Збережені пристрої
 network-configurator-title-device-configuration = Налаштування пристрою 
 network-configurator-ui-clear-button = Очистити
 network-configurator-ui-count-label = {$count} Пристроїв
 
-network-configurator-text-set = Set
-network-configurator-text-add = Add
-network-configurator-text-clear = Clear
-network-configurator-text-copy = Copy
-network-configurator-text-show = Show
+network-configurator-text-set = встановити
+network-configurator-text-add = додати
+network-configurator-text-clear = ясно
+network-configurator-text-copy = Копіювати
+network-configurator-text-show = Показати
 
 # tooltips
 network-configurator-tooltip-set = Встановлює список цільових пристроїв
