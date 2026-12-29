@@ -5,6 +5,7 @@ using Content.Shared.Chemistry.EntitySystems;
 using Content.Shared.Chemistry.Reagent;
 using Content.Shared.FixedPoint;
 using Content.Shared.Interaction;
+using Content.Shared.Throwing;
 using Content.Shared.Weapons.Melee.Events;
 
 namespace Content.JustDecor.Server.Alchemy.Systems;
@@ -25,6 +26,7 @@ public sealed class AlchemistDirectApplicationSystem : EntitySystem
 
         SubscribeLocalEvent<AlchemistDirectApplicationComponent, AfterInteractEvent>(OnAfterInteract, after: [typeof(SolutionTransferSystem)]);
         SubscribeLocalEvent<AlchemistDirectApplicationComponent, MeleeHitEvent>(OnMeleeHit);
+        SubscribeLocalEvent<AlchemistDirectApplicationComponent, ThrowDoHitEvent>(OnThrowHit);
     }
 
     private void OnAfterInteract(Entity<AlchemistDirectApplicationComponent> ent, ref AfterInteractEvent args)
@@ -67,6 +69,20 @@ public sealed class AlchemistDirectApplicationSystem : EntitySystem
             TryApplySolutionPortion(hitEntity, (ent.Owner, drainableComp), drainable.Value);
             break;
         }
+    }
+
+    private void OnThrowHit(Entity<AlchemistDirectApplicationComponent> ent, ref ThrowDoHitEvent args)
+    {
+        if (args.Target == args.Component.Thrower)
+            return;
+
+        if (!TryComp<DrainableSolutionComponent>(ent.Owner, out var drainableComp)
+            || !_solutions.TryGetDrainableSolution(ent.Owner, out var drainable, out _))
+        {
+            return;
+        }
+
+        TryApplySolutionPortion(args.Target, (ent.Owner, drainableComp), drainable.Value);
     }
 
     private bool TryApplySolutionPortion(EntityUid target,
