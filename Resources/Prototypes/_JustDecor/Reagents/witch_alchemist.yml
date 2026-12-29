@@ -9,7 +9,7 @@
   boilingPoint: 100.0
   meltingPoint: 0.0
   metabolisms:
-    Narcotic:
+    Bloodstream:
       metabolismRate: 0.08
       effects:
       - !type:ModifyStatusEffect
@@ -61,7 +61,7 @@
   boilingPoint: 104.0
   meltingPoint: 2.0
   metabolisms:
-    Narcotic:
+    Bloodstream:
       metabolismRate: 0.18
       effects:
       - !type:ModifyStatusEffect
@@ -99,7 +99,7 @@
   boilingPoint: 120.0
   meltingPoint: 5.0
   metabolisms:
-    Narcotic:
+    Bloodstream:
       metabolismRate: 0.30
       effects:
       - !type:ModifyStatusEffect
@@ -132,7 +132,7 @@
   boilingPoint: 110.0
   meltingPoint: 3.0
   metabolisms:
-    Narcotic:
+    Bloodstream:
       metabolismRate: 0.24
       effects:
       - !type:ModifyStatusEffect
@@ -165,7 +165,7 @@
   boilingPoint: 95.0
   meltingPoint: 1.0
   metabolisms:
-    Narcotic:
+    Bloodstream:
       metabolismRate: 0.22
       effects:
       - !type:ModifyStatusEffect
@@ -205,7 +205,7 @@
   boilingPoint: 108.0
   meltingPoint: 4.0
   metabolisms:
-    Narcotic:
+    Bloodstream:
       metabolismRate: 0.28
       effects:
       - !type:ModifyStatusEffect
@@ -238,7 +238,7 @@
   boilingPoint: 112.0
   meltingPoint: 6.0
   metabolisms:
-    Narcotic:
+    Bloodstream:
       metabolismRate: 0.26
       effects:
       - !type:ModifyStatusEffect
@@ -271,7 +271,7 @@
   boilingPoint: 120.0
   meltingPoint: 8.0
   metabolisms:
-    Narcotic:
+    Bloodstream:
       metabolismRate: 0.12
       effects:
       - !type:ModifyStatusEffect
@@ -304,7 +304,7 @@
   boilingPoint: 108.0
   meltingPoint: 4.0
   metabolisms:
-    Narcotic:
+    Bloodstream:
       metabolismRate: 0.32
       effects:
       - !type:ModifyStatusEffect
@@ -337,7 +337,7 @@
   boilingPoint: 109.0
   meltingPoint: 7.0
   metabolisms:
-    Narcotic:
+    Bloodstream:
       metabolismRate: 0.19
       effects:
       - !type:ModifyStatusEffect
@@ -371,7 +371,7 @@
   boilingPoint: 98.0
   meltingPoint: 2.0
   metabolisms:
-    Narcotic:
+    Bloodstream:
       metabolismRate: 0.21
       effects:
       - !type:ModifyStatusEffect
@@ -404,7 +404,7 @@
   boilingPoint: 105.0
   meltingPoint: 6.0
   metabolisms:
-    Narcotic:
+    Bloodstream:
       metabolismRate: 0.14
       effects:
       - !type:ModifyStatusEffect
@@ -437,7 +437,7 @@
   boilingPoint: 111.0
   meltingPoint: 4.0
   metabolisms:
-    Narcotic:
+    Bloodstream:
       metabolismRate: 0.30
       effects:
       - !type:ModifyStatusEffect
@@ -478,7 +478,7 @@
     tile: PlatingBurnt
     requiredVolume: 4
   metabolisms:
-    Poison:
+    Bloodstream:
       metabolismRate: 0.32
       effects:
       - !type:HealthChange
@@ -512,7 +512,7 @@
   - !type:PhilosopherStoneTileReaction
     requiredVolume: 4
   metabolisms:
-    Medicine:
+    Bloodstream:
       metabolismRate: 0.28
       effects:
       - !type:PhilosopherStoneEffect
@@ -539,7 +539,7 @@
   boilingPoint: 90.0
   meltingPoint: 0.0
   metabolisms:
-    Medicine:
+    Bloodstream:
       metabolismRate: 0.20
       effects:
       - !type:CleanseWitchEffects
@@ -566,7 +566,7 @@
   boilingPoint: 92.0
   meltingPoint: 0.0
   metabolisms:
-    Medicine:
+    Bloodstream:
       metabolismRate: 0.24
       effects:
       - !type:ModifyStatusEffect
@@ -599,7 +599,7 @@
   boilingPoint: 126.0
   meltingPoint: 8.0
   metabolisms:
-    Poison:
+    Bloodstream:
       metabolismRate: 0.24
       effects:
       - !type:ModifyStatusEffect
@@ -637,7 +637,7 @@
     duration: 10
     spreadAmount: 3
   metabolisms:
-    Poison:
+    Bloodstream:
       metabolismRate: 0.55
       effects:
       - !type:ModifyStatusEffect
@@ -685,7 +685,7 @@
   boilingPoint: 140.0
   meltingPoint: 20.0
   metabolisms:
-    Poison:
+    Bloodstream:
       metabolismRate: 0.42
       effects:
       - !type:ModifyStatusEffect
@@ -722,7 +722,7 @@
   boilingPoint: 118.0
   meltingPoint: 6.0
   metabolisms:
-    Poison:
+    Bloodstream:
       metabolismRate: 1.00
       effects:
       - !type:ModifyStatusEffect
@@ -755,7 +755,7 @@
   boilingPoint: 102.0
   meltingPoint: 1.0
   metabolisms:
-    Poison:
+    Bloodstream:
       metabolismRate: 0.14
       effects:
       - !type:PopupMessage
@@ -786,7 +786,7 @@
   boilingPoint: 126.0
   meltingPoint: 14.0
   metabolisms:
-    Poison:
+    Bloodstream:
       metabolismRate: 0.36
       effects:
       - !type:ModifyStatusEffect
@@ -819,7 +819,7 @@
   boilingPoint: 70.0
   meltingPoint: -20.0
   metabolisms:
-    Poison:
+    Bloodstream:
       metabolismRate: 0.30
       effects:
       - !type:ModifyStatusEffect
@@ -852,7 +852,7 @@
   boilingPoint: 96.0
   meltingPoint: 1.0
   metabolisms:
-    Medicine:
+    Bloodstream:
       metabolismRate: 0.36
       effects:
       - !type:MovementSpeedModifier
@@ -909,7 +909,7 @@
   boilingPoint: 95.0
   meltingPoint: 5.0
   metabolisms:
-    Narcotic:
+    Bloodstream:
       metabolismRate: 0.10
       effects:
       - !type:PopupMessage
@@ -954,7 +954,7 @@
   boilingPoint: 110.0
   meltingPoint: 2.0
   metabolisms:
-    Narcotic:
+    Bloodstream:
       metabolismRate: 0.12
       effects:
       - !type:PopupMessage
@@ -990,7 +990,7 @@
   boilingPoint: 105.0
   meltingPoint: 8.0
   metabolisms:
-    Narcotic:
+    Bloodstream:
       metabolismRate: 0.11
       effects:
       - !type:PopupMessage
@@ -1027,7 +1027,7 @@
   boilingPoint: 100.0
   meltingPoint: 0.0
   metabolisms:
-    Narcotic:
+    Bloodstream:
       metabolismRate: 0.14
       effects:
       - !type:PopupMessage
@@ -1054,7 +1054,7 @@
   boilingPoint: 105.0
   meltingPoint: 5.0
   metabolisms:
-    Narcotic:
+    Bloodstream:
       metabolismRate: 0.10
       effects:
       - !type:PopupMessage
@@ -1090,7 +1090,7 @@
   boilingPoint: 100.0
   meltingPoint: 3.0
   metabolisms:
-    Narcotic:
+    Bloodstream:
       metabolismRate: 0.09
       effects:
       - !type:PopupMessage
@@ -1125,7 +1125,7 @@
   boilingPoint: 95.0
   meltingPoint: 2.0
   metabolisms:
-    Narcotic:
+    Bloodstream:
       metabolismRate: 0.11
       effects:
       - !type:PopupMessage
@@ -1161,7 +1161,7 @@
   boilingPoint: 120.0
   meltingPoint: -10.0
   metabolisms:
-    Narcotic:
+    Bloodstream:
       metabolismRate: 0.12
       effects:
       - !type:PopupMessage
@@ -1201,7 +1201,7 @@
   boilingPoint: 120.0
   meltingPoint: 8.0
   metabolisms:
-    Narcotic:
+    Bloodstream:
       metabolismRate: 0.12
       effects:
       - !type:PopupMessage
@@ -1237,7 +1237,7 @@
   meltingPoint: 10.0
   worksOnTheDead: true
   metabolisms:
-    Narcotic:
+    Bloodstream:
       metabolismRate: 0.16
       effects:
       - !type:PopupMessage
@@ -1303,7 +1303,7 @@
   boilingPoint: 170.0
   meltingPoint: 30.0
   metabolisms:
-    Poison:
+    Bloodstream:
       metabolismRate: 0.24
       effects:
       - !type:PopupMessage
@@ -1343,7 +1343,7 @@
     tile: FloorDark
     requiredVolume: 3
   metabolisms:
-    Poison:
+    Bloodstream:
       metabolismRate: 0.10
       effects:
       - !type:PopupMessage
@@ -1364,7 +1364,7 @@
   boilingPoint: 96.0
   meltingPoint: 1.0
   metabolisms:
-    Medicine:
+    Bloodstream:
       metabolismRate: 0.22
       effects:
       - !type:ModifyStatusEffect
@@ -1397,7 +1397,7 @@
   boilingPoint: 94.0
   meltingPoint: 1.0
   metabolisms:
-    Medicine:
+    Bloodstream:
       metabolismRate: 0.12
       effects:
       - !type:HealthChange
@@ -1432,7 +1432,7 @@
   boilingPoint: 99.0
   meltingPoint: 1.0
   metabolisms:
-    Poison:
+    Bloodstream:
       metabolismRate: 0.34
       effects:
       - !type:ChaosMixtureEffect
