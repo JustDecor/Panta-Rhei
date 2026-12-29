@@ -69,22 +69,10 @@
 - type: entity
   parent: MobStatusEffectDebuff
   id: StatusEffectWitchSoulShadow
-  components: []
-  # Trail and EntityTrail come from another module that is not part of this project.
-  # - type: GrantComponentsStatusEffect
-  #     components:
-  #     - type: Trail
-  #       particleAmount: 1
-  #       maxParticleAmount: 6
-  #       frequency: 0.2
-  #       lifetime: 2.2
-  #       alphaLerpAmount: 0.1
-  #       alphaLerpTarget: 0
-  #       positionLerpAmount: 0.08
-  #       color: "#00000088"
-  #       renderedEntityRotationStrategy: RenderedEntity
-  #       spawnRemainingTrail: false
-  #     - type: EntityTrail
+  components:
+  - type: GrantComponentsStatusEffect
+    components:
+    - type: WitchSoulShadow
 
 - type: entity
   parent: MobStatusEffectDebuff
