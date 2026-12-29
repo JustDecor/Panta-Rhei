@@ -12,10 +12,6 @@
   - type: Stack
     stackType: AutoFultonStack
     count: 48
-  - type: UserInterface
-    interfaces:
-      enum.StackCustomSplitUiKey.Key:
-        type: StackCustomSplitBoundUserInterface
   - type: Sprite
     drawdepth: SmallObjects
     sprite: _JustDecor/Objects/Tools/fulton.rsi
