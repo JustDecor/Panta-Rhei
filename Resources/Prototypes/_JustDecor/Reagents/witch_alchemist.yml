@@ -495,7 +495,8 @@
     Acidic:
       methods: [ Touch ]
       effects:
-      # acid corrosion (custom effect not ported to this effect system)
+      - !type:PirateAcidCorrode
+        causticDamage: 8
 
 - type: reagent
   id: AlchemistPhilosopherStone
@@ -514,6 +515,7 @@
     Medicine:
       metabolismRate: 0.28
       effects:
+      - !type:PhilosopherStoneEffect
       - !type:PopupMessage
         type: Local
         visualType: Medium
@@ -524,6 +526,7 @@
     Acidic:
       methods: [ Touch ]
       effects:
+      - !type:PhilosopherStoneEffect
 
 - type: reagent
   id: AlchemistMagicNeutralizer
@@ -539,6 +542,7 @@
     Medicine:
       metabolismRate: 0.20
       effects:
+      - !type:CleanseWitchEffects
       - !type:PopupMessage
         type: Local
         visualType: Medium
@@ -549,6 +553,7 @@
     Acidic:
       methods: [ Touch ]
       effects:
+      - !type:CleanseWitchEffects
 
 - type: reagent
   id: AlchemistCatalyst
@@ -1429,6 +1434,44 @@
   metabolisms:
     Poison:
       metabolismRate: 0.34
+      effects:
+      - !type:ChaosMixtureEffect
+        quantity: 6
+        reagents:
+        - WitchLove
+        - WitchParanoia
+        - WitchRage
+        - WitchInvisibility
+        - WitchMindFog
+        - WitchMirrorCurse
+        - WitchBloodBond
+        - WitchSoulShadow
+        - WitchSubstitution
+        - WitchBlackBile
+        - WitchEcho
+        - WitchNameCurse
+        - WitchHungerPotion
+        - AlchemistAcid
+        - AlchemistPhilosopherStone
+        - AlchemistMagicNeutralizer
+        - AlchemistCatalyst
+        - AlchemistSoulCopperas
+        - AlchemistBubbleGas
+        - AlchemistGravityPotion
+        - AlchemistClownTrail
+        - AlchemistChaosSalt
+        - AlchemistMimicJuice
+        - AlchemistNitricEssence
+        - AlchemistMagnusElixir
+        - InteractionCursedSalt
+        - InteractionAntiMagic
+        - InteractionHolyRemedy
+      - !type:PopupMessage
+        type: Local
+        visualType: Medium
+        messages:
+        - interaction-chaos-mixture-effect-twist
+        probability: 0.2
 
 - type: reagent
   id: AlchemistClownTrailResidue

@@ -3,8 +3,8 @@
   parent: ChemistryEmptyVial
   abstract: true
   name: магічна фляжка
-  components: []
-  # - type: AlchemistDirectApplication
+  components:
+  - type: AlchemistDirectApplication
 
 - type: entity
   id: PirateVialWitchLove

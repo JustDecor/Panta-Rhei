@@ -88,7 +88,7 @@
       color: "#b64d67"
     - state: detail_bookmark
       color: "#d39a30"
-  # - type: UseOnStationOnly
+  - type: UseOnStationOnly
   - type: SpawnItemsOnUse
     sound: /Audio/Items/Mining/fultext_launch.ogg
     items:
@@ -113,7 +113,7 @@
       color: "#d8c37a"
     - state: icon_chemical
       color: "#9dd7e0"
-  # - type: UseOnStationOnly
+  - type: UseOnStationOnly
   - type: SpawnItemsOnUse
     sound: /Audio/Items/Mining/fultext_launch.ogg
     items:
