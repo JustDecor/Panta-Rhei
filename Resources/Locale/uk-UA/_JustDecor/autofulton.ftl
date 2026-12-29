@@ -4,4 +4,4 @@ fulton-on-trigger-applied = Система автоматичного Fulton в�
 fulton-on-trigger-linked = Авто-Фултон прив'язано до маяка!
 fulton-on-trigger-no-beacon = Авто-Фултон не прив'язано до жодного маяка! Використовуйте його на маяку для прив'язки.
 # Fulton stack
-stack-fulton = Авто-Фултон
+stack-auto-fulton = Авто-Фултон

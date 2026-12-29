@@ -33,7 +33,7 @@
 
 - type: stack
   id: AutoFultonStack
-  name: stack-fulton
+  name: stack-auto-fulton
   icon:
     sprite: _JustDecor/Objects/Tools/fulton.rsi
     state: extraction_pack

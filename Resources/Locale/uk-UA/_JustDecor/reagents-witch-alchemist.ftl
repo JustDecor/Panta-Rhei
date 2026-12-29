@@ -224,7 +224,5 @@ guide-entry-pirate-magic-residues-guide = Осади й сліди
 # Death documents
 doc-text-death-ticket = Квиток на сховище речей померлого
 # Reagent names (witch_alchemy_support)
-reagent-name-happiness = Щастя
-reagent-name-razorium = Разорій
 happiness = Щастя
 razorium = Разорій
