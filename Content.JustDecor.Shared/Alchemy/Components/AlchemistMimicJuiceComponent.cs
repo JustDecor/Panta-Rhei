@@ -6,7 +6,7 @@ namespace Content.JustDecor.Shared.Alchemy.Components;
 public sealed partial class AlchemistMimicJuiceComponent : Component
 {
     [DataField]
-    public EntProtoId ProjectorPrototype = "PirateMimicJuiceProjector";
+    public EntProtoId ProjectorPrototype = "JustDecorMimicJuiceProjector";
 
     [DataField]
     public float SearchRadius = 6f;

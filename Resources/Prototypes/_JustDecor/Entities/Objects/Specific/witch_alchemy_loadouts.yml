@@ -1,13 +1,13 @@
 - type: entity
-  id: PirateEventReagentVialEmpty
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialEmpty
+  parent: JustDecorVialBase
   suffix: JustDecor
   components:
   - type: Label
     currentLabel: "порожня магічна фляжка"
 
 - type: entity
-  id: PirateBrewingBeakerWater
+  id: JustDecorBrewingBeakerWater
   parent: LargeBeaker
   suffix: JustDecor
   components:
@@ -22,7 +22,7 @@
           Quantity: 100
 
 - type: entity
-  id: PirateBrewingBeakerBlood
+  id: JustDecorBrewingBeakerBlood
   parent: LargeBeaker
   suffix: JustDecor
   components:
@@ -37,7 +37,7 @@
           Quantity: 100
 
 - type: entity
-  id: PirateBrewingBeakerAsh
+  id: JustDecorBrewingBeakerAsh
   parent: LargeBeaker
   suffix: JustDecor
   components:
@@ -52,7 +52,7 @@
           Quantity: 100
 
 - type: entity
-  id: PirateBrewingBeakerPlasma
+  id: JustDecorBrewingBeakerPlasma
   parent: LargeBeaker
   suffix: JustDecor
   components:
@@ -67,7 +67,7 @@
           Quantity: 100
 
 - type: entity
-  id: PirateBrewingBeakerSulfuricAcid
+  id: JustDecorBrewingBeakerSulfuricAcid
   parent: LargeBeaker
   suffix: JustDecor
   components:
@@ -82,7 +82,7 @@
           Quantity: 100
 
 - type: entity
-  id: PirateBrewingBeakerHolyWater
+  id: JustDecorBrewingBeakerHolyWater
   parent: LargeBeaker
   suffix: JustDecor
   components:
@@ -97,7 +97,7 @@
           Quantity: 100
 
 - type: entity
-  id: PirateBrewingBeakerGreyMatter
+  id: JustDecorBrewingBeakerGreyMatter
   parent: LargeBeaker
   suffix: JustDecor
   components:
@@ -112,7 +112,7 @@
           Quantity: 100
 
 - type: entity
-  id: PirateBrewingBeakerNutriment
+  id: JustDecorBrewingBeakerNutriment
   parent: LargeBeaker
   suffix: JustDecor
   components:
@@ -127,7 +127,7 @@
           Quantity: 100
 
 - type: entity
-  id: PirateBrewingBeakerCharcoal
+  id: JustDecorBrewingBeakerCharcoal
   parent: LargeBeaker
   suffix: JustDecor
   components:
@@ -142,7 +142,7 @@
           Quantity: 100
 
 - type: entity
-  id: PirateBrewingBeakerIchor
+  id: JustDecorBrewingBeakerIchor
   parent: LargeBeaker
   suffix: JustDecor
   components:
@@ -157,7 +157,7 @@
           Quantity: 100
 
 - type: entity
-  id: PirateBrewingBeakerOil
+  id: JustDecorBrewingBeakerOil
   parent: LargeBeaker
   suffix: JustDecor
   components:
@@ -195,16 +195,16 @@
       - id: BookWitchBrewing
       - id: LargeBeaker
       - id: HandLabeler
-      - id: PirateEventReagentVialEmpty
+      - id: JustDecorVialEmpty
         amount: 2
       - id: BookWitchCauldronCaller
-      - id: PirateBrewingBeakerWater
-      - id: PirateBrewingBeakerBlood
-      - id: PirateBrewingBeakerHolyWater
-      - id: PirateBrewingBeakerAsh
-      - id: PirateBrewingBeakerPlasma
-      - id: PirateBrewingBeakerGreyMatter
-      - id: PirateBrewingBeakerNutriment
+      - id: JustDecorBrewingBeakerWater
+      - id: JustDecorBrewingBeakerBlood
+      - id: JustDecorBrewingBeakerHolyWater
+      - id: JustDecorBrewingBeakerAsh
+      - id: JustDecorBrewingBeakerPlasma
+      - id: JustDecorBrewingBeakerGreyMatter
+      - id: JustDecorBrewingBeakerNutriment
       - id: ChemistryBottleSugar
       - id: ChemistryBottleIron
       - id: ChemistryBottleSaline
@@ -218,26 +218,26 @@
       - id: ChemistryBottleIpecac
       - id: ChemistryBottleHappiness
       - id: ChemistryBottleSpaceDrugs
-      - id: PirateVialWitchLove
-      - id: PirateVialWitchParanoia
-      - id: PirateVialWitchRage
-      - id: PirateVialWitchInvisibility
-      - id: PirateVialWitchMindFog
-      - id: PirateVialWitchMirrorCurse
-      - id: PirateVialWitchBloodBond
-      - id: PirateVialWitchSoulShadow
-      - id: PirateVialWitchSubstitution
-      - id: PirateVialWitchBlackBile
-      - id: PirateVialWitchEcho
-      - id: PirateVialWitchNameCurse
-      - id: PirateVialWitchHungerPotion
-      - id: PirateVialWitchSerenity
-      - id: PirateVialWitchInspiration
-      - id: PirateVialWitchWisdom
-      - id: PirateVialWitchStarlightPotion
-      - id: PirateVialWitchHope
-      - id: PirateVialWitchCompassion
-      - id: PirateVialWitchClarity
+      - id: JustDecorVialWitchLove
+      - id: JustDecorVialWitchParanoia
+      - id: JustDecorVialWitchRage
+      - id: JustDecorVialWitchInvisibility
+      - id: JustDecorVialWitchMindFog
+      - id: JustDecorVialWitchMirrorCurse
+      - id: JustDecorVialWitchBloodBond
+      - id: JustDecorVialWitchSoulShadow
+      - id: JustDecorVialWitchSubstitution
+      - id: JustDecorVialWitchBlackBile
+      - id: JustDecorVialWitchEcho
+      - id: JustDecorVialWitchNameCurse
+      - id: JustDecorVialWitchHungerPotion
+      - id: JustDecorVialWitchSerenity
+      - id: JustDecorVialWitchInspiration
+      - id: JustDecorVialWitchWisdom
+      - id: JustDecorVialWitchStarlightPotion
+      - id: JustDecorVialWitchHope
+      - id: JustDecorVialWitchCompassion
+      - id: JustDecorVialWitchClarity
 
 - type: entity
   id: ClothingBackpackSatchelLeatherAlchemistImprovedFilled
@@ -249,17 +249,17 @@
       - id: BookAlchemistCompendium
       - id: LargeBeaker
       - id: HandLabeler
-      - id: PirateEventReagentVialEmpty
+      - id: JustDecorVialEmpty
         amount: 2
       - id: BookAlchemistApparatusCaller
-      - id: PirateBrewingBeakerWater
-      - id: PirateBrewingBeakerBlood
-      - id: PirateBrewingBeakerPlasma
-      - id: PirateBrewingBeakerSulfuricAcid
-      - id: PirateBrewingBeakerHolyWater
-      - id: PirateBrewingBeakerCharcoal
-      - id: PirateBrewingBeakerIchor
-      - id: PirateBrewingBeakerOil
+      - id: JustDecorBrewingBeakerWater
+      - id: JustDecorBrewingBeakerBlood
+      - id: JustDecorBrewingBeakerPlasma
+      - id: JustDecorBrewingBeakerSulfuricAcid
+      - id: JustDecorBrewingBeakerHolyWater
+      - id: JustDecorBrewingBeakerCharcoal
+      - id: JustDecorBrewingBeakerIchor
+      - id: JustDecorBrewingBeakerOil
       - id: JugWeldingFuel
       - id: GoldChemistryVial
       - id: ChemistryBottleMercury
@@ -285,19 +285,19 @@
       - id: ChemistryBottlePyrazine
       - id: SyringeStimulants
       - id: FoodShakerSalt
-      - id: PirateVialAlchemistAcid
-      - id: PirateVialAlchemistPhilosopherStone
-      - id: PirateVialAlchemistMagicNeutralizer
-      - id: PirateVialAlchemistCatalyst
-      - id: PirateVialAlchemistSoulCopperas
-      - id: PirateVialAlchemistBubbleGas
-      - id: PirateVialAlchemistGravityPotion
-      - id: PirateVialAlchemistClownTrail
-      - id: PirateVialAlchemistChaosSalt
-      - id: PirateVialAlchemistMimicJuice
-      - id: PirateVialAlchemistNitricEssence
-      - id: PirateVialAlchemistMagnusElixir
-      - id: PirateVialAlchemistCourage
-      - id: PirateVialAlchemistDetermination
-      - id: PirateVialAlchemistElixirOfLife
-      - id: PirateVialAlchemistAlchemicalExplosion
+      - id: JustDecorVialAlchemistAcid
+      - id: JustDecorVialAlchemistPhilosopherStone
+      - id: JustDecorVialAlchemistMagicNeutralizer
+      - id: JustDecorVialAlchemistCatalyst
+      - id: JustDecorVialAlchemistSoulCopperas
+      - id: JustDecorVialAlchemistBubbleGas
+      - id: JustDecorVialAlchemistGravityPotion
+      - id: JustDecorVialAlchemistClownTrail
+      - id: JustDecorVialAlchemistChaosSalt
+      - id: JustDecorVialAlchemistMimicJuice
+      - id: JustDecorVialAlchemistNitricEssence
+      - id: JustDecorVialAlchemistMagnusElixir
+      - id: JustDecorVialAlchemistCourage
+      - id: JustDecorVialAlchemistDetermination
+      - id: JustDecorVialAlchemistElixirOfLife
+      - id: JustDecorVialAlchemistAlchemicalExplosion

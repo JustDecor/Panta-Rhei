@@ -1,3 +1,4 @@
+using Content.JustDecor.Server.Alchemy.Components;
 using Content.JustDecor.Shared.Alchemy.EntityEffects;
 using Content.JustDecor.Shared.Witch;
 using Content.JustDecor.Shared.Witch.EntityEffects;
@@ -14,9 +15,12 @@ using Content.Shared.Damage.Prototypes;
 using Content.Shared.Damage.Systems;
 using Content.Shared.EntityEffects;
 using Content.Shared.FixedPoint;
+using Content.Shared.Humanoid;
 using Content.Shared.Maps;
+using Content.Shared.Mobs.Components;
 using Content.Shared.Stacks;
 using Content.Shared.StatusEffectNew;
+using Content.Shared.Tag;
 using Robust.Shared.Map;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Random;
@@ -29,6 +33,8 @@ namespace Content.JustDecor.Server.Alchemy.Systems;
 /// </summary>
 public sealed class JustDecorEntityEffectSystem : EntitySystem
 {
+    private static readonly TimeSpan StructureAcidDuration = TimeSpan.FromSeconds(8);
+
     private static readonly Dictionary<string, PhilosopherStoneStackTransmutation> PhilosopherStoneTransmutations = new()
     {
         { "Steel", new("SheetGlass", 1) },
@@ -102,6 +108,7 @@ public sealed class JustDecorEntityEffectSystem : EntitySystem
     [Dependency] private readonly SharedSolutionContainerSystem _solutions = default!;
     [Dependency] private readonly StackSystem _stack = default!;
     [Dependency] private readonly StatusEffectsSystem _statusEffects = default!;
+    [Dependency] private readonly TagSystem _tags = default!;
     [Dependency] private readonly TileSystem _tileSystem = default!;
     [Dependency] private readonly TurfSystem _turf = default!;
     [Dependency] private readonly IGameTiming _timing = default!;
@@ -145,7 +152,10 @@ public sealed class JustDecorEntityEffectSystem : EntitySystem
 
     private void OnExecutePhilosopherStone(Entity<TransformComponent> ent, ref EntityEffectEvent<PhilosopherStoneEffect> args)
     {
-        TryApplyDirectPhilosopherStone(ent.Owner);
+        if (TryApplyDirectPhilosopherStone(ent.Owner))
+            return;
+
+        TryApplyPhilosopherStoneSpeciesShift(ent.Owner, args.Scale, args.Effect);
     }
 
     private void OnExecuteChaosMixture(Entity<TransformComponent> ent, ref EntityEffectEvent<ChaosMixtureEffect> args)
@@ -163,6 +173,29 @@ public sealed class JustDecorEntityEffectSystem : EntitySystem
 
     public bool TryApplyDirectAcid(EntityUid target, float amount)
     {
+        if (IsStructure(target))
+        {
+            var structureDamage = CreateStructureAcidDamage(amount);
+            var now = _timing.CurTime;
+
+            if (TryComp<AcidCorrodingComponent>(target, out var existing))
+            {
+                existing.ExpiresAt = now + StructureAcidDuration;
+                existing.DamagePerSecond = structureDamage;
+                Dirty(target, existing);
+                return true;
+            }
+
+            AddComp(target, new AcidCorrodingComponent
+            {
+                ExpiresAt = now + StructureAcidDuration,
+                NextDamageAt = now + TimeSpan.FromSeconds(1),
+                DamagePerSecond = structureDamage,
+            });
+
+            return true;
+        }
+
         if (!TryComp(target, out DamageableComponent? damageable))
             return false;
 
@@ -220,6 +253,59 @@ public sealed class JustDecorEntityEffectSystem : EntitySystem
         var replacement = Spawn(replacementId, xform.Coordinates);
         Transform(replacement).LocalRotation = xform.LocalRotation;
         QueueDel(target);
+        return true;
+    }
+
+    private bool IsStructure(EntityUid target)
+    {
+        if (_tags.HasTag(target, "Structure") || _tags.HasTag(target, "Wall"))
+            return true;
+
+        return Transform(target).Anchored &&
+               HasComp<DamageableComponent>(target) &&
+               !HasComp<MobStateComponent>(target);
+    }
+
+    private DamageSpecifier CreateStructureAcidDamage(float amount)
+    {
+        return new DamageSpecifier
+        {
+            DamageDict =
+            {
+                [_prototype.Index<DamageTypePrototype>("Structural").ID] = FixedPoint2.New(amount * 1.5f),
+                [_prototype.Index<DamageTypePrototype>("Heat").ID] = FixedPoint2.New(amount),
+            },
+        };
+    }
+
+    private bool TryApplyPhilosopherStoneSpeciesShift(EntityUid target, float metabolizedQuantity, PhilosopherStoneEffect effect)
+    {
+        if (!HasComp<HumanoidProfileComponent>(target))
+            return false;
+
+        if (!TryComp<BloodstreamComponent>(target, out var bloodstream)
+            || !_solutions.ResolveSolution(target, bloodstream.BloodSolutionName, ref bloodstream.BloodSolution, out var chemSolution))
+            return false;
+
+        var reagentId = new ReagentId(effect.Reagent, null);
+        var quantity = chemSolution.GetReagentQuantity(reagentId).Float();
+        var memory = EnsureComp<PhilosopherStoneSpeciesMemoryComponent>(target);
+
+        if (quantity < 1f)
+        {
+            memory.TriggerReady = true;
+            memory.AccumulatedIntake = 0f;
+        }
+
+        if (quantity > 0f && memory.TriggerReady)
+            memory.AccumulatedIntake += metabolizedQuantity;
+
+        if (!memory.TriggerReady || memory.AccumulatedIntake < effect.SpeciesShiftThreshold)
+            return false;
+
+        memory.TriggerReady = false;
+        memory.AccumulatedIntake = 0f;
+        memory.PendingShift = true;
         return true;
     }
 

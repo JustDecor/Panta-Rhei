@@ -12,8 +12,6 @@ namespace Content.JustDecor.Server.Alchemy.Systems;
 
 public sealed class AlchemistDirectApplicationSystem : EntitySystem
 {
-    private const float DirectAcidDamage = 8f;
-
     [Dependency] private readonly JustDecorEntityEffectSystem _effects = default!;
     [Dependency] private readonly ReactiveSystem _reactive = default!;
     [Dependency] private readonly SharedSolutionContainerSystem _solutions = default!;
@@ -47,7 +45,7 @@ public sealed class AlchemistDirectApplicationSystem : EntitySystem
         if (!TryComp<DrainableSolutionComponent>(ent.Owner, out var drainableComp))
             return;
 
-        if (TryApplySolutionPortion(target, (ent.Owner, drainableComp), drainable.Value))
+        if (TryApplySolutionPortion(target, (ent.Owner, drainableComp), drainable.Value, ent.Comp))
         {
             args.Handled = true;
         }
@@ -66,7 +64,7 @@ public sealed class AlchemistDirectApplicationSystem : EntitySystem
 
         foreach (var hitEntity in args.HitEntities)
         {
-            TryApplySolutionPortion(hitEntity, (ent.Owner, drainableComp), drainable.Value);
+            TryApplySolutionPortion(hitEntity, (ent.Owner, drainableComp), drainable.Value, ent.Comp);
             break;
         }
     }
@@ -82,25 +80,26 @@ public sealed class AlchemistDirectApplicationSystem : EntitySystem
             return;
         }
 
-        TryApplySolutionPortion(args.Target, (ent.Owner, drainableComp), drainable.Value);
+        TryApplySolutionPortion(args.Target, (ent.Owner, drainableComp), drainable.Value, ent.Comp);
     }
 
     private bool TryApplySolutionPortion(EntityUid target,
         Entity<DrainableSolutionComponent?> drainableComponent,
-        Entity<SolutionComponent> drainableSolution)
+        Entity<SolutionComponent> drainableSolution,
+        AlchemistDirectApplicationComponent directApplication)
     {
         var solution = drainableSolution.Comp.Solution;
         if (solution.Volume <= FixedPoint2.Zero)
             return false;
 
-        if (solution.GetReagentQuantity(new ReagentId("AlchemistAcid", null)) >= ApplicationAmount &&
-            _effects.TryApplyDirectAcid(target, DirectAcidDamage))
+        if (solution.GetReagentQuantity(new ReagentId(directApplication.AcidReagent, null)) >= ApplicationAmount &&
+            _effects.TryApplyDirectAcid(target, directApplication.AcidDamage))
         {
             _solutions.Drain(drainableComponent, drainableSolution, ApplicationAmount);
             return true;
         }
 
-        if (solution.GetReagentQuantity(new ReagentId("AlchemistPhilosopherStone", null)) >= ApplicationAmount &&
+        if (solution.GetReagentQuantity(new ReagentId(directApplication.PhilosopherStoneReagent, null)) >= ApplicationAmount &&
             _effects.TryApplyDirectPhilosopherStone(target))
         {
             _solutions.Drain(drainableComponent, drainableSolution, ApplicationAmount);

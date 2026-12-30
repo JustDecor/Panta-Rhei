@@ -1,5 +1,5 @@
 - type: entity
-  id: PirateMimicJuiceProjector
+  id: JustDecorMimicJuiceProjector
   suffix: JustDecor
   categories: [ HideSpawnMenu ]
   components:

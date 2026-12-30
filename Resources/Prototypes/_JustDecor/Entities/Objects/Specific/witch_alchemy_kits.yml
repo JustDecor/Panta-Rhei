@@ -1,5 +1,5 @@
 - type: entity
-  id: PirateEventReagentVialBase
+  id: JustDecorVialBase
   parent: ChemistryEmptyVial
   abstract: true
   name: магічна фляжка
@@ -7,8 +7,8 @@
   - type: AlchemistDirectApplication
 
 - type: entity
-  id: PirateVialWitchLove
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialWitchLove
+  parent: JustDecorVialBase
   suffix: Закоханість
   components:
   - type: Label
@@ -22,8 +22,8 @@
           Quantity: 24
 
 - type: entity
-  id: PirateVialWitchParanoia
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialWitchParanoia
+  parent: JustDecorVialBase
   suffix: Параноя
   components:
   - type: Label
@@ -37,8 +37,8 @@
           Quantity: 16
 
 - type: entity
-  id: PirateVialWitchRage
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialWitchRage
+  parent: JustDecorVialBase
   suffix: Лють
   components:
   - type: Label
@@ -52,8 +52,8 @@
           Quantity: 10
 
 - type: entity
-  id: PirateVialWitchInvisibility
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialWitchInvisibility
+  parent: JustDecorVialBase
   suffix: Невидимість
   components:
   - type: Label
@@ -67,8 +67,8 @@
           Quantity: 12
 
 - type: entity
-  id: PirateVialWitchMindFog
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialWitchMindFog
+  parent: JustDecorVialBase
   suffix: Туман розуму
   components:
   - type: Label
@@ -82,8 +82,8 @@
           Quantity: 14
 
 - type: entity
-  id: PirateVialWitchMirrorCurse
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialWitchMirrorCurse
+  parent: JustDecorVialBase
   suffix: Прокльон дзеркала
   components:
   - type: Label
@@ -97,8 +97,8 @@
           Quantity: 10
 
 - type: entity
-  id: PirateVialWitchBloodBond
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialWitchBloodBond
+  parent: JustDecorVialBase
   suffix: Кров'яний зв'язок
   components:
   - type: Label
@@ -112,8 +112,8 @@
           Quantity: 12
 
 - type: entity
-  id: PirateVialWitchSoulShadow
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialWitchSoulShadow
+  parent: JustDecorVialBase
   suffix: Тінь душі
   components:
   - type: Label
@@ -127,8 +127,8 @@
           Quantity: 18
 
 - type: entity
-  id: PirateVialWitchSubstitution
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialWitchSubstitution
+  parent: JustDecorVialBase
   suffix: Зілля заміщення
   components:
   - type: Label
@@ -142,8 +142,8 @@
           Quantity: 10
 
 - type: entity
-  id: PirateVialWitchBlackBile
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialWitchBlackBile
+  parent: JustDecorVialBase
   suffix: Чорна жовч
   components:
   - type: Label
@@ -157,8 +157,8 @@
           Quantity: 16
 
 - type: entity
-  id: PirateVialWitchEcho
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialWitchEcho
+  parent: JustDecorVialBase
   suffix: Зілля ехо
   components:
   - type: Label
@@ -172,8 +172,8 @@
           Quantity: 14
 
 - type: entity
-  id: PirateVialWitchNameCurse
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialWitchNameCurse
+  parent: JustDecorVialBase
   suffix: Прокльон імені
   components:
   - type: Label
@@ -187,8 +187,8 @@
           Quantity: 16
 
 - type: entity
-  id: PirateVialWitchHungerPotion
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialWitchHungerPotion
+  parent: JustDecorVialBase
   suffix: Зілля голоду
   components:
   - type: Label
@@ -202,8 +202,8 @@
           Quantity: 10
 
 - type: entity
-  id: PirateVialAlchemistAcid
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialAlchemistAcid
+  parent: JustDecorVialBase
   suffix: Кислота
   components:
   - type: Label
@@ -217,8 +217,8 @@
           Quantity: 12
 
 - type: entity
-  id: PirateVialAlchemistPhilosopherStone
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialAlchemistPhilosopherStone
+  parent: JustDecorVialBase
   suffix: Філософський камінь
   components:
   - type: Label
@@ -232,8 +232,8 @@
           Quantity: 18
 
 - type: entity
-  id: PirateVialAlchemistMagicNeutralizer
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialAlchemistMagicNeutralizer
+  parent: JustDecorVialBase
   suffix: Нейтралізатор магії
   components:
   - type: Label
@@ -247,8 +247,8 @@
           Quantity: 16
 
 - type: entity
-  id: PirateVialAlchemistCatalyst
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialAlchemistCatalyst
+  parent: JustDecorVialBase
   suffix: Каталізатор
   components:
   - type: Label
@@ -262,8 +262,8 @@
           Quantity: 12
 
 - type: entity
-  id: PirateVialAlchemistSoulCopperas
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialAlchemistSoulCopperas
+  parent: JustDecorVialBase
   suffix: Купорос душі
   components:
   - type: Label
@@ -277,8 +277,8 @@
           Quantity: 12
 
 - type: entity
-  id: PirateVialAlchemistBubbleGas
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialAlchemistBubbleGas
+  parent: JustDecorVialBase
   suffix: Бульбашковий газ
   components:
   - type: Label
@@ -292,8 +292,8 @@
           Quantity: 8
 
 - type: entity
-  id: PirateVialAlchemistGravityPotion
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialAlchemistGravityPotion
+  parent: JustDecorVialBase
   suffix: Зілля гравітації
   components:
   - type: Label
@@ -307,8 +307,8 @@
           Quantity: 8
 
 - type: entity
-  id: PirateVialAlchemistClownTrail
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialAlchemistClownTrail
+  parent: JustDecorVialBase
   suffix: Слід клоуна
   components:
   - type: Label
@@ -322,8 +322,8 @@
           Quantity: 6
 
 - type: entity
-  id: PirateVialAlchemistChaosSalt
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialAlchemistChaosSalt
+  parent: JustDecorVialBase
   suffix: Сіль хаосу
   components:
   - type: Label
@@ -337,8 +337,8 @@
           Quantity: 18
 
 - type: entity
-  id: PirateVialAlchemistMimicJuice
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialAlchemistMimicJuice
+  parent: JustDecorVialBase
   suffix: Сік мімічності
   components:
   - type: Label
@@ -352,8 +352,8 @@
           Quantity: 8
 
 - type: entity
-  id: PirateVialAlchemistNitricEssence
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialAlchemistNitricEssence
+  parent: JustDecorVialBase
   suffix: Азотна есенція
   components:
   - type: Label
@@ -367,8 +367,8 @@
           Quantity: 12
 
 - type: entity
-  id: PirateVialAlchemistMagnusElixir
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialAlchemistMagnusElixir
+  parent: JustDecorVialBase
   suffix: Еліксир Магнуса
   components:
   - type: Label
@@ -382,8 +382,8 @@
           Quantity: 8
 
 - type: entity
-  id: PirateVialWitchSerenity
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialWitchSerenity
+  parent: JustDecorVialBase
   suffix: Спокій
   components:
   - type: Label
@@ -397,8 +397,8 @@
           Quantity: 18
 
 - type: entity
-  id: PirateVialWitchInspiration
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialWitchInspiration
+  parent: JustDecorVialBase
   suffix: Натхнення
   components:
   - type: Label
@@ -412,8 +412,8 @@
           Quantity: 16
 
 - type: entity
-  id: PirateVialWitchWisdom
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialWitchWisdom
+  parent: JustDecorVialBase
   suffix: Мудрість
   components:
   - type: Label
@@ -427,8 +427,8 @@
           Quantity: 16
 
 - type: entity
-  id: PirateVialWitchStarlightPotion
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialWitchStarlightPotion
+  parent: JustDecorVialBase
   suffix: Зілля Зоряного Світла
   components:
   - type: Label
@@ -442,8 +442,8 @@
           Quantity: 14
 
 - type: entity
-  id: PirateVialWitchHope
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialWitchHope
+  parent: JustDecorVialBase
   suffix: Надія
   components:
   - type: Label
@@ -457,8 +457,8 @@
           Quantity: 18
 
 - type: entity
-  id: PirateVialWitchCompassion
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialWitchCompassion
+  parent: JustDecorVialBase
   suffix: Співчуття
   components:
   - type: Label
@@ -472,8 +472,8 @@
           Quantity: 18
 
 - type: entity
-  id: PirateVialWitchClarity
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialWitchClarity
+  parent: JustDecorVialBase
   suffix: Ясність
   components:
   - type: Label
@@ -487,8 +487,8 @@
           Quantity: 16
 
 - type: entity
-  id: PirateVialAlchemistCourage
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialAlchemistCourage
+  parent: JustDecorVialBase
   suffix: Мужність
   components:
   - type: Label
@@ -502,8 +502,8 @@
           Quantity: 16
 
 - type: entity
-  id: PirateVialAlchemistDetermination
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialAlchemistDetermination
+  parent: JustDecorVialBase
   suffix: Рішучість
   components:
   - type: Label
@@ -517,8 +517,8 @@
           Quantity: 14
 
 - type: entity
-  id: PirateVialAlchemistElixirOfLife
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialAlchemistElixirOfLife
+  parent: JustDecorVialBase
   suffix: Еліксир Життя
   components:
   - type: Label
@@ -532,8 +532,8 @@
           Quantity: 8
 
 - type: entity
-  id: PirateVialAlchemistAlchemicalExplosion
-  parent: PirateEventReagentVialBase
+  id: JustDecorVialAlchemistAlchemicalExplosion
+  parent: JustDecorVialBase
   suffix: Алхімічний Вибух
   components:
   - type: Label
@@ -553,26 +553,26 @@
   components:
   - type: StorageFill
     contents:
-    - id: PirateVialWitchLove
-    - id: PirateVialWitchParanoia
-    - id: PirateVialWitchRage
-    - id: PirateVialWitchInvisibility
-    - id: PirateVialWitchMindFog
-    - id: PirateVialWitchMirrorCurse
-    - id: PirateVialWitchBloodBond
-    - id: PirateVialWitchSoulShadow
-    - id: PirateVialWitchSubstitution
-    - id: PirateVialWitchBlackBile
-    - id: PirateVialWitchEcho
-    - id: PirateVialWitchNameCurse
-    - id: PirateVialWitchHungerPotion
-    - id: PirateVialWitchSerenity
-    - id: PirateVialWitchInspiration
-    - id: PirateVialWitchWisdom
-    - id: PirateVialWitchStarlightPotion
-    - id: PirateVialWitchHope
-    - id: PirateVialWitchCompassion
-    - id: PirateVialWitchClarity
+    - id: JustDecorVialWitchLove
+    - id: JustDecorVialWitchParanoia
+    - id: JustDecorVialWitchRage
+    - id: JustDecorVialWitchInvisibility
+    - id: JustDecorVialWitchMindFog
+    - id: JustDecorVialWitchMirrorCurse
+    - id: JustDecorVialWitchBloodBond
+    - id: JustDecorVialWitchSoulShadow
+    - id: JustDecorVialWitchSubstitution
+    - id: JustDecorVialWitchBlackBile
+    - id: JustDecorVialWitchEcho
+    - id: JustDecorVialWitchNameCurse
+    - id: JustDecorVialWitchHungerPotion
+    - id: JustDecorVialWitchSerenity
+    - id: JustDecorVialWitchInspiration
+    - id: JustDecorVialWitchWisdom
+    - id: JustDecorVialWitchStarlightPotion
+    - id: JustDecorVialWitchHope
+    - id: JustDecorVialWitchCompassion
+    - id: JustDecorVialWitchClarity
 
 - type: entity
   parent: ClothingBackpackDuffel
@@ -581,20 +581,20 @@
   components:
   - type: StorageFill
     contents:
-    - id: PirateVialAlchemistAcid
-    - id: PirateVialAlchemistPhilosopherStone
-    - id: PirateVialAlchemistMagicNeutralizer
-    - id: PirateVialAlchemistCatalyst
-    - id: PirateVialAlchemistSoulCopperas
-    - id: PirateVialAlchemistBubbleGas
-    - id: PirateVialAlchemistGravityPotion
-    - id: PirateVialAlchemistClownTrail
-    - id: PirateVialAlchemistChaosSalt
-    - id: PirateVialAlchemistMimicJuice
-    - id: PirateVialAlchemistNitricEssence
-    - id: PirateVialAlchemistMagnusElixir
-    - id: PirateVialAlchemistCourage
-    - id: PirateVialAlchemistDetermination
-    - id: PirateVialAlchemistElixirOfLife
-    - id: PirateVialAlchemistAlchemicalExplosion
+    - id: JustDecorVialAlchemistAcid
+    - id: JustDecorVialAlchemistPhilosopherStone
+    - id: JustDecorVialAlchemistMagicNeutralizer
+    - id: JustDecorVialAlchemistCatalyst
+    - id: JustDecorVialAlchemistSoulCopperas
+    - id: JustDecorVialAlchemistBubbleGas
+    - id: JustDecorVialAlchemistGravityPotion
+    - id: JustDecorVialAlchemistClownTrail
+    - id: JustDecorVialAlchemistChaosSalt
+    - id: JustDecorVialAlchemistMimicJuice
+    - id: JustDecorVialAlchemistNitricEssence
+    - id: JustDecorVialAlchemistMagnusElixir
+    - id: JustDecorVialAlchemistCourage
+    - id: JustDecorVialAlchemistDetermination
+    - id: JustDecorVialAlchemistElixirOfLife
+    - id: JustDecorVialAlchemistAlchemicalExplosion
 

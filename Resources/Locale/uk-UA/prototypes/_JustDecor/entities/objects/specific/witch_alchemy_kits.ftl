@@ -1,2 +1,2 @@
-ent-PirateEventReagentVialBase = магічна фляжка
+ent-JustDecorVialBase = магічна фляжка
     .desc = { ent-ChemistryEmptyVial.desc }
