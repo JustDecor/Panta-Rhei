@@ -16,11 +16,13 @@ public sealed class PhilosopherStoneSpeciesSystem : EntitySystem
 
     [Dependency] private readonly PolymorphSystem _polymorph = default!;
 
+    private readonly List<EntityUid> _pending = new();
+
     public override void Update(float frameTime)
     {
         base.Update(frameTime);
 
-        var pending = new List<EntityUid>();
+        _pending.Clear();
         var query = EntityQueryEnumerator<PhilosopherStoneSpeciesMemoryComponent>();
         while (query.MoveNext(out var uid, out var memory))
         {
@@ -28,10 +30,10 @@ public sealed class PhilosopherStoneSpeciesSystem : EntitySystem
                 continue;
 
             memory.PendingShift = false;
-            pending.Add(uid);
+            _pending.Add(uid);
         }
 
-        foreach (var uid in pending)
+        foreach (var uid in _pending)
         {
             if (TerminatingOrDeleted(uid))
                 continue;

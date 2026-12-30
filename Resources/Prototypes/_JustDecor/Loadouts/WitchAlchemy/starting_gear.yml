@@ -2,10 +2,10 @@
   id: WitchEventBrewerGear
   equipment:
     id: WizardPDA
-    gloves: ClothingHandsGlovesHeavyGoldenTrim
-    head: ClothingHeadHatClownReal
-    jumpsuit: ClothingUniformJumpsuitMilitaryColorPurple
-    outerClothing: ClothingOuterWizardPsyReal
+    gloves: ClothingHandsGlovesCaptain
+    head: ClothingHeadHatVioletwizard
+    jumpsuit: ClothingUniformJumpsuitColorPurple
+    outerClothing: ClothingOuterWizardViolet
     shoes: ClothingShoesBootsJackFilled
     back: ClothingBackpackSatchelLeatherWitchImprovedFilled
 
@@ -13,8 +13,8 @@
   id: AlchemistEventBrewerGear
   equipment:
     id: WizardPDA
-    gloves: ClothingHandsGlovesCombatNitrile
-    head: ClothingHeadHatBlackwizardReal
+    gloves: ClothingHandsGlovesNitrile
+    head: ClothingHeadHatWizard
     jumpsuit: ClothingUniformJumpsuitDetectiveGrey
     outerClothing: ClothingOuterCoatLabOpened
     shoes: ClothingShoesBootsJackFilled

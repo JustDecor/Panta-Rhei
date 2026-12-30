@@ -42,7 +42,7 @@
   description: Переносить привида на коротку відстань.
   components:
   - type: Action
-    icon: Interface/Actions/animated.png
+    icon: Interface/Actions/animate.png
   - type: InstantAction
     event: !type:GhostBlinkActionEvent
 

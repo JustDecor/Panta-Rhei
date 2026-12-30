@@ -98,11 +98,18 @@ public sealed class ContentPoolManager : PoolManager<TestPair>
 
         var shared = extraAssemblies
                 .Append(typeof(Shared.Entry.EntryPoint).Assembly)
+                .Append(typeof(global::Content.JustDecor.Shared.Entry.EntryPoint).Assembly)
                 .Append(typeof(PoolManager).Assembly)
                 .ToArray();
 
-        Startup([typeof(Client.Entry.EntryPoint).Assembly],
-            [typeof(Server.Entry.EntryPoint).Assembly],
+        Startup([
+                typeof(Client.Entry.EntryPoint).Assembly,
+                typeof(global::Content.JustDecor.Client.Entry.EntryPoint).Assembly
+            ],
+            [
+                typeof(Server.Entry.EntryPoint).Assembly,
+                typeof(global::Content.JustDecor.Server.Entry.EntryPoint).Assembly
+            ],
             shared);
     }
 }

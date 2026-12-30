@@ -223,7 +223,7 @@
     sprintModifier: 1.10
   - type: FootstepModifier
     footstepSoundCollection:
-      collection: FootstepHeavySuit
+      collection: FootstepHeavy
   - type: GasTank
     outputPressure: 42.6
     air:
@@ -257,7 +257,7 @@
       Silver: 187
       Plasma: 375
       Uranium: 37
-      BSCrystal: 50
+      Bluespace: 50
   - type: StaticPrice
     price: 1850
   # - type: HideContrabandContent
