@@ -20,7 +20,7 @@
     - type: BlurryVision
       magnitude: 4.5
       correctionPower: 1.5
-    - type: PirateClientTextureVision
+    - type: JustDecorClientTextureVision
       mode: Xeno
       range: 12
 
@@ -102,7 +102,7 @@
     - type: BlurryVision
       magnitude: 6
       correctionPower: 1.2
-    - type: PirateClientTextureVision
+    - type: JustDecorClientTextureVision
       mode: Skeleton
       range: 12
 
@@ -135,7 +135,7 @@
       interval: 2
       aliveDevourTime: 3.25
       stasiziumPerVictim: 3
-    - type: PirateClientTextureVision
+    - type: JustDecorClientTextureVision
       mode: Food
       range: 10
     - type: Devourer

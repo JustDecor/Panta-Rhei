@@ -5,7 +5,7 @@ using Robust.Shared.Prototypes;
 namespace Content.JustDecor.Shared.Alchemy.EntityEffects;
 
 [UsedImplicitly, DataDefinition]
-public sealed partial class PirateAcidCorrode : EntityEffectBase<PirateAcidCorrode>
+public sealed partial class JustDecorAcidCorrode : EntityEffectBase<JustDecorAcidCorrode>
 {
     [DataField]
     public float CausticDamage = 6f;

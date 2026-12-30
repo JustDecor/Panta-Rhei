@@ -1,6 +1,6 @@
 - type: entity
   parent: BaseItem
-  id: PirateGuidebookBase
+  id: JustDecorGuidebookBase
   abstract: true
   components:
   - type: Sprite
@@ -21,7 +21,7 @@
 
 - type: entity
   id: BookWitchBrewing
-  parent: PirateGuidebookBase
+  parent: JustDecorGuidebookBase
   name: гримуар відьми
   description: Збірка відьомських настоїв, ритуалів і способів варіння проклятих сумішей. 
   components:
@@ -42,11 +42,11 @@
     openOnActivation: true
     guides:
     - WitchGuide
-    - PirateMagicChemicalsGuide
+    - JustDecorMagicChemicalsGuide
 
 - type: entity
   id: BookAlchemistCompendium
-  parent: PirateGuidebookBase
+  parent: JustDecorGuidebookBase
   name: алхімічний компендіум
   description: Книга формул, перегонів і точних рецептів для алхімічного апарата. 
   components:
@@ -65,11 +65,11 @@
     openOnActivation: true
     guides:
     - AlchemistGuide
-    - PirateMagicChemicalsGuide
+    - JustDecorMagicChemicalsGuide
 
 - type: entity
   id: BookWitchCauldronCaller
-  parent: PirateGuidebookBase
+  parent: JustDecorGuidebookBase
   name: книга виклику казана
   description: Тонкий ритуальний том, що відкликає закріплений казан відьми просто до ваших ніг.
   suffix: Відьма, JustDecor
@@ -96,7 +96,7 @@
 
 - type: entity
   id: BookAlchemistApparatusCaller
-  parent: PirateGuidebookBase
+  parent: JustDecorGuidebookBase
   name: книга виклику апарата
   description: Практичний довідник із печаттю дистиляції. Розгортає алхімічний апарат на місці використання.
   suffix: Алхім., JustDecor

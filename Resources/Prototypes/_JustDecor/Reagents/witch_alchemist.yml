@@ -1,7 +1,7 @@
 - type: reagent
   id: WitchLove
   name: reagent-name-witch-love
-  group: PirateEmotions
+  group: JustDecorEmotions
   desc: reagent-desc-witch-love
   physicalDesc: reagent-physical-desc-witch-love
   flavor: sweet
@@ -53,7 +53,7 @@
 - type: reagent
   id: WitchParanoia
   name: reagent-name-witch-paranoia
-  group: PirateWitchcraft
+  group: JustDecorWitchcraft
   desc: reagent-desc-witch-paranoia
   physicalDesc: reagent-physical-desc-witch-paranoia
   flavor: bitter
@@ -91,7 +91,7 @@
 - type: reagent
   id: WitchRage
   name: reagent-name-witch-rage
-  group: PirateWitchcraft
+  group: JustDecorWitchcraft
   desc: reagent-desc-witch-rage
   physicalDesc: reagent-physical-desc-witch-rage
   flavor: metallic
@@ -124,7 +124,7 @@
 - type: reagent
   id: WitchInvisibility
   name: reagent-name-witch-invisibility
-  group: PirateWitchcraft
+  group: JustDecorWitchcraft
   desc: reagent-desc-witch-invisibility
   physicalDesc: reagent-physical-desc-witch-invisibility
   flavor: bitter
@@ -157,7 +157,7 @@
 - type: reagent
   id: WitchMindFog
   name: reagent-name-witch-mind-fog
-  group: PirateWitchcraft
+  group: JustDecorWitchcraft
   desc: reagent-desc-witch-mind-fog
   physicalDesc: reagent-physical-desc-witch-mind-fog
   flavor: bitter
@@ -197,7 +197,7 @@
 - type: reagent
   id: WitchMirrorCurse
   name: reagent-name-witch-mirror-curse
-  group: PirateWitchcraft
+  group: JustDecorWitchcraft
   desc: reagent-desc-witch-mirror-curse
   physicalDesc: reagent-physical-desc-witch-mirror-curse
   flavor: bitter
@@ -230,7 +230,7 @@
 - type: reagent
   id: WitchBloodBond
   name: reagent-name-witch-blood-bond
-  group: PirateWitchcraft
+  group: JustDecorWitchcraft
   desc: reagent-desc-witch-blood-bond
   physicalDesc: reagent-physical-desc-witch-blood-bond
   flavor: metallic
@@ -263,7 +263,7 @@
 - type: reagent
   id: WitchSoulShadow
   name: reagent-name-witch-soul-shadow
-  group: PirateWitchcraft
+  group: JustDecorWitchcraft
   desc: reagent-desc-witch-soul-shadow
   physicalDesc: reagent-physical-desc-witch-soul-shadow
   flavor: bitter
@@ -296,7 +296,7 @@
 - type: reagent
   id: WitchSubstitution
   name: reagent-name-witch-substitution
-  group: PirateWitchcraft
+  group: JustDecorWitchcraft
   desc: reagent-desc-witch-substitution
   physicalDesc: reagent-physical-desc-witch-substitution
   flavor: bitter
@@ -329,7 +329,7 @@
 - type: reagent
   id: WitchBlackBile
   name: reagent-name-witch-black-bile
-  group: PirateWitchcraft
+  group: JustDecorWitchcraft
   desc: reagent-desc-witch-black-bile
   physicalDesc: reagent-physical-desc-witch-black-bile
   flavor: bitter
@@ -363,7 +363,7 @@
 - type: reagent
   id: WitchEcho
   name: reagent-name-witch-echo
-  group: PirateWitchcraft
+  group: JustDecorWitchcraft
   desc: reagent-desc-witch-echo
   physicalDesc: reagent-physical-desc-witch-echo
   flavor: sweet
@@ -396,7 +396,7 @@
 - type: reagent
   id: WitchNameCurse
   name: reagent-name-witch-name-curse
-  group: PirateWitchcraft
+  group: JustDecorWitchcraft
   desc: reagent-desc-witch-name-curse
   physicalDesc: reagent-physical-desc-witch-name-curse
   flavor: bitter
@@ -429,7 +429,7 @@
 - type: reagent
   id: WitchHungerPotion
   name: reagent-name-witch-hunger-potion
-  group: PirateWitchcraft
+  group: JustDecorWitchcraft
   desc: reagent-desc-witch-hunger-potion
   physicalDesc: reagent-physical-desc-witch-hunger-potion
   flavor: sour
@@ -465,7 +465,7 @@
 - type: reagent
   id: AlchemistAcid
   name: reagent-name-alchemist-acid
-  group: PirateAlchemy
+  group: JustDecorAlchemy
   desc: reagent-desc-alchemist-acid
   physicalDesc: reagent-physical-desc-alchemist-acid
   flavor: sour
@@ -495,13 +495,13 @@
     Acidic:
       methods: [ Touch ]
       effects:
-      - !type:PirateAcidCorrode
+      - !type:JustDecorAcidCorrode
         causticDamage: 8
 
 - type: reagent
   id: AlchemistPhilosopherStone
   name: reagent-name-alchemist-philosopher-stone
-  group: PirateAlchemy
+  group: JustDecorAlchemy
   desc: reagent-desc-alchemist-philosopher-stone
   physicalDesc: reagent-physical-desc-alchemist-philosopher-stone
   flavor: magical
@@ -531,7 +531,7 @@
 - type: reagent
   id: AlchemistMagicNeutralizer
   name: reagent-name-alchemist-magic-neutralizer
-  group: PirateAlchemy
+  group: JustDecorAlchemy
   desc: reagent-desc-alchemist-magic-neutralizer
   physicalDesc: reagent-physical-desc-alchemist-magic-neutralizer
   flavor: bitter
@@ -558,7 +558,7 @@
 - type: reagent
   id: AlchemistCatalyst
   name: reagent-name-alchemist-catalyst
-  group: PirateAlchemy
+  group: JustDecorAlchemy
   desc: reagent-desc-alchemist-catalyst
   physicalDesc: reagent-physical-desc-alchemist-catalyst
   flavor: bitter
@@ -591,7 +591,7 @@
 - type: reagent
   id: AlchemistSoulCopperas
   name: reagent-name-alchemist-soul-copperas
-  group: PirateAlchemy
+  group: JustDecorAlchemy
   desc: reagent-desc-alchemist-soul-copperas
   physicalDesc: reagent-physical-desc-alchemist-soul-copperas
   flavor: metallic
@@ -624,7 +624,7 @@
 - type: reagent
   id: AlchemistBubbleGas
   name: reagent-name-alchemist-bubble-gas
-  group: PirateAlchemy
+  group: JustDecorAlchemy
   desc: reagent-desc-alchemist-bubble-gas
   physicalDesc: reagent-physical-desc-alchemist-bubble-gas
   flavor: metallic
@@ -656,7 +656,7 @@
 - type: reagent
   id: AlchemistBubbleGasCloud
   name: reagent-name-alchemist-bubble-gas
-  group: PirateAlchemyResidues
+  group: JustDecorAlchemyResidues
   desc: reagent-desc-alchemist-bubble-gas
   physicalDesc: reagent-physical-desc-alchemist-bubble-gas
   flavor: metallic
@@ -677,7 +677,7 @@
 - type: reagent
   id: AlchemistGravityPotion
   name: reagent-name-alchemist-gravity-potion
-  group: PirateAlchemy
+  group: JustDecorAlchemy
   desc: reagent-desc-alchemist-gravity-potion
   physicalDesc: reagent-physical-desc-alchemist-gravity-potion
   flavor: metallic
@@ -714,7 +714,7 @@
 - type: reagent
   id: AlchemistClownTrail
   name: reagent-name-alchemist-clown-trail
-  group: PirateAlchemy
+  group: JustDecorAlchemy
   desc: reagent-desc-alchemist-clown-trail
   physicalDesc: reagent-physical-desc-alchemist-clown-trail
   flavor: sour
@@ -747,7 +747,7 @@
 - type: reagent
   id: AlchemistChaosSalt
   name: reagent-name-alchemist-chaos-salt
-  group: PirateAlchemy
+  group: JustDecorAlchemy
   desc: reagent-desc-alchemist-chaos-salt
   physicalDesc: reagent-physical-desc-alchemist-chaos-salt
   flavor: bitter
@@ -778,7 +778,7 @@
 - type: reagent
   id: AlchemistMimicJuice
   name: reagent-name-alchemist-mimic-juice
-  group: PirateAlchemy
+  group: JustDecorAlchemy
   desc: reagent-desc-alchemist-mimic-juice
   physicalDesc: reagent-physical-desc-alchemist-mimic-juice
   flavor: bitter
@@ -811,7 +811,7 @@
 - type: reagent
   id: AlchemistNitricEssence
   name: reagent-name-alchemist-nitric-essence
-  group: PirateAlchemy
+  group: JustDecorAlchemy
   desc: reagent-desc-alchemist-nitric-essence
   physicalDesc: reagent-physical-desc-alchemist-nitric-essence
   flavor: bitter
@@ -844,7 +844,7 @@
 - type: reagent
   id: AlchemistMagnusElixir
   name: reagent-name-alchemist-magnus-elixir
-  group: PirateElixirs
+  group: JustDecorElixirs
   desc: reagent-desc-alchemist-magnus-elixir
   physicalDesc: reagent-physical-desc-alchemist-magnus-elixir
   flavor: sweet
@@ -901,7 +901,7 @@
 - type: reagent
   id: WitchSerenity
   name: reagent-name-witch-serenity
-  group: PirateEmotions
+  group: JustDecorEmotions
   desc: reagent-desc-witch-serenity
   physicalDesc: reagent-physical-desc-witch-serenity
   flavor: tea
@@ -946,7 +946,7 @@
 - type: reagent
   id: WitchInspiration
   name: reagent-name-witch-inspiration
-  group: PirateEmotions
+  group: JustDecorEmotions
   desc: reagent-desc-witch-inspiration
   physicalDesc: reagent-physical-desc-witch-inspiration
   flavor: sweet
@@ -982,7 +982,7 @@
 - type: reagent
   id: WitchWisdom
   name: reagent-name-witch-wisdom
-  group: PirateEmotions
+  group: JustDecorEmotions
   desc: reagent-desc-witch-wisdom
   physicalDesc: reagent-physical-desc-witch-wisdom
   flavor: bitter
@@ -1019,7 +1019,7 @@
 - type: reagent
   id: WitchStarlightPotion
   name: reagent-name-witch-starlight-potion
-  group: PirateEmotions
+  group: JustDecorEmotions
   desc: reagent-desc-witch-starlight-potion
   physicalDesc: reagent-physical-desc-witch-starlight-potion
   flavor: sweet
@@ -1046,7 +1046,7 @@
 - type: reagent
   id: WitchHope
   name: reagent-name-witch-hope
-  group: PirateEmotions
+  group: JustDecorEmotions
   desc: reagent-desc-witch-hope
   physicalDesc: reagent-physical-desc-witch-hope
   flavor: sweet
@@ -1082,7 +1082,7 @@
 - type: reagent
   id: WitchCompassion
   name: reagent-name-witch-compassion
-  group: PirateEmotions
+  group: JustDecorEmotions
   desc: reagent-desc-witch-compassion
   physicalDesc: reagent-physical-desc-witch-compassion
   flavor: sweet
@@ -1117,7 +1117,7 @@
 - type: reagent
   id: WitchClarity
   name: reagent-name-witch-clarity
-  group: PirateEmotions
+  group: JustDecorEmotions
   desc: reagent-desc-witch-clarity
   physicalDesc: reagent-physical-desc-witch-clarity
   flavor: bitter
@@ -1153,7 +1153,7 @@
 - type: reagent
   id: AlchemistCourage
   name: reagent-name-alchemist-courage
-  group: PirateElixirs
+  group: JustDecorElixirs
   desc: reagent-desc-alchemist-courage
   physicalDesc: reagent-physical-desc-alchemist-courage
   flavor: metallic
@@ -1193,7 +1193,7 @@
 - type: reagent
   id: AlchemistDetermination
   name: reagent-name-alchemist-determination
-  group: PirateElixirs
+  group: JustDecorElixirs
   desc: reagent-desc-alchemist-determination
   physicalDesc: reagent-physical-desc-alchemist-determination
   flavor: metallic
@@ -1228,7 +1228,7 @@
 - type: reagent
   id: AlchemistElixirOfLife
   name: reagent-name-alchemist-elixir-of-life
-  group: PirateElixirs
+  group: JustDecorElixirs
   desc: reagent-desc-alchemist-elixir-of-life
   physicalDesc: reagent-physical-desc-alchemist-elixir-of-life
   flavor: sweet
@@ -1295,7 +1295,7 @@
 - type: reagent
   id: AlchemistAlchemicalExplosion
   name: reagent-name-alchemist-alchemical-explosion
-  group: PirateAlchemy
+  group: JustDecorAlchemy
   desc: reagent-desc-alchemist-alchemical-explosion
   physicalDesc: reagent-physical-desc-alchemist-alchemical-explosion
   flavor: bitter
@@ -1331,7 +1331,7 @@
 - type: reagent
   id: InteractionCursedSalt
   name: reagent-name-interaction-cursed-salt
-  group: PirateOccult
+  group: JustDecorOccult
   desc: reagent-desc-interaction-cursed-salt
   physicalDesc: reagent-physical-desc-interaction-cursed-salt
   flavor: bitter
@@ -1356,7 +1356,7 @@
 - type: reagent
   id: InteractionAntiMagic
   name: reagent-name-interaction-anti-magic
-  group: PirateOccult
+  group: JustDecorOccult
   desc: reagent-desc-interaction-anti-magic
   physicalDesc: reagent-physical-desc-interaction-anti-magic
   flavor: bitter
@@ -1389,7 +1389,7 @@
 - type: reagent
   id: InteractionHolyRemedy
   name: reagent-name-interaction-holy-remedy
-  group: PirateOccult
+  group: JustDecorOccult
   desc: reagent-desc-interaction-holy-remedy
   physicalDesc: reagent-physical-desc-interaction-holy-remedy
   flavor: sweet
@@ -1424,7 +1424,7 @@
 - type: reagent
   id: InteractionChaosMixture
   name: reagent-name-interaction-chaos-mixture
-  group: PirateOccult
+  group: JustDecorOccult
   desc: reagent-desc-interaction-chaos-mixture
   physicalDesc: reagent-physical-desc-interaction-chaos-mixture
   flavor: sour
@@ -1477,7 +1477,7 @@
   id: AlchemistClownTrailResidue
   parent: BasePyrotechnic
   name: reagent-name-alchemist-clown-trail-residue
-  group: PirateAlchemyResidues
+  group: JustDecorAlchemyResidues
   desc: reagent-desc-alchemist-clown-trail-residue
   physicalDesc: reagent-physical-desc-alchemist-clown-trail-residue
   flavor: bitter
@@ -1504,7 +1504,7 @@
   id: AlchemistMimicJuiceResidue
   parent: BasePyrotechnic
   name: reagent-name-alchemist-mimic-juice-residue
-  group: PirateAlchemyResidues
+  group: JustDecorAlchemyResidues
   desc: reagent-desc-alchemist-mimic-juice-residue
   physicalDesc: reagent-physical-desc-alchemist-mimic-juice-residue
   flavor: bitter

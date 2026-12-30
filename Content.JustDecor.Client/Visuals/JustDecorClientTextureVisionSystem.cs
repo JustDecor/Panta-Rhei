@@ -12,7 +12,7 @@ using Robust.Shared.Utility;
 namespace Content.JustDecor.Client.Visuals;
 
 // This only lies to the local client: nearby living mobs are redrawn as monsters, skeletons or food.
-public sealed class PirateClientTextureVisionSystem : EntitySystem
+public sealed class JustDecorClientTextureVisionSystem : EntitySystem
 {
     [Dependency] private readonly ISharedPlayerManager _player = default!;
     [Dependency] private readonly SpriteSystem _sprite = default!;
@@ -88,7 +88,7 @@ public sealed class PirateClientTextureVisionSystem : EntitySystem
     {
         base.Initialize();
 
-        SubscribeLocalEvent<PirateClientTextureVisionComponent, ComponentShutdown>(OnVisionShutdown);
+        SubscribeLocalEvent<JustDecorClientTextureVisionComponent, ComponentShutdown>(OnVisionShutdown);
     }
 
     public override void Update(float frameTime)
@@ -103,7 +103,7 @@ public sealed class PirateClientTextureVisionSystem : EntitySystem
         RefreshOverrides();
     }
 
-    private void OnVisionShutdown(Entity<PirateClientTextureVisionComponent> ent, ref ComponentShutdown args)
+    private void OnVisionShutdown(Entity<JustDecorClientTextureVisionComponent> ent, ref ComponentShutdown args)
     {
         if (_player.LocalEntity == ent.Owner)
             ClearAllOverrides();
@@ -112,7 +112,7 @@ public sealed class PirateClientTextureVisionSystem : EntitySystem
     private void RefreshOverrides()
     {
         if (_player.LocalEntity is not { Valid: true } local ||
-            !TryComp<PirateClientTextureVisionComponent>(local, out var vision) ||
+            !TryComp<JustDecorClientTextureVisionComponent>(local, out var vision) ||
             !TryComp<TransformComponent>(local, out var localXform))
         {
             ClearAllOverrides();
@@ -148,12 +148,12 @@ public sealed class PirateClientTextureVisionSystem : EntitySystem
         }
     }
 
-    private void EnsureOverride(Entity<SpriteComponent> ent, PirateClientTextureVisionMode mode)
+    private void EnsureOverride(Entity<SpriteComponent> ent, JustDecorClientTextureVisionMode mode)
     {
         if (!_states.TryGetValue(ent.Owner, out var state) || state.Mode != mode)
         {
             RestoreOverride(ent.Owner);
-            state = new OverrideState(mode, CaptureOriginalVisibility(ent.Comp), mode == PirateClientTextureVisionMode.Skeleton ? CaptureSkeletonOriginalLayers((ent.Owner, ent.Comp)) : null);
+            state = new OverrideState(mode, CaptureOriginalVisibility(ent.Comp), mode == JustDecorClientTextureVisionMode.Skeleton ? CaptureSkeletonOriginalLayers((ent.Owner, ent.Comp)) : null);
             _states[ent.Owner] = state;
         }
 
@@ -171,7 +171,7 @@ public sealed class PirateClientTextureVisionSystem : EntitySystem
             _sprite.LayerSetVisible((ent.Owner, ent.Comp), (byte) i, visible);
         }
 
-        if (state.Mode == PirateClientTextureVisionMode.Skeleton)
+        if (state.Mode == JustDecorClientTextureVisionMode.Skeleton)
         {
             ApplySkeletonOverride((ent.Owner, ent.Comp), state);
             return;
@@ -220,7 +220,7 @@ public sealed class PirateClientTextureVisionSystem : EntitySystem
         if (!_states.Remove(uid, out var state) || !TryComp<SpriteComponent>(uid, out var sprite))
             return;
 
-        if (state.Mode == PirateClientTextureVisionMode.Skeleton && state.OriginalSkeletonLayers != null)
+        if (state.Mode == JustDecorClientTextureVisionMode.Skeleton && state.OriginalSkeletonLayers != null)
         {
             foreach (var (layer, original) in state.OriginalSkeletonLayers)
             {
@@ -271,10 +271,10 @@ public sealed class PirateClientTextureVisionSystem : EntitySystem
         return visibility;
     }
 
-    private HashSet<byte> GetPreservedOriginalLayers(Entity<SpriteComponent> ent, PirateClientTextureVisionMode mode)
+    private HashSet<byte> GetPreservedOriginalLayers(Entity<SpriteComponent> ent, JustDecorClientTextureVisionMode mode)
     {
         var preserved = new HashSet<byte>();
-        if (mode != PirateClientTextureVisionMode.Skeleton)
+        if (mode != JustDecorClientTextureVisionMode.Skeleton)
             return preserved;
 
         var hiddenIndices = new HashSet<byte>();
@@ -295,12 +295,12 @@ public sealed class PirateClientTextureVisionSystem : EntitySystem
         return preserved;
     }
 
-    private List<OverrideLayerDefinition> GetOverrideLayers(EntityUid uid, PirateClientTextureVisionMode mode)
+    private List<OverrideLayerDefinition> GetOverrideLayers(EntityUid uid, JustDecorClientTextureVisionMode mode)
     {
         return mode switch
         {
-            PirateClientTextureVisionMode.Xeno => new List<OverrideLayerDefinition> { PickStableVariant(uid, XenoVariants) },
-            PirateClientTextureVisionMode.Food => new List<OverrideLayerDefinition> { PickStableVariant(uid, FoodVariants) },
+            JustDecorClientTextureVisionMode.Xeno => new List<OverrideLayerDefinition> { PickStableVariant(uid, XenoVariants) },
+            JustDecorClientTextureVisionMode.Food => new List<OverrideLayerDefinition> { PickStableVariant(uid, FoodVariants) },
             _ => BuildSkeletonLayers(uid),
         };
     }
@@ -369,12 +369,12 @@ public sealed class PirateClientTextureVisionSystem : EntitySystem
 
     private sealed class OverrideState
     {
-        public PirateClientTextureVisionMode Mode;
+        public JustDecorClientTextureVisionMode Mode;
         public readonly bool[] LayerVisibility;
         public readonly Dictionary<HumanoidVisualLayers, OriginalLayerState>? OriginalSkeletonLayers;
         public int AddedLayerCount;
 
-        public OverrideState(PirateClientTextureVisionMode mode, bool[] layerVisibility, Dictionary<HumanoidVisualLayers, OriginalLayerState>? originalSkeletonLayers)
+        public OverrideState(JustDecorClientTextureVisionMode mode, bool[] layerVisibility, Dictionary<HumanoidVisualLayers, OriginalLayerState>? originalSkeletonLayers)
         {
             Mode = mode;
             LayerVisibility = layerVisibility;

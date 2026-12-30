@@ -11,8 +11,6 @@ namespace Content.JustDecor.Server.Alchemy.Systems;
 /// </summary>
 public sealed class AcidCorrodingSystem : EntitySystem
 {
-    private static readonly TimeSpan DamageInterval = TimeSpan.FromSeconds(1);
-
     [Dependency] private readonly DamageableSystem _damageable = default!;
     [Dependency] private readonly IGameTiming _timing = default!;
 
@@ -33,7 +31,7 @@ public sealed class AcidCorrodingSystem : EntitySystem
             if (now < comp.NextDamageAt)
                 continue;
 
-            comp.NextDamageAt = now + DamageInterval;
+            comp.NextDamageAt = now + TimeSpan.FromSeconds(1);
 
             if (!TryComp<DamageableComponent>(uid, out var damageable))
                 continue;

@@ -1,5 +1,5 @@
-using Content.Shared.Damage.Components; // Pirate: upstream damage namespace migration.
-using Content.Shared.Damage.Systems; // Pirate: upstream damage namespace migration.
+using Content.Shared.Damage.Components; // JustDecor: upstream damage namespace migration.
+using Content.Shared.Damage.Systems; // JustDecor: upstream damage namespace migration.
 using Content.Shared.FixedPoint;
 using Content.JustDecor.Shared.Witch.Components;
 using Content.Shared.Damage;

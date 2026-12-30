@@ -213,14 +213,14 @@ brew-station-ui-volume = Об'єм: {$current} / {$max}
 brew-station-ui-no-reagents = Усередині поки немає реагентів.
 brew-station-ui-reagent = {$reagent}: {$amount}
 brew-station-popup-needs-anchor = Спершу закріпіть цю станцію ключем, і лише тоді вона слухатиметься варіння.
-guide-entry-pirate-magic-guide = Магія і варіння
-guide-entry-pirate-magic-chemicals-guide = Магічні речовини
-guide-entry-pirate-magic-emotions-guide = Емоційні настої
-guide-entry-pirate-magic-witchcraft-guide = Відьомські засоби
-guide-entry-pirate-magic-alchemy-guide = Алхімічні суміші
-guide-entry-pirate-magic-elixirs-guide = Еліксири
-guide-entry-pirate-magic-occult-guide = Окультні речовини
-guide-entry-pirate-magic-residues-guide = Осади й сліди
+guide-entry-justdecor-magic-guide = Магія і варіння
+guide-entry-justdecor-magic-chemicals-guide = Магічні речовини
+guide-entry-justdecor-magic-emotions-guide = Емоційні настої
+guide-entry-justdecor-magic-witchcraft-guide = Відьомські засоби
+guide-entry-justdecor-magic-alchemy-guide = Алхімічні суміші
+guide-entry-justdecor-magic-elixirs-guide = Еліксири
+guide-entry-justdecor-magic-occult-guide = Окультні речовини
+guide-entry-justdecor-magic-residues-guide = Осади й сліди
 # Death documents
 doc-text-death-ticket = Квиток на сховище речей померлого
 # Reagent names (witch_alchemy_support)

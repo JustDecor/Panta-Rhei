@@ -3,7 +3,7 @@ using Robust.Shared.Serialization;
 namespace Content.JustDecor.Shared.Visuals;
 
 [Serializable, NetSerializable]
-public enum PirateClientTextureVisionMode : byte
+public enum JustDecorClientTextureVisionMode : byte
 {
     Xeno = 0,
     Skeleton = 1,

@@ -1,10 +1,10 @@
 - type: guideEntry
-  id: PirateMagicGuide
-  name: guide-entry-pirate-magic-guide
+  id: JustDecorMagicGuide
+  name: guide-entry-justdecor-magic-guide
   text: "/ServerInfo/_JustDecor/Guidebook/WitchAlchemy/Magic.xml"
   children:
   - EventPotionRolesGuide
-  - PirateMagicChemicalsGuide
+  - JustDecorMagicChemicalsGuide
 
 - type: guideEntry
   id: EventPotionRolesGuide
@@ -25,50 +25,50 @@
   text: "/ServerInfo/_JustDecor/Guidebook/WitchAlchemy/Alchemist.xml"
 
 - type: guideEntry
-  id: PirateMagicChemicalsGuide
-  name: guide-entry-pirate-magic-chemicals-guide
+  id: JustDecorMagicChemicalsGuide
+  name: guide-entry-justdecor-magic-chemicals-guide
   text: "/ServerInfo/_JustDecor/Guidebook/WitchAlchemy/MagicChemicals.xml"
   filterEnabled: True
   children:
-  - PirateMagicEmotionsGuide
-  - PirateMagicWitchcraftGuide
-  - PirateMagicAlchemyGuide
-  - PirateMagicElixirsGuide
-  - PirateMagicOccultGuide
-  - PirateMagicResiduesGuide
+  - JustDecorMagicEmotionsGuide
+  - JustDecorMagicWitchcraftGuide
+  - JustDecorMagicAlchemyGuide
+  - JustDecorMagicElixirsGuide
+  - JustDecorMagicOccultGuide
+  - JustDecorMagicResiduesGuide
 
 - type: guideEntry
-  id: PirateMagicEmotionsGuide
-  name: guide-entry-pirate-magic-emotions-guide
+  id: JustDecorMagicEmotionsGuide
+  name: guide-entry-justdecor-magic-emotions-guide
   text: "/ServerInfo/_JustDecor/Guidebook/WitchAlchemy/MagicEmotions.xml"
   filterEnabled: True
 
 - type: guideEntry
-  id: PirateMagicWitchcraftGuide
-  name: guide-entry-pirate-magic-witchcraft-guide
+  id: JustDecorMagicWitchcraftGuide
+  name: guide-entry-justdecor-magic-witchcraft-guide
   text: "/ServerInfo/_JustDecor/Guidebook/WitchAlchemy/MagicWitchcraft.xml"
   filterEnabled: True
 
 - type: guideEntry
-  id: PirateMagicAlchemyGuide
-  name: guide-entry-pirate-magic-alchemy-guide
+  id: JustDecorMagicAlchemyGuide
+  name: guide-entry-justdecor-magic-alchemy-guide
   text: "/ServerInfo/_JustDecor/Guidebook/WitchAlchemy/MagicAlchemy.xml"
   filterEnabled: True
 
 - type: guideEntry
-  id: PirateMagicElixirsGuide
-  name: guide-entry-pirate-magic-elixirs-guide
+  id: JustDecorMagicElixirsGuide
+  name: guide-entry-justdecor-magic-elixirs-guide
   text: "/ServerInfo/_JustDecor/Guidebook/WitchAlchemy/MagicElixirs.xml"
   filterEnabled: True
 
 - type: guideEntry
-  id: PirateMagicOccultGuide
-  name: guide-entry-pirate-magic-occult-guide
+  id: JustDecorMagicOccultGuide
+  name: guide-entry-justdecor-magic-occult-guide
   text: "/ServerInfo/_JustDecor/Guidebook/WitchAlchemy/MagicOccult.xml"
   filterEnabled: True
 
 - type: guideEntry
-  id: PirateMagicResiduesGuide
-  name: guide-entry-pirate-magic-residues-guide
+  id: JustDecorMagicResiduesGuide
+  name: guide-entry-justdecor-magic-residues-guide
   text: "/ServerInfo/_JustDecor/Guidebook/WitchAlchemy/MagicResidues.xml"
   filterEnabled: True

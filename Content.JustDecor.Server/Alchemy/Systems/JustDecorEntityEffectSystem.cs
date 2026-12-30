@@ -118,7 +118,7 @@ public sealed class JustDecorEntityEffectSystem : EntitySystem
         base.Initialize();
 
         SubscribeLocalEvent<TransformComponent, EntityEffectEvent<CleanseWitchEffects>>(OnExecuteCleanseWitchEffects);
-        SubscribeLocalEvent<TransformComponent, EntityEffectEvent<PirateAcidCorrode>>(OnExecuteAcidCorrode);
+        SubscribeLocalEvent<TransformComponent, EntityEffectEvent<JustDecorAcidCorrode>>(OnExecuteAcidCorrode);
         SubscribeLocalEvent<TransformComponent, EntityEffectEvent<PhilosopherStoneEffect>>(OnExecutePhilosopherStone);
         SubscribeLocalEvent<TransformComponent, EntityEffectEvent<ChaosMixtureEffect>>(OnExecuteChaosMixture);
     }
@@ -145,7 +145,7 @@ public sealed class JustDecorEntityEffectSystem : EntitySystem
         }
     }
 
-    private void OnExecuteAcidCorrode(Entity<TransformComponent> ent, ref EntityEffectEvent<PirateAcidCorrode> args)
+    private void OnExecuteAcidCorrode(Entity<TransformComponent> ent, ref EntityEffectEvent<JustDecorAcidCorrode> args)
     {
         TryApplyDirectAcid(ent.Owner, args.Effect.CausticDamage * args.Scale);
     }

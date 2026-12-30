@@ -6,20 +6,20 @@
 Користуйся фільтром сторінки, щоб швидко відсіяти потрібну гілку: емоційні настої, відьомські засоби, алхімічні суміші, еліксири, окультні речовини або осади. Якщо ж шукаєш повну настанову до ремесла, повертайся до книг `Відьма` й `Алхімік`.
 
 ## Емоційні настої
-<GuideReagentGroupEmbed Group="PirateEmotions"/>
+<GuideReagentGroupEmbed Group="JustDecorEmotions"/>
 
 ## Відьомські засоби
-<GuideReagentGroupEmbed Group="PirateWitchcraft"/>
+<GuideReagentGroupEmbed Group="JustDecorWitchcraft"/>
 
 ## Алхімічні суміші
-<GuideReagentGroupEmbed Group="PirateAlchemy"/>
+<GuideReagentGroupEmbed Group="JustDecorAlchemy"/>
 
 ## Еліксири
-<GuideReagentGroupEmbed Group="PirateElixirs"/>
+<GuideReagentGroupEmbed Group="JustDecorElixirs"/>
 
 ## Окультні речовини
-<GuideReagentGroupEmbed Group="PirateOccult"/>
+<GuideReagentGroupEmbed Group="JustDecorOccult"/>
 
 ## Осади й сліди
-<GuideReagentGroupEmbed Group="PirateAlchemyResidues"/>
+<GuideReagentGroupEmbed Group="JustDecorAlchemyResidues"/>
 </Document>
