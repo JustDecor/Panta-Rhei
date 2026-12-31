@@ -115,10 +115,11 @@
     interfaces:
       enum.StorageUiKey.Key:
         type: StorageBoundUserInterface
-  # - type: StorageFill
-  #   contents:
-  #     # - id: AmnestizineHypospray
-  #     # - id: BoxAmnestizineCartridge
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: SRTEpsilonInjector
   - type: Sprite
     sprite: _Goobstation/Clothing/Armor/covert_armor.rsi
   - type: Clothing
