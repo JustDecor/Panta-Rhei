@@ -1,0 +1,1605 @@
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskAdmiral
+  name: "Admiral"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/admiral.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/admiral.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskAngry
+  name: "Angry"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/angry.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/angry.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskAnime
+  name: "Anime"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/anime.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/anime.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskBalaclava
+  name: "Balaclava"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/balaclava.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/balaclava.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskBanddurathread
+  name: "Banddurathread"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/banddurathread.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/banddurathread.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskBarros
+  name: "Barros"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/barros.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/barros.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskBatman
+  name: "Batman"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/batman.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/batman.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskBeard
+  name: "Beard"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/beard.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/beard.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskBlackmask
+  name: "Blackmask"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/blackmask.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/blackmask.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskBlessedclown
+  name: "Blessedclown"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/blessedclown.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/blessedclown.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskBlueSechailer
+  name: "Blue sechailer"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/blue_sechailer.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/blue_sechailer.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskBluemask
+  name: "Bluemask"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/bluemask.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/bluemask.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskBluescarf
+  name: "Bluescarf"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/bluescarf.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/bluescarf.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskBreathdown
+  name: "Breathdown"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/breathdown.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/breathdown.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskBreathmuzzle
+  name: "Breathmuzzle"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/breathmuzzle.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/breathmuzzle.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskBumba
+  name: "Bumba"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/bumba.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/bumba.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskBurnedcultmask
+  name: "Burnedcultmask"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/burnedcultmask.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/burnedcultmask.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskCandyon
+  name: "Candyon"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/candyon.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/candyon.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskCards
+  name: "Cards"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/cards.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/cards.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskCatmet
+  name: "Catmet"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/catmet.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/catmet.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskCherryblossom
+  name: "Cherryblossom"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/cherryblossom.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/cherryblossom.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskChicken
+  name: "Chicken"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/chicken.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/chicken.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskChickenmask
+  name: "Chickenmask"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/chickenmask.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/chickenmask.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskCigar2on
+  name: "Cigar2on"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/cigar2on.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/cigar2on.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskCigon
+  name: "Cigon"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/cigon.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/cigon.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskClipGasmask
+  name: "Clip gasmask"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/clip_gasmask.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/clip_gasmask.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskClownAutumn
+  name: "Clown autumn"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/clown_autumn.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/clown_autumn.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskClownWinter
+  name: "Clown winter"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/clown_winter.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/clown_winter.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskCobpipeon
+  name: "Cobpipeon"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/cobpipeon.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/cobpipeon.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskCombatBalaclava
+  name: "Combat balaclava"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/combat_balaclava.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/combat_balaclava.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskCowmask
+  name: "Cowmask"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/cowmask.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/cowmask.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskCursedclown
+  name: "Cursedclown"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/cursedclown.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/cursedclown.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskCybersun
+  name: "Cybersun"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/cybersun.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/cybersun.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskCybersunGas
+  name: "Cybersun gas"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/cybersun_gas.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/cybersun_gas.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskDeath
+  name: "Death"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/death.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/death.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskDonJuan
+  name: "Don juan"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/don_juan.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/don_juan.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskFacemask
+  name: "Facemask"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/facemask.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/facemask.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskFacescarf
+  name: "Facescarf"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/facescarf.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/facescarf.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskFakeFace
+  name: "Fake face"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/fake_face.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/fake_face.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskFawkes
+  name: "Fawkes"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/fawkes.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/fawkes.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskFloortileBalaclava
+  name: "Floortile balaclava"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/floortile_balaclava.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/floortile_balaclava.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskFlushed
+  name: "Flushed"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/flushed.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/flushed.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskFrog
+  name: "Frog"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/frog.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/frog.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskFullgas
+  name: "Fullgas"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/fullgas.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/fullgas.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskGasAlt
+  name: "Gas alt"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/gas_alt.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/gas_alt.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskGasInjector
+  name: "Gas injector"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/gas_injector.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/gas_injector.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskGasMaskBlue
+  name: "Gas mask blue"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/gas_mask_blue.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/gas_mask_blue.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskGasMaskNt
+  name: "Gas mask nt"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/gas_mask_nt.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/gas_mask_nt.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskGasMaskOrange
+  name: "Gas mask orange"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/gas_mask_orange.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/gas_mask_orange.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskGasMaskTc
+  name: "Gas mask tc"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/gas_mask_tc.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/gas_mask_tc.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskGasMining
+  name: "Gas mining"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/gas_mining.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/gas_mining.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskGasProp
+  name: "Gas prop"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/gas_prop.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/gas_prop.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskGasmaskFrontier
+  name: "Gasmask frontier"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/gasmask_frontier.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/gasmask_frontier.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskGermanGasmask
+  name: "German gasmask"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/german_gasmask.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/german_gasmask.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskGlassPipe
+  name: "Glass pipe"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/glass_pipe.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/glass_pipe.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskGnomeBeard
+  name: "Gnome beard"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/gnome_beard.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/gnome_beard.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskGondola
+  name: "Gondola"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/gondola.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/gondola.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskGreenmask
+  name: "Greenmask"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/greenmask.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/greenmask.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskGreenscarf
+  name: "Greenscarf"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/greenscarf.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/greenscarf.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskGskull
+  name: "Gskull"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/gskull.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/gskull.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskHalfgas
+  name: "Halfgas"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/halfgas.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/halfgas.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskHalfgasdown
+  name: "Halfgasdown"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/halfgasdown.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/halfgasdown.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskHorse
+  name: "Horse"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/horse.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/horse.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskHorsehead
+  name: "Horsehead"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/horsehead.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/horsehead.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskHosmask
+  name: "Hosmask"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/hosmask.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/hosmask.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskHunter
+  name: "Hunter"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/hunter.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/hunter.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskInteqBalaclava
+  name: "Inteq balaclava"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/inteq_balaclava.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/inteq_balaclava.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskJester
+  name: "Jester"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/jester.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/jester.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskJoker
+  name: "Joker"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/joker.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/joker.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskJonkler
+  name: "Jonkler"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/jonkler.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/jonkler.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskKitsune
+  name: "Kitsune"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/kitsune.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/kitsune.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskLingchameleon
+  name: "Lingchameleon"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/lingchameleon.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/lingchameleon.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskLizmet
+  name: "Lizmet"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/lizmet.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/lizmet.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskLuchador
+  name: "Luchador"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/luchador.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/luchador.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskLuchag
+  name: "Luchag"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/luchag.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/luchag.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskLuchar
+  name: "Luchar"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/luchar.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/luchar.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskManmet
+  name: "Manmet"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/manmet.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/manmet.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskMaskSyndi
+  name: "Mask syndi"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/mask_syndi.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/mask_syndi.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskMelons
+  name: "Melons"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/melons.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/melons.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskMmyers
+  name: "Mmyers"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/mmyers.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/mmyers.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskMonkeymask
+  name: "Monkeymask"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/monkeymask.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/monkeymask.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskMummask
+  name: "Mummask"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/mummask.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/mummask.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskMuzzleSecure
+  name: "Muzzle secure"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/muzzle_secure.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/muzzle_secure.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskNavyOfficerGasmask
+  name: "Navy officer gasmask"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/navy_officer_gasmask.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/navy_officer_gasmask.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskNavymask
+  name: "Navymask"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/navymask.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/navymask.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskNgrBalaclava
+  name: "Ngr balaclava"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/ngr_balaclava.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/ngr_balaclava.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskNgrFacemask
+  name: "Ngr facemask"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/ngr_facemask.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/ngr_facemask.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskNiccage
+  name: "Niccage"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/niccage.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/niccage.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskOfficermask
+  name: "Officermask"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/officermask.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/officermask.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskOldMining
+  name: "Old mining"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/old_mining.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/old_mining.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskOwl
+  name: "Owl"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/owl.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/owl.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskPeacock
+  name: "Peacock"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/peacock.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/peacock.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskPensive
+  name: "Pensive"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/pensive.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/pensive.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskPgfmask
+  name: "Pgfmask"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/pgfmask.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/pgfmask.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskPig
+  name: "Pig"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/pig.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/pig.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskPinkclown
+  name: "Pinkclown"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/pinkclown.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/pinkclown.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskPipeon
+  name: "Pipeon"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/pipeon.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/pipeon.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskPleading
+  name: "Pleading"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/pleading.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/pleading.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskPurpleclown
+  name: "Purpleclown"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/purpleclown.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/purpleclown.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskRainbow
+  name: "Rainbow"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/rainbow.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/rainbow.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskRamziGas
+  name: "Ramzi gas"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/ramzi_gas.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/ramzi_gas.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskRasmus
+  name: "Rasmus"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/rasmus.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/rasmus.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskRedscarf
+  name: "Redscarf"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/redscarf.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/redscarf.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskRespiratorBreath
+  name: "Respirator breath"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/respirator_breath.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/respirator_breath.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskRespiratorGas
+  name: "Respirator gas"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/respirator_gas.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/respirator_gas.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskRichard
+  name: "Richard"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/richard.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/richard.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskRoumaGas
+  name: "Rouma gas"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/rouma_gas.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/rouma_gas.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskRusBalaclava
+  name: "Rus balaclava"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/rus_balaclava.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/rus_balaclava.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskSNinja
+  name: "S ninja"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/s_ninja.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/s_ninja.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskScarecrowSack
+  name: "Scarecrow sack"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/scarecrow_sack.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/scarecrow_sack.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskSechailer
+  name: "Sechailer"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/sechailer.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/sechailer.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskSecmask
+  name: "Secmask"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/secmask.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/secmask.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskSexyclown
+  name: "Sexyclown"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/sexyclown.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/sexyclown.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskSilvermask
+  name: "Silvermask"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/silvermask.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/silvermask.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskSkrellmet
+  name: "Skrellmet"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/skrellmet.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/skrellmet.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskSlime
+  name: "Slime"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/slime.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/slime.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskSnorkel
+  name: "Snorkel"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/snorkel.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/snorkel.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskSovietGasmask
+  name: "Soviet gasmask"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/soviet_gasmask.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/soviet_gasmask.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskSpacepol
+  name: "Spacepol"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/spacepol.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/spacepol.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskSpiderman
+  name: "Spiderman"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/spiderman.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/spiderman.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskSpliffon
+  name: "Spliffon"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/spliffon.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/spliffon.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskSteel
+  name: "Steel"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/steel.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/steel.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskSteriledown
+  name: "Steriledown"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/steriledown.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/steriledown.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskSurgicalshield
+  name: "Surgicalshield"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/surgicalshield.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/surgicalshield.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskSwatclava
+  name: "Swatclava"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/swatclava.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/swatclava.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskSwatnt
+  name: "Swatnt"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/swatnt.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/swatnt.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskSyndicate
+  name: "Syndicate"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/syndicate.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/syndicate.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskSyndicateBalaclava
+  name: "Syndicate balaclava"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/syndicate_balaclava.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/syndicate_balaclava.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskTengu
+  name: "Tengu"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/tengu.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/tengu.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskTikiAngry
+  name: "Tiki angry"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/tiki_angry.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/tiki_angry.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskTikiConfused
+  name: "Tiki confused"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/tiki_confused.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/tiki_confused.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskTikiEyebrow
+  name: "Tiki eyebrow"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/tiki_eyebrow.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/tiki_eyebrow.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskTikiHappy
+  name: "Tiki happy"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/tiki_happy.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/tiki_happy.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskTikiYalp
+  name: "Tiki yalp"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/tiki_yalp.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/tiki_yalp.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskToothNecklace
+  name: "Tooth necklace"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/tooth_necklace.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/tooth_necklace.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskTrasen
+  name: "Trasen"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/trasen.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/trasen.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskTurner
+  name: "Turner"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/turner.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/turner.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskVioletscarf
+  name: "Violetscarf"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/violetscarf.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/violetscarf.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskVoiceModulator
+  name: "Voice modulator"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/voice_modulator.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/voice_modulator.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskWaltwhite
+  name: "Waltwhite"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/waltwhite.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/waltwhite.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskWardenmask
+  name: "Wardenmask"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/wardenmask.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/wardenmask.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskWeldingmask
+  name: "Weldingmask"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/weldingmask.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/weldingmask.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskWeldingmaskup
+  name: "Weldingmaskup"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/weldingmaskup.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/weldingmaskup.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskWizzclown
+  name: "Wizzclown"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/wizzclown.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/wizzclown.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskYellowclown
+  name: "Yellowclown"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/yellowclown.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/yellowclown.rsi
+
+- type: entity
+  parent: ClothingMaskBase
+  id: ClothingSS13PortMaskYellowscarf
+  name: "Yellowscarf"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Mask/yellowscarf.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Mask/yellowscarf.rsi

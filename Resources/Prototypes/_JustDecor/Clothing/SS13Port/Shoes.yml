@@ -1,0 +1,1330 @@
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesAerostaticBoots
+  name: "Aerostatic boots"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/aerostatic_boots.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/aerostatic_boots.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesArcherboots
+  name: "Archerboots"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/archerboots.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/archerboots.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesAtmosmagboots0
+  name: "Atmosmagboots0"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/atmosmagboots0.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/atmosmagboots0.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesAtmosmagboots1
+  name: "Atmosmagboots1"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/atmosmagboots1.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/atmosmagboots1.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesBlackcaligae
+  name: "Blackcaligae"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/blackcaligae.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/blackcaligae.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesBlackhi
+  name: "Blackhi"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/blackhi.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/blackhi.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesBluehi
+  name: "Bluehi"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/bluehi.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/bluehi.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesBoots
+  name: "Boots"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/boots.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/boots.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesBrownhi
+  name: "Brownhi"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/brownhi.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/brownhi.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesBsing
+  name: "Bsing"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/bsing.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/bsing.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesCaretakershoes
+  name: "Caretakershoes"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/caretakershoes.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/caretakershoes.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesClockworkTreads
+  name: "Clockwork treads"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/clockwork_treads.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/clockwork_treads.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesClothwrap
+  name: "Clothwrap"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/clothwrap.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/clothwrap.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesClownmag0
+  name: "Clownmag0"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/clownmag0.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/clownmag0.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesClownmag1
+  name: "Clownmag1"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/clownmag1.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/clownmag1.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesCookflops
+  name: "Cookflops"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/cookflops.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/cookflops.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesCowboybootsPink
+  name: "Cowboyboots pink"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/cowboyboots_pink.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/cowboyboots_pink.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesCrusader
+  name: "Crusader"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/crusader.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/crusader.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesCrusaderBlue
+  name: "Crusader blue"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/crusader_blue.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/crusader_blue.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesCultalt
+  name: "Cultalt"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/cultalt.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/cultalt.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesCursedclown
+  name: "Cursedclown"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/cursedclown.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/cursedclown.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesDesert
+  name: "Desert"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/desert.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/desert.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesDetective
+  name: "Detective"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/detective.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/detective.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesDigiboots
+  name: "Digiboots"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/digiboots.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/digiboots.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesDressheels
+  name: "Dressheels"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/dressheels.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/dressheels.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesDuckyShoes
+  name: "Ducky shoes"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/ducky_shoes.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/ducky_shoes.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesDuty
+  name: "Duty"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/duty.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/duty.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesDutyalt
+  name: "Dutyalt"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/dutyalt.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/dutyalt.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesDutyboots
+  name: "Dutyboots"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/dutyboots.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/dutyboots.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesDutylong
+  name: "Dutylong"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/dutylong.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/dutylong.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesElitemag0
+  name: "Elitemag0"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/elitemag0.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/elitemag0.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesElitemag1
+  name: "Elitemag1"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/elitemag1.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/elitemag1.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesExplorerOpentoe
+  name: "Explorer opentoe"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/explorer_opentoe.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/explorer_opentoe.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesFancysandal
+  name: "Fancysandal"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/fancysandal.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/fancysandal.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesFiendshoes
+  name: "Fiendshoes"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/fiendshoes.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/fiendshoes.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesFlatswhite
+  name: "Flatswhite"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/flatswhite.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/flatswhite.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesFlipflobster
+  name: "Flipflobster"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/flipflobster.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/flipflobster.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesFlipflobsterToeless
+  name: "Flipflobster toeless"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/flipflobster_toeless.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/flipflobster_toeless.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesFoamclog
+  name: "Foamclog"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/foamclog.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/foamclog.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesFoamclogToeless
+  name: "Foamclog toeless"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/foamclog_toeless.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/foamclog_toeless.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesFootwraps
+  name: "Footwraps"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/footwraps.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/footwraps.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesFtcBoots
+  name: "Ftc boots"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/ftc_boots.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/ftc_boots.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesFurboots
+  name: "Furboots"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/furboots.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/furboots.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesGaloshesDry
+  name: "Galoshes dry"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/galoshes_dry.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/galoshes_dry.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesGlowShoesBack
+  name: "Glow shoes back"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/glow_shoes_back.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/glow_shoes_back.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesGlowShoesFront
+  name: "Glow shoes front"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/glow_shoes_front.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/glow_shoes_front.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesGravboots0
+  name: "Gravboots0"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/gravboots0.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/gravboots0.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesGravboots1
+  name: "Gravboots1"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/gravboots1.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/gravboots1.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesGreenhi
+  name: "Greenhi"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/greenhi.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/greenhi.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesGriffinboots
+  name: "Griffinboots"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/griffinboots.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/griffinboots.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesGrimboots
+  name: "Grimboots"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/grimboots.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/grimboots.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesHeels
+  name: "Heels"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/heels.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/heels.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesHereticgreaves
+  name: "Hereticgreaves"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/hereticgreaves.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/hereticgreaves.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesHighShoes
+  name: "High shoes"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/high_shoes.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/high_shoes.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesHighShoes2
+  name: "High shoes2"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/high_shoes2.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/high_shoes2.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesIceboots
+  name: "Iceboots"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/iceboots.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/iceboots.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesIcebootsEva
+  name: "Iceboots eva"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/iceboots_eva.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/iceboots_eva.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesJackbootsOpentoe
+  name: "Jackboots opentoe"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/jackboots_opentoe.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/jackboots_opentoe.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesJackbootsSec
+  name: "Jackboots sec"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/jackboots_sec.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/jackboots_sec.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesJackfrostshoes
+  name: "Jackfrostshoes"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/jackfrostshoes.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/jackfrostshoes.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesJacksandal
+  name: "Jacksandal"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/jacksandal.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/jacksandal.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesJesterBells
+  name: "Jester bells"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/jester_bells.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/jester_bells.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesJesterMap
+  name: "Jester map"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/jester_map.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/jester_map.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesJetboots
+  name: "Jetboots"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/jetboots.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/jetboots.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesKindlekicks
+  name: "Kindlekicks"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/kindlekicks.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/kindlekicks.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesKungShoes
+  name: "Kung shoes"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/kung_shoes.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/kung_shoes.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesLingchameleon
+  name: "Lingchameleon"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/lingchameleon.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/lingchameleon.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesLizardboots
+  name: "Lizardboots"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/lizardboots.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/lizardboots.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesLizardbootsBlue
+  name: "Lizardboots blue"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/lizardboots_blue.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/lizardboots_blue.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesLizardbootsGreen
+  name: "Lizardboots green"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/lizardboots_green.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/lizardboots_green.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesLizardskinShoes
+  name: "Lizardskin shoes"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/lizardskin_shoes.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/lizardskin_shoes.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesMagbootsOld0
+  name: "Magboots old0"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/magboots_old0.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/magboots_old0.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesMajimashoes
+  name: "Majimashoes"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/majimashoes.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/majimashoes.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesMedievalboots
+  name: "Medievalboots"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/medievalboots.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/medievalboots.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesMedsandal
+  name: "Medsandal"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/medsandal.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/medsandal.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesMeownShoes
+  name: "Meown shoes"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/meown_shoes.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/meown_shoes.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesMime
+  name: "Mime"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/mime.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/mime.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesMoffers
+  name: "Moffers"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/moffers.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/moffers.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesNobleBoot
+  name: "Noble boot"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/noble_boot.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/noble_boot.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesNtPmcBoots
+  name: "Nt pmc boots"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/nt_pmc_boots.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/nt_pmc_boots.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesOrangehi
+  name: "Orangehi"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/orangehi.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/orangehi.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesPgfmcboots
+  name: "Pgfmcboots"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/pgfmcboots.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/pgfmcboots.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesPgfnboots
+  name: "Pgfnboots"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/pgfnboots.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/pgfnboots.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesPoliceBoots
+  name: "Police boots"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/police_boots.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/police_boots.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesPowerArmourBoots
+  name: "Power armour boots"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/power_armour_boots.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/power_armour_boots.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesPurplehi
+  name: "Purplehi"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/purplehi.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/purplehi.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesRainBow
+  name: "Rain bow"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/rain_bow.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/rain_bow.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesRedhi
+  name: "Redhi"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/redhi.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/redhi.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesRocketboots
+  name: "Rocketboots"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/rocketboots.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/rocketboots.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesRoman
+  name: "Roman"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/roman.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/roman.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesRsing
+  name: "Rsing"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/rsing.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/rsing.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesRusShoes
+  name: "Rus shoes"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/rus_shoes.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/rus_shoes.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesSNinja
+  name: "S ninja"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/s_ninja.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/s_ninja.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesSaintsShoes
+  name: "Saints shoes"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/saints_shoes.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/saints_shoes.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesSandalsPink
+  name: "Sandals pink"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/sandals_pink.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/sandals_pink.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesSecshoes
+  name: "Secshoes"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/secshoes.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/secshoes.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesSmith
+  name: "Smith"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/smith.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/smith.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesSmithOpentoe
+  name: "Smith opentoe"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/smith_opentoe.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/smith_opentoe.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesSneakboots
+  name: "Sneakboots"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/sneakboots.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/sneakboots.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesSneakersBack
+  name: "Sneakers back"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/sneakers_back.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/sneakers_back.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesSneakersChained
+  name: "Sneakers chained"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/sneakers_chained.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/sneakers_chained.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesSneakersFront
+  name: "Sneakers front"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/sneakers_front.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/sneakers_front.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesSneakersMarisa
+  name: "Sneakers marisa"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/sneakers_marisa.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/sneakers_marisa.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesSportshoe
+  name: "Sportshoe"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/sportshoe.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/sportshoe.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesSwagshoes
+  name: "Swagshoes"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/swagshoes.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/swagshoes.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesSyndiemag0
+  name: "Syndiemag0"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/syndiemag0.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/syndiemag0.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesSyndiemag1
+  name: "Syndiemag1"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/syndiemag1.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/syndiemag1.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesTourist
+  name: "Tourist"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/tourist.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/tourist.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesWesternBoots
+  name: "Western boots"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/western_boots.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/western_boots.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesWhitehi
+  name: "Whitehi"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/whitehi.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/whitehi.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesWhiteslippers
+  name: "Whiteslippers"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/whiteslippers.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/whiteslippers.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesWinterbootsOpentoe
+  name: "Winterboots opentoe"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/winterboots_opentoe.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/winterboots_opentoe.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesWizard
+  name: "Wizard"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/wizard.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/wizard.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesWizmag0
+  name: "Wizmag0"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/wizmag0.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/wizmag0.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesWizmag1
+  name: "Wizmag1"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/wizmag1.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/wizmag1.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesWjboots
+  name: "Wjboots"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/wjboots.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/wjboots.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesWjbootsknifed
+  name: "Wjbootsknifed"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/wjbootsknifed.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/wjbootsknifed.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesWorkbootsBlack
+  name: "Workboots black"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/workboots_black.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/workboots_black.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesWorkbootstoeless
+  name: "Workbootstoeless"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/workbootstoeless.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/workbootstoeless.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesYellowhi
+  name: "Yellowhi"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/yellowhi.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/yellowhi.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSS13PortShoesYsing
+  name: "Ysing"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/ysing.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Shoes/ysing.rsi
