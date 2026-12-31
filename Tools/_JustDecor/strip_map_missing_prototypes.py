@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Генерує stripped версію мапи _JustDecor/Missions_old.yml, видаляючи усі entity
+Генерує stripped версію мапи Tools/_JustDecor/Missions_old.yml, видаляючи усі entity
 з прототипами, яких немає в поточному репозиторії (Resources/Prototypes).
 Результат записується в _JustDecor/Missions.yml.
 
@@ -15,7 +15,7 @@ import re
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[2]  # Tools/_JustDecor -> repo root
-MAP_PATH = REPO_ROOT / "Resources" / "Maps" / "_JustDecor" / "Missions_old.yml"
+MAP_PATH = REPO_ROOT / "Tools" / "_JustDecor" / "Missions_old.yml"
 OUT_PATH = REPO_ROOT / "Resources" / "Maps" / "_JustDecor" / "Missions.yml"
 PROTOTYPES_GLOB = REPO_ROOT / "Resources" / "Prototypes" / "**" / "*.yml"
 
@@ -80,9 +80,9 @@ def strip_map(available: set[str], map_text: str) -> tuple[str, int, int]:
     # порожній рядок або інший текст. Найпростіше — rebuilt з попереднього тексту.
     # Знайдемо частину перед першим блоком і після останнього.
     first_start = matches[0].start()
-    last_end = matches[-1].end()
     prefix = map_text[:first_start]
-    suffix = map_text[last_end:]
+    # Останній блок уже включає весь текст до кінця файлу, тому suffix порожній.
+    suffix = ""
 
     # Підключаємо блоки з порожнім рядком між ними
     new_middle = "\n".join(kept_blocks)

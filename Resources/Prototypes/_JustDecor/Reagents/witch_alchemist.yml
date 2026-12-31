@@ -475,7 +475,7 @@
   tileReactions:
   - !type:SpillTileReaction
   - !type:ReplaceTileReaction
-    tile: PlatingBurnt
+    tile: PlatingDamaged
     requiredVolume: 4
   metabolisms:
     Bloodstream:
