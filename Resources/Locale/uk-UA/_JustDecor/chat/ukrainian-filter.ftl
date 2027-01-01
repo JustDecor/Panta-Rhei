@@ -1,0 +1,13 @@
+chat-filter-warning = Ваше повідомлення заблокував фільтр чату.
+chat-filter-warning-reason = Причина: {$reason}
+chat-filter-warning-next-is-ban = Наступне порушення призведе до тимчасового бану.
+chat-filter-temp-ban = Вас тимчасово забанено на сервері на {$minutes} хвилин.
+chat-filter-reason-russian-chars = Повідомлення містить російські літери.
+chat-filter-reason-banned-combination = Повідомлення містить заборонене поєднання літер.
+chat-filter-reason-banned-word = Повідомлення містить заборонене слово: {$word}
+name-validation-too-short = Ім'я закоротке.
+name-validation-too-long = Ім'я задовге.
+name-validation-russian-characters = Ім'я містить російські літери.
+name-validation-banned-combinations = Ім'я містить заборонене поєднання літер.
+name-validation-banned-word = Ім'я містить заборонене слово.
+name-validation-invalid-characters = Ім'я містить недозволені символи.

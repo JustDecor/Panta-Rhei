@@ -25,6 +25,21 @@ public sealed class TransformSpeakerNameEvent : EntityEventArgs, IInventoryRelay
 }
 
 /// <summary>
+/// Raised before an entity's spoken message is processed. Cancel it to block the message.
+/// </summary>
+public sealed class SpeakMessageAttemptEvent : CancellableEntityEventArgs
+{
+    public EntityUid Sender;
+    public string Message;
+
+    public SpeakMessageAttemptEvent(EntityUid sender, string message)
+    {
+        Sender = sender;
+        Message = message;
+    }
+}
+
+/// <summary>
 /// Raised broadcast in order to transform speech.transmit
 /// </summary>
 public sealed class TransformSpeechEvent : CancellableEntityEventArgs, IInventoryRelayEvent

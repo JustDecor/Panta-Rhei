@@ -53,8 +53,8 @@ namespace Content.Shared.Localizations
             _loc.AddFunction(cultureEn, "MAKEPLURAL", FormatMakePlural);
             _loc.AddFunction(cultureEn, "MANY", FormatMany);
 
-            _loc.AddFunction(culture, "MAKEPLURAL", FormatMakePlural);
-            _loc.AddFunction(culture, "MANY", FormatMany);
+            _loc.AddFunction(culture, "MAKEPLURAL", UkrainianPluralHelper.FormatMakePlural);
+            _loc.AddFunction(culture, "MANY", UkrainianPluralHelper.FormatMany);
         }
 
         private ILocValue FormatMany(LocArgs args)

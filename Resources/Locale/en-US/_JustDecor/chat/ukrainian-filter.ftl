@@ -1,0 +1,13 @@
+chat-filter-warning = Your message was blocked by the chat filter.
+chat-filter-warning-reason = Reason: {$reason}
+chat-filter-warning-next-is-ban = The next violation will result in a temporary ban.
+chat-filter-temp-ban = You have been temporarily banned from the server for {$minutes} minutes.
+chat-filter-reason-russian-chars = The message contains Russian-specific characters.
+chat-filter-reason-banned-combination = The message contains a banned character combination.
+chat-filter-reason-banned-word = The message contains a banned word: {$word}
+name-validation-too-short = The name is too short.
+name-validation-too-long = The name is too long.
+name-validation-russian-characters = The name contains Russian-specific characters.
+name-validation-banned-combinations = The name contains a banned character combination.
+name-validation-banned-word = The name contains a banned word.
+name-validation-invalid-characters = The name contains characters that are not allowed.

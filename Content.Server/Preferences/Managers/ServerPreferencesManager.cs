@@ -46,6 +46,7 @@ namespace Content.Server.Preferences.Managers
         [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
         [Dependency] private readonly MarkingManager _marking = default!;
         [Dependency] private readonly ISerializationManager _serialization = default!;
+        [Dependency] private readonly IEntityManager _entityManager = default!;
 
         // Cache player prefs on the server so we don't need as much async hell related to them.
         private readonly Dictionary<NetUserId, PlayerPrefData> _cachedPlayerPrefs =
@@ -272,6 +273,15 @@ namespace Content.Server.Preferences.Managers
             var session = _playerManager.GetSessionById(userId);
 
             profile.EnsureValid(session, _dependencies);
+
+            var nameEv = new ProfileNameValidationEvent(profile.Name);
+            _entityManager.EventBus.RaiseEvent(EventSource.Local, (object) nameEv);
+
+            if (!nameEv.IsValid)
+            {
+                _sawmill.Warning($"User {userId} tried to set an invalid name: {profile.Name}. Reason: {nameEv.ReasonKey}");
+                return;
+            }
 
             var profiles = new Dictionary<int, HumanoidCharacterProfile>(curPrefs.Characters)
             {
