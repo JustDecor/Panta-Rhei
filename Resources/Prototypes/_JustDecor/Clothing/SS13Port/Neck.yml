@@ -1,0 +1,1363 @@
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckBandanaNeck
+  name: "Bandana neck"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/bandana_neck.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/bandana_neck.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckBandbotanyNeck
+  name: "Bandbotany neck"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/bandbotany_neck.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/bandbotany_neck.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckBanddurathreadNeck
+  name: "Banddurathread neck"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/banddurathread_neck.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/banddurathread_neck.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckBandskullNeck
+  name: "Bandskull neck"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/bandskull_neck.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/bandskull_neck.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckBaranki1
+  name: "Baranki 1"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/baranki_1.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/baranki_1.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckBaranki2
+  name: "Baranki 2"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/baranki_2.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/baranki_2.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckBaranki3
+  name: "Baranki 3"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/baranki_3.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/baranki_3.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckBaranki4
+  name: "Baranki 4"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/baranki_4.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/baranki_4.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckBaranki5
+  name: "Baranki 5"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/baranki_5.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/baranki_5.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckBaranki6
+  name: "Baranki 6"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/baranki_6.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/baranki_6.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckBaranki7
+  name: "Baranki 7"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/baranki_7.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/baranki_7.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckCaptaincape
+  name: "Captaincape"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/captaincape.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/captaincape.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckChristmasscarf
+  name: "Christmasscarf"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/christmasscarf.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/christmasscarf.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckCleanercloak
+  name: "Cleanercloak"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/cleanercloak.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/cleanercloak.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckCollar
+  name: "Collar"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/collar.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/collar.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckCollar2
+  name: "Collar2"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/collar2.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/collar2.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckCollarBomb
+  name: "Collar bomb"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/collar_bomb.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/collar_bomb.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckCrimsonMedallion
+  name: "Crimson medallion"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/crimson_medallion.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/crimson_medallion.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckCrystalTalisman
+  name: "Crystal talisman"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/crystal_talisman.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/crystal_talisman.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckDarkbluescarf
+  name: "Darkbluescarf"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/darkbluescarf.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/darkbluescarf.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckEldritchNecklace
+  name: "Eldritch necklace"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/eldritch_necklace.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/eldritch_necklace.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckEngicape
+  name: "Engicape"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/engicape.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/engicape.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckFangNecklace
+  name: "Fang necklace"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/fang_necklace.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/fang_necklace.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckFurcape
+  name: "Furcape"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/furcape.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/furcape.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckGamercloak
+  name: "Gamercloak"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/gamercloak.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/gamercloak.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckHealercloak
+  name: "Healercloak"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/healercloak.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/healercloak.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckIcecloak
+  name: "Icecloak"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/icecloak.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/icecloak.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckIcewingWreath
+  name: "Icewing wreath"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/icewing_wreath.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/icewing_wreath.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckInfinityScarf
+  name: "Infinity scarf"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/infinity_scarf.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/infinity_scarf.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckLangcollar
+  name: "Langcollar"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/langcollar.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/langcollar.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckLargeScarfStripe
+  name: "Large scarf stripe"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/large_scarf_stripe.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/large_scarf_stripe.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckLocketgold
+  name: "Locketgold"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/locketgold.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/locketgold.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckLocketsilver
+  name: "Locketsilver"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/locketsilver.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/locketsilver.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckMagmawingWreath
+  name: "Magmawing wreath"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/magmawing_wreath.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/magmawing_wreath.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckMaidNeck
+  name: "Maid neck"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/maid_neck.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/maid_neck.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckMantleForest
+  name: "Mantle forest"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/mantle_forest.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/mantle_forest.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckMantleLeather
+  name: "Mantle leather"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/mantle_leather.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/mantle_leather.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckMantleNavy
+  name: "Mantle navy"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/mantle_navy.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/mantle_navy.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckMantleSand
+  name: "Mantle sand"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/mantle_sand.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/mantle_sand.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckMantleSnow
+  name: "Mantle snow"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/mantle_snow.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/mantle_snow.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckMedcape
+  name: "Medcape"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/medcape.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/medcape.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckModlink
+  name: "Modlink"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/modlink.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/modlink.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckNeckerchiefBlack
+  name: "Neckerchief black"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/neckerchief_black.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/neckerchief_black.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckNeckerchiefGreen
+  name: "Neckerchief green"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/neckerchief_green.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/neckerchief_green.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckNeckerchiefRed
+  name: "Neckerchief red"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/neckerchief_red.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/neckerchief_red.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckNeckerchiefWhite
+  name: "Neckerchief white"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/neckerchief_white.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/neckerchief_white.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckNecklace
+  name: "Necklace"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/necklace.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/necklace.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckNecklacelong
+  name: "Necklacelong"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/necklacelong.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/necklacelong.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckNeckwraps
+  name: "Neckwraps"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/neckwraps.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/neckwraps.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckNeckwrapsBlack
+  name: "Neckwraps black"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/neckwraps_black.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/neckwraps_black.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckNeckwrapsBlue
+  name: "Neckwraps blue"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/neckwraps_blue.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/neckwraps_blue.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckNeckwrapsBrown
+  name: "Neckwraps brown"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/neckwraps_brown.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/neckwraps_brown.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckNeckwrapsOlive
+  name: "Neckwraps olive"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/neckwraps_olive.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/neckwraps_olive.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckNeckwrapsRed
+  name: "Neckwraps red"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/neckwraps_red.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/neckwraps_red.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckNeckwrapsTan
+  name: "Neckwraps tan"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/neckwraps_tan.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/neckwraps_tan.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckNgrShemagh
+  name: "Ngr shemagh"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ngr_shemagh.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ngr_shemagh.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckNgrShemaghOver
+  name: "Ngr shemagh over"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ngr_shemagh_over.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ngr_shemagh_over.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckNtcharm
+  name: "Ntcharm"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ntcharm.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ntcharm.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckOfficercape
+  name: "Officercape"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/officercape.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/officercape.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckOldMantle
+  name: "Old mantle"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/old_mantle.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/old_mantle.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckOpticam0
+  name: "Opticam 0"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/opticam_0.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/opticam_0.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckOpticam1
+  name: "Opticam 1"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/opticam_1.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/opticam_1.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckPectoralGoldenCross
+  name: "Pectoral golden cross"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/pectoral_golden_cross.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/pectoral_golden_cross.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckPectoralSilverCross
+  name: "Pectoral silver cross"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/pectoral_silver_cross.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/pectoral_silver_cross.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckPetcollar
+  name: "Petcollar"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/petcollar.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/petcollar.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckPetcollarCyber
+  name: "Petcollar cyber"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/petcollar_cyber.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/petcollar_cyber.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckPlayercloak
+  name: "Playercloak"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/playercloak.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/playercloak.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckPonchoblack
+  name: "Ponchoblack"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ponchoblack.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ponchoblack.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckPonchoblue
+  name: "Ponchoblue"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ponchoblue.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ponchoblue.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckPonchobrown
+  name: "Ponchobrown"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ponchobrown.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ponchobrown.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckPonchodarkblue
+  name: "Ponchodarkblue"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ponchodarkblue.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ponchodarkblue.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckPonchodarkgreen
+  name: "Ponchodarkgreen"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ponchodarkgreen.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ponchodarkgreen.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckPonchogreen
+  name: "Ponchogreen"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ponchogreen.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ponchogreen.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckPonchogrey
+  name: "Ponchogrey"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ponchogrey.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ponchogrey.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckPoncholightbrown
+  name: "Poncholightbrown"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/poncholightbrown.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/poncholightbrown.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckPonchomaroon
+  name: "Ponchomaroon"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ponchomaroon.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ponchomaroon.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckPonchoorange
+  name: "Ponchoorange"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ponchoorange.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ponchoorange.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckPonchopink
+  name: "Ponchopink"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ponchopink.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ponchopink.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckPonchopurple
+  name: "Ponchopurple"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ponchopurple.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ponchopurple.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckPonchored
+  name: "Ponchored"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ponchored.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ponchored.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckPonchoteal
+  name: "Ponchoteal"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ponchoteal.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ponchoteal.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckPonchowhite
+  name: "Ponchowhite"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ponchowhite.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ponchowhite.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckPonchoyellow
+  name: "Ponchoyellow"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ponchoyellow.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ponchoyellow.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckRamziShemagh
+  name: "Ramzi shemagh"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ramzi_shemagh.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ramzi_shemagh.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckRamziShemaghOver
+  name: "Ramzi shemagh over"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ramzi_shemagh_over.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/ramzi_shemagh_over.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckRegalMantle
+  name: "Regal mantle"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/regal_mantle.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/regal_mantle.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckRobeCape
+  name: "Robe cape"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/robe_cape.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/robe_cape.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckSash
+  name: "Sash"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/sash.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/sash.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckScarfStripe
+  name: "Scarf stripe"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/scarf_stripe.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/scarf_stripe.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckScarfdarkblue
+  name: "Scarfdarkblue"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/scarfdarkblue.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/scarfdarkblue.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckScarfdarkgreen
+  name: "Scarfdarkgreen"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/scarfdarkgreen.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/scarfdarkgreen.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckScarflightbrown
+  name: "Scarflightbrown"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/scarflightbrown.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/scarflightbrown.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckScarfmaroon
+  name: "Scarfmaroon"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/scarfmaroon.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/scarfmaroon.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckScarfpink
+  name: "Scarfpink"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/scarfpink.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/scarfpink.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckScarfteal
+  name: "Scarfteal"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/scarfteal.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/scarfteal.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckShawl
+  name: "Shawl"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/shawl.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/shawl.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckShawlGreen
+  name: "Shawl green"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/shawl_green.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/shawl_green.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckShawlGrey
+  name: "Shawl grey"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/shawl_grey.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/shawl_grey.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckShawlYellow
+  name: "Shawl yellow"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/shawl_yellow.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/shawl_yellow.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckShemagh
+  name: "Shemagh"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/shemagh.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/shemagh.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckShemaghBlack
+  name: "Shemagh black"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/shemagh_black.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/shemagh_black.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckShemaghBlackOver
+  name: "Shemagh black over"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/shemagh_black_over.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/shemagh_black_over.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckShemaghBrown
+  name: "Shemagh brown"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/shemagh_brown.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/shemagh_brown.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckShemaghBrownOver
+  name: "Shemagh brown over"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/shemagh_brown_over.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/shemagh_brown_over.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckShemaghKhaki
+  name: "Shemagh khaki"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/shemagh_khaki.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/shemagh_khaki.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckShemaghKhakiOver
+  name: "Shemagh khaki over"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/shemagh_khaki_over.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/shemagh_khaki_over.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckShemaghOlive
+  name: "Shemagh olive"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/shemagh_olive.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/shemagh_olive.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckShemaghOliveOver
+  name: "Shemagh olive over"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/shemagh_olive_over.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/shemagh_olive_over.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckShemaghOver
+  name: "Shemagh over"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/shemagh_over.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/shemagh_over.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckSolgovCapCloak
+  name: "Solgov cap cloak"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/solgov_cap_cloak.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/solgov_cap_cloak.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckSolgovCloak
+  name: "Solgov cloak"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/solgov_cloak.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/solgov_cloak.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckSolgovWeibel
+  name: "Solgov weibel"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/solgov_weibel.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/solgov_weibel.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckStripedsolgovscarf
+  name: "Stripedsolgovscarf"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/stripedsolgovscarf.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/stripedsolgovscarf.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckTallit
+  name: "Tallit"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/tallit.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/tallit.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckTowel
+  name: "Towel"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/towel.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/towel.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckTowelDolphin
+  name: "Towel dolphin"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/towel_dolphin.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/towel_dolphin.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckTowelIan
+  name: "Towel ian"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/towel_ian.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/towel_ian.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckTowelLavawaves
+  name: "Towel lavawaves"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/towel_lavawaves.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/towel_lavawaves.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckTowelPalm
+  name: "Towel palm"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/towel_palm.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/towel_palm.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckTowelStripedBlue
+  name: "Towel striped blue"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/towel_striped_blue.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/towel_striped_blue.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckTowelStripedGreen
+  name: "Towel striped green"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/towel_striped_green.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/towel_striped_green.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckTowelStripedRed
+  name: "Towel striped red"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/towel_striped_red.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/towel_striped_red.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckTowelWaterwaves
+  name: "Towel waterwaves"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/towel_waterwaves.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/towel_waterwaves.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSS13PortNeckWatcherWreath
+  name: "Watcher wreath"
+  suffix: SS13 Port
+  components:
+  - type: Sprite
+    sprite: _JustDecor/Clothing/SS13Port/Neck/watcher_wreath.rsi
+  - type: Clothing
+    sprite: _JustDecor/Clothing/SS13Port/Neck/watcher_wreath.rsi

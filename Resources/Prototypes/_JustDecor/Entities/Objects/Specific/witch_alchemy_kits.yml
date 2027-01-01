@@ -1,0 +1,600 @@
+- type: entity
+  id: JustDecorVialBase
+  parent: ChemistryEmptyVial
+  abstract: true
+  name: магічна фляжка
+  components:
+  - type: AlchemistDirectApplication
+
+- type: entity
+  id: JustDecorVialWitchLove
+  parent: JustDecorVialBase
+  suffix: Закоханість
+  components:
+  - type: Label
+    currentLabel: reagent-name-witch-love
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: WitchLove
+          Quantity: 24
+
+- type: entity
+  id: JustDecorVialWitchParanoia
+  parent: JustDecorVialBase
+  suffix: Параноя
+  components:
+  - type: Label
+    currentLabel: reagent-name-witch-paranoia
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: WitchParanoia
+          Quantity: 16
+
+- type: entity
+  id: JustDecorVialWitchRage
+  parent: JustDecorVialBase
+  suffix: Лють
+  components:
+  - type: Label
+    currentLabel: reagent-name-witch-rage
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: WitchRage
+          Quantity: 10
+
+- type: entity
+  id: JustDecorVialWitchInvisibility
+  parent: JustDecorVialBase
+  suffix: Невидимість
+  components:
+  - type: Label
+    currentLabel: reagent-name-witch-invisibility
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: WitchInvisibility
+          Quantity: 12
+
+- type: entity
+  id: JustDecorVialWitchMindFog
+  parent: JustDecorVialBase
+  suffix: Туман розуму
+  components:
+  - type: Label
+    currentLabel: reagent-name-witch-mind-fog
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: WitchMindFog
+          Quantity: 14
+
+- type: entity
+  id: JustDecorVialWitchMirrorCurse
+  parent: JustDecorVialBase
+  suffix: Прокльон дзеркала
+  components:
+  - type: Label
+    currentLabel: reagent-name-witch-mirror-curse
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: WitchMirrorCurse
+          Quantity: 10
+
+- type: entity
+  id: JustDecorVialWitchBloodBond
+  parent: JustDecorVialBase
+  suffix: Кров'яний зв'язок
+  components:
+  - type: Label
+    currentLabel: reagent-name-witch-blood-bond
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: WitchBloodBond
+          Quantity: 12
+
+- type: entity
+  id: JustDecorVialWitchSoulShadow
+  parent: JustDecorVialBase
+  suffix: Тінь душі
+  components:
+  - type: Label
+    currentLabel: reagent-name-witch-soul-shadow
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: WitchSoulShadow
+          Quantity: 18
+
+- type: entity
+  id: JustDecorVialWitchSubstitution
+  parent: JustDecorVialBase
+  suffix: Зілля заміщення
+  components:
+  - type: Label
+    currentLabel: reagent-name-witch-substitution
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: WitchSubstitution
+          Quantity: 10
+
+- type: entity
+  id: JustDecorVialWitchBlackBile
+  parent: JustDecorVialBase
+  suffix: Чорна жовч
+  components:
+  - type: Label
+    currentLabel: reagent-name-witch-black-bile
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: WitchBlackBile
+          Quantity: 16
+
+- type: entity
+  id: JustDecorVialWitchEcho
+  parent: JustDecorVialBase
+  suffix: Зілля ехо
+  components:
+  - type: Label
+    currentLabel: reagent-name-witch-echo
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: WitchEcho
+          Quantity: 14
+
+- type: entity
+  id: JustDecorVialWitchNameCurse
+  parent: JustDecorVialBase
+  suffix: Прокльон імені
+  components:
+  - type: Label
+    currentLabel: reagent-name-witch-name-curse
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: WitchNameCurse
+          Quantity: 16
+
+- type: entity
+  id: JustDecorVialWitchHungerPotion
+  parent: JustDecorVialBase
+  suffix: Зілля голоду
+  components:
+  - type: Label
+    currentLabel: reagent-name-witch-hunger-potion
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: WitchHungerPotion
+          Quantity: 10
+
+- type: entity
+  id: JustDecorVialAlchemistAcid
+  parent: JustDecorVialBase
+  suffix: Кислота
+  components:
+  - type: Label
+    currentLabel: reagent-name-alchemist-acid
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: AlchemistAcid
+          Quantity: 12
+
+- type: entity
+  id: JustDecorVialAlchemistPhilosopherStone
+  parent: JustDecorVialBase
+  suffix: Філософський камінь
+  components:
+  - type: Label
+    currentLabel: reagent-name-alchemist-philosopher-stone
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: AlchemistPhilosopherStone
+          Quantity: 18
+
+- type: entity
+  id: JustDecorVialAlchemistMagicNeutralizer
+  parent: JustDecorVialBase
+  suffix: Нейтралізатор магії
+  components:
+  - type: Label
+    currentLabel: reagent-name-alchemist-magic-neutralizer
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: AlchemistMagicNeutralizer
+          Quantity: 16
+
+- type: entity
+  id: JustDecorVialAlchemistCatalyst
+  parent: JustDecorVialBase
+  suffix: Каталізатор
+  components:
+  - type: Label
+    currentLabel: reagent-name-alchemist-catalyst
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: AlchemistCatalyst
+          Quantity: 12
+
+- type: entity
+  id: JustDecorVialAlchemistSoulCopperas
+  parent: JustDecorVialBase
+  suffix: Купорос душі
+  components:
+  - type: Label
+    currentLabel: reagent-name-alchemist-soul-copperas
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: AlchemistSoulCopperas
+          Quantity: 12
+
+- type: entity
+  id: JustDecorVialAlchemistBubbleGas
+  parent: JustDecorVialBase
+  suffix: Бульбашковий газ
+  components:
+  - type: Label
+    currentLabel: reagent-name-alchemist-bubble-gas
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: AlchemistBubbleGas
+          Quantity: 8
+
+- type: entity
+  id: JustDecorVialAlchemistGravityPotion
+  parent: JustDecorVialBase
+  suffix: Зілля гравітації
+  components:
+  - type: Label
+    currentLabel: reagent-name-alchemist-gravity-potion
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: AlchemistGravityPotion
+          Quantity: 8
+
+- type: entity
+  id: JustDecorVialAlchemistClownTrail
+  parent: JustDecorVialBase
+  suffix: Слід клоуна
+  components:
+  - type: Label
+    currentLabel: reagent-name-alchemist-clown-trail
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: AlchemistClownTrail
+          Quantity: 6
+
+- type: entity
+  id: JustDecorVialAlchemistChaosSalt
+  parent: JustDecorVialBase
+  suffix: Сіль хаосу
+  components:
+  - type: Label
+    currentLabel: reagent-name-alchemist-chaos-salt
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: AlchemistChaosSalt
+          Quantity: 18
+
+- type: entity
+  id: JustDecorVialAlchemistMimicJuice
+  parent: JustDecorVialBase
+  suffix: Сік мімічності
+  components:
+  - type: Label
+    currentLabel: reagent-name-alchemist-mimic-juice
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: AlchemistMimicJuice
+          Quantity: 8
+
+- type: entity
+  id: JustDecorVialAlchemistNitricEssence
+  parent: JustDecorVialBase
+  suffix: Азотна есенція
+  components:
+  - type: Label
+    currentLabel: reagent-name-alchemist-nitric-essence
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: AlchemistNitricEssence
+          Quantity: 12
+
+- type: entity
+  id: JustDecorVialAlchemistMagnusElixir
+  parent: JustDecorVialBase
+  suffix: Еліксир Магнуса
+  components:
+  - type: Label
+    currentLabel: reagent-name-alchemist-magnus-elixir
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: AlchemistMagnusElixir
+          Quantity: 8
+
+- type: entity
+  id: JustDecorVialWitchSerenity
+  parent: JustDecorVialBase
+  suffix: Спокій
+  components:
+  - type: Label
+    currentLabel: reagent-name-witch-serenity
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: WitchSerenity
+          Quantity: 18
+
+- type: entity
+  id: JustDecorVialWitchInspiration
+  parent: JustDecorVialBase
+  suffix: Натхнення
+  components:
+  - type: Label
+    currentLabel: reagent-name-witch-inspiration
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: WitchInspiration
+          Quantity: 16
+
+- type: entity
+  id: JustDecorVialWitchWisdom
+  parent: JustDecorVialBase
+  suffix: Мудрість
+  components:
+  - type: Label
+    currentLabel: reagent-name-witch-wisdom
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: WitchWisdom
+          Quantity: 16
+
+- type: entity
+  id: JustDecorVialWitchStarlightPotion
+  parent: JustDecorVialBase
+  suffix: Зілля Зоряного Світла
+  components:
+  - type: Label
+    currentLabel: reagent-name-witch-starlight-potion
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: WitchStarlightPotion
+          Quantity: 14
+
+- type: entity
+  id: JustDecorVialWitchHope
+  parent: JustDecorVialBase
+  suffix: Надія
+  components:
+  - type: Label
+    currentLabel: reagent-name-witch-hope
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: WitchHope
+          Quantity: 18
+
+- type: entity
+  id: JustDecorVialWitchCompassion
+  parent: JustDecorVialBase
+  suffix: Співчуття
+  components:
+  - type: Label
+    currentLabel: reagent-name-witch-compassion
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: WitchCompassion
+          Quantity: 18
+
+- type: entity
+  id: JustDecorVialWitchClarity
+  parent: JustDecorVialBase
+  suffix: Ясність
+  components:
+  - type: Label
+    currentLabel: reagent-name-witch-clarity
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: WitchClarity
+          Quantity: 16
+
+- type: entity
+  id: JustDecorVialAlchemistCourage
+  parent: JustDecorVialBase
+  suffix: Мужність
+  components:
+  - type: Label
+    currentLabel: reagent-name-alchemist-courage
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: AlchemistCourage
+          Quantity: 16
+
+- type: entity
+  id: JustDecorVialAlchemistDetermination
+  parent: JustDecorVialBase
+  suffix: Рішучість
+  components:
+  - type: Label
+    currentLabel: reagent-name-alchemist-determination
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: AlchemistDetermination
+          Quantity: 14
+
+- type: entity
+  id: JustDecorVialAlchemistElixirOfLife
+  parent: JustDecorVialBase
+  suffix: Еліксир Життя
+  components:
+  - type: Label
+    currentLabel: reagent-name-alchemist-elixir-of-life
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: AlchemistElixirOfLife
+          Quantity: 8
+
+- type: entity
+  id: JustDecorVialAlchemistAlchemicalExplosion
+  parent: JustDecorVialBase
+  suffix: Алхімічний Вибух
+  components:
+  - type: Label
+    currentLabel: reagent-name-alchemist-alchemical-explosion
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: AlchemistAlchemicalExplosion
+          Quantity: 10
+
+- type: entity
+  parent: ClothingBackpackDuffel
+  id: ClothingBackpackDuffelWitchReagentsFilled
+  suffix: Відьма, Filled, JustDecor
+  components:
+  - type: StorageFill
+    contents:
+    - id: JustDecorVialWitchLove
+    - id: JustDecorVialWitchParanoia
+    - id: JustDecorVialWitchRage
+    - id: JustDecorVialWitchInvisibility
+    - id: JustDecorVialWitchMindFog
+    - id: JustDecorVialWitchMirrorCurse
+    - id: JustDecorVialWitchBloodBond
+    - id: JustDecorVialWitchSoulShadow
+    - id: JustDecorVialWitchSubstitution
+    - id: JustDecorVialWitchBlackBile
+    - id: JustDecorVialWitchEcho
+    - id: JustDecorVialWitchNameCurse
+    - id: JustDecorVialWitchHungerPotion
+    - id: JustDecorVialWitchSerenity
+    - id: JustDecorVialWitchInspiration
+    - id: JustDecorVialWitchWisdom
+    - id: JustDecorVialWitchStarlightPotion
+    - id: JustDecorVialWitchHope
+    - id: JustDecorVialWitchCompassion
+    - id: JustDecorVialWitchClarity
+
+- type: entity
+  parent: ClothingBackpackDuffel
+  id: ClothingBackpackDuffelAlchemistReagentsFilled
+  suffix: Алхім., Filled, JustDecor
+  components:
+  - type: StorageFill
+    contents:
+    - id: JustDecorVialAlchemistAcid
+    - id: JustDecorVialAlchemistPhilosopherStone
+    - id: JustDecorVialAlchemistMagicNeutralizer
+    - id: JustDecorVialAlchemistCatalyst
+    - id: JustDecorVialAlchemistSoulCopperas
+    - id: JustDecorVialAlchemistBubbleGas
+    - id: JustDecorVialAlchemistGravityPotion
+    - id: JustDecorVialAlchemistClownTrail
+    - id: JustDecorVialAlchemistChaosSalt
+    - id: JustDecorVialAlchemistMimicJuice
+    - id: JustDecorVialAlchemistNitricEssence
+    - id: JustDecorVialAlchemistMagnusElixir
+    - id: JustDecorVialAlchemistCourage
+    - id: JustDecorVialAlchemistDetermination
+    - id: JustDecorVialAlchemistElixirOfLife
+    - id: JustDecorVialAlchemistAlchemicalExplosion
+

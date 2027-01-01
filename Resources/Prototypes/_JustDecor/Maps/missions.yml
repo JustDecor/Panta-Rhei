@@ -1,0 +1,7 @@
+- type: mapCategories
+  id: JustDecorMissions
+  map: /Maps/_JustDecor/Missions.yml
+  allowed:
+  - Syndicate
+  - Stamps
+  - Centcomm

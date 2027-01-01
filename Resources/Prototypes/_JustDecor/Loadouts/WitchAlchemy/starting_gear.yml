@@ -1,0 +1,21 @@
+- type: startingGear
+  id: WitchEventBrewerGear
+  equipment:
+    id: WizardPDA
+    gloves: ClothingHandsGlovesCaptain
+    head: ClothingHeadHatVioletwizard
+    jumpsuit: ClothingUniformJumpsuitColorPurple
+    outerClothing: ClothingOuterWizardViolet
+    shoes: ClothingShoesBootsJackFilled
+    back: ClothingBackpackSatchelLeatherWitchImprovedFilled
+
+- type: startingGear
+  id: AlchemistEventBrewerGear
+  equipment:
+    id: WizardPDA
+    gloves: ClothingHandsGlovesNitrile
+    head: ClothingHeadHatWizard
+    jumpsuit: ClothingUniformJumpsuitDetectiveGrey
+    outerClothing: ClothingOuterCoatLabOpened
+    shoes: ClothingShoesBootsJackFilled
+    back: ClothingBackpackSatchelLeatherAlchemistImprovedFilled

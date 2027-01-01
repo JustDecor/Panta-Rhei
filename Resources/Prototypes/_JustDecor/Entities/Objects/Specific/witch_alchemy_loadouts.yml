@@ -1,0 +1,303 @@
+- type: entity
+  id: JustDecorVialEmpty
+  parent: JustDecorVialBase
+  suffix: JustDecor
+  components:
+  - type: Label
+    currentLabel: "порожня магічна фляжка"
+
+- type: entity
+  id: JustDecorBrewingBeakerWater
+  parent: LargeBeaker
+  suffix: JustDecor
+  components:
+  - type: Label
+    currentLabel: "вода"
+  - type: SolutionContainerManager
+    solutions:
+      beaker:
+        maxVol: 100
+        reagents:
+        - ReagentId: Water
+          Quantity: 100
+
+- type: entity
+  id: JustDecorBrewingBeakerBlood
+  parent: LargeBeaker
+  suffix: JustDecor
+  components:
+  - type: Label
+    currentLabel: "кров"
+  - type: SolutionContainerManager
+    solutions:
+      beaker:
+        maxVol: 100
+        reagents:
+        - ReagentId: Blood
+          Quantity: 100
+
+- type: entity
+  id: JustDecorBrewingBeakerAsh
+  parent: LargeBeaker
+  suffix: JustDecor
+  components:
+  - type: Label
+    currentLabel: "попіл"
+  - type: SolutionContainerManager
+    solutions:
+      beaker:
+        maxVol: 100
+        reagents:
+        - ReagentId: Ash
+          Quantity: 100
+
+- type: entity
+  id: JustDecorBrewingBeakerPlasma
+  parent: LargeBeaker
+  suffix: JustDecor
+  components:
+  - type: Label
+    currentLabel: "плазма"
+  - type: SolutionContainerManager
+    solutions:
+      beaker:
+        maxVol: 100
+        reagents:
+        - ReagentId: Plasma
+          Quantity: 100
+
+- type: entity
+  id: JustDecorBrewingBeakerSulfuricAcid
+  parent: LargeBeaker
+  suffix: JustDecor
+  components:
+  - type: Label
+    currentLabel: "сірчана кислота"
+  - type: SolutionContainerManager
+    solutions:
+      beaker:
+        maxVol: 100
+        reagents:
+        - ReagentId: SulfuricAcid
+          Quantity: 100
+
+- type: entity
+  id: JustDecorBrewingBeakerHolyWater
+  parent: LargeBeaker
+  suffix: JustDecor
+  components:
+  - type: Label
+    currentLabel: "свята вода"
+  - type: SolutionContainerManager
+    solutions:
+      beaker:
+        maxVol: 100
+        reagents:
+        - ReagentId: Holywater
+          Quantity: 100
+
+- type: entity
+  id: JustDecorBrewingBeakerGreyMatter
+  parent: LargeBeaker
+  suffix: JustDecor
+  components:
+  - type: Label
+    currentLabel: "сіра матерія"
+  - type: SolutionContainerManager
+    solutions:
+      beaker:
+        maxVol: 100
+        reagents:
+        - ReagentId: GreyMatter
+          Quantity: 100
+
+- type: entity
+  id: JustDecorBrewingBeakerNutriment
+  parent: LargeBeaker
+  suffix: JustDecor
+  components:
+  - type: Label
+    currentLabel: "нутрієнт"
+  - type: SolutionContainerManager
+    solutions:
+      beaker:
+        maxVol: 100
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 100
+
+- type: entity
+  id: JustDecorBrewingBeakerCharcoal
+  parent: LargeBeaker
+  suffix: JustDecor
+  components:
+  - type: Label
+    currentLabel: "вугілля"
+  - type: SolutionContainerManager
+    solutions:
+      beaker:
+        maxVol: 100
+        reagents:
+        - ReagentId: Charcoal
+          Quantity: 100
+
+- type: entity
+  id: JustDecorBrewingBeakerIchor
+  parent: LargeBeaker
+  suffix: JustDecor
+  components:
+  - type: Label
+    currentLabel: "іхор"
+  - type: SolutionContainerManager
+    solutions:
+      beaker:
+        maxVol: 100
+        reagents:
+        - ReagentId: Ichor
+          Quantity: 100
+
+- type: entity
+  id: JustDecorBrewingBeakerOil
+  parent: LargeBeaker
+  suffix: JustDecor
+  components:
+  - type: Label
+    currentLabel: "олія"
+  - type: SolutionContainerManager
+    solutions:
+      beaker:
+        maxVol: 100
+        reagents:
+        - ReagentId: Oil
+          Quantity: 100
+
+- type: entity
+  id: ClothingBackpackSatchelLeatherImproved
+  parent: ClothingBackpackSatchelLeather
+  name: покращена шкіряна сумка
+  description: Містка шкіряна сумка для ритуального начиння, настоїв і запасів для варіння. 
+  suffix: JustDecor
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: Clothing/Back/Satchels/leather.rsi
+  - type: Storage
+    grid:
+    - 0,0,9,9
+
+- type: entity
+  id: ClothingBackpackSatchelLeatherWitchImprovedFilled
+  parent: ClothingBackpackSatchelLeatherImproved
+  suffix: Відьма, Filled, JustDecor
+  components:
+  - type: StorageFill
+    contents:
+      - id: BookWitchBrewing
+      - id: LargeBeaker
+      - id: HandLabeler
+      - id: JustDecorVialEmpty
+        amount: 2
+      - id: BookWitchCauldronCaller
+      - id: JustDecorBrewingBeakerWater
+      - id: JustDecorBrewingBeakerBlood
+      - id: JustDecorBrewingBeakerHolyWater
+      - id: JustDecorBrewingBeakerAsh
+      - id: JustDecorBrewingBeakerPlasma
+      - id: JustDecorBrewingBeakerGreyMatter
+      - id: JustDecorBrewingBeakerNutriment
+      - id: ChemistryBottleSugar
+      - id: ChemistryBottleIron
+      - id: ChemistryBottleSaline
+      - id: ChemistryBottleEphedrine
+      - id: ChemistryBottleCognizine
+      - id: ChemistryBottleNocturine
+      - id: ChemistryBottleMercury
+      - id: ChemistryBottleSynaptizine
+      - id: ChemistryBottleCryptobiolin
+      - id: ChemistryBottleMindbreakerToxin
+      - id: ChemistryBottleIpecac
+      - id: ChemistryBottleHappiness
+      - id: ChemistryBottleSpaceDrugs
+      - id: JustDecorVialWitchLove
+      - id: JustDecorVialWitchParanoia
+      - id: JustDecorVialWitchRage
+      - id: JustDecorVialWitchInvisibility
+      - id: JustDecorVialWitchMindFog
+      - id: JustDecorVialWitchMirrorCurse
+      - id: JustDecorVialWitchBloodBond
+      - id: JustDecorVialWitchSoulShadow
+      - id: JustDecorVialWitchSubstitution
+      - id: JustDecorVialWitchBlackBile
+      - id: JustDecorVialWitchEcho
+      - id: JustDecorVialWitchNameCurse
+      - id: JustDecorVialWitchHungerPotion
+      - id: JustDecorVialWitchSerenity
+      - id: JustDecorVialWitchInspiration
+      - id: JustDecorVialWitchWisdom
+      - id: JustDecorVialWitchStarlightPotion
+      - id: JustDecorVialWitchHope
+      - id: JustDecorVialWitchCompassion
+      - id: JustDecorVialWitchClarity
+
+- type: entity
+  id: ClothingBackpackSatchelLeatherAlchemistImprovedFilled
+  parent: ClothingBackpackSatchelLeatherImproved
+  suffix: Алхім., Filled, JustDecor
+  components:
+  - type: StorageFill
+    contents:
+      - id: BookAlchemistCompendium
+      - id: LargeBeaker
+      - id: HandLabeler
+      - id: JustDecorVialEmpty
+        amount: 2
+      - id: BookAlchemistApparatusCaller
+      - id: JustDecorBrewingBeakerWater
+      - id: JustDecorBrewingBeakerBlood
+      - id: JustDecorBrewingBeakerPlasma
+      - id: JustDecorBrewingBeakerSulfuricAcid
+      - id: JustDecorBrewingBeakerHolyWater
+      - id: JustDecorBrewingBeakerCharcoal
+      - id: JustDecorBrewingBeakerIchor
+      - id: JustDecorBrewingBeakerOil
+      - id: JugWeldingFuel
+      - id: GoldChemistryVial
+      - id: ChemistryBottleMercury
+      - id: ChemistryBottleIron
+      - id: ChemistryBottleCopper
+      - id: ChemistryBottleOxygen
+      - id: ChemistryBottleFluorine
+      - id: ChemistryBottleNitrogen
+      - id: ChemistryBottlePhosphorus
+      - id: ChemistryBottlePotassium
+      - id: ChemistryBottleRadium
+      - id: ChemistryBottleSaline
+      - id: ChemistryBottleSulfur
+      - id: ChemistryBottleEphedrine
+      - id: ChemistryBottleSynaptizine
+      - id: ChemistryBottleCryptobiolin
+      - id: ChemistryBottleCryoxadone
+      - id: ChemistryBottleCognizine
+      - id: ChemistryBottleDexalinPlus
+      - id: ChemistryBottleBruizine
+      - id: ChemistryBottlePuncturase
+      - id: ChemistryBottleRazorium
+      - id: ChemistryBottlePyrazine
+      - id: SyringeStimulants
+      - id: FoodShakerSalt
+      - id: JustDecorVialAlchemistAcid
+      - id: JustDecorVialAlchemistPhilosopherStone
+      - id: JustDecorVialAlchemistMagicNeutralizer
+      - id: JustDecorVialAlchemistCatalyst
+      - id: JustDecorVialAlchemistSoulCopperas
+      - id: JustDecorVialAlchemistBubbleGas
+      - id: JustDecorVialAlchemistGravityPotion
+      - id: JustDecorVialAlchemistClownTrail
+      - id: JustDecorVialAlchemistChaosSalt
+      - id: JustDecorVialAlchemistMimicJuice
+      - id: JustDecorVialAlchemistNitricEssence
+      - id: JustDecorVialAlchemistMagnusElixir
+      - id: JustDecorVialAlchemistCourage
+      - id: JustDecorVialAlchemistDetermination
+      - id: JustDecorVialAlchemistElixirOfLife
+      - id: JustDecorVialAlchemistAlchemicalExplosion

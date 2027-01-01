@@ -1,0 +1,74 @@
+- type: guideEntry
+  id: JustDecorMagicGuide
+  name: guide-entry-justdecor-magic-guide
+  text: "/ServerInfo/_JustDecor/Guidebook/WitchAlchemy/Magic.xml"
+  children:
+  - EventPotionRolesGuide
+  - JustDecorMagicChemicalsGuide
+
+- type: guideEntry
+  id: EventPotionRolesGuide
+  name: guide-entry-event-potion-roles
+  text: "/ServerInfo/_JustDecor/Guidebook/WitchAlchemy/EventPotionRoles.xml"
+  children:
+  - WitchGuide
+  - AlchemistGuide
+
+- type: guideEntry
+  id: WitchGuide
+  name: guide-entry-witch-guide
+  text: "/ServerInfo/_JustDecor/Guidebook/WitchAlchemy/Witch.xml"
+
+- type: guideEntry
+  id: AlchemistGuide
+  name: guide-entry-alchemist-guide
+  text: "/ServerInfo/_JustDecor/Guidebook/WitchAlchemy/Alchemist.xml"
+
+- type: guideEntry
+  id: JustDecorMagicChemicalsGuide
+  name: guide-entry-justdecor-magic-chemicals-guide
+  text: "/ServerInfo/_JustDecor/Guidebook/WitchAlchemy/MagicChemicals.xml"
+  filterEnabled: True
+  children:
+  - JustDecorMagicEmotionsGuide
+  - JustDecorMagicWitchcraftGuide
+  - JustDecorMagicAlchemyGuide
+  - JustDecorMagicElixirsGuide
+  - JustDecorMagicOccultGuide
+  - JustDecorMagicResiduesGuide
+
+- type: guideEntry
+  id: JustDecorMagicEmotionsGuide
+  name: guide-entry-justdecor-magic-emotions-guide
+  text: "/ServerInfo/_JustDecor/Guidebook/WitchAlchemy/MagicEmotions.xml"
+  filterEnabled: True
+
+- type: guideEntry
+  id: JustDecorMagicWitchcraftGuide
+  name: guide-entry-justdecor-magic-witchcraft-guide
+  text: "/ServerInfo/_JustDecor/Guidebook/WitchAlchemy/MagicWitchcraft.xml"
+  filterEnabled: True
+
+- type: guideEntry
+  id: JustDecorMagicAlchemyGuide
+  name: guide-entry-justdecor-magic-alchemy-guide
+  text: "/ServerInfo/_JustDecor/Guidebook/WitchAlchemy/MagicAlchemy.xml"
+  filterEnabled: True
+
+- type: guideEntry
+  id: JustDecorMagicElixirsGuide
+  name: guide-entry-justdecor-magic-elixirs-guide
+  text: "/ServerInfo/_JustDecor/Guidebook/WitchAlchemy/MagicElixirs.xml"
+  filterEnabled: True
+
+- type: guideEntry
+  id: JustDecorMagicOccultGuide
+  name: guide-entry-justdecor-magic-occult-guide
+  text: "/ServerInfo/_JustDecor/Guidebook/WitchAlchemy/MagicOccult.xml"
+  filterEnabled: True
+
+- type: guideEntry
+  id: JustDecorMagicResiduesGuide
+  name: guide-entry-justdecor-magic-residues-guide
+  text: "/ServerInfo/_JustDecor/Guidebook/WitchAlchemy/MagicResidues.xml"
+  filterEnabled: True

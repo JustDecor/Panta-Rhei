@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Source: https://github.com/ParadiseSS13/Paradise/blob/a15a79448f2e5c51fd332c63f46046097d631413/icons/mob/clothing/under/security.dmi. Repository default or Custom placeholder; check artist and asset-specific license before publication. | Source: https://github.com/ParadiseSS13/Paradise/blob/a15a79448f2e5c51fd332c63f46046097d631413/icons/obj/clothing/under/security.dmi. Repository default or Custom placeholder; check artist and asset-specific license before publication.",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "icon",
+      "directions": 1
+    },
+    {
+      "name": "equipped-INNERCLOTHING",
+      "directions": 4
+    }
+  ]
+}

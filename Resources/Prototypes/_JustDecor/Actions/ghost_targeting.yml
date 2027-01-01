@@ -1,0 +1,60 @@
+- type: entity
+  parent: BaseMentalAction
+  id: ActionJustDecorTargetGhost
+  name: Обрати ціль
+  description: Обирає ціль, яку бачитиме привид.
+  components:
+  - type: Action
+    icon: Interface/Actions/eyeopen.png
+  - type: TargetAction
+    range: 16
+    repeat: false
+    checkCanAccess: false
+  - type: EntityTargetAction
+    event: !type:SetTargetGhostActionEvent
+
+- type: entity
+  parent: BaseMentalAction
+  id: ActionJustDecorClearTargetGhost
+  name: Скинути ціль
+  description: Скидає обрану ціль.
+  components:
+  - type: Action
+    icon: Interface/Actions/eyeclose.png
+  - type: InstantAction
+    event: !type:ClearTargetGhostActionEvent
+
+- type: entity
+  parent: BaseMentalAction
+  id: ActionJustDecorToggleGhostForm
+  name: Форма привида
+  description: Перетворює на привида або повертає стару форму.
+  components:
+  - type: Action
+    icon: Interface/Actions/eyeclose.png
+  - type: InstantAction
+    event: !type:ToggleGhostFormActionEvent
+
+- type: entity
+  parent: BaseMentalAction
+  id: ActionJustDecorGhostBlink
+  name: Стрибок привида
+  description: Переносить привида на коротку відстань.
+  components:
+  - type: Action
+    icon: Interface/Actions/animate.png
+  - type: InstantAction
+    event: !type:GhostBlinkActionEvent
+
+- type: entity
+  parent: BaseMentalAction
+  id: ActionJustDecorTakeControlGhost
+  name: Контроль тіла
+  description: Тимчасово бере контроль над обраним тілом.
+  components:
+  - type: Action
+    icon:
+      sprite: Mobs/Ghosts/ghost_human.rsi
+      state: icon
+  - type: InstantAction
+    event: !type:TakeControlGhostActionEvent

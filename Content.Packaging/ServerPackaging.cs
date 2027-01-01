@@ -225,7 +225,10 @@ public static class ServerPackaging
         var depsContentExclusive = depsContent.Except(depsRobust).ToHashSet();
 
         // Remove .dll suffix and apply filtering.
-        var names = depsContentExclusive.Select(p => p[..^4]).Where(p => !ServerNotExtraAssemblies.Any(p.StartsWith));
+        var names = depsContentExclusive.Select(p => p[..^4]).Where(p => !ServerNotExtraAssemblies.Any(p.StartsWith)).ToHashSet();
+
+        // JustDecor modules are not referenced by Content.Server, so they don't appear in its deps.json.
+        names.UnionWith(["Content.JustDecor.Server", "Content.JustDecor.Shared"]);
 
         return names;
 
