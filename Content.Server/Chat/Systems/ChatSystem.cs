@@ -456,6 +456,11 @@ public sealed partial class ChatSystem : SharedChatSystem
         if (!CanSpeakLanguage(source, out var language, ignoreActionBlocker: ignoreActionBlocker)) // Floofstation - replace with method call
             return;
 
+        var speakEv = new SpeakMessageAttemptEvent(source, originalMessage);
+        RaiseLocalEvent(source, speakEv, true);
+        if (speakEv.Cancelled)
+            return;
+
         var message = TransformSpeech(source, originalMessage);
 
         if (message.Length == 0)
