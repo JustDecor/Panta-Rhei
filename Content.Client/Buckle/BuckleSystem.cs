@@ -65,7 +65,6 @@ internal sealed class BuckleSystem : SharedBuckleSystem
     /// </summary>
     private void OnBuckledEvent(Entity<BuckleComponent> ent, ref BuckledEvent args)
     {
-        _bedsheetCover.NotifyBuckled(ent.Owner, args.Strap.Owner);
         UpdateBuckledDepth(ent.Owner, args.Strap.Owner);
     }
 
@@ -76,12 +75,10 @@ internal sealed class BuckleSystem : SharedBuckleSystem
     {
         if (ent.Comp.BuckledTo is not { } strap)
         {
-            _bedsheetCover.NotifyUnbuckled(ent.Owner);
             RestoreBuckledDepth((ent.Owner, ent.Comp));
             return;
         }
 
-        _bedsheetCover.NotifyBuckled(ent.Owner, strap);
         UpdateBuckledDepth(ent.Owner, strap);
     }
 
@@ -115,7 +112,10 @@ internal sealed class BuckleSystem : SharedBuckleSystem
         if (_bedsheetCover.TryGetSheetDepth(strapUid, out var sheetDepth))
         {
             lower = true;
-            targetDepth = Math.Min(targetDepth, sheetDepth - 1);
+
+            // Draw the mob directly under the sheet, but always above the bed itself.
+            // The strap depth is lower than the sheet depth on a bed, so do not use it here.
+            targetDepth = Math.Max(sheetDepth - 1, strapSprite.DrawDepth + 1);
         }
 
         if (lower)
@@ -137,7 +137,6 @@ internal sealed class BuckleSystem : SharedBuckleSystem
     /// </summary>
     private void OnUnbuckledEvent(Entity<BuckleComponent> ent, ref UnbuckledEvent args)
     {
-        _bedsheetCover.NotifyUnbuckled(ent.Owner);
         RestoreBuckledDepth((ent.Owner, ent.Comp));
     }
 
