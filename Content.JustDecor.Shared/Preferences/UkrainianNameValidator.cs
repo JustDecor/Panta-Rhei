@@ -11,9 +11,9 @@ public static class UkrainianNameValidator
     public const int MinNameLength = 2;
     public const int MaxNameLength = 32;
 
-    // Ukrainian alphabet, Latin letters, apostrophe, space and hyphen.
+    // Ukrainian alphabet, Latin letters (with accents), digits, apostrophe, dot, comma, space and hyphen.
     private static readonly Regex AllowedNameRegex = new(
-        @"^[A-Za-zА-ЩЬЮЯҐЄІЇа-щьюяґєії'’\s-]+$",
+        @"^[A-Za-z0-9\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u00FF\u0100-\u017FА-ЩЬЮЯҐЄІЇа-щьюяґєії'’.,\s-]+$",
         RegexOptions.Compiled | RegexOptions.CultureInvariant
     );
 
